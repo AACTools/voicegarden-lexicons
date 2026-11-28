@@ -43,6 +43,100 @@ instructive despite the v2 corpus changes.
 
 ---
 
+## v3: training run — G2P results (2026-11-28)
+
+Trained on the rebuilt corpus (153 languages, 4.36M training rows,
+word-family split; see `docs/data-sources.md` item 0) on two rented
+RTX 3090s (24 GB) with torch 2.15.0 / transformers 5.23.0, bf16. The
+recipe is v2's — byt5-small for up to 3 epochs, effective batch 64,
+early stopping after 4 validations without improvement, language-
+balanced sampling — with one change forced by the hardware:
+
+**Batch 64 does not fit a 24 GB card for a whole epoch.** The first G2P
+run died of CUDA out-of-memory near step 20,000. Batches are not
+length-sorted in transformers 5.x, and every so often 64 long sequences
+land together and need more than the card has; a 150-step benchmark
+never met one. `--batch 32 --grad-accum 2` keeps the effective batch at
+64, uses 12–15 GB instead of 22–23 GB, and costs about 3% throughput.
+
+| run | steps | epochs | wall | best validation exact |
+|---|---|---|---|---|
+| g2p small | 185,000 | 2.72 | 11h45m | 0.865 (step 165k) |
+| g2p tiny | 190,000 | 2.79 | 3h06m | 0.807 (step 170k) |
+| p2g small | in progress | | ~36 h expected | |
+| p2g tiny | after p2g small | | | |
+
+Both stopped early, by design. Speed on the 3090: G2P about 4.6
+optimizer steps/s; P2G about 1.55, because its inputs are long IPA
+strings. P2G was left at batch 64 (it survived) and is the run still
+going.
+
+### Held-out accuracy
+
+Each generation is scored **only on the split it never trained on** —
+v3 on the word-family split (45,020 rows), v2 on the original
+alphabetical-head split (41,948 rows) — with the same code
+(`floravox-training scripts/train_byt5/exact_g2p.py`: greedy decoding,
+exact string match). Raw files in `results/v3/`.
+
+| G2P | micro | macro | micro, leak-free | macro, leak-free |
+|---|---|---|---|---|
+| v2 small | 0.701 | 0.569 | 0.735 | 0.547 |
+| **v3 small** | **0.856** | **0.743** | **0.848** | **0.705** |
+| v2 tiny | 0.656 | 0.547 | 0.712 | 0.532 |
+| **v3 tiny** | **0.808** | **0.695** | **0.804** | **0.645** |
+
+"Leak-free" drops test words with an edit-distance-1 neighbour in that
+split's training set (45% of v3's test rows, 36% of v2's).
+
+Per language (small model; the 28 languages with ≥200 test rows in
+both splits): v3 is better in 23, median gain **+12 points**.
+
+- **Languages v2 could not do at all:** Vietnamese 0.0 → 98.2, Ancient
+  Greek 3.0 → 97.1, Mandarin 0.0 → 77.0, Ukrainian 0.0 → 74.3,
+  Cantonese 0.2 → 71.2, Dutch 11.3 → 60.4, Swedish 45.7 → 79.5.
+- **Locales changed during the 2026-11 work:** Latvian 6.2 → 67.5
+  (CV alignment fill), Norwegian 0.0 → 74.8 (kaikki fill and fold),
+  Afrikaans 30.0 → 81.5; Kurdish (46.4) and Tswana (100.0, n = 17) are
+  new languages v2 did not have.
+- **Lower in v3:** Tagalog 93.7 → 88.3, Esperanto 99.8 → 98.4,
+  Spanish (Latin America) 99.7 → 98.8, Spanish 98.0 → 97.7.
+
+How much of the gap is the model and how much the test set cannot be
+fully separated, because the two splits are different distributions:
+v2's is short early-alphabet words, v3's is representative. The
+leak-free columns narrow that but do not remove it. Two things are
+safe to say: the v2 zeros are a property of v2's *data* — its training
+rows and its test rows disagreed on conventions for those languages,
+which is the contamination the v3 corpus builder removed — and the
+v2 figures here (0.701 / 0.656 on the full old split) differ from the
+v2 table above (0.730 / 0.718 on a stratified 4,000-row subset)
+because the sample is different, not the model.
+
+### Tied embeddings: not a bug
+
+The smoke test left an open question: trained small checkpoints come
+out with the input embeddings and the output head no longer tied,
+although the config says tied. Resolved: **the base
+`google/byt5-small` checkpoint already ships them as separate,
+uncorrelated matrices** (correlation −0.01), and the small models
+inherit that (v3: −0.04). The published v2 small model's config in fact
+declares `tie_word_embeddings: false`. The tiny model is built from a
+config that ties them, which is why it looked different.
+
+### Housekeeping found along the way
+
+- `corpus-v2split/g2p.train.tsv` was truncated on this machine (33,815
+  of 4,307,596 rows). Restored from `p2g.train.tsv`, which holds the
+  same rows with columns swapped; both are now 162,275,788 bytes.
+- The published v2 small model repository carries training leftovers
+  (`optimizer.pt` 2.4 GB, a duplicate `pytorch_model.bin`, scheduler and
+  RNG state) that inference does not need. v3 should be published
+  without them.
+
+---
+
+
 ## The English fine-tune experiment (2026-08-30): a negative result
 
 Hypothesis: English scores lower than every comparable language

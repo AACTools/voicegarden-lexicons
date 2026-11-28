@@ -29,11 +29,14 @@ non-commercial.
    review loop removed from the bundles; the builder no longer re-reads
    raw kaikki.tsv over the folded merges). New languages: hun 66k,
    kor 34k, kat 24k, ukr 54k, vie 28k, nep 2k, lav 1.7k; grown: lt
-   25k, it 89k, nl 69k, fin 170k, isl 15k. **Remaining: the GPU
-   training run itself** (small+tiny G2P and P2G, the v2 recipe —
-   ~$18 at v2 cloud rates per docs/byt5-training-evaluation.md), then
+   25k, it 89k, nl 69k, fin 170k, isl 15k. **Training run (2026-11-28):** G2P small
+   and tiny are trained — held-out micro exact 0.856 and 0.808 against
+   v2's 0.701 and 0.656 under the same scoring; results and caveats in
+   docs/byt5-training-evaluation.md ("v3: training run"). P2G is still
+   training. Still to do after it: the P2G round trip and the
+   distillation gate on v3's own held-out rows, publishing, then
    distill-v3 for the 24 base-only locales using the small+tiny
-   agreement gate, built from the folded merged files only.
+   agreement gate.
    **Corpus rebuilt again (2026-11-27)**: 153 languages / 4.45M entries
    (test 45,020, val 44,174, train 4.36M). Now includes `kur` and `tsn`
    (which had no `merged.tsv` for the builder to see — so v2 had no P2G
@@ -90,10 +93,13 @@ non-commercial.
      `encoder.embed_tokens.weight`…" at the end of training is benign:
      all 172 tensors are present and none moved more than 0.006 from
      its base value;
-   - open question: trained checkpoints come out with the input
-     embeddings and the output head no longer tied, though the config
-     says tied. The export uses the checkpoint's own head weights, so
-     inference is self-consistent, but this has not been explained.
+   - the "missing keys" warning above and the untied input/output
+     embeddings are both properties of the base `google/byt5-small`
+     checkpoint, not of training (see "Tied embeddings: not a bug" in
+     docs/byt5-training-evaluation.md).
+   - batch 64 does not fit a 24 GB card for a whole epoch: the first
+     full G2P run hit CUDA out-of-memory near step 20,000. Train with
+     `--batch 32 --grad-accum 2` (same effective batch).
 1. **kaikki for the remaining blocked locales** — done for uk/kor/vie/
    nep/lav (this PR). Finnish pulled and merged. Swedish-language
    wiktionary dump for swe enrichment (en.wiktionary is IPA-poor
