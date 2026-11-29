@@ -1,0 +1,26 @@
+{
+ "what": "The rebuilt G2P tiny checkpoint (onnx_to_hf.py output) scored again on the whole held-out split, on CPU on 2026-11-29 with exact_match.py, against the figures recorded on the GPU box from the original checkpoint with exact_g2p.py.",
+ "recorded": "results/v3/g2p-tiny.heldout.json",
+ "recorded_run": {
+  "micro_exact": 0.8078187472234563,
+  "macro_exact": 0.6947035329278224,
+  "micro_exact_leakfree": 0.8040627514078842,
+  "macro_exact_leakfree": 0.6451771926990083,
+  "leak_share": 0.4478009773434029,
+  "test_rows": 45020
+ },
+ "rebuilt_run": {
+  "micro_exact": 0.8078187472234563,
+  "macro_exact": 0.6947035329278223,
+  "micro_exact_leakfree": 0.8040627514078842,
+  "macro_exact_leakfree": 0.6451771926990084,
+  "leak_share": 0.4478009773434029,
+  "test_rows": 45020
+ },
+ "languages_with_identical_exact_rate": 153,
+ "languages": 153,
+ "languages_that_differ": [],
+ "headline_figures_identical_to_6_decimals": true,
+ "largest_absolute_difference": 1.1102230246251565e-16,
+ "note": "micro exact, leak-free micro exact and the leak share are equal to the last bit; the two macro averages, means of the same 153 per-language rates, differ only in their last floating-point bits (different summation order in the two scripts). Every one of the 153 languages has the same exact rate, so the rebuilt checkpoint gave the same verdict on every test row."
+}

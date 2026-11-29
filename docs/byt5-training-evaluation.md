@@ -374,7 +374,11 @@ built from a config that ties them, which is why it looked different.
     tested on the two P2G exports, whose real checkpoints survive: both
     rebuilds are identical to them tensor for tensor (169 and 170
     tensors). The rebuilt G2P checkpoints agree with their exports to
-    1e-07 (encoder states) and 6e-05 (logits).
+    1e-07 (encoder states) and 6e-05 (logits). The rebuilt tiny
+    checkpoint, scored on the whole held-out split from its directory on
+    a CPU, reproduces the recorded result: the same exact rate in all
+    153 languages, so the same verdict on every test row
+    (`results/v3/g2p-tiny.rebuilt-check.json`).
   - **A smoke run overwrote a committed baseline twice.**
     `p2g_roundtrip.py` wrote to its default output path;
     `results/p2g-roundtrip-small.json` was restored from git each time
