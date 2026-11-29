@@ -1,0 +1,133 @@
+{
+ "scored_by": "scripts/distill_missing.py --validate, 2026-11-29, espeak-ng 1.52.0, CPU",
+ "what": "precision of the distiller's agreement rule on held-out rows: two_vote = rows where the small and tiny G2P models agree, share that match the reference; three_way = of those, the rows that also pass the espeak-ng segment-skeleton voter. small_alone_exact = the small model alone, all rows.",
+ "v3": {
+  "models": "byt5-g2p v3 small + tiny (floravox-training run 2026-11-28)",
+  "rows": "each locale's rows in corpus/g2p.test.tsv (word-family split; never trained on)",
+  "per_locale": {
+   "afr": {
+    "voice": "mimic3-af_ZA-google-nwu_low",
+    "espeak_voter": "af",
+    "missing_token_share_top200": 0.166,
+    "a_distill_run_would_keep": {
+     "rows": 84,
+     "token_share": 0.0794
+    },
+    "held_out_rows": 27,
+    "agreed": 23,
+    "small_alone_exact": 0.8148,
+    "two_vote_exact": 0.9565,
+    "three_way_rows": 19,
+    "three_way_exact": 1.0
+   },
+   "nob": {
+    "voice": "piper-no_NO-talesyntese-medium",
+    "espeak_voter": "nb",
+    "missing_token_share_top200": 0.1422,
+    "a_distill_run_would_keep": {
+     "rows": 50,
+     "token_share": 0.0421
+    },
+    "held_out_rows": 123,
+    "agreed": 86,
+    "small_alone_exact": 0.7398,
+    "two_vote_exact": 0.814,
+    "three_way_rows": 29,
+    "three_way_exact": 0.8966
+   },
+   "sqi": {
+    "voice": "piper-sq_AL-edon-medium",
+    "espeak_voter": "sq",
+    "missing_token_share_top200": 0.2893,
+    "a_distill_run_would_keep": {
+     "rows": 55,
+     "token_share": 0.1489
+    },
+    "held_out_rows": 79,
+    "agreed": 72,
+    "small_alone_exact": 0.8608,
+    "two_vote_exact": 0.9028,
+    "three_way_rows": 25,
+    "three_way_exact": 0.88
+   },
+   "ltz": {
+    "voice": "piper-lb_LU-marylux-medium",
+    "espeak_voter": "lb",
+    "missing_token_share_top200": 0.2724,
+    "a_distill_run_would_keep": {
+     "rows": 18,
+     "token_share": 0.0344
+    },
+    "held_out_rows": 35,
+    "agreed": 16,
+    "small_alone_exact": 0.5429,
+    "two_vote_exact": 0.6875,
+    "three_way_rows": 3,
+    "three_way_exact": 1.0
+   },
+   "kaz": {
+    "voice": "piper-kk_KZ-iseke-x_low",
+    "espeak_voter": null,
+    "missing_token_share_top200": 0.2693,
+    "a_distill_run_would_keep": {
+     "rows": 99,
+     "token_share": 0.1315
+    },
+    "held_out_rows": 18,
+    "agreed": 8,
+    "small_alone_exact": 0.5556,
+    "two_vote_exact": 0.625,
+    "three_way_rows": 8,
+    "three_way_exact": 0.625
+   },
+   "nep": {
+    "voice": "piper-ne_NP-google-medium",
+    "espeak_voter": null,
+    "missing_token_share_top200": 0.1871,
+    "a_distill_run_would_keep": {
+     "rows": 167,
+     "token_share": 0.1585
+    },
+    "held_out_rows": 22,
+    "agreed": 21,
+    "small_alone_exact": 1.0,
+    "two_vote_exact": 1.0,
+    "three_way_rows": 21,
+    "three_way_exact": 1.0
+   }
+  }
+ },
+ "v2_reproduction": {
+  "models": "willwade/byt5-g2p-multilingual + -tiny (v2)",
+  "per_locale": {
+   "afr": {
+    "rows": "runs-cv-scope CV running-text words, absent from the v2 lexicons",
+    "held_out_rows": 234,
+    "agreed": 143,
+    "small_alone_exact": 0.3932,
+    "two_vote_exact": 0.5874,
+    "three_way_rows": 79,
+    "three_way_exact": 0.6835
+   },
+   "nob": {
+    "rows": "runs-cv-scope CV running-text words, absent from the v2 lexicons",
+    "held_out_rows": 291,
+    "agreed": 90,
+    "small_alone_exact": 0.1856,
+    "two_vote_exact": 0.3333,
+    "three_way_rows": 19,
+    "three_way_exact": 0.4737
+   }
+  },
+  "note": "reproduces the figures on record in docs/data-sources.md (af 59%, no 33%)"
+ },
+ "comparability": "The v2 rows are Common Voice running-text words that were missing from the v2 lexicons; the v3 rows are dictionary test rows. They are different populations and v3 cannot be scored on the v2 rows: the kaikki fills put 246 of the 249 Afrikaans and 296 of the 299 Norwegian words into v3's training split (3 remain held out per locale).",
+ "gate": "docs/data-sources.md: three-way precision must beat the locale's own guesser at n >= 100. No locale meets it: the largest agreed sample is Norwegian (n = 86).",
+ "guesser_on_record": {
+  "nob": 0.74,
+  "afr": 0.68,
+  "sqi": 0.76,
+  "ltz": 0.51,
+  "note": "measured on the CV running-text rows, before the Norwegian notation fold (76.1% -> 77.1%)"
+ }
+}

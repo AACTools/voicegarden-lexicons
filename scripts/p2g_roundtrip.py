@@ -60,8 +60,11 @@ number is reported (a disagreement counts only if the top-two logits at
 the step where the two part are more than TIE_MARGIN apart on either
 path — below that, either token is a legitimate greedy choice).
 
-Models: HF willwade/byt5-{p2g,g2p}-multilingual[-tiny], `onnx/` dirs
-(fp32 = the v2 models; onnx-int8 is the v1 quantisation):
+Models: HF willwade/byt5-{p2g,g2p}-multilingual[-tiny], `onnx/` dirs.
+Those folders were committed 2026-11-17 as "v3": the same weights as the
+2026-08-31 v2 safetensors for the small models, a different model for
+the tiny ones (docs/byt5-training-evaluation.md, "What the public model
+repos contain"). onnx-int8/ is an older quantisation.
 
   for m in p2g-multilingual g2p-multilingual; do
     hf download willwade/byt5-$m --include 'onnx/*.onnx' --local-dir onnx-models/$m
@@ -70,6 +73,12 @@ Models: HF willwade/byt5-{p2g,g2p}-multilingual[-tiny], `onnx/` dirs
 Usage:
   scripts/p2g_roundtrip.py --models onnx-models --sizes tiny,small --sample 200
   scripts/p2g_roundtrip.py --selftest 20 --sizes tiny      # decoder parity only
+  scripts/p2g_roundtrip.py --models M --sizes tiny --corpus corpus-v2split
+      # models trained on the original split, scored on that split
+
+A model is only scored on a split it never trained on: --corpus names
+that split's directory (corpus/ is the word-family split of 2026-11,
+corpus-v2split/ the alphabetical one before it).
 """
 
 from __future__ import annotations
@@ -242,14 +251,14 @@ def same_word(a: str, b: str) -> bool:
         " ".join(unicodedata.normalize("NFC", b).casefold().split())
 
 
-def load_charsets() -> dict[str, set[str]]:
+def load_charsets(corpus: Path = REPO / "corpus") -> dict[str, set[str]]:
     """Letters attested in each language's spellings across the whole
-    TRAIN split (the test split's alphabetical head slice is far too
-    narrow to define an orthography). Cached in corpus/charsets.json."""
-    cache = REPO / "corpus" / "charsets.json"
+    TRAIN split of `corpus` (a test split is too narrow to define an
+    orthography). Cached in <corpus>/charsets.json."""
+    cache = corpus / "charsets.json"
     if cache.exists():
         return {k: set(v) for k, v in json.loads(cache.read_text()).items()}
-    train = REPO / "corpus" / "p2g.train.tsv"
+    train = corpus / "p2g.train.tsv"
     out: dict[str, set[str]] = defaultdict(set)
     if train.exists():
         with train.open(encoding="utf-8") as f:
@@ -315,7 +324,8 @@ def first_divergence(a: list[int], b: list[int]) -> int:
     return next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
 
 
-def selftest(models: Path, size: str, n: int, threads: int, provider: str) -> int:
+def selftest(models: Path, size: str, n: int, threads: int, provider: str,
+             corpus: Path = REPO / "corpus") -> int:
     """Batched decoder must agree with the single-sequence reference.
 
     A disagreement is excused only when, at the step where the two
@@ -323,7 +333,7 @@ def selftest(models: Path, size: str, n: int, threads: int, provider: str) -> in
     of each other. Every excused flip is printed with its gap."""
     p2g = Byt5(model_dir(models, "p2g", size), threads, provider)
     g2p = Byt5(model_dir(models, "g2p", size), threads, provider)
-    split = load_split(REPO / "corpus" / "p2g.test.tsv")
+    split = load_split(corpus / "p2g.test.tsv")
     rng = random.Random(13)
     cases: list[str] = []
     for lang, phones in SELFTEST.items():
@@ -429,12 +439,15 @@ MIN_N = 100  # below this, a per-language number is too noisy to gate on
 def evaluate(models: Path, size: str, langs: list[str] | None, sample: int,
              batch: int, threads: int, out: Path | None, provider: str,
              extra: dict[str, Path], train_split: str | None = None,
-             models_note: str = "onnx/, fp32 = v2") -> int:
+             models_note: str = "onnx/, fp32 = v2",
+             corpus: Path = REPO / "corpus") -> int:
     p2g = Byt5(model_dir(models, "p2g", size), threads, provider)
     g2p = Byt5(model_dir(models, "g2p", size), threads, provider)
-    split = load_split(REPO / "corpus" / "p2g.test.tsv")
-    charsets = load_charsets()
-    train_path = Path(train_split) if train_split else REPO / "corpus" / "p2g.train.tsv"
+    split = load_split(corpus / "p2g.test.tsv")
+    charsets = load_charsets(corpus)
+    train_path = Path(train_split) if train_split else corpus / "p2g.train.tsv"
+    meta = corpus / "meta.json"
+    method = json.loads(meta.read_text()).get("split_method") if meta.exists() else None
     train_words = load_train_words(train_path) if train_path.exists() else {}
     targets = sorted(set(langs) | set(extra) if langs else set(split) | set(extra))
     rng = random.Random(13)
@@ -494,10 +507,10 @@ def evaluate(models: Path, size: str, langs: list[str] | None, sample: int,
     summary = {
         "models": {t: f"willwade/byt5-{t}-multilingual{SUFFIX[size]} ({models_note})"
                    for t in ("p2g", "g2p")},
-        "split": "corpus/p2g.test.tsv (alphabetical word families assigned at "
-                 "random; bound morphemes excluded; spellings compared "
-                 "case-insensitively; leak_free = test rows without an "
+        "split": f"{corpus.name}/p2g.test.tsv (bound morphemes excluded; spellings "
+                 "compared case-insensitively; leak_free = test rows without an "
                  "edit-distance-1 sibling in the train split)",
+        "split_method": method or "not recorded in meta.json",
         "train_split": str(train_path) if train_words else None,
         "sample_per_language": sample,
         "date": dt.date.today().isoformat(),
@@ -563,6 +576,10 @@ def main() -> int:
     ap.add_argument("--provider", default="cpu", choices=("cpu", "cuda"),
                     help="cuda = CUDAExecutionProvider (rented GPU); the selftest "
                          "guards the batched decoder either way")
+    ap.add_argument("--corpus", type=Path, default=REPO / "corpus",
+                    help="corpus directory holding the split these models were "
+                         "NOT trained on (default corpus/; corpus-v2split/ for "
+                         "models trained on the original split)")
     ap.add_argument("--models-note", default="onnx/, fp32 = v2",
                     help="how to describe the models in the JSON (which run, "
                          "which export)")
@@ -584,7 +601,7 @@ def main() -> int:
     rc = 0
     for size in sizes:
         if args.selftest:
-            rc |= selftest(args.models, size, args.selftest, threads, args.provider)
+            rc |= selftest(args.models, size, args.selftest, threads, args.provider, args.corpus)
     if rc or not sizes:
         return rc
     for size in sizes:
@@ -597,7 +614,7 @@ def main() -> int:
             return 2
         rc |= evaluate(args.models, size, langs, args.sample, args.batch, threads,
                         out, args.provider, extra, args.train_split or None,
-                        args.models_note)
+                        args.models_note, args.corpus)
     return rc
 
 

@@ -1,0 +1,1579 @@
+{
+ "predictions": "greedy P2G predictions of the v2 tiny model on original corpus/p2g.test.tsv (alphabetical head slice) (p2g_predict.py)",
+ "lexicon": "all three splits of the original corpus (corpus-v2split/)",
+ "rows": 41948,
+ "languages": 150,
+ "micro": {
+  "exact": 0.357,
+  "valid alternative": 0.0738,
+  "wrong pronunciation": 0.0648,
+  "not a word": 0.5044
+ },
+ "micro_exact_or_alternative": 0.4308,
+ "macro_exact_or_alternative": 0.574,
+ "per_language": {
+  "aar": {
+   "n": 17,
+   "exact": 16,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9412,
+   "examples": []
+  },
+  "acw": {
+   "n": 18,
+   "exact": 9,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 9,
+   "exact_or_alternative": 0.5,
+   "examples": []
+  },
+  "afr": {
+   "n": 20,
+   "exact": 11,
+   "valid alternative": 1,
+   "wrong pronunciation": 1,
+   "not a word": 7,
+   "exact_or_alternative": 0.6,
+   "examples": [
+    "ə s: 'is -> is"
+   ]
+  },
+  "ajp": {
+   "n": 25,
+   "exact": 14,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 11,
+   "exact_or_alternative": 0.56,
+   "examples": []
+  },
+  "ang": {
+   "n": 545,
+   "exact": 524,
+   "valid alternative": 17,
+   "wrong pronunciation": 1,
+   "not a word": 3,
+   "exact_or_alternative": 0.9927,
+   "examples": [
+    "ɑː b r yː θ: abryð -> abryþ",
+    "ɑː k s ɑ s t: acsast -> axast",
+    "ɑː k s ɑ θ: acsaþ -> axaþ"
+   ]
+  },
+  "ara": {
+   "n": 142,
+   "exact": 68,
+   "valid alternative": 2,
+   "wrong pronunciation": 3,
+   "not a word": 69,
+   "exact_or_alternative": 0.493,
+   "examples": [
+    "ʔ: ء -> أ",
+    "ʔ a b h aː: أبها -> أبهى"
+   ]
+  },
+  "arc": {
+   "n": 10,
+   "exact": 8,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.8,
+   "examples": []
+  },
+  "arg": {
+   "n": 9,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 9,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "ary": {
+   "n": 18,
+   "exact": 11,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 7,
+   "exact_or_alternative": 0.6111,
+   "examples": []
+  },
+  "asm": {
+   "n": 29,
+   "exact": 17,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 11,
+   "exact_or_alternative": 0.6207,
+   "examples": [
+    "ɔ s i n a k i: অচিনাকি -> অচিনাকী"
+   ]
+  },
+  "ast": {
+   "n": 41,
+   "exact": 8,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 33,
+   "exact_or_alternative": 0.1951,
+   "examples": []
+  },
+  "bar": {
+   "n": 13,
+   "exact": 8,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.6154,
+   "examples": []
+  },
+  "bcl": {
+   "n": 47,
+   "exact": 46,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9787,
+   "examples": []
+  },
+  "ben": {
+   "n": 65,
+   "exact": 35,
+   "valid alternative": 1,
+   "wrong pronunciation": 4,
+   "not a word": 25,
+   "exact_or_alternative": 0.5538,
+   "examples": [
+    "o: অ -> ও"
+   ]
+  },
+  "ben-Dhaka": {
+   "n": 50,
+   "exact": 25,
+   "valid alternative": 1,
+   "wrong pronunciation": 5,
+   "not a word": 19,
+   "exact_or_alternative": 0.52,
+   "examples": [
+    "o: অ -> ও"
+   ]
+  },
+  "ben-Rarh": {
+   "n": 61,
+   "exact": 31,
+   "valid alternative": 1,
+   "wrong pronunciation": 4,
+   "not a word": 25,
+   "exact_or_alternative": 0.5246,
+   "examples": [
+    "o: অ -> ও"
+   ]
+  },
+  "bod": {
+   "n": 15,
+   "exact": 9,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 6,
+   "exact_or_alternative": 0.6,
+   "examples": []
+  },
+  "cdo": {
+   "n": 81,
+   "exact": 2,
+   "valid alternative": 5,
+   "wrong pronunciation": 24,
+   "not a word": 50,
+   "exact_or_alternative": 0.0864,
+   "examples": [
+    "k a ŋ ³ ³: 㔶 -> 感",
+    "h a i ³ ³: 䀁 -> 海",
+    "l̃ u o ʔ ⁵: 䂮 -> 綠"
+   ]
+  },
+  "ceb": {
+   "n": 38,
+   "exact": 31,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 7,
+   "exact_or_alternative": 0.8158,
+   "examples": []
+  },
+  "cjy": {
+   "n": 43,
+   "exact": 0,
+   "valid alternative": 2,
+   "wrong pronunciation": 7,
+   "not a word": 34,
+   "exact_or_alternative": 0.0465,
+   "examples": [
+    "i ə ʔ ²: 一 -> 業",
+    "s æ̃ ¹ ¹: 三 -> 山"
+   ]
+  },
+  "cmn": {
+   "n": 1472,
+   "exact": 0,
+   "valid alternative": 235,
+   "wrong pronunciation": 1229,
+   "not a word": 8,
+   "exact_or_alternative": 0.1596,
+   "examples": [
+    "t a ɪ̯ 4: 㐲 -> 帶",
+    "i 4: 㑊 -> 意",
+    "n ɑ ʊ̯ 3: 㑎 -> 惱"
+   ]
+  },
+  "cpx": {
+   "n": 75,
+   "exact": 0,
+   "valid alternative": 2,
+   "wrong pronunciation": 13,
+   "not a word": 60,
+   "exact_or_alternative": 0.0267,
+   "examples": [
+    "i u ¹ ³: 㘥 -> 油",
+    "ɬ a ŋ ⁵ ³ ³: 三 -> 山"
+   ]
+  },
+  "csb": {
+   "n": 28,
+   "exact": 23,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.8214,
+   "examples": []
+  },
+  "csp": {
+   "n": 12,
+   "exact": 0,
+   "valid alternative": 1,
+   "wrong pronunciation": 4,
+   "not a word": 7,
+   "exact_or_alternative": 0.0833,
+   "examples": [
+    "t͡sʰ ə t̚ ³ ³: 七 -> 出"
+   ]
+  },
+  "cym": {
+   "n": 145,
+   "exact": 97,
+   "valid alternative": 5,
+   "wrong pronunciation": 7,
+   "not a word": 36,
+   "exact_or_alternative": 0.7034,
+   "examples": [
+    "χ iː: 'chi -> chi",
+    "χ iː: 'ddchi -> chi",
+    "n a: 'na -> na"
+   ]
+  },
+  "cym-North": {
+   "n": 145,
+   "exact": 106,
+   "valid alternative": 7,
+   "wrong pronunciation": 8,
+   "not a word": 24,
+   "exact_or_alternative": 0.7793,
+   "examples": [
+    "χ iː: 'chi -> chi",
+    "χ iː: 'ddchi -> chi",
+    "ə: 'y -> y"
+   ]
+  },
+  "cym-South": {
+   "n": 144,
+   "exact": 92,
+   "valid alternative": 6,
+   "wrong pronunciation": 7,
+   "not a word": 39,
+   "exact_or_alternative": 0.6806,
+   "examples": [
+    "χ iː: 'chi -> chi",
+    "χ iː: 'ddchi -> chi",
+    "n a: 'na -> na"
+   ]
+  },
+  "dan": {
+   "n": 43,
+   "exact": 15,
+   "valid alternative": 0,
+   "wrong pronunciation": 5,
+   "not a word": 23,
+   "exact_or_alternative": 0.3488,
+   "examples": []
+  },
+  "deu": {
+   "n": 3069,
+   "exact": 2331,
+   "valid alternative": 21,
+   "wrong pronunciation": 9,
+   "not a word": 708,
+   "exact_or_alternative": 0.7664,
+   "examples": [
+    "n ə m: 'nem -> nem",
+    "n ɐ: 'ner -> ner",
+    "a p b a eː s ə n: abbeissen -> abbeißen"
+   ]
+  },
+  "div": {
+   "n": 15,
+   "exact": 14,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9333,
+   "examples": []
+  },
+  "dsb": {
+   "n": 19,
+   "exact": 14,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.7368,
+   "examples": []
+  },
+  "egy": {
+   "n": 21,
+   "exact": 11,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 9,
+   "exact_or_alternative": 0.5714,
+   "examples": [
+    "b ɛ h ɛ n: bhn -> bḥn"
+   ]
+  },
+  "ell": {
+   "n": 190,
+   "exact": 0,
+   "valid alternative": 9,
+   "wrong pronunciation": 1,
+   "not a word": 180,
+   "exact_or_alternative": 0.0474,
+   "examples": [
+    "a v a θ o n: άβαθων -> αβάθων",
+    "a ŋ ɟ e l u: άγγελου -> αγγέλου",
+    "a ʝ i a: άγια -> αγία"
+   ]
+  },
+  "eng": {
+   "n": 1686,
+   "exact": 430,
+   "valid alternative": 47,
+   "wrong pronunciation": 51,
+   "not a word": 1158,
+   "exact_or_alternative": 0.2829,
+   "examples": [
+    "k ˈʌ z: 'cause -> cuzz",
+    "d ˈi n: 'dine -> dean",
+    "f ˈɔ ɹ: 'fore -> fore"
+   ]
+  },
+  "eng-UK": {
+   "n": 793,
+   "exact": 193,
+   "valid alternative": 23,
+   "wrong pronunciation": 18,
+   "not a word": 559,
+   "exact_or_alternative": 0.2724,
+   "examples": [
+    "b a ʊ t: 'bout -> bout",
+    "k ɒ z: 'cause -> coz",
+    "d: 'd -> d"
+   ]
+  },
+  "eng-US": {
+   "n": 1243,
+   "exact": 465,
+   "valid alternative": 50,
+   "wrong pronunciation": 20,
+   "not a word": 708,
+   "exact_or_alternative": 0.4143,
+   "examples": [
+    "ˈɑ: aah -> ah",
+    "ˈɑ k ɚ: aaker -> ocker",
+    "ˈɑ ɹ t i: aarti -> arty"
+   ]
+  },
+  "enm": {
+   "n": 64,
+   "exact": 32,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 31,
+   "exact_or_alternative": 0.5,
+   "examples": []
+  },
+  "epo": {
+   "n": 410,
+   "exact": 409,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9976,
+   "examples": []
+  },
+  "est": {
+   "n": 27,
+   "exact": 27,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "eus": {
+   "n": 119,
+   "exact": 45,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 74,
+   "exact_or_alternative": 0.3782,
+   "examples": []
+  },
+  "fao": {
+   "n": 29,
+   "exact": 23,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.8276,
+   "examples": [
+    "ɛ aː l a: ala -> æla"
+   ]
+  },
+  "fas": {
+   "n": 544,
+   "exact": 144,
+   "valid alternative": 2,
+   "wrong pronunciation": 4,
+   "not a word": 394,
+   "exact_or_alternative": 0.2684,
+   "examples": [
+    "h æ m z æ: ء -> همزه",
+    "v ɒː m: آوام -> وام"
+   ]
+  },
+  "fin": {
+   "n": 1440,
+   "exact": 0,
+   "valid alternative": 1267,
+   "wrong pronunciation": 2,
+   "not a word": 171,
+   "exact_or_alternative": 0.8799,
+   "examples": [
+    "ɑ h o m æ k i: Ahomäki -> ahomäki",
+    "ɑ h ʋ e n j æ r ʋ i: Ahvenjärvi -> ahvenjärvi",
+    "ɑ i̯ tː ɑ m æ k i: Aittamäki -> aittamäki"
+   ]
+  },
+  "fra": {
+   "n": 1488,
+   "exact": 55,
+   "valid alternative": 57,
+   "wrong pronunciation": 6,
+   "not a word": 1370,
+   "exact_or_alternative": 0.0753,
+   "examples": [
+    "ʒ e: 'j'ai -> gé",
+    "t ɛ̃: 'tain -> tin",
+    "i: 16e -> i"
+   ]
+  },
+  "fro": {
+   "n": 6,
+   "exact": 4,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.6667,
+   "examples": []
+  },
+  "fry": {
+   "n": 10,
+   "exact": 7,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 3,
+   "exact_or_alternative": 0.7,
+   "examples": []
+  },
+  "gan": {
+   "n": 34,
+   "exact": 0,
+   "valid alternative": 1,
+   "wrong pronunciation": 5,
+   "not a word": 28,
+   "exact_or_alternative": 0.0294,
+   "examples": [
+    "s a n ⁴ ²: 三 -> 山"
+   ]
+  },
+  "gla": {
+   "n": 37,
+   "exact": 11,
+   "valid alternative": 2,
+   "wrong pronunciation": 1,
+   "not a word": 23,
+   "exact_or_alternative": 0.3514,
+   "examples": [
+    "s̪: 's -> s",
+    "a x: achadh -> ach"
+   ]
+  },
+  "gle": {
+   "n": 95,
+   "exact": 31,
+   "valid alternative": 5,
+   "wrong pronunciation": 5,
+   "not a word": 54,
+   "exact_or_alternative": 0.3789,
+   "examples": [
+    "a mˠ: 'am -> am",
+    "x i lʲ ə: 'chuile -> chuile",
+    "s pˠ ɑː nʲ: 'spáin -> spáin"
+   ]
+  },
+  "glg": {
+   "n": 80,
+   "exact": 17,
+   "valid alternative": 2,
+   "wrong pronunciation": 0,
+   "not a word": 61,
+   "exact_or_alternative": 0.2375,
+   "examples": [
+    "a b d u s i w: abduziu -> abduciu",
+    "a b n e ħ a s o ŋ: abnegaçom -> abnegação"
+   ]
+  },
+  "gmh": {
+   "n": 15,
+   "exact": 14,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9333,
+   "examples": []
+  },
+  "got": {
+   "n": 18,
+   "exact": 16,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.8889,
+   "examples": []
+  },
+  "grc": {
+   "n": 575,
+   "exact": 0,
+   "valid alternative": 8,
+   "wrong pronunciation": 1,
+   "not a word": 566,
+   "exact_or_alternative": 0.0139,
+   "examples": [
+    "e: αἱ -> ἔ",
+    "e r e o: αἱρέω -> ἐρέω",
+    "e r u m e n: αἱροῦμεν -> ἐροῦμεν"
+   ]
+  },
+  "guj": {
+   "n": 40,
+   "exact": 27,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 12,
+   "exact_or_alternative": 0.675,
+   "examples": []
+  },
+  "hak": {
+   "n": 63,
+   "exact": 0,
+   "valid alternative": 4,
+   "wrong pronunciation": 10,
+   "not a word": 49,
+   "exact_or_alternative": 0.0635,
+   "examples": [
+    "t͡s a ŋ ⁴ ⁴: 㬹 -> 正",
+    "h ɔ ŋ ⁵ ³: 䟘 -> 項",
+    "i t̚ ¹: 一 -> 益"
+   ]
+  },
+  "hat": {
+   "n": 16,
+   "exact": 14,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.875,
+   "examples": []
+  },
+  "hau": {
+   "n": 18,
+   "exact": 16,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.8889,
+   "examples": []
+  },
+  "haw": {
+   "n": 20,
+   "exact": 19,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.95,
+   "examples": []
+  },
+  "hbs": {
+   "n": 495,
+   "exact": 493,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.998,
+   "examples": [
+    "ǎ b i d͡ʒ a n: abidjan -> abidžan"
+   ]
+  },
+  "heb": {
+   "n": 28,
+   "exact": 14,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 13,
+   "exact_or_alternative": 0.5,
+   "examples": []
+  },
+  "hin": {
+   "n": 303,
+   "exact": 207,
+   "valid alternative": 25,
+   "wrong pronunciation": 1,
+   "not a word": 70,
+   "exact_or_alternative": 0.7657,
+   "examples": [
+    "ə ŋ ɡ ɽ ɑː iː: अँगड़ाई -> अंगड़ाई",
+    "ə ŋ ɡ ɽ ɑː n ɑː: अँगड़ाना -> अंगड़ाना",
+    "ə ŋ ɡ ɾ eː d͡ʒ iː: अँगरेज़ी -> अंग्रेजी"
+   ]
+  },
+  "hrx": {
+   "n": 19,
+   "exact": 8,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 11,
+   "exact_or_alternative": 0.4211,
+   "examples": []
+  },
+  "hsb": {
+   "n": 11,
+   "exact": 11,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "hsn": {
+   "n": 44,
+   "exact": 0,
+   "valid alternative": 1,
+   "wrong pronunciation": 8,
+   "not a word": 35,
+   "exact_or_alternative": 0.0227,
+   "examples": [
+    "s a n ³ ³: 三 -> 山"
+   ]
+  },
+  "hye": {
+   "n": 175,
+   "exact": 137,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 38,
+   "exact_or_alternative": 0.7829,
+   "examples": []
+  },
+  "hye-East": {
+   "n": 175,
+   "exact": 136,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 39,
+   "exact_or_alternative": 0.7771,
+   "examples": []
+  },
+  "hye-West": {
+   "n": 168,
+   "exact": 79,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 89,
+   "exact_or_alternative": 0.4702,
+   "examples": []
+  },
+  "ido": {
+   "n": 67,
+   "exact": 67,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "ilo": {
+   "n": 9,
+   "exact": 5,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 4,
+   "exact_or_alternative": 0.5556,
+   "examples": []
+  },
+  "ind": {
+   "n": 178,
+   "exact": 171,
+   "valid alternative": 1,
+   "wrong pronunciation": 1,
+   "not a word": 5,
+   "exact_or_alternative": 0.9663,
+   "examples": [
+    "a p s i s: absis -> apsis"
+   ]
+  },
+  "isl": {
+   "n": 142,
+   "exact": 0,
+   "valid alternative": 118,
+   "wrong pronunciation": 0,
+   "not a word": 24,
+   "exact_or_alternative": 0.831,
+   "examples": [
+    "aː f r iː k a: Afríka -> afríka",
+    "a l p a n i j a: Albanía -> albanía",
+    "a l t iː s: Aldís -> aldís"
+   ]
+  },
+  "ita": {
+   "n": 807,
+   "exact": 763,
+   "valid alternative": 7,
+   "wrong pronunciation": 6,
+   "not a word": 31,
+   "exact_or_alternative": 0.9542,
+   "examples": [
+    "n e: 'nne -> ne",
+    "s t a: 'sta -> sta",
+    "a: a' -> a"
+   ]
+  },
+  "izh": {
+   "n": 78,
+   "exact": 73,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 4,
+   "exact_or_alternative": 0.9487,
+   "examples": [
+    "ɑ h ɑ ʋ o j ɑ: ahavoa -> ahavoja"
+   ]
+  },
+  "jav": {
+   "n": 12,
+   "exact": 0,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 11,
+   "exact_or_alternative": 0.0833,
+   "examples": [
+    "a r j ɔ: ꦄꦂꦪ -> ꦲꦂꦪ"
+   ]
+  },
+  "kal": {
+   "n": 15,
+   "exact": 13,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.8667,
+   "examples": []
+  },
+  "kan": {
+   "n": 17,
+   "exact": 17,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "kat": {
+   "n": 170,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 170,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "kaz": {
+   "n": 15,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 15,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "khm": {
+   "n": 66,
+   "exact": 38,
+   "valid alternative": 2,
+   "wrong pronunciation": 0,
+   "not a word": 26,
+   "exact_or_alternative": 0.6061,
+   "examples": [
+    "k ɑː: ក -> ករ",
+    "k a n: កណ្ឌ -> កាន់"
+   ]
+  },
+  "kik": {
+   "n": 10,
+   "exact": 8,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.8,
+   "examples": []
+  },
+  "kix": {
+   "n": 42,
+   "exact": 39,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 3,
+   "exact_or_alternative": 0.9286,
+   "examples": []
+  },
+  "kmr": {
+   "n": 21,
+   "exact": 21,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "kor": {
+   "n": 9,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 9,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "lav": {
+   "n": 16,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 16,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "lim": {
+   "n": 9,
+   "exact": 3,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 6,
+   "exact_or_alternative": 0.3333,
+   "examples": []
+  },
+  "lit": {
+   "n": 197,
+   "exact": 0,
+   "valid alternative": 5,
+   "wrong pronunciation": 3,
+   "not a word": 189,
+   "exact_or_alternative": 0.0254,
+   "examples": [
+    "pʲ ɪ r m oː k ɐ s: 1-okas -> pirmokas",
+    "ʋʲ i ɛ n u ɔ lʲ ɪ k t oː k ɐ s: 11-okas -> vienuoliktokas",
+    "kʲ ɛ tʲ ʋʲ ɪ r t oː k ɐ s: 4-okas -> ketvirtokas"
+   ]
+  },
+  "liv": {
+   "n": 24,
+   "exact": 24,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "ltc": {
+   "n": 187,
+   "exact": 0,
+   "valid alternative": 11,
+   "wrong pronunciation": 169,
+   "not a word": 7,
+   "exact_or_alternative": 0.0588,
+   "examples": [
+    "p i ɪ t̚: 㓖 -> 必",
+    "k u ŋ: 㓚 -> 公",
+    "t e m X: 㓠 -> 點"
+   ]
+  },
+  "ltz": {
+   "n": 37,
+   "exact": 20,
+   "valid alternative": 0,
+   "wrong pronunciation": 2,
+   "not a word": 15,
+   "exact_or_alternative": 0.5405,
+   "examples": []
+  },
+  "luh": {
+   "n": 15,
+   "exact": 0,
+   "valid alternative": 1,
+   "wrong pronunciation": 9,
+   "not a word": 5,
+   "exact_or_alternative": 0.0667,
+   "examples": [
+    "s i ² ¹: 世 -> 四"
+   ]
+  },
+  "mal": {
+   "n": 94,
+   "exact": 55,
+   "valid alternative": 3,
+   "wrong pronunciation": 2,
+   "not a word": 34,
+   "exact_or_alternative": 0.617,
+   "examples": [
+    "h: ഃ -> ഹ",
+    "h: അഃ -> ഹ",
+    "ɐ ɡ ɐ m: അഗം -> അകം"
+   ]
+  },
+  "mar": {
+   "n": 42,
+   "exact": 33,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 9,
+   "exact_or_alternative": 0.7857,
+   "examples": []
+  },
+  "mlt": {
+   "n": 157,
+   "exact": 94,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 62,
+   "exact_or_alternative": 0.5987,
+   "examples": []
+  },
+  "mnp": {
+   "n": 34,
+   "exact": 1,
+   "valid alternative": 2,
+   "wrong pronunciation": 9,
+   "not a word": 22,
+   "exact_or_alternative": 0.0882,
+   "examples": [
+    "u i ŋ ² ¹: 䘼 -> 完",
+    "s i ³ ³: 世 -> 四"
+   ]
+  },
+  "mnw": {
+   "n": 8,
+   "exact": 3,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.375,
+   "examples": []
+  },
+  "mon": {
+   "n": 34,
+   "exact": 32,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.9412,
+   "examples": []
+  },
+  "mri": {
+   "n": 9,
+   "exact": 9,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "msa": {
+   "n": 48,
+   "exact": 41,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 7,
+   "exact_or_alternative": 0.8542,
+   "examples": []
+  },
+  "mya": {
+   "n": 79,
+   "exact": 30,
+   "valid alternative": 2,
+   "wrong pronunciation": 0,
+   "not a word": 47,
+   "exact_or_alternative": 0.4051,
+   "examples": [
+    "k a ʔ: ကတ် -> ကပ်",
+    "m ə h à k ə tʰ à n a̰: ကထာန -> မဟာကထာန"
+   ]
+  },
+  "nan": {
+   "n": 376,
+   "exact": 11,
+   "valid alternative": 3,
+   "wrong pronunciation": 44,
+   "not a word": 318,
+   "exact_or_alternative": 0.0372,
+   "examples": [
+    "l a n ² ³: 㔂 -> 蘭",
+    "h u t̚ ³ ²: 㧾 -> 忽",
+    "k u i ⁴ ⁴: 䲅 -> 歸"
+   ]
+  },
+  "nep": {
+   "n": 18,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 18,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "nld": {
+   "n": 661,
+   "exact": 118,
+   "valid alternative": 387,
+   "wrong pronunciation": 15,
+   "not a word": 141,
+   "exact_or_alternative": 0.764,
+   "examples": [
+    "k o: !xóõ -> ko",
+    "ə ɹ: 'r -> er",
+    "t ɑ m: /xam -> tam"
+   ]
+  },
+  "nno": {
+   "n": 38,
+   "exact": 24,
+   "valid alternative": 1,
+   "wrong pronunciation": 1,
+   "not a word": 12,
+   "exact_or_alternative": 0.6579,
+   "examples": [
+    "² ɑː j ə: agje -> age"
+   ]
+  },
+  "nob": {
+   "n": 27,
+   "exact": 7,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 19,
+   "exact_or_alternative": 0.2963,
+   "examples": [
+    "a: a -> à"
+   ]
+  },
+  "nor": {
+   "n": 10,
+   "exact": 8,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.8,
+   "examples": []
+  },
+  "nya": {
+   "n": 15,
+   "exact": 15,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "och": {
+   "n": 150,
+   "exact": 0,
+   "valid alternative": 1,
+   "wrong pronunciation": 64,
+   "not a word": 85,
+   "exact_or_alternative": 0.0067,
+   "examples": [
+    "* z l e ŋ: 䝼 -> 情"
+   ]
+  },
+  "orv": {
+   "n": 6,
+   "exact": 4,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 2,
+   "exact_or_alternative": 0.6667,
+   "examples": []
+  },
+  "pan": {
+   "n": 13,
+   "exact": 5,
+   "valid alternative": 1,
+   "wrong pronunciation": 1,
+   "not a word": 6,
+   "exact_or_alternative": 0.4615,
+   "examples": [
+    "t eː: 'ਤੇ -> ਤੇ"
+   ]
+  },
+  "phl": {
+   "n": 21,
+   "exact": 20,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9524,
+   "examples": []
+  },
+  "pol": {
+   "n": 1460,
+   "exact": 1106,
+   "valid alternative": 18,
+   "wrong pronunciation": 0,
+   "not a word": 336,
+   "exact_or_alternative": 0.7699,
+   "examples": [
+    "a b a l j ɛ n a t͡s j ɛ: abalienację -> abalienacje",
+    "a b d ɘ k a t͡s j ɛ: abdykację -> abdykacje",
+    "a b ɛ r r a t͡s j ɛ: aberrację -> aberracje"
+   ]
+  },
+  "por": {
+   "n": 983,
+   "exact": 496,
+   "valid alternative": 12,
+   "wrong pronunciation": 5,
+   "not a word": 470,
+   "exact_or_alternative": 0.5168,
+   "examples": [
+    "ɐ: a -> ha",
+    "ɐ b ɐ w ʁ o ɐ: abalroar -> abalroa",
+    "ɐ b ɐ̃ d o n ɐ ɾ ɐ: abandonara -> abandonará"
+   ]
+  },
+  "por-BR": {
+   "n": 571,
+   "exact": 310,
+   "valid alternative": 13,
+   "wrong pronunciation": 1,
+   "not a word": 247,
+   "exact_or_alternative": 0.5657,
+   "examples": [
+    "a b a f a: abafa -> abafar",
+    "a b a w ʁ o a: abalroa -> abalroar",
+    "a b ɐ̃ d o n a: abandonar -> abandona"
+   ]
+  },
+  "por-PT": {
+   "n": 647,
+   "exact": 307,
+   "valid alternative": 7,
+   "wrong pronunciation": 0,
+   "not a word": 333,
+   "exact_or_alternative": 0.4853,
+   "examples": [
+    "ɐ: a -> ah",
+    "ɐ b ɾ ɐ s ɐ: abraçá -> abraça",
+    "ɐ k ɐ b ɐ ɾ ɐ: acabara -> acabará"
+   ]
+  },
+  "pus": {
+   "n": 10,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 9,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "ron": {
+   "n": 89,
+   "exact": 89,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "san": {
+   "n": 97,
+   "exact": 94,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 3,
+   "exact_or_alternative": 0.9691,
+   "examples": []
+  },
+  "scn": {
+   "n": 13,
+   "exact": 7,
+   "valid alternative": 1,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.6154,
+   "examples": [
+    "i: 'i -> i"
+   ]
+  },
+  "sco": {
+   "n": 8,
+   "exact": 0,
+   "valid alternative": 2,
+   "wrong pronunciation": 0,
+   "not a word": 6,
+   "exact_or_alternative": 0.25,
+   "examples": [
+    "aː: a -> aw",
+    "aː: a' -> aw"
+   ]
+  },
+  "sga": {
+   "n": 36,
+   "exact": 20,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 16,
+   "exact_or_alternative": 0.5556,
+   "examples": []
+  },
+  "shn": {
+   "n": 26,
+   "exact": 26,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "slk": {
+   "n": 156,
+   "exact": 133,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 23,
+   "exact_or_alternative": 0.8526,
+   "examples": []
+  },
+  "slr": {
+   "n": 7,
+   "exact": 5,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 1,
+   "exact_or_alternative": 0.7143,
+   "examples": []
+  },
+  "slv": {
+   "n": 50,
+   "exact": 45,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 5,
+   "exact_or_alternative": 0.9,
+   "examples": []
+  },
+  "sme": {
+   "n": 41,
+   "exact": 33,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 8,
+   "exact_or_alternative": 0.8049,
+   "examples": []
+  },
+  "spa": {
+   "n": 6535,
+   "exact": 1060,
+   "valid alternative": 186,
+   "wrong pronunciation": 0,
+   "not a word": 5289,
+   "exact_or_alternative": 0.1907,
+   "examples": [
+    "t a m o: 'tamo' -> tamo",
+    "t a m o s: 'tamos -> tamos",
+    "t a s: 'tas -> tas"
+   ]
+  },
+  "spa-ES": {
+   "n": 5958,
+   "exact": 1768,
+   "valid alternative": 277,
+   "wrong pronunciation": 0,
+   "not a word": 3913,
+   "exact_or_alternative": 0.3432,
+   "examples": [
+    "a b a: aba -> haba",
+    "a b a d a: abada -> habada",
+    "a b a d a s: abadas -> habadas"
+   ]
+  },
+  "spa-LatAm": {
+   "n": 1310,
+   "exact": 90,
+   "valid alternative": 25,
+   "wrong pronunciation": 0,
+   "not a word": 1195,
+   "exact_or_alternative": 0.0878,
+   "examples": [
+    "t a m o: 'tamo' -> tamo",
+    "t a m o s: 'tamos -> tamos",
+    "t a s: 'tas -> tas"
+   ]
+  },
+  "sqi": {
+   "n": 48,
+   "exact": 44,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 4,
+   "exact_or_alternative": 0.9167,
+   "examples": []
+  },
+  "swe": {
+   "n": 221,
+   "exact": 119,
+   "valid alternative": 0,
+   "wrong pronunciation": 4,
+   "not a word": 98,
+   "exact_or_alternative": 0.5385,
+   "examples": []
+  },
+  "szl": {
+   "n": 23,
+   "exact": 20,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 3,
+   "exact_or_alternative": 0.8696,
+   "examples": []
+  },
+  "tam": {
+   "n": 100,
+   "exact": 82,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 17,
+   "exact_or_alternative": 0.82,
+   "examples": []
+  },
+  "tel": {
+   "n": 51,
+   "exact": 51,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "tgk": {
+   "n": 32,
+   "exact": 31,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9688,
+   "examples": []
+  },
+  "tgl": {
+   "n": 253,
+   "exact": 215,
+   "valid alternative": 15,
+   "wrong pronunciation": 6,
+   "not a word": 17,
+   "exact_or_alternative": 0.9091,
+   "examples": [
+    "d a j: 'day -> day",
+    "ʔ i k a ʔ: 'ika -> ika",
+    "t: 't -> t"
+   ]
+  },
+  "tha": {
+   "n": 172,
+   "exact": 71,
+   "valid alternative": 5,
+   "wrong pronunciation": 1,
+   "not a word": 95,
+   "exact_or_alternative": 0.4419,
+   "examples": [
+    "k o t̚ ˨˩: กฎ -> กด",
+    "k o t̚ ˨˩: กฏ -> กด",
+    "k o n ˧: กน -> กล"
+   ]
+  },
+  "tur": {
+   "n": 114,
+   "exact": 110,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 4,
+   "exact_or_alternative": 0.9649,
+   "examples": []
+  },
+  "uig": {
+   "n": 26,
+   "exact": 23,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 3,
+   "exact_or_alternative": 0.8846,
+   "examples": []
+  },
+  "ukr": {
+   "n": 257,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 257,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "urd": {
+   "n": 62,
+   "exact": 56,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 5,
+   "exact_or_alternative": 0.9032,
+   "examples": []
+  },
+  "vie": {
+   "n": 287,
+   "exact": 0,
+   "valid alternative": 0,
+   "wrong pronunciation": 1,
+   "not a word": 286,
+   "exact_or_alternative": 0.0,
+   "examples": []
+  },
+  "vot": {
+   "n": 28,
+   "exact": 27,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9643,
+   "examples": []
+  },
+  "wln": {
+   "n": 23,
+   "exact": 16,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 7,
+   "exact_or_alternative": 0.6957,
+   "examples": []
+  },
+  "wuu": {
+   "n": 125,
+   "exact": 0,
+   "valid alternative": 8,
+   "wrong pronunciation": 18,
+   "not a word": 99,
+   "exact_or_alternative": 0.064,
+   "examples": [
+    "n a ² ³: 㑚 -> 奶",
+    "l ɑ̃ ² ³: 㫰 -> 浪",
+    "d a ² ³: 䈆 -> 大"
+   ]
+  },
+  "yid": {
+   "n": 40,
+   "exact": 19,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 21,
+   "exact_or_alternative": 0.475,
+   "examples": []
+  },
+  "yol": {
+   "n": 19,
+   "exact": 2,
+   "valid alternative": 1,
+   "wrong pronunciation": 1,
+   "not a word": 15,
+   "exact_or_alternative": 0.1579,
+   "examples": [
+    "a r: aar -> ar"
+   ]
+  },
+  "yor": {
+   "n": 39,
+   "exact": 39,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 0,
+   "exact_or_alternative": 1.0,
+   "examples": []
+  },
+  "yue": {
+   "n": 1062,
+   "exact": 0,
+   "valid alternative": 164,
+   "wrong pronunciation": 883,
+   "not a word": 15,
+   "exact_or_alternative": 0.1544,
+   "examples": [
+    "j iː ² ¹: 㐌 -> 儀",
+    "t aː i̯ ² ²: 㐲 -> 大",
+    "t͡sʰ ʊ k̚ ⁵: 㑉 -> 束"
+   ]
+  },
+  "zha": {
+   "n": 16,
+   "exact": 15,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9375,
+   "examples": []
+  },
+  "zul": {
+   "n": 17,
+   "exact": 16,
+   "valid alternative": 0,
+   "wrong pronunciation": 0,
+   "not a word": 1,
+   "exact_or_alternative": 0.9412,
+   "examples": []
+  }
+ },
+ "judged_by": "floravox-training scripts/train_byt5/p2g_alternatives.py, 2026-11-29"
+}

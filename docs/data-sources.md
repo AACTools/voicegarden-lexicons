@@ -29,14 +29,24 @@ non-commercial.
    review loop removed from the bundles; the builder no longer re-reads
    raw kaikki.tsv over the folded merges). New languages: hun 66k,
    kor 34k, kat 24k, ukr 54k, vie 28k, nep 2k, lav 1.7k; grown: lt
-   25k, it 89k, nl 69k, fin 170k, isl 15k. **Training run (2026-11-28):** G2P small
-   and tiny are trained — held-out micro exact 0.856 and 0.808 against
-   v2's 0.701 and 0.656 under the same scoring; results and caveats in
-   docs/byt5-training-evaluation.md ("v3: training run"). P2G is still
-   training. Still to do after it: the P2G round trip and the
-   distillation gate on v3's own held-out rows, publishing, then
-   distill-v3 for the 24 base-only locales using the small+tiny
-   agreement gate.
+   25k, it 89k, nl 69k, fin 170k, isl 15k. **Training run
+   (2026-11-28/29):** all four models are trained and evaluated, not yet
+   published. G2P held-out micro exact 0.856 (small) and 0.808 (tiny)
+   against v2's 0.701 and 0.656; P2G 0.758 and 0.697 against 0.428 and
+   0.357; round trip "broken" 9.9% and 16.0% (macro) against 23.3% and
+   30.7% (the public repos' ONNX; for tiny that is the 2026-11-17 model,
+   not v2). What is still weak, and every caveat: docs/byt5-training-
+   evaluation.md ("v3: training run"). Found on the way: **Russian,
+   Czech, Catalan and Swahili have never been in the corpus** — their
+   staging folders hold only gruut.tsv, and the builder reads merged.tsv
+   — so a v3.1 with those four needs a corpus rebuild and a retrain.
+   **The public model repos hold two generations:** a
+   `model.safetensors` from 2026-08-31 beside a 2026-11-17 model titled
+   "v3" in `pytorch_model.bin`, the config and `onnx/` — the same
+   weights for the small sizes, different models for the tiny ones, and
+   the name this run has been going by. Settle that before publishing
+   anything (docs/byt5-training-evaluation.md, "What the public model
+   repos contain").
    **Corpus rebuilt again (2026-11-27)**: 153 languages / 4.45M entries
    (test 45,020, val 44,174, train 4.36M). Now includes `kur` and `tsn`
    (which had no `merged.tsv` for the builder to see — so v2 had no P2G
@@ -253,6 +263,16 @@ nothing there**. The archive's real exposure is concentrated:
    for v3:** three-way precision must beat each locale's own guesser
    with margin, at n ≥ 100 held-out rows. Not reachable for `ku` (tag
    postdates the v2 corpus) or `et` (grapheme voice — no consumer).
+   **Re-measured with the v3 models (2026-11-29)** on v3's own held-out
+   rows: two-vote precision nep 100.0% (n = 21), afr 95.7% (n = 23), sqi
+   90.3% (n = 72), nob 81.4% (n = 86), ltz 68.8% (n = 16), kaz 62.5% (n
+   = 8). Every point estimate is above v2's 33–59% and the locale's
+   guesser, but no locale reaches n ≥ 100, and these are dictionary rows
+   where v2's were running-text words. It cannot be made like for like:
+   the kaikki fills moved 246 of the 249 Afrikaans and 296 of the 299
+   Norwegian CV words into v3's training split. `ku` and `tsn` are in v3
+   now and could be distilled. Details: docs/byt5-training-evaluation.md
+   ("The distillation gate"), `results/v3/distill-validate.json`.
 5. `lb`/`no`/`ne` have almost no CV audio — cheap sources only
    (kaikki headroom, NST/Språkbanken for no).
 

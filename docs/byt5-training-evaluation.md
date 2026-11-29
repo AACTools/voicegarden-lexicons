@@ -43,7 +43,13 @@ instructive despite the v2 corpus changes.
 
 ---
 
-## v3: training run — G2P results (2026-11-28)
+## v3: training run (2026-11-28/29)
+
+**Naming.** "v3" here is the word-family-split run of 2026-11-28/29.
+The public model repos already carry commits titled "v3" from
+2026-11-17, a different model for the tiny sizes ("What the public model
+repos contain"). Nothing of this run is published; give it a name of its
+own when it is.
 
 Trained on the rebuilt corpus (153 languages, 4.36M training rows,
 word-family split; see `docs/data-sources.md` item 0) on two rented
@@ -63,19 +69,22 @@ never met one. `--batch 32 --grad-accum 2` keeps the effective batch at
 |---|---|---|---|---|
 | g2p small | 185,000 | 2.72 | 11h45m | 0.865 (step 165k) |
 | g2p tiny | 190,000 | 2.79 | 3h06m | 0.807 (step 170k) |
-| p2g small | in progress | | ~36 h expected | |
-| p2g tiny | after p2g small | | | |
+| p2g small | 170,000 | 2.50 | 25h45m | 0.757 (step 150k) |
+| p2g tiny | 170,000 | 2.50 | 4h03m | 0.686 (step 150k) |
 
-Both stopped early, by design. Speed on the 3090: G2P about 4.6
-optimizer steps/s; P2G about 1.55, because its inputs are long IPA
-strings. P2G was left at batch 64 (it survived) and is the run still
-going.
+All four stopped early, by design, a few thousand steps past their best
+validation score. Speed on the 3090: G2P about 4.6 optimizer steps/s;
+P2G 1.8 on average for small (its inputs are long IPA strings), 11.6
+for tiny. P2G ran at batch 64 and survived, on 22.2 GB of 24 — too thin
+a margin to rely on; `--batch 32 --grad-accum 2` is the default to reach
+for on a 24 GB card. The whole run cost $11.55 of rented GPU time.
 
 ### Held-out accuracy
 
 Each generation is scored **only on the split it never trained on** —
 v3 on the word-family split (45,020 rows), v2 on the original
-alphabetical-head split (41,948 rows) — with the same code
+alphabetical-head split (41,948 rows; "v2" here is the public repos'
+`model.safetensors` of 2026-08-31) — with the same code
 (`floravox-training scripts/train_byt5/exact_g2p.py`: greedy decoding,
 exact string match). Raw files in `results/v3/`.
 
@@ -113,6 +122,225 @@ v2 figures here (0.701 / 0.656 on the full old split) differ from the
 v2 table above (0.730 / 0.718 on a stratified 4,000-row subset)
 because the sample is different, not the model.
 
+### Held-out accuracy — P2G
+
+The same discipline: v3 on the word-family split (45,020 rows), v2 (the
+2026-08-31 weights) on its own (41,948), one scorer (`exact_match.py`,
+greedy, exact string match). Raw files in `results/v3/`.
+
+| P2G | micro | macro | micro, leak-free | macro, leak-free |
+|---|---|---|---|---|
+| v2 small | 0.428 | 0.566 | 0.466 | 0.567 |
+| **v3 small** | 0.758 | 0.753 | 0.798 | 0.734 |
+| v2 tiny | 0.357 | 0.541 | 0.404 | 0.542 |
+| **v3 tiny** | 0.697 | 0.697 | 0.726 | 0.660 |
+
+For P2G the leak-free rows score *higher* than the rest, the reverse of
+G2P: a test word with a close relative in training is the one a P2G model
+confuses with that relative. The all-rows figure is the representative
+one.
+
+Per language (28 with ≥200 test rows in both splits): v3 is better in
+25, median gain **+19 points** (tiny: 25/28, median +19). Languages v2
+could not do at all — Finnish 0.0% → 97.0% (n = 1,599), Ukrainian 0.0% →
+85.9% (n = 495), Vietnamese 0.0% → 78.9% (n = 389) — and the Spanish
+varieties from 19–42 to 84–89; Dutch 16.0% → 63.0% (n = 646). The
+locales of this round: Latvian 0.0% → 97.7% (n = 388), Norwegian 14.8% →
+67.5% (n = 123), Afrikaans 35.0% → 77.8% (n = 27); Kurdish (75.4% (n =
+69)) and Tswana (70.6% (n = 17)) are new. Lower: Old English 96.2% →
+94.1% (n = 455), Italian 94.9% → 94.7% (n = 892), both at the ceiling.
+
+**Exact match under-credits a P2G model whenever one pronunciation has
+several correct spellings.** So every prediction was also judged against
+the corpus's own lexicon, independently of our G2P
+(`p2g_alternatives.py`): is the predicted spelling one that the lexicon
+gives this same pronunciation? That separates the low scores that are an
+artefact of the measure from those that are real.
+
+| P2G, micro | exact | valid alternative | wrong pronunciation | not a word | exact + alternative |
+|---|---|---|---|---|---|
+| v2 small | 42.8% | 9.5% | 5.5% | 42.2% | **52.3%** |
+| **v3 small** | 75.8% | 7.2% | 1.3% | 15.7% | **83.0%** |
+| v2 tiny | 35.7% | 7.4% | 6.5% | 50.4% | **43.1%** |
+| **v3 tiny** | 69.7% | 5.7% | 2.4% | 22.2% | **75.4%** |
+
+- **Serbo-Croatian (`hbs`) "falls" from 99.6% to 55.1% and the model is
+  fine.** The tag covers two scripts. Of its 293 misses, 287 are the
+  same word in the other script (`пивар` → `pivar`). v2's test slice
+  held 495 Latin-script words and no Cyrillic; v3's holds 452 Latin and
+  201 Cyrillic.
+- **The Sinitic languages are genuinely weak, and alternative spellings
+  do not explain it.** For Mandarin, Cantonese, Min Nan and Wu, 65%–72%
+  of predictions are not words of the language at all; alternatives add
+  8%–30%, to 24–33%. "Do not ship" stands for the respeller there.
+- **French is the homophone case**: alternatives add 19 points (42.4% →
+  61.5%).
+- **Greek, Ancient Greek and Thai (39%–47% "not a word") are real
+  misses**: across all languages only 71 of 7,076 not-a-word predictions
+  are a lexicon word once diacritics are ignored.
+
+### Round trip: does a phoneme string survive the trip through a spelling?
+
+This is the respeller's gate (definitions in "P2G round-trip baseline"
+below): P2G, then G2P, on held-out rows. v3 on the new split, leak check
+against the new train split; 21,163 rows, 153 languages, up to 500 per
+language.
+
+| | same word | verified homophone | **broken** | PER (misses) | respell in-charset |
+|---|---|---|---|---|---|
+| v2 small | 60.0% | 16.7% | **23.3%** | 14.1% | 99.2% |
+| **v3 small** | 75.7% | 14.4% | **9.9%** | 7.4% | 99.6% |
+| v2 tiny | 52.3% | 17.0% | **30.7%** | 16.1% | 98.9% |
+| **v3 tiny** | 69.9% | 14.0% | **16.0%** | 9.7% | 99.1% |
+
+Micro broken: 25.8% → 8.1% (small), 31.3% → 15.6% (tiny). By the tiers
+used in the baseline (ship ≤ 5% broken, usable with care ≤ 15%, weak ≤
+35%, do not ship above), languages per tier:
+
+| tier | v2 small | **v3 small** | v2 tiny | **v3 tiny** |
+|---|---|---|---|---|
+| ship | 50 | **81** | 32 | **74** |
+| usable with care | 36 | **35** | 35 | **28** |
+| weak | 28 | **27** | 32 | **29** |
+| do not ship | 36 | **10** | 51 | **22** |
+
+Among the 46 languages with ≥100 rows in both splits, broken fell in 43
+(small; median −5 points) and 40 (tiny; median −8). Largest: Ancient
+Greek (`grc`) 0.8% from 86.4%, Persian (`fas`) 2.8% from 71.4%,
+Cantonese (`yue`) 12.8% from 71.6%, Mandarin (`cmn`) 7.8% from 60.6%.
+The rises are 1–3 points from near zero (Georgian 1 → 4%, Tagalog 3 →
+4%, the Spanish varieties 0 → 1%). Still weak with ≥100 rows in v3
+(small): Old Chinese (`och`) 68%, Literary Chinese (`ltc`) 42%, Min Nan
+(`nan`) 36%, English (UK) (`eng-UK`) 28%, Dutch (`nld`) 26%, English
+(`eng`) 23%. Full numbers:
+`results/v3/p2g-roundtrip-v3-{small,tiny}.json`.
+
+The baseline rows are the published ONNX of 2026-11-17: the same weights
+as v2 for the small model, a different model for tiny ("What the public
+model repos contain").
+
+Two caveats. As with exact match, each generation is measured on its own
+split, so part of the gap may be the rows. And the v3 numbers were
+produced on a CUDA box in batches; its self-test passed with one near-tie
+flip (top-two logits 0.0038 apart), so a few rows may decode differently
+on another machine.
+
+### The distillation gate, re-measured with the v3 models
+
+Item 4 of `docs/data-sources.md`: distil missing function words only when
+the small and tiny G2P models agree and, where espeak-ng has the
+language, its segment skeleton agrees too. On v3's own held-out rows:
+
+| locale | held-out rows | agreed | two-vote precision | 95% CI | three-way precision (n) | guesser on record |
+|---|---|---|---|---|---|---|
+| `nep` | 22 | 21 | 100.0% | 83–100% | 100.0% (21) | — |
+| `afr` | 27 | 23 | 95.7% | 77–100% | 100.0% (19) | 68% |
+| `sqi` | 79 | 72 | 90.3% | 81–96% | 88.0% (25) | 76% |
+| `nob` | 123 | 86 | 81.4% | 72–89% | 89.7% (29) | 74% |
+| `ltz` | 35 | 16 | 68.8% | 39–91% | 100.0% (3) | 51% |
+| `kaz` | 18 | 8 | 62.5% | 17–100% | 62.5% (8) | — |
+
+Every point estimate beats v2's 33–59% and the locale's guesser. None of
+it clears the gate, for two reasons. **The samples are small**: the
+largest three-way count is 29 against a requirement of 100. **And the
+comparison with v2 is not like for like**: v2 was measured on Common
+Voice running-text words, these are dictionary test rows. v3 cannot be
+scored on the v2 rows — the kaikki fills put 246 of the 249 Afrikaans
+and 296 of the 299 Norwegian words into v3's training split. That is
+itself the result for those two locales: their common words now carry
+dictionary pronunciations instead of falling through to the guesser.
+What a distil run would still add: 84 Afrikaans rows covering 7.9% of
+tokens in the sample, 50 Norwegian rows (4.2%). Raw file:
+`results/v3/distill-validate.json`.
+
+### Four published languages have never been in the corpus
+
+Russian (545,315 entries), Czech, Catalan and Swahili are published as
+bundles but have no rows in v2 or v3. Their staging folders hold only
+`gruut.tsv`; `build_corpus.py` reads `staging/<lang>/merged.tsv` and
+skips a folder silently when it is missing. 153 staging folders have
+that file and the corpus has 153 tags. The other ten gruut-only folders
+(German, French, Spanish, …) also have a kaikki-based folder that feeds
+the corpus; these four have nothing else. The fix is small in code —
+`merge_sources.py <lang> --strategy gruut-only`, a filter for gruut's
+sense-numbered headwords (`а(2)`: 11,395 in Russian, 11,543 in Swahili),
+the usual convention audit — and taking effect means a corpus rebuild and
+a retrain.
+
+### What the public model repos contain
+
+Found on 2026-11-29 while checking the logit scale below. The four
+public repos (`willwade/byt5-{g2p,p2g}-multilingual[-tiny]`) hold two
+generations side by side, and in the tiny pair they are not the same
+model. By the Hub's last-commit dates and titles:
+
+| file | last commit | small repos | tiny repos |
+|---|---|---|---|
+| `model.safetensors` | 2026-08-31, "harmonized retrain" | model A | model B |
+| `pytorch_model.bin` | 2026-11-17, "v3: … clean corpus" | model A | model C |
+| `config.json`, `generation_config.json`, `tokenizer_config.json` | 2026-11-17 | with the `.bin` | with the `.bin` |
+| `added_tokens.json`, `special_tokens_map.json` | 2026-08-29 | — | — |
+| `onnx/` (fp32), `onnx-int8/` | 2026-11-17, "v3 … ONNX" | model A | model C |
+
+Established by comparing tensors, not inferred from commit messages:
+the embedding matrix in each repo's ONNX against the one in its
+`model.safetensors` and its `pytorch_model.bin`. In the small repos all
+three are identical. In the tiny repos the ONNX and the `.bin` are
+identical to each other and uncorrelated with the safetensors
+(r = −0.013 for P2G, −0.006 for G2P): another training run. On 24
+held-out P2G inputs the tiny repo's ONNX and its safetensors agree on 19
+outputs, which is what two models trained on the same data do.
+
+Consequences:
+
+- `AutoModelForSeq2SeqLM.from_pretrained` prefers `model.safetensors`.
+  Python users of the tiny repos get the 2026-08-31 weights with the
+  2026-11-17 config and tokenizer files; ONNX users (sherpa-onnx, this
+  harness) get the 2026-11-17 model. The small repos are consistent.
+- The small repos still carry training leftovers (`optimizer.pt` 2.4 GB,
+  a duplicate `.bin`, scheduler and RNG state).
+- **The Hub's 2026-11-17 commit titles already call that model "v3".**
+  In this file "v3" is the word-family-split run of 2026-11-28/29. Pick
+  a name that does not collide before publishing, and publish each repo
+  as one model: weights in one format, the config and tokenizer that go
+  with them, ONNX exported from those weights, nothing else.
+- The language tags need no care: `<spa>` is tokenized byte by byte in
+  every generation. The only added tokens are T5's unused
+  `<extra_id_N>`.
+
+So "v2" in this file means two different artefacts depending on the
+measurement:
+
+| measurement | small | tiny |
+|---|---|---|
+| G2P / P2G exact match, "v2" rows | 2026-08-31 weights | 2026-08-31 weights |
+| round-trip baseline (2026-11-26), harness self-tests, the distiller's v2 figures | the published ONNX, = the 2026-08-31 weights | the published ONNX, = the **2026-11-17 model** |
+
+The v2 tiny round-trip figure below (30.7% broken) is therefore the
+2026-11-17 model's, not the 2026-08-31 weights'. The 2026-08-31 tiny
+weights have not been measured on the round trip.
+
+### The tiny ONNX exports' logits are scaled
+
+`export_onnx.py`'s manual variant applies the output head directly to the
+decoder's last hidden state. For the tiny models, the model's own
+`forward()` first multiplies that state by `d_model^-0.5` (T5 does this
+when the config's `scale_decoder_outputs` is set, which is true for
+byt5-tiny), so the tiny exports' logits are 16× the model's own. The
+small models are not affected: their configs have
+`scale_decoder_outputs: false`, and their exports agree with `forward()`
+to 7e-06. Greedy and beam ranking are invariant to a positive scale, so
+every measurement in this file stands, and so does every decode by the
+harness, `eval_onnx.py` and sherpa-onnx; a probability read from the tiny
+exports' logits is 16 times too sharp. The public tiny repos' ONNX (the
+2026-11-17 model) carries the same scale: measured against its own
+weights, its logits are 16.000 times its `forward()`'s. The exporter now
+rescales, so future exports of either size match
+`forward()`; the small graph is unchanged by that (the same 1,052 decoder
+nodes), the tiny graph gains one multiplication. v3's files are the ones
+that were evaluated, and whether to re-export the tiny pair before
+publishing is a decision to take first, not a swap afterwards.
+
 ### Tied embeddings: not a bug
 
 The smoke test left an open question: trained small checkpoints come
@@ -120,9 +348,9 @@ out with the input embeddings and the output head no longer tied,
 although the config says tied. Resolved: **the base
 `google/byt5-small` checkpoint already ships them as separate,
 uncorrelated matrices** (correlation −0.01), and the small models
-inherit that (v3: −0.04). The published v2 small model's config in fact
-declares `tie_word_embeddings: false`. The tiny model is built from a
-config that ties them, which is why it looked different.
+inherit that (v3: −0.04). The public repos' `config.json` (committed
+2026-11-17) declares `tie_word_embeddings: false`. The tiny model is
+built from a config that ties them, which is why it looked different.
 
 ### Housekeeping found along the way
 
@@ -133,6 +361,31 @@ config that ties them, which is why it looked different.
   (`optimizer.pt` 2.4 GB, a duplicate `pytorch_model.bin`, scheduler and
   RNG state) that inference does not need. v3 should be published
   without them.
+  - **The Hugging Face-format G2P weights were lost and rebuilt.** The
+    first GPU box was destroyed after its ONNX exports and evaluation
+    were downloaded, but before its `save_pretrained()` directories
+    were. The manual export stores every parameter as an anonymous
+    constant, so `floravox-training scripts/train_byt5/onnx_to_hf.py`
+    rebuilds a checkpoint from it: it exports a reference model of the
+    same shape filled with distinct random values, identifies each
+    constant by value and carries the names over position by position,
+    refusing unless the node sequences and constant shapes match, and
+    verifies the result against onnxruntime before writing. The tool was
+    tested on the two P2G exports, whose real checkpoints survive: both
+    rebuilds are identical to them tensor for tensor (169 and 170
+    tensors). The rebuilt G2P checkpoints agree with their exports to
+    1e-07 (encoder states) and 6e-05 (logits).
+  - **A smoke run overwrote a committed baseline twice.**
+    `p2g_roundtrip.py` wrote to its default output path;
+    `results/p2g-roundtrip-small.json` was restored from git each time
+    and never pushed in that state. The harness now refuses to overwrite
+    a results file without `--overwrite`.
+  - **The harness's self-test is tie-aware.** It failed every CUDA run
+    on one input (Danish `istanbul` decoded to `istabl` as a single
+    sequence): measured, the top-two logits at that step are 0.0034
+    apart. A disagreement now counts only if either path saw a margin
+    above 0.05 at the step where the two part; every excused flip is
+    printed.
 
 ---
 
@@ -320,6 +573,13 @@ tag guards, reference consumers, checkpoint retention).
   homophone caveat noted.
 
 ## P2G round-trip baseline (v2 models, 2026-11-26)
+
+> **Measured on the wrong artefact for tiny (found 2026-11-29).** These
+> runs used the public repos' `onnx/` folders, committed 2026-11-17 as
+> "v3". For the small model those are the v2 weights; for tiny they are a
+> later, different model. Read "v2 tiny" below as "the 2026-11-17 tiny
+> model". Details, and the 2026-08-31 tiny measurement: "v3: training
+> run", "What the public model repos contain".
 
 The respeller tier (rust-tts-wrapper #109: `<phoneme>` → a spelling an
 orthographic engine can read) is gated on a measurement this archive
