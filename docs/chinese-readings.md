@@ -2,14 +2,16 @@
 
 Mandarin (`staging/cmn`) and Cantonese (`staging/yue`) come from
 Wiktionary, which pronounces 20,954 Mandarin and 17,307 Cantonese single
-characters. Running text uses many more. On 2026-11-29 two open sources
-were added to both lexicons as a fill, converted into each lexicon's own
-notation by `scripts/build_chinese_readings.py`:
+characters. Running text uses many more. On 2026-11-29 three open sources
+were added to the two lexicons as a fill, converted into each lexicon's
+own notation by `scripts/build_chinese_readings.py`: Unihan's readings
+for single characters, CC-CEDICT's Mandarin words and CC-Canto's
+Cantonese words.
 
 | lexicon | words before | words after | single characters before | after |
 |---|---|---|---|---|
 | Mandarin (`cmn`) | 147,316 | 274,813 | 20,954 | 45,223 |
-| Cantonese (`yue`) | 106,238 | 119,920 | 17,307 | 30,989 |
+| Cantonese (`yue`) | 106,238 | 239,706 | 17,307 | 30,996 |
 
 They are only a fill: `scripts/merge_sources.py` adds them behind the
 Wiktionary rows and never replaces one. The ByT5 models do not contain
@@ -23,12 +25,14 @@ written by that script into `audit/chinese-readings.json`.
 |---|---|---|---|
 | Unihan | kMandarin for 44,355 characters; kCantonese for 29,936 | 18.0.0, dated 2026-07-31 | Unicode License V3 |
 | CC-CEDICT | Mandarin for 125,492 words, traditional and simplified | 125,492 entries, 2026-11-29 | CC BY-SA 4.0 |
+| CC-Canto | Cantonese for 105,862 CC-CEDICT words and 34,335 of its own | 2015-09-23 and 2017-02-02 | CC BY-SA 3.0 |
 
 The script pins each by the sha256 of the file the committed fill was
 built from. Both addresses serve "latest", so a fetch that no longer
 matches stops the build: new data means new rows in a published lexicon
 and should be a decision. Each fill file has a `PROVENANCE.txt` and the
-licence text beside it.
+licence text beside it. words.hk, the community Cantonese dictionary, is
+not used: its data is under a non-commercial licence.
 
 ## How a reading becomes IPA
 
@@ -55,11 +59,29 @@ Unihan's reading of one character, a token with a single tone mark counts
 as one syllable: 𥦷 'wòng', which is not a syllable, is dropped rather
 than split into two.
 
-No tone change is applied to 一 and 不, because the lexicon itself is
-inconsistent. Before a fourth tone it writes 一 with tone 1 in 285 words,
-tone 2 in 480, tone 3 in 131 and tone 4 in 588; before any other tone
-the counts are 531, 339, 237 and 1,359. 不 before a fourth tone is tone 2
-in 382 words and tone 4 in 227. There is no convention to match.
+一 and 不 take their spoken tones in words: 一 is second tone before a
+fourth tone and fourth tone before any other, and 不 is second tone
+before a fourth tone. In a number or a date 一 keeps its own tone
+(一月, 第十一). CC-CEDICT writes citation tones. The lexicon already
+holds the spoken form for the third-tone change everywhere, and follows
+the same rule for these two, with exceptions:
+
+| | as the rule says | otherwise |
+|---|---|---|
+| 不 before a fourth tone | 325 | 44 |
+| 不 before another tone | 1,232 | 11 |
+| 一 before a fourth tone | 272 | 90 |
+| 一 before another tone | 493 | 128 |
+
+Most of the exceptions are real: dates and ordinals, or a 一 that
+belongs to the word before it (統一性, 唯一性). Some are Wiktionary's
+slips in very common words (不是, 一次, 一下, 一共). Those are left as
+they are: a rule cannot tell them from the real exceptions, so
+rewriting the lexicon would do more harm than good.
+
+Applied to CC-CEDICT's readings, the rule makes 803 more words agree
+with the lexicon and 78 disagree, so the fill uses it. It changes the
+reading of 887 of the fill's rows.
 
 ## How good the readings are
 
@@ -69,7 +91,8 @@ Measured against the lexicon on the words it already had:
 |---|---|---|---|
 | Unihan, Mandarin, single characters | 20,106 | 84.5% | 88.7% together |
 | Unihan, Cantonese, single characters | 16,209 | 83.0% | 88.1% together |
-| CC-CEDICT, Mandarin | 78,104 | 90.4% | 95.5% together |
+| CC-CEDICT, Mandarin | 78,104 | 91.4% | 95.5% together |
+| CC-Canto, Cantonese | 69,626 | 91.9% | 97.5% together |
 
 The lexicon is both the comparison target and the source of the
 notation, so these measure fidelity of conversion and choice of
@@ -81,7 +104,8 @@ itself lists for the word:
 |---|---|---|---|---|
 | Unihan, Mandarin | 3,114 | 2,500 | 614 | 18 |
 | Unihan, Cantonese | 2,761 | 1,074 | 1,687 | 640 |
-| CC-CEDICT | 7,461 | 5,731 | 1,730 | 962 |
+| CC-CEDICT | 6,736 | 5,156 | 1,580 | 431 |
+| CC-Canto | 5,649 | 577 | 5,072 | 428 |
 
 A reading Wiktionary also lists is a matter of choice between the
 readings of a character or word that has several. That is four fifths of
@@ -95,6 +119,11 @@ sample these were other readings dictionaries give the character (a
 literary reading against a colloquial one: 蝙 bin1 against bin2), not
 slips. They have not been checked one by one. Unihan also records no
 changed tones, which 3.9% of the Cantonese lexicon's rows carry.
+
+**Cantonese words are better than Cantonese characters.** CC-Canto's
+word-level readings match the lexicon on 91.9% of the words both have,
+where Unihan's characters match 83.0%. They carry no changed tones,
+which 3.9% of the Wiktionary rows have, and they date from 2015.
 
 **On the test split.** For the 209 Mandarin and 165 Cantonese single
 characters of the current test split (`corpus/g2p.test.tsv`, seed 7),
@@ -118,9 +147,8 @@ where Unihan has none.
   does not read take CC-CEDICT's.
 - A word of which one spelling is already in the lexicon gets that
   reading for its other spelling too, so that 中国 and 中國 are pronounced
-  alike. CC-CEDICT writes 一 and 不 with their citation tones where the
-  lexicon applies the tone change. This holds only when the two have the
-  same number of tones, the test for their being one word; 25 rows that
+  alike. This holds only when the two have the same number of tones, the
+  test for their being one word; 25 rows that
   share a spelling with a different word keep CC-CEDICT's reading.
 - Where CC-CEDICT gives a word several readings, the first entry wins.
 - Compatibility ideographs are written in their unified form, as the
@@ -130,6 +158,12 @@ So the 103,253 CC-CEDICT rows are 41,903 the other spelling of a word
 the lexicon has, 61,301 rows of 42,586 words new in both spellings, the
 25 that share a spelling with another word, and those 24 characters.
 967 entries do not convert (pinyin that is not plain syllables).
+
+The 119,786 CC-Canto rows are 38,498 the other spelling of a word the
+lexicon has, 81,274 rows of 57,794 words new in both spellings, 7 that
+share a spelling with another word, and 7 characters Unihan does not
+read. 163 entries are not Han words and 831 do not convert (Latin
+letters, or alternative readings side by side).
 
 ## Repairs to the existing lexicon
 
@@ -156,6 +190,16 @@ on the old file its unmapped phones were `一` five times, `𤑺`, `ẑ` and
 and finds a 0.0004% drop: one word, 哼 `x ŋ̍`, left as it is for want of
 a sourced reading.
 
+Twenty-five rows of the Cantonese scrape were broken in the same way.
+Sixteen held two alternative readings in one row, so that the word was
+said twice (丫臣 *aa1 san4*, then *aa1 san3*): they keep the first. Six
+had lost syllables (一陣 had none of its first) and three were garbled.
+Those take the complete reading from CC-Canto where it has the word,
+and otherwise the missing characters from Unihan, keeping Wiktionary's
+own syllables where they were right: in 藏曆新年 Wiktionary has 藏 as
+*zong6*, which is correct, where Unihan's default is *cong4*. All are
+in `staging/yue/manual.tsv`, each with one syllable per character.
+
 ## What it does to the per-language guesser
 
 Each bundle trains a small WFST for words the dictionary lacks. Han
@@ -167,23 +211,32 @@ settings the bundle uses instead of the trainer's defaults, which read
 | | exact | sounds wrong (PER) | coverage | before the fill |
 |---|---|---|---|---|
 | Mandarin, 274,813 words | 55.2% | 9.2% | 84.0% | 53.8% exact at 13 MB |
-| Cantonese, 119,920 words | 35.0% | 14.4% | 79.0% | 38.5% exact, 88.4% coverage at 11 MB |
+| Cantonese, 239,706 words | 46.3% | 13.3% | 89.3% | 38.5% exact, 88.4% coverage at 11 MB |
 
 The holdout is a sample: the same Mandarin lexicon scored 55.9% in the
-bundle build. A point is noise; three and a half is not. For Cantonese
-the fill is all rare single characters, which a WFST cannot read unless
-it has seen the character, so the held-out words are harder now and
-coverage falls. This benchmark cannot say whether the fill helped
-Cantonese. It does say what the shipped guesser does on this lexicon.
+bundle build, and the same Cantonese lexicon 46.2%. A point is noise.
+For Mandarin the difference from before is within it. For Cantonese it
+is not. With Unihan's characters alone the guesser read 35.0% of
+held-out words at 79.0% coverage, below where it had started, because a
+WFST cannot read a character it has not seen. With CC-Canto's words it
+reaches 46.3% at 89.3%. So the word-level fill helped the shipped
+guesser where the character fill alone had not.
 
 ## What it means for the next evaluation
 
 - **Pronunciation to spelling gets harder for Chinese by construction.**
   A Mandarin single-character reading now has about 30 spellings (45,223
   characters over 1,528 readings; before, 20,954 over 1,458). In
-  Cantonese 15 (30,989 over 2,056; before 8.7). Exact match will fall
+  Cantonese 15 (30,996 over 2,057; before 8.7). Exact match will fall
   for a reason that is not the model. The scorecard needs the
   homophone-credited measure.
+- **Tones must be taken as the user gives them.** In the lexicon 你好
+  is *ni2 hao3* and 不是 is *bu2 shi4*: the tones that are spoken.
+  Someone offering sounds to an AAC system gives dictionary tones, *ni3
+  hao3*, *bu4 shi4*. The lookup that turns a user's phonemes into
+  candidate words has to accept the dictionary tone where the lexicon
+  holds the spoken one. That need already exists, because of the
+  third-tone change; 一 and 不 add to it.
 - **Report Chinese by source.** The fill files say which test words come
   from Unihan and CC-CEDICT; the rest come from Wiktionary. A single
   figure over both hides that systematic readings are easier to agree
@@ -213,31 +266,44 @@ To relearn the tables from a new Wiktionary dump:
 The build measures against the lexicon as it stands without the fill
 files, so running it again reproduces them exactly.
 
-## The merge script
+## The merge script, and where every lexicon comes from
 
 `merge_sources.py` was rewritten to hand the build that lexicon without
 duplicating its precedence rules. It now prefers `wikipron.folded.tsv`
 over `wikipron.tsv`, as it already preferred `kaikki.folded.tsv`, which
-makes Mandarin's `merged.tsv` reproducible for the first time: no
-script in the repository had produced it, and it was a copy of the
-folded file. Run over all 188 staging
-folders, the new script gives byte-identical output for 187; the 188th
-is Mandarin, as intended.
+makes Mandarin's `merged.tsv` reproducible: no script in the repository
+had produced it, and it was a copy of the folded file. It also reads
+`voxcommunis.folded.tsv`, which is Tswana's lexicon whole. Run over all
+188 staging folders, the rewritten script gives byte-identical output
+for 187; the 188th is Mandarin, as intended.
 
-That run also showed something unrelated to Chinese: the old script
-reproduces the committed `merged.tsv` of 134 folders and not of 40,
-among them German, Finnish, French, Italian, Korean, Swedish, Ukrainian
-and Vietnamese. Those lexicons were made some other way. They are in git
-and the corpus was built from them, but they cannot be regenerated from
-their sources by the script in the repository.
+Running it everywhere showed that the merge is not the last step for
+every language, and that nothing recorded which were which. About half
+the fold scripts rewrite `merged.tsv` in place after the merge, four
+lexicons are staged from gruut by another script, eight hold a WikiPron
+fill cleaned by a pass that is not kept, and twelve were brought back
+from a rented box as finished files. The consequence was not
+theoretical. The level tone of Vietnamese was corrected on 2026-11-16
+in the file the bundle is built from, and not in the file the corpus is
+built from, so the first run and v4 were trained with 17,827 syllables
+marked as the clause-final falling variant of a level tone. That is put
+right in staging, and the `vi` bundle now reads the merged file, as
+every other bundle does.
+
+`scripts/audit_lexicon_recipes.py` records the recipe of each lexicon
+and proves it, by running it in a scratch copy and comparing byte for
+byte (`audit/lexicon-recipes.json`). Of 174 lexicons, 149 reproduce. The
+25 that do not are listed there with the reason. It is not in CI; run it
+when a source or a fold changes.
 
 ## What is left
 
-- No word-level Cantonese source, so Cantonese gains characters only,
-  with no simplified spellings and no changed tones. A Cantonese
-  counterpart to CC-CEDICT would allow the same spelling rule.
-- 一 and 不 are left as each source writes them. Applying the tone change
-  to the whole Mandarin lexicon would make it consistent; that is a
-  decision about the lexicon, not the fill.
+- CC-Canto writes no changed tones, and its readings date from 2015. A
+  current Cantonese dictionary under a licence that allows
+  redistribution would do better; words.hk, the obvious one, does not
+  have one.
+- Wiktionary's slips for 一 and 不 in some very common words (不是, 一次,
+  一下, 一共) remain in the lexicon. A short curated list in
+  `staging/cmn/manual.tsv` would put them right for TTS.
 - A Unihan reading is one reading of a character. kHanyuPinyin, which
   lists several, was not used.

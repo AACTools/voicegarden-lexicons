@@ -31,7 +31,7 @@
   "entries": 274813,
   "g2p": {
    "coverage": 84.0,
-   "exact": 55.2,
+   "exact": 55.5,
    "per": 9.2
   },
   "lang": "cmn",
@@ -300,17 +300,17 @@
   }
  },
  {
-  "entries": 119920,
+  "entries": 239706,
   "g2p": {
-   "coverage": 79.0,
-   "exact": 35.0,
-   "per": 14.4
+   "coverage": 89.3,
+   "exact": 46.3,
+   "per": 13.3
   },
   "lang": "yue",
   "p2g": {
-   "cer": 62.2,
-   "coverage": 63.8,
-   "exact": 6.3
+   "cer": 55.2,
+   "coverage": 65.5,
+   "exact": 9.0
   },
   "train_args": "--order 3 --iters 6 --gmax 2 --pmax 2"
  },
@@ -1883,31 +1883,31 @@
   }
  },
  {
-  "entries": 28749,
+  "entries": 28662,
   "g2p": {
    "coverage": 99.9,
-   "exact": 83.1,
-   "per": 3.3
+   "exact": 81.5,
+   "per": 3.4
   },
   "lang": "vie",
   "p2g": {
    "cer": 62.2,
-   "coverage": 97.3,
-   "exact": 4.5
+   "coverage": 96.9,
+   "exact": 4.1
   }
  },
  {
   "entries": 2135,
   "g2p": {
    "coverage": 100.0,
-   "exact": 70.1,
-   "per": 8.2
+   "exact": 79.4,
+   "per": 5.2
   },
   "lang": "nep",
   "p2g": {
-   "cer": 53.4,
+   "cer": 46.6,
    "coverage": 95.3,
-   "exact": 8.4
+   "exact": 16.8
   }
  },
  {

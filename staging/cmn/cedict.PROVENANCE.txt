@@ -2,26 +2,35 @@ Mandarin readings for the words that staging/cmn did not have, in both spellings
 Source: CC-CEDICT, a community-maintained free Chinese-English dictionary, published by MDBG
   https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz
   sha256 of the file 62acf9c12741c663265943b055ce5268de5417dbd06b63f9e91508ccf88ef27d
-  licence: CC BY-SA 4.0; the licence block of the file's header is kept in LICENSE.cedict
-Readings: 125,492 entries; 124,525 convert and 967 do not (pinyin that is not plain syllables). 35
-entries are not Han words (digits, Latin letters) and are left out.
+  licence: CC BY-SA 4.0; the licence lines of the file' headers are kept in LICENSE.cedict
+Readings: 125,492 entries; 124,525 convert and 967 do not (readings that are not plain syllables:
+Latin letters, alternative readings). 35 entries are not Han words (digits, Latin letters) and are
+left out.
 This file holds 103,253 rows:
     41,903 are the other spelling of a word the lexicon has. They take the lexicon's reading, so
     that the two spellings of one word are pronounced alike. 25 more share a spelling with a
-    different word and keep CC-CEDICT's reading.
+    different word and keep the source's reading.
     61,301 are rows of 42,586 words new in both spellings, each with the reading of its entry.
     24 are single characters that Unihan has no reading for.
-Where CC-CEDICT gives a word several readings, the first entry in the file wins.
+Where the source gives a word several readings, the first entry in the file wins.
 Conversion: scripts/chinese_readings/zh2ipa.py, whose syllable tables were learned from
   kaikki.org's extraction of the English Wiktionary (dump sha256 abb01fd0088353df...):
   179,523 aligned pinyin-IPA pairs gave 2,258 syllable-and-tone keys. The IPA is in the
   notation of staging/cmn.
-Measured against the lexicon, on the 78,104 words it already has: 70,643 of 78,104 identical
-(90.4%); 3,972 more with the same sounds and another tone (95.5% together).
-Of the 7,461 that differ, 5,731 carry a reading Wiktionary also lists for the word; 1,730 carry
-one it does not. (962 lexicon rows are not among Wiktionary's current readings.)
-No tone change is applied to 一 and 不. The lexicon itself is inconsistent: before a fourth tone it
-writes 一 with tone 1 in 285, tone 2 in 480, tone 3 in 131, tone 4 in 588.
+Measured against the lexicon, on the 78,104 words it already has: 71,368 of 78,104 identical
+(91.4%); 3,247 more with the same sounds and another tone (95.5% together).
+Of the 6,736 that differ, 5,156 carry a reading Wiktionary also lists for the word; 1,580 carry
+one it does not. (431 lexicon rows are not among Wiktionary's current readings.)
+一 and 不 take their spoken tones in these words: 一 is second tone before a fourth tone and fourth
+tone before any other, 不 second tone before a fourth tone, except in numbers and dates. CC-CEDICT
+writes citation tones. The lexicon holds the spoken form for the third-tone change everywhere, and
+for these two as a rule with exceptions (dates, a 一 that belongs to the word before it, and some
+slips of Wiktionary's).
+The lexicon itself: 不 before another tone: as the rule says in 1,232, otherwise in 11; 一 before a
+fourth tone: as the rule says in 272, otherwise in 90; 一 before another tone: as the rule says in
+493, otherwise in 128; 不 before a fourth tone: as the rule says in 325, otherwise in 44.
+Applied to CC-CEDICT's readings, the rule makes 803 more words agree with the lexicon and 78
+disagree.
 A single character takes Unihan's reading first. On the 10,391 characters both sources read,
 Unihan's is the lexicon's in 81.0% against 80.5% for CC-CEDICT's first entry, and where the two
 differ (841 characters) in 44.1% against 37.3%.

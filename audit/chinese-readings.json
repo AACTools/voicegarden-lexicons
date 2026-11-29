@@ -2,42 +2,34 @@
  "cmn": {
   "cedict": {
    "against_lexicon": {
-    "identical": 70643,
-    "same_sounds_other_tone": 3972,
+    "identical": 71368,
+    "same_sounds_other_tone": 3247,
     "words": 78104
    },
    "against_wiktionary": {
-    "lexicon row Wiktionary also lists": 6021,
-    "lexicon row Wiktionary no longer lists": 962,
-    "reading Wiktionary also lists": 5731,
-    "words where the reading differs": 7461
+    "lexicon row Wiktionary also lists": 6088,
+    "lexicon row Wiktionary no longer lists": 431,
+    "reading Wiktionary also lists": 5156,
+    "words where the reading differs": 6736
    },
    "converted": 124525,
    "entries": 125492,
-   "lexicon_tone_change_yi_bu": {
-    "bu before a fourth tone": {
-     "1": 5,
-     "2": 382,
-     "3": 69,
-     "4": 227
+   "lexicon_writes_yi_bu": {
+    "一 before a fourth tone": {
+     "as the rule says": 272,
+     "otherwise": 90
     },
-    "bu before another tone": {
-     "1": 12,
-     "2": 46,
-     "3": 109,
-     "4": 1763
+    "一 before another tone": {
+     "as the rule says": 493,
+     "otherwise": 128
     },
-    "yi before a fourth tone": {
-     "1": 285,
-     "2": 480,
-     "3": 131,
-     "4": 588
+    "不 before a fourth tone": {
+     "as the rule says": 325,
+     "otherwise": 44
     },
-    "yi before another tone": {
-     "1": 531,
-     "2": 339,
-     "3": 237,
-     "4": 1359
+    "不 before another tone": {
+     "as the rule says": 1232,
+     "otherwise": 11
     }
    },
    "new_rows": 103253,
@@ -50,6 +42,10 @@
     "unihan_identical_where_they_differ": 371,
     "where_they_agree": 9550,
     "where_they_differ": 841
+   },
+   "spoken_tone_rule_against_lexicon": {
+    "words made to agree": 803,
+    "words made to disagree": 78
    },
    "what": {
     "entries converted": 124525,
@@ -103,6 +99,28 @@
  },
  "date": "2026-11-29",
  "sources": {
+  "cccanto": {
+   "entries": 140197,
+   "header": [
+    "# CC-CEDICT Cantonese Readings",
+    "# Version 2015-09-23",
+    "# Copyright (c) 2015 Pleco Software Incorporated",
+    "# Distributed under a Creative Commons Attribution-Share Alike 3.0 license (http://creativecommons.org/licenses/by-sa/3.0/)",
+    "# CC-Canto",
+    "# Version 2017-02-02",
+    "# Copyright (c) 2015-17 Pleco Inc.",
+    "# Distributed under a Creative Commons Attribution-Share Alike 3.0 license (http://creativecommons.org/licenses/by-sa/3.0/)"
+   ],
+   "licence": "CC BY-SA 3.0",
+   "sha256": [
+    "f6d99991791f49aaf96d97b2838a3ba9e057e060a5a9e24311cf851f8f71a950",
+    "0cc9e600a19c02405064d6d227d96563c09da1a0af1c7717508c0f231028af27"
+   ],
+   "url": [
+    "https://cccanto.org/cccedict-canto-readings-150923.zip",
+    "https://cccanto.org/cccanto-170202.zip"
+   ]
+  },
   "cedict": {
    "entries": 125492,
    "header": [
@@ -158,6 +176,34 @@
  },
  "wiktionary_cross_check": "made",
  "yue": {
+  "cccanto": {
+   "against_lexicon": {
+    "identical": 63977,
+    "same_sounds_other_tone": 3906,
+    "words": 69626
+   },
+   "against_wiktionary": {
+    "lexicon row Wiktionary also lists": 2529,
+    "lexicon row Wiktionary no longer lists": 428,
+    "reading Wiktionary also lists": 577,
+    "words where the reading differs": 5649
+   },
+   "converted": 139366,
+   "entries": 140197,
+   "new_rows": 119786,
+   "not_converted": 831,
+   "what": {
+    "entries converted": 139366,
+    "entries left out: not Han words": 163,
+    "entries new in both spellings": 57794,
+    "entries that do not convert": 831,
+    "entries with one spelling in the lexicon": 65611,
+    "rows of another word that shares a spelling": 7,
+    "rows of words new in both spellings": 81274,
+    "rows taking the lexicon reading": 38498,
+    "single characters Unihan does not read": 7
+   }
+  },
   "lexicon_without_fill": {
    "single_characters": 17307,
    "words": 106238

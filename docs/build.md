@@ -21,6 +21,21 @@ The build (`build.py`) is deterministic given its sources:
 Consumers should verify SHA-256 against `lexicons.json` (the fetcher
 crate does this by default).
 
+## Where each lexicon comes from
+
+`staging/<lang>/merged.tsv` is what bundles and the training corpus are
+built from. For most languages `merge_sources.py` makes it from the
+sources beside it. For some it is then rewritten in place by a fold
+script, four are staged from gruut by `stage_gruut_only.py`, and twelve
+were brought back from a rented box as finished files.
+`scripts/audit_lexicon_recipes.py` records the recipe of every lexicon
+and verifies it by running it in a scratch copy
+(`audit/lexicon-recipes.json`): 149 of 174 reproduce byte for byte, and
+the rest are listed with the reason. Run it when a source or a fold
+changes. A fold that changes a source has to be followed by the merge,
+or the bundle and the corpus drift apart, as they did for Vietnamese
+(docs/chinese-readings.md).
+
 ## Adding a language
 
 Add an entry to `LANGUAGES`/`EXTRAS` in `build.py` and open a PR; CI

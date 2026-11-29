@@ -26,7 +26,7 @@ Each bundle is a `<lang>.tar.gz` with five files:
 | zh | 274,813 | | mt | 15,789 |
 | en-cmudict | 135,166 | | cy | 14,579 |
 | en | 124,384 | | eu | 11,977 |
-| yue | 119,920 | | ga | 9,546 |
+| yue | 239,706 | | ga | 9,546 |
 | it | 91,133 | | ml | 9,477 |
 | fr | 90,114 | | ca | 8,633 |
 | sw | 81,219 | | sq | 4,866 |
@@ -38,7 +38,7 @@ Each bundle is a `<lang>.tar.gz` with five files:
 | cs | 43,987 | | kk | 2,259 * |
 | lv | 42,919 | | ne | 2,135 * |
 | ko | 35,159 | | af | 2,303 * |
-| vi | 28,749 | | tn | 1,974 * |
+| vi | 28,662 | | tn | 1,974 * |
 | hr | 26,346 | | | |
 Plus the gruut-sourced ca, cs, fa, it, nl, sw (sv builds from the folded staging union). The `af`–`yue` bundles are WikiPron scrapes of Wiktionary (CC BY-SA 4.0), keyed to the locale codes of the piper voices that need them; `hu`, `ka`, and `ko` come from the fuller kaikki.org Wiktionary extraction (with per-language convention folds for Georgian and Korean); `ku` adds a kaikki Kurmanji fill; `tn` is alignment-harvested from VoxCommunis' CC0 alignments of Common Voice (words attested at least twice in validated audio); and `lv`'s 41k-entry fill is our own alignment campaign — MFA forced alignment of the full 199,630-clip CV 27.0 corpus, with pronunciations from a Phonetisaurus G2P trained on the bundle's kaikki seed so they inherit its conventions (100% agreement on shared words). `zh` folds Chao tone contours — including their sandhi realizations — to the tone digits the Mandarin voices expect. `zh` and `yue` ship dictionary-only (Han WFSTs are huge and weak; out-of-vocabulary words fall back char-wise to the dictionary, where every Han character carries an entry). [docs/sherpa-coverage.md](docs/sherpa-coverage.md) maps every sherpa piper voice locale to a bundle or a documented verdict (grapheme-model voices need no lexicon; the `blocked:no-data` set is now empty), and [docs/data-sources.md](docs/data-sources.md) tracks which untapped sources unlock what. *af, ku, kk, ne, tn are thin scrapes; most words fall through to the guesser.
 
@@ -46,7 +46,7 @@ Seventeen more Wiktionary-sourced bundles (CC BY-SA 4.0) were added on 2026-11-2
 ba 2,495, or 2,026, rif 1,788, mak 1,587, kw 1,214, nv 1,111, oc 1,081, gv 709, uz 521. They are in Wiktionary's own notation with stress kept, and are not in the ByT5 models until the next corpus
 rebuild and retrain (docs/coverage-ledger.md).
 
-Two bundles grew the same day with readings from Unihan and CC-CEDICT, converted into the lexicons' own notation by `scripts/build_chinese_readings.py` (docs/chinese-readings.md): `zh` from 147,316 to 274,813 entries (24,245 single characters, 103,253 words in both spellings) and `yue` from 106,238 to 119,920 (13,682 single characters). These too reach the ByT5 models with the next corpus rebuild and retrain.
+Two bundles grew the same day with readings from Unihan and CC-CEDICT, converted into the lexicons' own notation by `scripts/build_chinese_readings.py` (docs/chinese-readings.md): `zh` from 147,316 to 274,813 entries (24,245 single characters, 103,253 words in both spellings) and `yue` from 106,238 to 239,706 (13,682 single characters, 119,786 words in both spellings). CC-Canto is CC BY-SA 3.0. The `vi` bundle now reads the merged file, which carries the corrected level tone (28,662 entries). These too reach the ByT5 models with the next corpus rebuild and retrain.
 
 ## Expanded bundles: filling in the missing words
 

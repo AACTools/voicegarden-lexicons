@@ -18,11 +18,11 @@ Measured against the lexicon, on the 16,209 of its characters that Unihan also r
 16,209 identical (83.0%); 822 more with the same sounds and another tone (88.0% together).
 Of the 2,761 that differ, 1,074 carry a reading Wiktionary also lists for the character; 1,687
 carry one it does not. (640 lexicon rows are not among Wiktionary's current readings.)
+A reading here is one reading of the character, not always the one a given word needs.
 On the 165 single characters of the current test split (corpus/g2p.test.tsv, seed 7), Unihan's
 reading is the reference for 141 (85.5%) and has the same sounds for 3 more: a ceiling for any
 system that reads characters systematically, when scored against that split.
-A reading here is one reading of the character, not always the one a given word needs.
-Changed tones are not written: Unihan has none, and 3.9% of the lexicon rows carry one (4,126).
+Changed tones are not written: Unihan has none, and 3.9% of the lexicon rows carry one (4,124).
 Cantonese is the weaker of the two. Unihan's reading is one Wiktionary does not list for 1,687 of
 the 16,209 characters the lexicon has; for Mandarin, 614 of 20,106. In a sample these were other
 readings dictionaries give the character (a literary reading against a colloquial one: 蝙 bin1

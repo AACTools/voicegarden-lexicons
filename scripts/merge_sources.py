@@ -13,7 +13,9 @@ Inputs, in staging/<lang>/ (any may be missing):
                       the Latin hbs file); union in behind the primary file
   kaikki.tsv          Wiktionary extraction, same upstream as WikiPron, keeping
                       inflected forms; kaikki.folded.tsv is preferred when present
-  unihan.tsv, cedict.tsv   systematic Chinese readings (scripts/build_chinese_readings.py)
+  voxcommunis.tsv     forced alignments of Common Voice; voxcommunis.folded.tsv
+                      (scripts/fold_tswana.py) is preferred when present
+  unihan.tsv, cedict.tsv, cccanto.tsv   systematic Chinese readings (scripts/build_chinese_readings.py)
 
 Output: staging/<lang>/merged.tsv and merge-strategy.txt; with the
 variants strategy also variants.tsv.
@@ -31,7 +33,7 @@ Rules:
 - --strategy gruut-only (default when gruut exists): keep gruut alone.
 - --strategy wikipron-only: keep wikipron alone (for comparison rows).
 - --strategy kaikki-only: keep kaikki alone (what the automatic rule
-  picks when kaikki is the only source).
+  picks when kaikki is the only source); voxcommunis-only likewise.
 - --strategy variants: merged.tsv follows the auto rule (bigger source
   wins), and a variants.tsv sidecar records every non-identical row of
   the OTHER source (real dialect variants + convention-clashed
@@ -54,7 +56,7 @@ from collections.abc import Sequence
 from pathlib import Path
 
 # sources that only fill, in the order they are applied
-FILLS = ("kaikki", "unihan", "cedict")
+FILLS = ("kaikki", "unihan", "cedict", "cccanto")
 
 
 def load(path: Path) -> dict[str, str]:
@@ -102,7 +104,8 @@ def load_sources(d: Path) -> tuple[dict[str, dict[str, str]], bool]:
         for w, p in load(side).items():
             wiki.setdefault(w, p)
     kaikki = load(d / "kaikki.folded.tsv") or load(d / "kaikki.tsv")
-    out = {"manual": manual, "gruut": gruut, "wiki": wiki, "kaikki": kaikki}
+    vox = load(d / "voxcommunis.folded.tsv") or load(d / "voxcommunis.tsv")
+    out = {"manual": manual, "gruut": gruut, "wiki": wiki, "kaikki": kaikki, "voxcommunis": vox}
     for name in FILLS[1:]:
         out[name] = load(d / f"{name}.tsv")
     return out, bool(folded)
@@ -120,6 +123,8 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
             strategy = "gruut-only"
         elif not wiki and kaikki and not gruut:
             strategy = "kaikki-only"
+        elif not wiki and not kaikki and not gruut and src["voxcommunis"]:
+            strategy = "voxcommunis-only"
         else:
             strategy = "gruut-only" if len(gruut) >= len(wiki) else "wikipron-only"
 
@@ -153,6 +158,8 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
         source, source_name = wiki, "wikipron"
     elif strategy == "kaikki-only":
         source, source_name = kaikki, "kaikki"
+    elif strategy == "voxcommunis-only":
+        source, source_name = src["voxcommunis"], "voxcommunis"
     else:
         source, source_name = dict(gruut), "union(gruut+wikipron)"
         for w, p in wiki.items():
@@ -200,7 +207,7 @@ def main() -> int:
     ap.add_argument("lang")
     ap.add_argument("--staging", default="staging")
     ap.add_argument("--strategy", choices=["auto", "union", "gruut-only",
-                    "wikipron-only", "kaikki-only", "variants"], default="auto",
+                    "wikipron-only", "kaikki-only", "voxcommunis-only", "variants"], default="auto",
                     help="auto = gruut-only when gruut exists, else wikipron-only")
     args = ap.parse_args()
 

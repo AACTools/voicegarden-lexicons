@@ -6,10 +6,12 @@ Mandarin and 17,000 Cantonese single characters. Running text uses far
 more, and a reader of Han script has to be able to pronounce any of
 them. Two open sources read nearly every character:
 
-  Unihan     kMandarin for 44,355 characters, kCantonese for 29,936.
-             Unicode License.
-  CC-CEDICT  Mandarin for 125,492 words, in both spellings.
-             CC BY-SA 4.0.
+  Unihan      kMandarin for 44,355 characters, kCantonese for 29,936.
+              Unicode License.
+  CC-CEDICT   Mandarin for 125,492 words, traditional and simplified.
+              CC BY-SA 4.0.
+  CC-Canto    Cantonese for 105,862 CC-CEDICT words and 34,335 of its own.
+              CC BY-SA 3.0.
 
 Neither is IPA. Each reading is converted with
 scripts/chinese_readings/zh2ipa.py, whose syllable tables were learned
@@ -18,13 +20,17 @@ result is measured against the lexicon on the words it already has
 before anything is written. Those figures go into
 audit/chinese-readings.json and into a provenance file beside each fill.
 
+Cantonese has a word-level source too: CC-Canto (Pleco), Cantonese
+readings for CC-CEDICT and a Cantonese-English dictionary, CC BY-SA 3.0.
+
 The readings are only ever a fill: merge_sources.py adds them behind the
 Wiktionary rows and never replaces one.
 
 What is written:
-  staging/cmn/unihan.tsv   single characters the lexicon lacked
-  staging/cmn/cedict.tsv   words the lexicon lacked, in both spellings
-  staging/yue/unihan.tsv   single characters the lexicon lacked
+  staging/cmn/unihan.tsv     single characters the lexicon lacked
+  staging/cmn/cedict.tsv     words the lexicon lacked, in both spellings
+  staging/yue/unihan.tsv     single characters the lexicon lacked
+  staging/yue/cccanto.tsv    words the lexicon lacked, in both spellings
 each with a .PROVENANCE.txt and a LICENSE file beside it.
 
 Rules for what goes in:
@@ -37,7 +43,8 @@ Rules for what goes in:
     pronounced differently: CC-CEDICT writes 一 and 不 with their citation
     tones where the lexicon applies the tone change. Only when both have
     the same number of tones, which is the test for their being one word
-  * where CC-CEDICT gives a word several readings, the first entry wins
+  * where a source gives a word several readings, the first entry wins
+  * 一 and 不 take their spoken tones in the Mandarin words (zh2ipa.py)
 
 The build measures against the lexicon as it stands without these files,
 so running it again reproduces them exactly.
@@ -78,6 +85,8 @@ AUDIT = REPO / "audit" / "chinese-readings.json"
 UNIHAN_URL = "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip"
 UNIHAN_LICENSE_URL = "https://www.unicode.org/license.txt"
 CEDICT_URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
+CCCANTO_READINGS_URL = "https://cccanto.org/cccedict-canto-readings-150923.zip"
+CCCANTO_URL = "https://cccanto.org/cccanto-170202.zip"
 
 # The files the committed fill was built from. Both addresses serve
 # "latest", so a fetch that no longer matches stops the build: new data
@@ -85,6 +94,8 @@ CEDICT_URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdb
 PINNED = {
     "Unihan.zip": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e",
     "cedict_1_0_ts_utf-8_mdbg.txt.gz": "62acf9c12741c663265943b055ce5268de5417dbd06b63f9e91508ccf88ef27d",
+    "cccedict-canto-readings-150923.zip": "f6d99991791f49aaf96d97b2838a3ba9e057e060a5a9e24311cf851f8f71a950",
+    "cccanto-170202.zip": "0cc9e600a19c02405064d6d227d96563c09da1a0af1c7717508c0f231028af27",
 }
 
 # https://www.unicode.org/license.txt as served with Unihan 18.0.0, verbatim.
@@ -219,6 +230,32 @@ def cedict_entries(path: Path) -> tuple[list[tuple[str, str, str]], str]:
     return entries, "\n".join(header)
 
 
+def cccanto_entries(zips: tuple[Path, ...]) -> tuple[list[tuple[str, str, str]], str]:
+    """(traditional, simplified, jyutping) per entry, and the licence lines
+    of the two files' headers, as written there. Both files are in
+    CC-CEDICT's format with the Jyutping after the pinyin in braces."""
+    entries: list[tuple[str, str, str]] = []
+    header: list[str] = []
+    for zip_path in zips:
+        with zipfile.ZipFile(zip_path) as z:
+            name = next(n for n in z.namelist() if n.endswith(".txt"))
+            text = z.read(name).decode("utf-8")
+        take = False
+        for line in text.splitlines():
+            if line.startswith("#"):
+                if line.startswith(("# CC-", "# Version", "# Copyright")):
+                    header.append(line)
+                    take = True
+                elif take and line.startswith("# Distributed under"):
+                    header.append(line)
+                    take = False
+                continue
+            m = re.match(r"^(\S+)\s+(\S+)\s+\[[^\]]*\]\s+\{([^}]*)\}", line)
+            if m:
+                entries.append((unicodedata.normalize("NFC", m.group(1)), unicodedata.normalize("NFC", m.group(2)), m.group(3)))
+    return entries, "\n".join(header)
+
+
 # ---------------------------------------------------------------- words
 def is_han(ch: str) -> bool:
     o = ord(ch)
@@ -240,8 +277,19 @@ def without_tone(phones: str, lang: str) -> list[str]:
     return [t for t in phones.split() if t != "\u207b" and t[0] not in "⁰¹²³⁴⁵⁶⁷⁸⁹"]
 
 
+def syllable_count(phones: str, lang: str) -> int:
+    """The syllables of a lexicon row. cmn writes a tone digit after each;
+    yue a tone superscript, or two, and a changed tone after a ⁻ that
+    belongs to the same syllable."""
+    toks = phones.split()
+    if lang == "cmn":
+        return sum(t in ("1", "2", "3", "4", "5") for t in toks)
+    return sum(1 for i, t in enumerate(toks)
+               if t[0] in "⁰¹²³⁴⁵⁶⁷⁸⁹" and (i == 0 or (toks[i - 1][0] not in "⁰¹²³⁴⁵⁶⁷⁸⁹" and toks[i - 1] != "\u207b")))
+
+
 def tone_count(phones: str) -> int:
-    return sum(t in ("1", "2", "3", "4", "5") for t in phones.split())
+    return syllable_count(phones, "cmn")
 
 
 def pct(part: int, whole: int) -> str:
@@ -281,14 +329,33 @@ def read_unihan(conv, parse, values: dict[str, str]) -> tuple[dict[str, str], di
     return rows, every, fail
 
 
-def read_cedict(conv: Cmn, base: dict[str, str], unihan_rows: dict[str, str],
-                entries: list[tuple[str, str, str]]) -> tuple[dict[str, str], dict[str, list[str]], Counter]:
-    """New words from CC-CEDICT, and every converted reading per spelling."""
+def tone_behind_in(mandarin: dict[str, str], cmn: Cmn) -> object:
+    """For build_chinese_readings: the tone a character carries when it is not
+    neutral, from Unihan's reading of it. Gives the converter the tone
+    behind a neutral-tone syllable whose base has several readings (個)."""
+    cache: dict[str, str | None] = {}
+
+    def tone(word: str, i: int) -> str | None:
+        ch = word[i]
+        if ch not in cache:
+            syls = cmn.parse_marked(mandarin[ch], whole_tokens=True) if ch in mandarin else None
+            cache[ch] = syls[0][1] if syls and len(syls) == 1 else None
+        return cache[ch]
+    return tone
+
+
+def read_words(conv, base: dict[str, str], unihan_rows: dict[str, str], entries: list[tuple[str, str, str]],
+               lang: str, tone_behind=None, spoken: bool = False) -> tuple[dict[str, str], dict[str, list[str]], Counter]:
+    """New words from a dictionary source, and every converted reading per
+    spelling. The reading of an entry is taken as it stands, except that
+    with `spoken` 一 and 不 take their spoken tones (Mandarin)."""
     rows: dict[str, str] = {}
     every: dict[str, list[str]] = defaultdict(list)
     n: Counter[str] = Counter()
-    for trad, simp, pinyin in entries:
-        syls = conv.parse_numbered(pinyin)
+    for trad, simp, reading in entries:
+        syls = conv.parse_numbered(reading) if lang == "cmn" else conv.parse(reading)
+        if syls and spoken:
+            syls = conv.spoken_tones(syls, trad, (lambda i: tone_behind(trad, i)) if tone_behind else None)
         ipa = conv.convert(syls) if syls else None
         if ipa is None:
             n["entries that do not convert"] += 1
@@ -312,7 +379,7 @@ def read_cedict(conv: Cmn, base: dict[str, str], unihan_rows: dict[str, str],
         for form, sibling in ((trad, simp), (simp, trad)):
             if form == sibling or form in base or form in rows:
                 continue
-            if sibling in base and tone_count(base[sibling]) == tone_count(ipa):
+            if sibling in base and syllable_count(base[sibling], lang) == syllable_count(ipa, lang):
                 rows[form] = base[sibling]                # the other spelling of a word we have
                 n["rows taking the lexicon reading"] += 1
             elif sibling in base:
@@ -389,28 +456,58 @@ def syllables_of(phones: str) -> list[list[str]]:
     return out
 
 
-def tone_change_tally(base: dict[str, str], pairs: Path, cmn: Cmn) -> dict[str, dict[str, int]] | None:
-    """How the lexicon itself writes 一 and 不, by the tone that follows. The
-    place of each is taken from Wiktionary's pinyin for the word, in
-    kaikki_cmn.tsv. In speech 一 becomes second tone before a fourth tone and
-    fourth tone before the others, and 不 second tone before a fourth."""
+def tone_change_in_lexicon(base: dict[str, str], pairs: Path, cmn: Cmn) -> dict[str, dict[str, int]] | None:
+    """How the lexicon itself writes 一 and 不, by the tone that follows.
+    The characters are identified in the word: by pinyin syllable the
+    count would also take 意, 布, 醫 and every other yi and bu. The place
+    of each is taken from Wiktionary's pinyin for the word (kaikki_cmn.tsv)."""
     if not pairs.is_file():
         return None
-    tally: dict[str, Counter[str]] = defaultdict(Counter)
+    keys = {"一": ("yi", "1"), "不": ("bu", "4")}
+    out: dict[str, dict[str, int]] = {}
+    seen = set()
     for line in pairs.open(encoding="utf-8"):
         w, rom, _ipa = line.rstrip("\n").split("\t")
         lex = base.get(w)
         syls = cmn.parse_marked(rom) if lex else None
-        if not syls:
+        if not syls or (w, rom) in seen or len(syls) != len(w):
             continue
+        seen.add((w, rom))
         lx = syllables_of(lex)
         if len(lx) != len(syls):
             continue
-        for i, (b, _t) in enumerate(syls[:-1]):
-            if b in ("yi", "bu") and lx[i][-1] in ("1", "2", "3", "4", "5"):
-                following = "a fourth tone" if syls[i + 1][1] == "4" else "another tone"
-                tally[f"{b} before {following}"][lx[i][-1]] += 1
-    return {k: dict(sorted(v.items())) for k, v in tally.items()} if tally else None
+        for i, (b, t) in enumerate(syls[:-1]):
+            if w[i] in keys and (b, t) == keys[w[i]] and syls[i + 1][1] != "5" and lx[i][-1] in ("1", "2", "3", "4", "5"):
+                cls = "before a fourth tone" if syls[i + 1][1] == "4" else "before another tone"
+                rule_tone = "2" if syls[i + 1][1] == "4" else "4"
+                name = f"{w[i]} {cls}"
+                out.setdefault(name, {"as the rule says": 0, "otherwise": 0})
+                out[name]["as the rule says" if lx[i][-1] == rule_tone else "otherwise"] += 1
+    return out or None
+
+
+def cedict_tone_rule_effect(base: dict[str, str], entries: list[tuple[str, str, str]], cmn: Cmn, tone_behind=None) -> dict[str, int]:
+    """What spoken_tones does to CC-CEDICT's readings, against the lexicon:
+    words made to agree, words made to disagree."""
+    plain: dict[str, list[str]] = defaultdict(list)
+    spoken: dict[str, list[str]] = defaultdict(list)
+    for trad, _simp, pinyin in entries:
+        syls = cmn.parse_numbered(pinyin)
+        if not syls:
+            continue
+        a = cmn.convert(syls)
+        b = cmn.convert(cmn.spoken_tones(syls, trad, (lambda i: tone_behind(trad, i)) if tone_behind else None))
+        for form in (trad, _simp):
+            if a:
+                plain[form].append(a)
+            if b:
+                spoken[form].append(b)
+    fixed = broken = 0
+    for w, lex in base.items():
+        was, now = lex in plain.get(w, ()), lex in spoken.get(w, ())
+        fixed += now and not was
+        broken += was and not now
+    return {"words made to agree": fixed, "words made to disagree": broken}
 
 
 def single_characters_both_sources(base: dict[str, str], u_every: dict[str, list[str]],
@@ -491,12 +588,27 @@ def main() -> int:
 
     unihan_zip, unihan_sha = ensure("Unihan.zip", UNIHAN_URL, args)
     cedict_gz, cedict_sha = ensure("cedict_1_0_ts_utf-8_mdbg.txt.gz", CEDICT_URL, args)
+    readings_zip, readings_sha = ensure("cccedict-canto-readings-150923.zip", CCCANTO_READINGS_URL, args)
+    cccanto_zip, cccanto_sha = ensure("cccanto-170202.zip", CCCANTO_URL, args)
     mandarin, cantonese, u_version, u_date = unihan_readings(unihan_zip)
     entries, cedict_header = cedict_entries(cedict_gz)
+    cccanto, cccanto_header = cccanto_entries((readings_zip, cccanto_zip))
     learned = json.loads((TABLES / "learned.json").read_text(encoding="utf-8"))
     wiki = wiktionary_readings(RAW / "kaikki_words.tsv")
     cmn, yue = Cmn(), Yue()
     today = date.today().isoformat()
+
+    # the word-level source of each language
+    word_source = {
+        "cmn": dict(name="cedict", label="CC-CEDICT", entries=entries, header=cedict_header, url=CEDICT_URL, sha=cedict_sha,
+                    licence="CC BY-SA 4.0", spoken=True,
+                    what="CC-CEDICT, a community-maintained free Chinese-English dictionary, published by MDBG"),
+        "yue": dict(name="cccanto", label="CC-Canto", entries=cccanto, header=cccanto_header,
+                    url=f"{CCCANTO_READINGS_URL} and {CCCANTO_URL}", sha=f"{readings_sha} and {cccanto_sha}",
+                    licence="CC BY-SA 3.0", spoken=False,
+                    what="CC-Canto, Pleco Software's Cantonese readings for CC-CEDICT (version 2015-09-23) and\n"
+                         "       its Cantonese-English dictionary (version 2017-02-02), cccanto.org"),
+    }
 
     def how(lang: str, script: str) -> str:
         info = learned[lang]
@@ -513,14 +625,6 @@ def main() -> int:
         syls = yue.parse(reading)
         return yue.convert(syls) if syls else None
 
-    cedict_singles: dict[str, list[str]] = defaultdict(list)
-    for trad, simp, pinyin in entries:
-        syls = cmn.parse_numbered(pinyin) if len(trad) == 1 and len(simp) == 1 else None
-        ipa = cmn.convert(syls) if syls else None
-        if ipa:
-            for form in (trad, simp):
-                cedict_singles[form].append(ipa)
-
     audit: dict[str, object] = {
         "date": today,
         "sources": {
@@ -529,16 +633,17 @@ def main() -> int:
                        "licence": "Unicode License V3", "licence_url": UNIHAN_LICENSE_URL},
             "cedict": {"url": CEDICT_URL, "sha256": cedict_sha, "entries": len(entries),
                        "licence": "CC BY-SA 4.0", "header": cedict_header.splitlines()},
+            "cccanto": {"url": [CCCANTO_READINGS_URL, CCCANTO_URL], "sha256": [readings_sha, cccanto_sha],
+                        "entries": len(cccanto), "licence": "CC BY-SA 3.0", "header": cccanto_header.splitlines()},
         },
         "tables": {k: v for k, v in learned.items() if k != "dump"},
         "wiktionary_cross_check": "made" if wiki else "not made (runs-chinese/raw/kaikki_words.tsv absent)",
     }
 
     unlisted: dict[str, tuple[int, int]] = {}
-    for lang, conv, parse, parse_wiki, to_ipa, which, field, values, thing, script in (
-            ("cmn", cmn, partial(cmn.parse_marked, whole_tokens=True), cmn.parse_marked, cmn_ipa, 0, "kMandarin", mandarin,
-             "character", "pinyin"),
-            ("yue", yue, yue.parse, yue.parse, yue_ipa, 1, "kCantonese", cantonese, "character", "jyutping")):
+    for lang, conv, parse, to_ipa, which, field, values, script in (
+            ("cmn", cmn, partial(cmn.parse_marked, whole_tokens=True), cmn_ipa, 0, "kMandarin", mandarin, "pinyin"),
+            ("yue", yue, yue.parse, yue_ipa, 1, "kCantonese", cantonese, "jyutping")):
         base = merge_sources.base_lexicon(REPO / "staging" / lang)
         singles = sum(len(w) == 1 for w in base)
         u_rows, u_every, u_fail = read_unihan(conv, parse, values)
@@ -561,27 +666,38 @@ def main() -> int:
         if u_cross:
             print(f"    {differed(u_cross, 'character')}")
 
-        c_rows: dict[str, str] = {}
-        c_n: Counter[str] = Counter()
-        c_agree = c_cross = None
+        # the word-level source
+        ws = word_source[lang]
+        behind = tone_behind_in(mandarin, cmn) if lang == "cmn" else None
+        w_rows, w_every, c_n = read_words(conv, base, u_rows, ws["entries"], lang, behind, ws["spoken"])
+        c_agree = agreement(base, w_every, lang)
+        c_cross = cross_check(base, w_every, wiki, which, to_ipa)
+        audit[lang][ws["name"]] = {"entries": len(ws["entries"]), "converted": c_n["entries converted"],
+                                   "not_converted": c_n["entries that do not convert"], "new_rows": len(w_rows),
+                                   "what": dict(c_n), "against_lexicon": c_agree, "against_wiktionary": c_cross}
+        print(f"  {ws['label']}: {len(ws['entries']):,} entries, {c_n['entries converted']:,} convert; {len(w_rows):,} new rows: "
+              f"{c_n['rows taking the lexicon reading']:,} the other spelling of a word the lexicon has "
+              f"(they take its reading), {c_n['rows of words new in both spellings']:,} of words new in both spellings, "
+              f"{c_n['rows of another word that shares a spelling']:,} that share a spelling with another word, "
+              f"{c_n['single characters Unihan does not read']:,} single characters Unihan does not read")
+        print(f"    against the lexicon: {measured(c_agree)}")
+        if c_cross:
+            print(f"    {differed(c_cross, 'word')}")
+
+        both = tally = rule_effect = None
+        cedict_singles: dict[str, list[str]] = defaultdict(list)
         if lang == "cmn":
-            c_rows, c_every, c_n = read_cedict(cmn, base, u_rows, entries)
-            c_agree = agreement(base, c_every, lang)
-            c_cross = cross_check(base, c_every, wiki, which, to_ipa)
+            for trad, simp, pinyin in entries:
+                syls = cmn.parse_numbered(pinyin) if len(trad) == 1 and len(simp) == 1 else None
+                ipa = cmn.convert(syls) if syls else None
+                if ipa:
+                    for form in (trad, simp):
+                        cedict_singles[form].append(ipa)
             both = single_characters_both_sources(base, u_every, cedict_singles)
-            tally = tone_change_tally(base, RAW / "kaikki_cmn.tsv", cmn)
-            audit[lang]["cedict"] = {"entries": len(entries), "converted": c_n["entries converted"],
-                                     "not_converted": c_n["entries that do not convert"], "new_rows": len(c_rows),
-                                     "what": dict(c_n), "against_lexicon": c_agree, "against_wiktionary": c_cross,
-                                     "single_characters_both_sources": both, "lexicon_tone_change_yi_bu": tally}
-            print(f"  CC-CEDICT: {len(entries):,} entries, {c_n['entries converted']:,} convert; {len(c_rows):,} new rows: "
-                  f"{c_n['rows taking the lexicon reading']:,} the other spelling of a word the lexicon has "
-                  f"(they take its reading), {c_n['rows of words new in both spellings']:,} of words new in both spellings, "
-                  f"{c_n['rows of another word that shares a spelling']:,} that share a spelling with another word, "
-                  f"{c_n['single characters Unihan does not read']:,} single characters Unihan does not read")
-            print(f"    against the lexicon: {measured(c_agree)}")
-            if c_cross:
-                print(f"    {differed(c_cross, 'word')}")
+            tally = tone_change_in_lexicon(base, RAW / "kaikki_cmn.tsv", cmn)
+            rule_effect = cedict_tone_rule_effect(base, entries, cmn, behind)
+            audit[lang]["cedict"].update(single_characters_both_sources=both, lexicon_writes_yi_bu=tally,
+                                         spoken_tone_rule_against_lexicon=rule_effect)
             print(f"    single characters both read: {both['characters']:,}; Unihan identical {both['unihan_identical']:,}, "
                   f"CC-CEDICT {both['cedict_first_entry_identical']:,}; where they differ, {both['where_they_differ']:,}: "
                   f"Unihan {both['unihan_identical_where_they_differ']:,}, CC-CEDICT {both['cedict_identical_where_they_differ']:,}")
@@ -592,7 +708,6 @@ def main() -> int:
         d = (args.out or REPO / "staging") / lang
         d.mkdir(parents=True, exist_ok=True)
         u_unreadable = sum(v for k, v in u_fail.items() if k.startswith("unreadable"))
-        u_compound = u_fail["readings of more than one syllable (compound characters)"]
         lines = [
             f"{'Mandarin' if lang == 'cmn' else 'Cantonese'} readings for the single characters that staging/{lang} did not have.",
             f"Source: Unihan database, Unihan_Readings.txt, field {field}",
@@ -601,8 +716,8 @@ def main() -> int:
             f"  licence: Unicode License V3, in LICENSE.unihan ({UNIHAN_LICENSE_URL})",
             wrap(f"Readings: {len(values):,} characters have {field}; {u_converted:,} convert and {n_not:,} do not "
                  f"({u_fail['unknown syllable']} readings use a syllable the tables have never seen and {u_unreadable} could not be "
-                 f"read as {script}). Compound characters, read as two syllables: {u_compound}. Compatibility ideographs, "
-                 f"written in their unified form as the lexicon writes them: "
+                 f"read as {script}). Compound characters, read as two syllables: {u_fail['readings of more than one syllable (compound characters)']}. "
+                 f"Compatibility ideographs, written in their unified form as the lexicon writes them: "
                  f"{u_fail['compatibility ideographs, keyed as their unified form']}. That leaves {len(u_rows):,} distinct "
                  f"spellings. A character with two readings takes the first that converts."),
             wrap(f"This file holds the {len(u_new):,} characters the lexicon did not have; "
@@ -612,15 +727,15 @@ def main() -> int:
         ]
         if u_cross:
             lines.append(wrap(differed(u_cross, "character")))
+            unlisted[lang] = (u_cross["words where the reading differs"] - u_cross["reading Wiktionary also lists"],
+                              u_agree["words"])
+        lines.append(wrap("A reading here is one reading of the character, not always the one a given word needs."))
         if u_test:
             lines.append(wrap(f"On the {u_test['single_characters']} single characters of the current test split "
                               f"({u_test['test']}, seed {u_test['seed']}), Unihan's reading is the reference for "
                               f"{u_test['identical']} ({pct(u_test['identical'], u_test['single_characters'])}) and has the "
                               f"same sounds for {u_test['same_sounds_other_tone']} more: a ceiling for any system that reads "
                               "characters systematically, when scored against that split."))
-            unlisted[lang] = (u_cross["words where the reading differs"] - u_cross["reading Wiktionary also lists"],
-                              u_agree["words"])
-        lines.append(wrap("A reading here is one reading of the character, not always the one a given word needs."))
         if lang == "yue":
             changed = sum("\u207b" in p for p in base.values())
             lines.append(wrap(f"Changed tones are not written: Unihan has none, and {pct(changed, len(base))} of the lexicon "
@@ -640,46 +755,57 @@ def main() -> int:
         (d / "unihan.PROVENANCE.txt").write_text("\n".join(x for x in lines if x) + "\n", encoding="utf-8")
         (d / "LICENSE.unihan").write_text(UNICODE_LICENSE, encoding="utf-8")
 
+        lines = [
+            f"{'Mandarin' if lang == 'cmn' else 'Cantonese'} readings for the words that staging/{lang} did not have, in both spellings.",
+            f"Source: {ws['what']}",
+            f"  {ws['url']}",
+            f"  sha256 of the {'file' if lang == 'cmn' else 'files'} {ws['sha']}",
+            f"  licence: {ws['licence']}; the licence lines of the {'file' if lang == 'cmn' else 'files'}' headers are kept in LICENSE.{ws['name']}",
+            wrap(f"Readings: {len(ws['entries']):,} entries; {c_n['entries converted']:,} convert and "
+                 f"{c_n['entries that do not convert']:,} do not (readings that are not plain syllables: Latin letters, "
+                 f"alternative readings). {c_n['entries left out: not Han words']} entries are not Han words (digits, Latin letters) and are left out."),
+            wrap(f"This file holds {len(w_rows):,} rows:"),
+            wrap(f"{c_n['rows taking the lexicon reading']:,} are the other spelling of a word the lexicon has. They take the "
+                 f"lexicon's reading, so that the two spellings of one word are pronounced alike. {c_n['rows of another word that shares a spelling']} "
+                 f"more share a spelling with a different word and keep the source's reading.", "    "),
+            wrap(f"{c_n['rows of words new in both spellings']:,} are rows of {c_n['entries new in both spellings']:,} words new in "
+                 f"both spellings, each with the reading of its entry.", "    "),
+            wrap(f"{c_n['single characters Unihan does not read']} are single characters that Unihan has no reading for.", "    "),
+            wrap("Where the source gives a word several readings, the first entry in the file wins."),
+            how(lang, script),
+            wrap(f"Measured against the lexicon, on the {c_agree['words']:,} words it already has: {measured(c_agree)}"),
+        ]
+        if c_cross:
+            lines.append(wrap(differed(c_cross, "word")))
+        if lang == "yue":
+            lines.append(wrap("A single character takes Unihan's reading first; this source supplies one only where Unihan has "
+                              "none. Changed tones are not written: the source has none, and 3.9% of the lexicon rows carry one."))
         if lang == "cmn":
-            write_rows(d / "cedict.tsv", c_rows)
-            yi = (tally or {}).get("yi before a fourth tone", {})
-            yi_written = ", ".join(f"tone {t} in {c:,}" for t, c in yi.items()) if yi else "differently from word to word"
-            lines = [
-                "Mandarin readings for the words that staging/cmn did not have, in both spellings.",
-                "Source: CC-CEDICT, a community-maintained free Chinese-English dictionary, published by MDBG",
-                f"  {CEDICT_URL}",
-                f"  sha256 of the file {cedict_sha}",
-                "  licence: CC BY-SA 4.0; the licence block of the file's header is kept in LICENSE.cedict",
-                wrap(f"Readings: {len(entries):,} entries; {c_n['entries converted']:,} convert and "
-                     f"{c_n['entries that do not convert']:,} do not (pinyin that is not plain syllables). "
-                     f"{c_n['entries left out: not Han words']} entries are not Han words (digits, Latin letters) and are left out."),
-                wrap(f"This file holds {len(c_rows):,} rows:"),
-                wrap(f"{c_n['rows taking the lexicon reading']:,} are the other spelling of a word the lexicon has. They take the "
-                     f"lexicon's reading, so that the two spellings of one word are pronounced alike. {c_n['rows of another word that shares a spelling']} "
-                     f"more share a spelling with a different word and keep CC-CEDICT's reading.", "    "),
-                wrap(f"{c_n['rows of words new in both spellings']:,} are rows of {c_n['entries new in both spellings']:,} words new in "
-                     f"both spellings, each with the reading of its entry.", "    "),
-                wrap(f"{c_n['single characters Unihan does not read']} are single characters that Unihan has no reading for.", "    "),
-                wrap("Where CC-CEDICT gives a word several readings, the first entry in the file wins."),
-                how("cmn", "pinyin"),
-                wrap(f"Measured against the lexicon, on the {c_agree['words']:,} words it already has: {measured(c_agree)}"),
-            ]
-            if c_cross:
-                lines.append(wrap(differed(c_cross, "word")))
+            said = [f"{name}: as the rule says in {counts['as the rule says']:,}, otherwise in {counts['otherwise']:,}"
+                    for name, counts in (tally or {}).items()]
             lines += [
-                wrap(f"No tone change is applied to 一 and 不. The lexicon itself is inconsistent: before a fourth tone it writes 一 "
-                     f"with {yi_written}."),
+                wrap("一 and 不 take their spoken tones in these words: 一 is second tone before a fourth tone and fourth "
+                     "tone before any other, 不 second tone before a fourth tone, except in numbers and dates. "
+                     "CC-CEDICT writes citation tones. The lexicon holds the spoken form for the third-tone change "
+                     "everywhere, and for these two as a rule with exceptions (dates, a 一 that belongs to the word "
+                     "before it, and some slips of Wiktionary's)."),
+                wrap("The lexicon itself: " + "; ".join(said) + ".") if said else "",
+                wrap(f"Applied to CC-CEDICT's readings, the rule makes {rule_effect['words made to agree']:,} more words "
+                     f"agree with the lexicon and {rule_effect['words made to disagree']:,} disagree."),
                 wrap(f"A single character takes Unihan's reading first. On the {both['characters']:,} characters both sources read, "
                      f"Unihan's is the lexicon's in {pct(both['unihan_identical'], both['characters'])} against "
                      f"{pct(both['cedict_first_entry_identical'], both['characters'])} for CC-CEDICT's first entry, and where the two "
                      f"differ ({both['where_they_differ']:,} characters) in "
                      f"{pct(both['unihan_identical_where_they_differ'], both['where_they_differ'])} against "
                      f"{pct(both['cedict_identical_where_they_differ'], both['where_they_differ'])}."),
-                "Format: word <TAB> phones, sorted by word. A fill for merge_sources.py: it never replaces a lexicon row.",
-                f"Built {today} by scripts/build_chinese_readings.py.",
             ]
-            (d / "cedict.PROVENANCE.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
-            (d / "LICENSE.cedict").write_text("\n".join(cedict_header.splitlines()) + "\n", encoding="utf-8")
+        lines += [
+            "Format: word <TAB> phones, sorted by word. A fill for merge_sources.py: it never replaces a lexicon row.",
+            f"Built {today} by scripts/build_chinese_readings.py.",
+        ]
+        write_rows(d / f"{ws['name']}.tsv", w_rows)
+        (d / f"{ws['name']}.PROVENANCE.txt").write_text("\n".join(x for x in lines if x) + "\n", encoding="utf-8")
+        (d / f"LICENSE.{ws['name']}").write_text("\n".join(ws["header"].splitlines()) + "\n", encoding="utf-8")
 
     if args.dry_run:
         return 0

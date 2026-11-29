@@ -131,9 +131,9 @@ non-commercial.
    tables learned from Wiktionary pairs, and measured against the
    lexicon before anything was written
    (`scripts/build_chinese_readings.py`, docs/chinese-readings.md).
-   Unihan is under the Unicode License V3, CC-CEDICT under CC BY-SA 4.0.
-   It adds 24,245 characters and 103,253 words to `cmn`, and 13,682
-   characters to `yue`.
+   Unihan is under the Unicode License V3, CC-CEDICT under CC BY-SA 4.0,
+   CC-Canto under CC BY-SA 3.0. It adds 24,245 characters and 103,253
+   words to `cmn`, and 13,682 characters and 119,786 words to `yue`.
 3. **Common Voice (CC0) + MFA forced alignment** — the classic route;
    now **two-track**:
    - *VoxCommunis track (done where covered)*: ~80 locales already

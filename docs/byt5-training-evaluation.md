@@ -588,8 +588,16 @@ tag guards, reference consumers, checkpoint retention).
 4. KV-cache decoder export (the remaining big speed lever).
 5. Sinitic dictionary tier (graceful degradation for cmn/yue/...).
    Staged 2026-11-29: 24,245 characters and 103,253 words for `cmn`,
-   13,682 characters for `yue` (docs/chinese-readings.md). It is in the
-   models with the next corpus rebuild and retrain.
+   13,682 characters and 119,786 words for `yue`
+   (docs/chinese-readings.md). It is in the models with the next corpus
+   rebuild and retrain.
+7. Vietnamese tones in the corpus. The first run and v4 were trained on
+   a `merged.tsv` that predates the correction of 2026-11-16: the level
+   tone is written 7, espeak's clause-final variant, on 17,827
+   syllables, where the bundle's file has 1. Their Vietnamese output
+   gives every level-tone syllable a clause-final fall. It is fixed in
+   staging for the next corpus rebuild; until then a decoder rule that
+   replaces 7 with 1 for `vie` corrects it.
 6. Consider byt5-base for the *small* slot only if English matters
    enough to chase the last points — else the tiny is the product.
 

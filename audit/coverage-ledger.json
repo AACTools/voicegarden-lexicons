@@ -35,7 +35,7 @@
  },
  "summary": {
   "generated": "2026-11-29",
-  "repo_head_commit": "a2d1812 (langs.json: resolve every corpus tag; wuu is Wu Chinese, not Wutunhua)",
+  "repo_head_commit": "05cb979 (langs.json: resolve every corpus tag; wuu is Wu Chinese, not Wutunhua)",
   "corpus": {
    "entries": 5105454,
    "language_tags": 157,
@@ -10315,7 +10315,7 @@
    "in_corpus": true,
    "corpus_tag": "vie",
    "corpus_rows": 28735,
-   "staged_rows": 28749,
+   "staged_rows": 28662,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": 28735,
@@ -10796,7 +10796,7 @@
    "in_corpus": true,
    "corpus_tag": "yue",
    "corpus_rows": 106230,
-   "staged_rows": 119920,
+   "staged_rows": 239706,
    "staging_ahead": true,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": 106230,
@@ -10825,10 +10825,12 @@
    "voice_audited": false,
    "voice_names": [],
    "voice_audit_files": {},
-   "source_notes": "wikipron+unihan",
+   "source_notes": "wikipron+manual+unihan+cccanto",
    "source_parts": [
     "wikipron",
-    "unihan"
+    "manual",
+    "unihan",
+    "cccanto"
    ],
    "kaikki_entries": 15116,
    "kaikki_dictionaries": [

@@ -49,6 +49,7 @@ from __future__ import annotations
 import re
 import sys
 import unicodedata
+from collections.abc import Callable
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -87,6 +88,8 @@ def load_table(path: Path) -> dict[tuple[str, str], tuple[str, int, int]]:
 class Cmn:
     LENITE = {"p": "b", "t": "d", "k": "ɡ", "t͡ɕ": "d͡ʑ", "ʈ͡ʂ": "ɖ͡ʐ", "t͡s": "d͡z"}
     NEUTRAL_AFTER = {"1": "2", "2": "3", "3": "4", "4": "1", "5": "1"}
+    NUMERAL = frozenset("零〇一二三四五六七八九十百千万亿萬兩两廿卅")
+    DATE_UNIT = frozenset("月日号號年时時点點周週星期礼拜禮拜")
 
     def __init__(self, tab: Path = TABLES):
         self.table = load_table(tab / "cmn_syllables.tsv")
@@ -194,6 +197,49 @@ class Cmn:
             toks[0] = unlenite[toks[0]]
         return " ".join(toks)
 
+    # ------------------------------------------------------------ tone change
+    def _own_tone(self, base: str) -> str | None:
+        """the toned reading of a syllable base, when it has exactly one"""
+        tones = {t for (b, t) in self.table if b == base and t != "5"}
+        return next(iter(tones)) if len(tones) == 1 else None
+
+    def spoken_tones(self, syls: Syllables, word: str, tone_behind=None) -> Syllables:
+        """一 and 不 as they are said in a word, not as they are cited.
+
+        一 is second tone before a fourth tone and fourth tone before any
+        other; 不 is second tone before a fourth tone. A neutral-tone
+        syllable after them counts with the tone it has when stressed
+        (一個: 個 is a fourth-tone syllable, so 一 is second tone). That
+        tone is looked up in the tables when the syllable has one, and
+        otherwise asked of `tone_behind(i)`, which is given the place of
+        the syllable in `word`. Neither changes when it ends the word, and
+        in a number or a date 一 keeps its own tone (一月, 第十一).
+        `word` needs one character per syllable; otherwise the syllables
+        come back as they are.
+
+        The lexicon follows this for 不 in about nine words in ten and for
+        一 in about three in four; the rest are dates, ordinals, a 一 that
+        belongs to the word before it (統一性), and Wiktionary's own slips.
+        Applied to CC-CEDICT's readings, which carry citation tones, it
+        makes about ten words agree with the lexicon for every one it
+        makes disagree (docs/chinese-readings.md)."""
+        syls = list(syls)
+        if len(syls) < 2 or len(word) != len(syls):
+            return syls
+        if all(c in self.NUMERAL or c in self.DATE_UNIT for c in word) or "第" in word or "初" in word:
+            return syls
+        for i, (base, tone) in enumerate(syls[:-1]):
+            following = syls[i + 1][1]
+            if following == "5":
+                following = self._own_tone(syls[i + 1][0]) or (tone_behind(i + 1) if tone_behind else None) or ""
+            if following not in ("1", "2", "3", "4"):
+                continue
+            if word[i] == "不" and base == "bu" and tone == "4" and following == "4":
+                syls[i] = (base, "2")
+            elif word[i] == "一" and base == "yi" and tone == "1":
+                syls[i] = (base, "2" if following == "4" else "4")
+        return syls
+
     # ------------------------------------------------------------ convert
     def convert(self, syls: Syllables, sandhi: bool = True) -> str | None:
         out: list[str] = []
@@ -274,7 +320,7 @@ if __name__ == "__main__":
     args = sys.argv[1:]
     lang, readings = (args[0], args[1:]) if args else (None, [])
     if lang not in ("cmn", "yue") or not readings:
-        sys.exit("usage: zh2ipa.py cmn|yue READING [READING ...]\n"
+        sys.exit("usage: zh2ipa.py cmn|yue [WORD:]READING [[WORD:]READING ...]\n"
                  "       cmn takes numbered pinyin as CC-CEDICT writes it (ni3 hao3) or tone-marked\n"
                  "       pinyin, read as Unihan's readings are: a token with one tone mark is one\n"
                  "       syllable. yue takes jyutping (nei5 hou2).")
@@ -289,6 +335,9 @@ if __name__ == "__main__":
     else:
         yue = Yue()
         parse, convert = yue.parse, yue.convert
-    for reading in readings:
+    for item in readings:
+        word, _, reading = item.rpartition(":")       # "不是:bu4 shi4": with the word, 一 and 不 take spoken tones
         syls = parse(reading)
+        if syls and word:
+            syls = cmn.spoken_tones(syls, word)
         print(f"{reading}\t{convert(syls) if syls else '(not read as syllables)'}")

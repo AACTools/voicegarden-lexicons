@@ -213,6 +213,7 @@ def source_notes(folder):
     if 'manual.tsv' in files: parts.append('manual')
     if 'unihan.tsv' in files: parts.append('unihan')
     if 'cedict.tsv' in files: parts.append('cedict')
+    if 'cccanto.tsv' in files: parts.append('cccanto')
     if any(f in files for f in ('gruut.tsv', 'gruut_us.tsv')): parts.append('gruut')
     ms = (REPO / 'staging' / folder / 'merge-strategy.txt').read_text(errors='replace').strip().splitlines()[0] if 'merge-strategy.txt' in files else ''
     if not parts:

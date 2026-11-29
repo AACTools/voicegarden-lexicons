@@ -182,7 +182,7 @@ EXTRAS: dict[str, dict] = {
                    "breves, tongue-position marks, aspiration stripped — "
                    "the kk voices' inventories carry none"},
     "ko": {"kind": "staging", "bcp47": "ko", "name": "Korean",
-           "path": "staging/kor/kaikki.folded.tsv", "kaikki": True,
+           "path": "staging/kor/merged.tsv", "kaikki": True,
            "source": "kaikki:Korean (English Wiktionary extraction)",
            "note": "folded to the voice's conventions (scripts/fold_korean.py): "
                    "narrow vowels to the espeak set, laryngeal contrasts "
@@ -231,7 +231,7 @@ EXTRAS: dict[str, dict] = {
                    "drop vs no_NO-talesyntese; the expanded 'nob' bundle "
                    "(bcp47 nb) carries the distilled superset"},
     "ka": {"kind": "staging", "bcp47": "ka", "name": "Georgian",
-           "path": "staging/kat/kaikki.folded.tsv", "kaikki": True,
+           "path": "staging/kat/merged.tsv", "kaikki": True,
            "source": "kaikki:Georgian (English Wiktionary extraction)",
            "note": "folded to the voices' broad conventions "
                    "(scripts/fold_georgian.py): vowels ɑ ɛ ɔ, plain stop "
@@ -244,7 +244,7 @@ EXTRAS: dict[str, dict] = {
            "path": "staging/sqi/merged.tsv", "wikipron": True,
            "source": "wikipron:sqi_latn_broad.tsv"},
     "ne": {"kind": "staging", "bcp47": "ne", "name": "Nepali",
-           "path": "staging/nep/kaikki.folded.tsv", "kaikki": True,
+           "path": "staging/nep/merged.tsv", "kaikki": True,
            "source": "kaikki:Nepali (English Wiktionary extraction)",
            "small": "thin extraction (2,135 words) — WFST carries most words",
            "note": "folded (scripts/fold_nepali.py): aspiration as ʰ "
@@ -252,14 +252,14 @@ EXTRAS: dict[str, dict] = {
                    "ne voices' phoneme inventories; 0.05% drop vs "
                    "ne_NP-google-medium"},
     "uk": {"kind": "staging", "bcp47": "uk", "name": "Ukrainian",
-           "path": "staging/ukr/kaikki.folded.tsv", "kaikki": True,
+           "path": "staging/ukr/merged.tsv", "kaikki": True,
            "source": "kaikki:Ukrainian (English Wiktionary extraction)",
            "note": "folded (scripts/fold_ukrainian.py): glide breves to "
                    "j/w per espeak convention; 0.004% drop vs "
                    "uk_UA-lada — the ukrainian_tts voice is grapheme-based "
                    "(Cyrillic tokens) and needs no lexicon"},
     "vi": {"kind": "staging", "bcp47": "vi", "name": "Vietnamese (Hanoi)",
-           "path": "staging/vie/kaikki.folded.tsv", "kaikki": True,
+           "path": "staging/vie/merged.tsv", "kaikki": True,
            "source": "kaikki:Vietnamese (English Wiktionary extraction)",
            "note": "Chao tone letters folded to the espeak tone digits "
                    "(scripts/fold_vietnamese.py; ngang=1 huyền=2 sắc=3 "
@@ -286,28 +286,32 @@ EXTRAS: dict[str, dict] = {
                    "nl_NL-alex-medium"},
     "yue": {"kind": "staging", "bcp47": "yue", "name": "Cantonese (Han script)",
             "path": "staging/yue/merged.tsv", "wikipron": True,
-            "source": "wikipron:yue_hani_standard_broad.tsv + unihan.tsv",
-            "license": "CC-BY-SA-4.0 (data: Wiktionary) + Unicode License V3 (data: Unihan) + MIT (package)",
+            "source": "wikipron:yue_hani_standard_broad.tsv + unihan.tsv + cccanto.tsv",
+            "license": "CC-BY-SA-4.0 (data: Wiktionary) + CC-BY-SA-3.0 (data: CC-Canto) + Unicode License V3 (data: Unihan) + MIT (package)",
             "train_params": {"order": 3, "iters": 6, "gmax": 2, "pmax": 2},
             "more_sources": [
                 "also in this lexicon: 13,682 single characters read from Unihan 18.0.0 kCantonese "
-                "(staging/yue/unihan.tsv; its PROVENANCE.txt has the figures).\n"
-                "  Unicode License V3, https://www.unicode.org/license.txt"],
+                "(staging/yue/unihan.tsv). Unicode License V3, https://www.unicode.org/license.txt",
+                "also in this lexicon: 119,786 words from CC-Canto (Pleco Software, 2015 and 2017), in both\n"
+                "  spellings (staging/yue/cccanto.tsv). CC BY-SA 3.0,\n"
+                "  https://creativecommons.org/licenses/by-sa/3.0/ ; the licence lines are in LICENSE.cccanto"],
             "note": "Han WFST needs low n-gram order: order-7 hit 30% "
-                    "exact / 64% coverage at 19 MB; order-3 reaches 35.0% "
-                    "exact / 79.0% coverage at 13 MB on this lexicon "
-                    "(38.5% / 88.4% at 11 MB before the Unihan fill, which "
-                    "is all rare single characters: a WFST cannot read a "
-                    "character it has not seen). RUNTIME caveat: "
-                    "floravox-g2p caps its search at 65,536 pops — measured "
-                    "through the shipped runtime before the fill, yue "
-                    "decoded 68% of OOV words, and char-wise dictionary "
-                    "fallback completes the ladder; 设, which had no "
-                    "standalone entry, now reads t͡sʰ iː t̚ ³. Cantonese is "
-                    "the weaker fill: on 1,687 of the 16,209 characters the "
-                    "lexicon had, Unihan's reading is one Wiktionary does "
-                    "not list (Mandarin: 614 of 20,106). "
-                    "docs/chinese-readings.md"},
+                    "exact / 64% coverage at 19 MB; order-3 reaches 46.3% "
+                    "exact / 89.3% coverage on this lexicon (38.5% / 88.4% "
+                    "at 11 MB before the fill; 35.0% / 79.0% with the Unihan "
+                    "characters alone, which a WFST cannot read unless it has "
+                    "seen the character). RUNTIME caveat: floravox-g2p caps "
+                    "its search at 65,536 pops — measured through the shipped "
+                    "runtime before the fill, yue decoded 68% of OOV words, "
+                    "and char-wise dictionary fallback completes the ladder. "
+                    "CC-Canto agrees with the Wiktionary rows on 91.9% of the "
+                    "words both have; it writes no changed tones (3.9% of the "
+                    "Wiktionary rows carry one) and its readings date from "
+                    "2015. For characters Unihan is the weaker source: on "
+                    "1,687 of the 16,209 characters the lexicon had, its "
+                    "reading is one Wiktionary does not list (Mandarin: 614 of "
+                    "20,106). 25 broken rows of the scrape are repaired in "
+                    "staging/yue/manual.tsv. docs/chinese-readings.md"},
     "sv": {"kind": "staging", "bcp47": "sv-SE",
            "name": "Swedish",
            "path": "staging/swe/merged.tsv",

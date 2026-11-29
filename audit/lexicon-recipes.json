@@ -1,0 +1,1443 @@
+{
+ "languages": {
+  "aar": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py aar --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1711
+  },
+  "acw": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py acw --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1891
+  },
+  "ady": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ady --staging staging"
+   ],
+   "reproduced": true,
+   "words": 5107
+  },
+  "afr": {
+   "how": "merge, fold_kaikki_fill.py, merge again, fold_afrikaans.py",
+   "recipe": [
+    "python3 scripts/merge_sources.py afr --staging staging",
+    "python3 scripts/fold_kaikki_fill.py --iso afr",
+    "python3 scripts/merge_sources.py afr --staging staging",
+    "python3 scripts/fold_afrikaans.py"
+   ],
+   "reproduced": false,
+   "why": "105 words only in the committed file, 4 only in what the recipe makes, 0 read differently",
+   "words": 2303
+  },
+  "aii": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py aii --staging staging"
+   ],
+   "reproduced": true,
+   "words": 5095
+  },
+  "ajp": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ajp --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2513
+  },
+  "ang": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ang --staging staging"
+   ],
+   "reproduced": true,
+   "words": 54514
+  },
+  "ara": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ara --staging staging"
+   ],
+   "reproduced": true,
+   "words": 14272
+  },
+  "arc": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py arc --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1065
+  },
+  "arg": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py arg --staging staging"
+   ],
+   "reproduced": true,
+   "words": 902
+  },
+  "ary": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ary --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1833
+  },
+  "asm": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py asm --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2982
+  },
+  "ast": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ast --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4159
+  },
+  "aze": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py aze --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6121
+  },
+  "bak": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py bak --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2495
+  },
+  "bar": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py bar --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1353
+  },
+  "bcl": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py bcl --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4789
+  },
+  "bel": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py bel --staging staging"
+   ],
+   "reproduced": true,
+   "words": 10140
+  },
+  "ben": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ben --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6531
+  },
+  "ben-Dhaka": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 5106
+  },
+  "ben-Rarh": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 6137
+  },
+  "bod": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py bod --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1564
+  },
+  "bul": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py bul --staging staging"
+   ],
+   "reproduced": true,
+   "words": 49115
+  },
+  "cat": {
+   "how": "staged by scripts/stage_gruut_only.py from staging/ca/gruut.tsv",
+   "recipe": [
+    "python3 scripts/stage_gruut_only.py ca:cat"
+   ],
+   "reproduced": true,
+   "words": 8631
+  },
+  "cdo": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py cdo --staging staging"
+   ],
+   "reproduced": true,
+   "words": 8156
+  },
+  "ceb": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ceb --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3860
+  },
+  "ces": {
+   "how": "staged by scripts/stage_gruut_only.py from staging/cs/gruut.tsv",
+   "recipe": [
+    "python3 scripts/stage_gruut_only.py cs:ces"
+   ],
+   "reproduced": true,
+   "words": 43924
+  },
+  "cjy": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py cjy --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4359
+  },
+  "cmn": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py cmn --staging staging"
+   ],
+   "reproduced": true,
+   "words": 274813
+  },
+  "cor": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py cor --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1214
+  },
+  "cpx": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py cpx --staging staging"
+   ],
+   "reproduced": true,
+   "words": 7526
+  },
+  "csb": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py csb --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2823
+  },
+  "csp": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py csp --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1270
+  },
+  "cym": {
+   "how": "merge, then scripts/fold_welsh.py, which rewrites the merged file",
+   "recipe": [
+    "python3 scripts/merge_sources.py cym --staging staging",
+    "python3 scripts/fold_welsh.py"
+   ],
+   "reproduced": true,
+   "words": 14579
+  },
+  "cym-North": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 14551
+  },
+  "cym-South": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 14406
+  },
+  "dan": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py dan --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4313
+  },
+  "deu": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py deu --staging staging"
+   ],
+   "reproduced": false,
+   "why": "29,027 words only in the committed file, 0 only in what the recipe makes, 0 read differently; the committed file holds gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 306939
+  },
+  "div": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py div --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1540
+  },
+  "dsb": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py dsb --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1990
+  },
+  "egy": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py egy --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2185
+  },
+  "ell": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ell --staging staging"
+   ],
+   "reproduced": true,
+   "words": 19008
+  },
+  "eng": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py eng --staging staging"
+   ],
+   "reproduced": false,
+   "why": "44,249 words only in the committed file, 0 only in what the recipe makes, 0 read differently; the committed file holds gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 168633
+  },
+  "eng-UK": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py eng-UK --staging staging"
+   ],
+   "reproduced": false,
+   "why": "54,463 words only in the committed file, 3,175 only in what the recipe makes, 22,882 read differently; the committed file holds brought from a rented box on 2026-08-29 with only merged.tsv; its sources are not in the repository",
+   "words": 79340
+  },
+  "eng-US": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py eng-US --staging staging"
+   ],
+   "reproduced": false,
+   "why": "110,781 words only in the committed file, 14,449 only in what the recipe makes, 13,603 read differently; the committed file holds brought from a rented box on 2026-08-29 with only merged.tsv; its sources are not in the repository",
+   "words": 124384
+  },
+  "enm": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py enm --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6460
+  },
+  "epo": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py epo --staging staging"
+   ],
+   "reproduced": true,
+   "words": 41086
+  },
+  "est": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py est --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2747
+  },
+  "eus": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py eus --staging staging"
+   ],
+   "reproduced": true,
+   "words": 11977
+  },
+  "fao": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py fao --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2938
+  },
+  "fas": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py fas --staging staging"
+   ],
+   "reproduced": false,
+   "why": "7,821 words only in the committed file, 0 only in what the recipe makes, 0 read differently; the committed file holds gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 54964
+  },
+  "fin": {
+   "how": "merge, then scripts/fold_finnish.py, which rewrites the merged file",
+   "recipe": [
+    "python3 scripts/merge_sources.py fin --staging staging",
+    "python3 scripts/fold_finnish.py"
+   ],
+   "reproduced": true,
+   "words": 174010
+  },
+  "fra": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py fra --staging staging"
+   ],
+   "reproduced": false,
+   "why": "58,737 words only in the committed file, 0 only in what the recipe makes, 0 read differently; the committed file holds gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 148851
+  },
+  "fro": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py fro --staging staging"
+   ],
+   "reproduced": true,
+   "words": 662
+  },
+  "fry": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py fry --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1090
+  },
+  "gan": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py gan --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3479
+  },
+  "gla": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py gla --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3703
+  },
+  "gle": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py gle --staging staging"
+   ],
+   "reproduced": true,
+   "words": 9546
+  },
+  "glg": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py glg --staging staging"
+   ],
+   "reproduced": true,
+   "words": 8010
+  },
+  "glv": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py glv --staging staging"
+   ],
+   "reproduced": true,
+   "words": 709
+  },
+  "gmh": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py gmh --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1516
+  },
+  "got": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py got --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1816
+  },
+  "grc": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py grc --staging staging"
+   ],
+   "reproduced": true,
+   "words": 57541
+  },
+  "guj": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py guj --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4086
+  },
+  "hak": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hak --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6312
+  },
+  "hat": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hat --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1679
+  },
+  "hau": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hau --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1832
+  },
+  "haw": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py haw --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2081
+  },
+  "hbs": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hbs --staging staging"
+   ],
+   "reproduced": true,
+   "words": 49515
+  },
+  "heb": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py heb --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2872
+  },
+  "hin": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hin --staging staging"
+   ],
+   "reproduced": true,
+   "words": 30379
+  },
+  "hrx": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hrx --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1932
+  },
+  "hsb": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hsb --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1125
+  },
+  "hsn": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hsn --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4471
+  },
+  "hun": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hun --staging staging"
+   ],
+   "reproduced": true,
+   "words": 67835
+  },
+  "hye": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py hye --staging staging"
+   ],
+   "reproduced": true,
+   "words": 17572
+  },
+  "hye-East": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 17572
+  },
+  "hye-West": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 16847
+  },
+  "ido": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ido --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6792
+  },
+  "ilo": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ilo --staging staging"
+   ],
+   "reproduced": true,
+   "words": 926
+  },
+  "ind": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ind --staging staging"
+   ],
+   "reproduced": true,
+   "words": 17810
+  },
+  "isl": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py isl --staging staging"
+   ],
+   "reproduced": true,
+   "words": 15807
+  },
+  "ita": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ita --staging staging"
+   ],
+   "reproduced": false,
+   "why": "9,692 words only in the committed file, 0 only in what the recipe makes, 21,332 read differently; the committed file holds a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 91133
+  },
+  "izh": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py izh --staging staging"
+   ],
+   "reproduced": true,
+   "words": 7863
+  },
+  "jav": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py jav --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1240
+  },
+  "jpn": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py jpn --staging staging"
+   ],
+   "reproduced": true,
+   "words": 59525
+  },
+  "kal": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kal --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1577
+  },
+  "kan": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kan --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1708
+  },
+  "kat": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kat --staging staging"
+   ],
+   "reproduced": true,
+   "words": 24647
+  },
+  "kaz": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kaz --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2259
+  },
+  "khm": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py khm --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6628
+  },
+  "kik": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kik --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1023
+  },
+  "kix": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kix --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4236
+  },
+  "kmr": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kmr --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2132
+  },
+  "kor": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kor --staging staging"
+   ],
+   "reproduced": true,
+   "words": 35159
+  },
+  "kur": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py kur --staging staging"
+   ],
+   "reproduced": false,
+   "why": "59 words only in the committed file, 7 only in what the recipe makes, 0 read differently; the committed file holds a WikiPron lexicon with a kaikki fill and a VoxCommunis harvest, combined by a later run of harvest_and_train.sh",
+   "words": 2559
+  },
+  "lav": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py lav --staging staging"
+   ],
+   "reproduced": false,
+   "why": "41,254 words only in the committed file, 15 only in what the recipe makes, 0 read differently; the committed file holds kaikki with a Common Voice alignment fill (cv-fill.tsv) and a kaikki.folded.tsv that no longer matches it",
+   "words": 42919
+  },
+  "lim": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py lim --staging staging"
+   ],
+   "reproduced": true,
+   "words": 969
+  },
+  "lit": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py lit --staging staging"
+   ],
+   "reproduced": true,
+   "words": 25748
+  },
+  "liv": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py liv --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2471
+  },
+  "ltc": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ltc --staging staging"
+   ],
+   "reproduced": true,
+   "words": 18796
+  },
+  "ltz": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ltz --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3797
+  },
+  "luh": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py luh --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1542
+  },
+  "mak": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mak --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1587
+  },
+  "mal": {
+   "how": "merge, then scripts/fold_malayalam.py, which rewrites the merged file",
+   "recipe": [
+    "python3 scripts/merge_sources.py mal --staging staging",
+    "python3 scripts/fold_malayalam.py"
+   ],
+   "reproduced": true,
+   "words": 9477
+  },
+  "mar": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mar --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4269
+  },
+  "mkd": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mkd --staging staging"
+   ],
+   "reproduced": true,
+   "words": 63424
+  },
+  "mlt": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mlt --staging staging"
+   ],
+   "reproduced": true,
+   "words": 15789
+  },
+  "mnp": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mnp --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3453
+  },
+  "mnw": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mnw --staging staging"
+   ],
+   "reproduced": true,
+   "words": 820
+  },
+  "mon": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mon --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3481
+  },
+  "mri": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mri --staging staging"
+   ],
+   "reproduced": true,
+   "words": 996
+  },
+  "msa": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py msa --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4862
+  },
+  "mya": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py mya --staging staging"
+   ],
+   "reproduced": true,
+   "words": 7947
+  },
+  "nan": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py nan --staging staging"
+   ],
+   "reproduced": true,
+   "words": 37634
+  },
+  "nav": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py nav --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1111
+  },
+  "nep": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py nep --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2135
+  },
+  "nld": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py nld --staging staging"
+   ],
+   "reproduced": false,
+   "why": "25,259 words only in the committed file, 0 only in what the recipe makes, 40,144 read differently; the committed file holds a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 70493
+  },
+  "nno": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py nno --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3813
+  },
+  "nob": {
+   "how": "merge, fold_kaikki_fill.py, merge again, fold_norwegian.py",
+   "recipe": [
+    "python3 scripts/merge_sources.py nob --staging staging",
+    "python3 scripts/fold_kaikki_fill.py --iso nob",
+    "python3 scripts/merge_sources.py nob --staging staging",
+    "python3 scripts/fold_norwegian.py"
+   ],
+   "reproduced": false,
+   "why": "942 words only in the committed file, 703 only in what the recipe makes, 7 read differently",
+   "words": 10707
+  },
+  "nor": {
+   "how": "merge, then scripts/fold_norwegian.py, which rewrites the merged file",
+   "recipe": [
+    "python3 scripts/merge_sources.py nor --staging staging",
+    "python3 scripts/fold_norwegian.py"
+   ],
+   "reproduced": true,
+   "words": 1090
+  },
+  "nya": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py nya --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1549
+  },
+  "och": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py och --staging staging"
+   ],
+   "reproduced": true,
+   "words": 15034
+  },
+  "oci": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py oci --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1081
+  },
+  "ori": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ori --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2026
+  },
+  "orv": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py orv --staging staging"
+   ],
+   "reproduced": true,
+   "words": 609
+  },
+  "pan": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py pan --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1360
+  },
+  "phl": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py phl --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2173
+  },
+  "pol": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py pol --staging staging"
+   ],
+   "reproduced": true,
+   "words": 146081
+  },
+  "por": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py por --staging staging"
+   ],
+   "reproduced": false,
+   "why": "33,583 words only in the committed file, 0 only in what the recipe makes, 0 read differently; the committed file holds gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 98340
+  },
+  "por-BR": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 57184
+  },
+  "por-PT": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 64757
+  },
+  "pus": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py pus --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1077
+  },
+  "rif": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py rif --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1788
+  },
+  "ron": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ron --staging staging"
+   ],
+   "reproduced": true,
+   "words": 8936
+  },
+  "rsk": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py rsk --staging staging"
+   ],
+   "reproduced": true,
+   "words": 8218
+  },
+  "rus": {
+   "how": "staged by scripts/stage_gruut_only.py from staging/ru/gruut.tsv",
+   "recipe": [
+    "python3 scripts/stage_gruut_only.py ru:rus"
+   ],
+   "reproduced": true,
+   "words": 533920
+  },
+  "san": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py san --staging staging"
+   ],
+   "reproduced": true,
+   "words": 9796
+  },
+  "scn": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py scn --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1379
+  },
+  "sco": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py sco --staging staging"
+   ],
+   "reproduced": true,
+   "words": 863
+  },
+  "sga": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py sga --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3693
+  },
+  "shn": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py shn --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2604
+  },
+  "slk": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py slk --staging staging"
+   ],
+   "reproduced": true,
+   "words": 15602
+  },
+  "slr": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py slr --staging staging"
+   ],
+   "reproduced": true,
+   "words": 752
+  },
+  "slv": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py slv --staging staging"
+   ],
+   "reproduced": true,
+   "words": 5088
+  },
+  "sme": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py sme --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4113
+  },
+  "spa": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py spa --staging staging"
+   ],
+   "reproduced": false,
+   "why": "57,649 words only in the committed file, 0 only in what the recipe makes, 0 read differently; the committed file holds gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
+   "words": 653506
+  },
+  "spa-ES": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 595857
+  },
+  "spa-LatAm": {
+   "how": "not made in this repository",
+   "recipe": [],
+   "reproduced": false,
+   "why": "no sources beside the lexicon",
+   "words": 131035
+  },
+  "sqi": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py sqi --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4866
+  },
+  "swa": {
+   "how": "staged by scripts/stage_gruut_only.py from staging/sw/gruut.tsv",
+   "recipe": [
+    "python3 scripts/stage_gruut_only.py sw:swa"
+   ],
+   "reproduced": true,
+   "words": 69658
+  },
+  "swe": {
+   "how": "merge, then scripts/fold_swedish.py, which rewrites the merged file",
+   "recipe": [
+    "python3 scripts/merge_sources.py swe --staging staging",
+    "python3 scripts/fold_swedish.py"
+   ],
+   "reproduced": false,
+   "why": "2,277 words only in the committed file, 0 only in what the recipe makes, 0 read differently",
+   "words": 22766
+  },
+  "szl": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py szl --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2375
+  },
+  "tam": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tam --staging staging"
+   ],
+   "reproduced": true,
+   "words": 10095
+  },
+  "tel": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tel --staging staging"
+   ],
+   "reproduced": true,
+   "words": 5110
+  },
+  "tgk": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tgk --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3215
+  },
+  "tgl": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tgl --staging staging"
+   ],
+   "reproduced": true,
+   "words": 25346
+  },
+  "tha": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tha --staging staging"
+   ],
+   "reproduced": true,
+   "words": 17221
+  },
+  "tsn": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tsn --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1974
+  },
+  "tur": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py tur --staging staging"
+   ],
+   "reproduced": true,
+   "words": 11436
+  },
+  "uig": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py uig --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2645
+  },
+  "ukr": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py ukr --staging staging"
+   ],
+   "reproduced": true,
+   "words": 55209
+  },
+  "urd": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py urd --staging staging"
+   ],
+   "reproduced": true,
+   "words": 6296
+  },
+  "uzb": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py uzb --staging staging"
+   ],
+   "reproduced": true,
+   "words": 521
+  },
+  "vie": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py vie --staging staging"
+   ],
+   "reproduced": true,
+   "words": 28662
+  },
+  "vot": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py vot --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2831
+  },
+  "wln": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py wln --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2328
+  },
+  "wuu": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py wuu --staging staging"
+   ],
+   "reproduced": true,
+   "words": 12547
+  },
+  "yid": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py yid --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4051
+  },
+  "yol": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py yol --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1963
+  },
+  "yor": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py yor --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3971
+  },
+  "yue": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py yue --staging staging"
+   ],
+   "reproduced": true,
+   "words": 239706
+  },
+  "zha": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py zha --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1675
+  },
+  "zul": {
+   "how": "merge_sources.py alone",
+   "recipe": [
+    "python3 scripts/merge_sources.py zul --staging staging"
+   ],
+   "reproduced": true,
+   "words": 1748
+  }
+ },
+ "summary": {
+  "folders": 174,
+  "not_reproduced": [
+   "afr",
+   "ben-Dhaka",
+   "ben-Rarh",
+   "cym-North",
+   "cym-South",
+   "deu",
+   "eng",
+   "eng-UK",
+   "eng-US",
+   "fas",
+   "fra",
+   "hye-East",
+   "hye-West",
+   "ita",
+   "kur",
+   "lav",
+   "nld",
+   "nob",
+   "por",
+   "por-BR",
+   "por-PT",
+   "spa",
+   "spa-ES",
+   "spa-LatAm",
+   "swe"
+  ],
+  "reproduced": 149
+ }
+}

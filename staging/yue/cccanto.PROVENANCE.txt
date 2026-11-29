@@ -1,0 +1,28 @@
+Cantonese readings for the words that staging/yue did not have, in both spellings.
+Source: CC-Canto, Pleco Software's Cantonese readings for CC-CEDICT (version 2015-09-23) and
+       its Cantonese-English dictionary (version 2017-02-02), cccanto.org
+  https://cccanto.org/cccedict-canto-readings-150923.zip and https://cccanto.org/cccanto-170202.zip
+  sha256 of the files f6d99991791f49aaf96d97b2838a3ba9e057e060a5a9e24311cf851f8f71a950 and 0cc9e600a19c02405064d6d227d96563c09da1a0af1c7717508c0f231028af27
+  licence: CC BY-SA 3.0; the licence lines of the files' headers are kept in LICENSE.cccanto
+Readings: 140,197 entries; 139,366 convert and 831 do not (readings that are not plain syllables:
+Latin letters, alternative readings). 163 entries are not Han words (digits, Latin letters) and
+are left out.
+This file holds 119,786 rows:
+    38,498 are the other spelling of a word the lexicon has. They take the lexicon's reading, so
+    that the two spellings of one word are pronounced alike. 7 more share a spelling with a
+    different word and keep the source's reading.
+    81,274 are rows of 57,794 words new in both spellings, each with the reading of its entry.
+    7 are single characters that Unihan has no reading for.
+Where the source gives a word several readings, the first entry in the file wins.
+Conversion: scripts/chinese_readings/zh2ipa.py, whose syllable tables were learned from
+  kaikki.org's extraction of the English Wiktionary (dump sha256 abb01fd0088353df...):
+  140,301 aligned jyutping-IPA pairs gave 2,336 syllable-and-tone keys. The IPA is in the
+  notation of staging/yue.
+Measured against the lexicon, on the 69,626 words it already has: 63,977 of 69,626 identical
+(91.9%); 3,906 more with the same sounds and another tone (97.5% together).
+Of the 5,649 that differ, 577 carry a reading Wiktionary also lists for the word; 5,072 carry one
+it does not. (428 lexicon rows are not among Wiktionary's current readings.)
+A single character takes Unihan's reading first; this source supplies one only where Unihan has
+none. Changed tones are not written: the source has none, and 3.9% of the lexicon rows carry one.
+Format: word <TAB> phones, sorted by word. A fill for merge_sources.py: it never replaces a lexicon row.
+Built 2026-11-29 by scripts/build_chinese_readings.py.

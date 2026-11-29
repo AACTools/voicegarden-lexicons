@@ -1,14 +1,14 @@
-lexicon: 119920 entries
-split: 113924 train / 5996 holdout
-inventories: 121551 grapheme segments, 482 phone segments
-em iter 1: 36889 distinct pairs
-em iter 2: 38293 distinct pairs
-em iter 3: 39399 distinct pairs
-em iter 4: 40163 distinct pairs
-em iter 5: 40779 distinct pairs
-em iter 6: 41212 distinct pairs
-joint tokens: 41214
-ngram entries: 450374
-states: 191871, arcs: 450374 (+191870 backoff)
-wrote staging/yue/wf-p2g.fst (13208598 bytes) in 12.7s
-eval (p2g): exact 6.3%, CER 62.2%, coverage 63.8%
+lexicon: 239706 entries
+split: 227721 train / 11985 holdout
+inventories: 229849 grapheme segments, 482 phone segments
+em iter 1: 39800 distinct pairs
+em iter 2: 51518 distinct pairs
+em iter 3: 56396 distinct pairs
+em iter 4: 59261 distinct pairs
+em iter 5: 61814 distinct pairs
+em iter 6: 64081 distinct pairs
+joint tokens: 64083
+ngram entries: 757862
+states: 310222, arcs: 757862 (+310221 backoff)
+wrote staging/yue/wf-p2g.fst (21858626 bytes) in 35.7s
+eval (p2g): exact 9.0%, CER 55.2%, coverage 65.5%
