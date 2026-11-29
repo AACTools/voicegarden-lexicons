@@ -217,7 +217,8 @@ The rises are 1–3 points from near zero (Georgian 1 → 4%, Tagalog 3 →
 
 The baseline rows are the published ONNX of 2026-11-17: the same weights
 as v2 for the small model, a different model for tiny ("What the public
-model repos contain").
+model repos contain"). The 2026-08-31 tiny weights measure 30.5% broken
+the same way, so the tiny baseline is the same for either model.
 
 Two caveats. As with exact match, each generation is measured on its own
 split, so part of the gap may be the rows. And the v3 numbers were
@@ -318,7 +319,10 @@ measurement:
 
 The v2 tiny round-trip figure below (30.7% broken) is therefore the
 2026-11-17 model's, not the 2026-08-31 weights'. The 2026-08-31 tiny
-weights have not been measured on the round trip.
+weights, exported and measured the same way for this check (19,099
+rows): broken 30.5% macro, 30.8% micro, within a point of the 2026-11-17
+model, so this run's tiny figure improves on both.
+`results/v3/p2g-roundtrip-v2aug-tiny.json`.
 
 ### The tiny ONNX exports' logits are scaled
 
