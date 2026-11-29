@@ -176,6 +176,7 @@ You need python3, curl, and `cargo install --locked floravox-g2p --bin floravox-
 | [docs/espeak-data-verification.md](docs/espeak-data-verification.md) | what espeak-ng-data in voice archives contains, and how it can verify (never source) bundles |
 | [docs/distill-audit.md](docs/distill-audit.md) | how the expanded bundles were tested: per-language accuracy, the double-check filter, and the ten languages we rejected |
 | [docs/byt5-training-evaluation.md](docs/byt5-training-evaluation.md) | how the ByT5 models were trained and how well it worked (v1 + v2 harmonized retrain) |
+| [docs/coverage-ledger.md](docs/coverage-ledger.md) | which languages exist for this project and where each stands: in the corpus, absent, thin; `audit/coverage-ledger.json` |
 | [floravox examples](https://github.com/AACTools/floravox/tree/main/examples) | Python and Node.js examples for ByT5 ONNX inference |
 
 ## License
