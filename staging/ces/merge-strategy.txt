@@ -1,0 +1,3 @@
+gruut only, staged for the ByT5 corpus 2026-11-29 from staging/cs/gruut.tsv (CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)) by scripts/stage_gruut_only.py.
+43,924 of 43,987 rows kept. Dropped: 63 headwords with digits or symbols.
+The published bundle is still built from that gruut.tsv and is unchanged; this directory exists so build_corpus.py sees the language.

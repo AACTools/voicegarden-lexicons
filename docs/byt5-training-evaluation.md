@@ -45,11 +45,15 @@ instructive despite the v2 corpus changes.
 
 ## v3: training run (2026-11-28/29)
 
-**Naming.** "v3" here is the word-family-split run of 2026-11-28/29.
-The public model repos already carry commits titled "v3" from
-2026-11-17, a different model for the tiny sizes ("What the public model
-repos contain"). Nothing of this run is published; give it a name of its
-own when it is.
+**Naming.** In this file "v3" is only the label of the first run on the
+word-family split (2026-11-28/29, 153 languages). It is not a published
+name and will not be published: the public model repos already carry
+commits titled "v3" from 2026-11-17, a different model for the tiny
+sizes ("What the public model repos contain"). **v4 is the model to
+publish**: the same recipe on the same split with Russian, Czech,
+Catalan and Swahili added (157 languages; "Four published languages have
+never been in the corpus"). It is measured the same way and compared
+with this run's results.
 
 Trained on the rebuilt corpus (153 languages, 4.36M training rows,
 word-family split; see `docs/data-sources.md` item 0) on two rented
@@ -268,6 +272,21 @@ sense-numbered headwords (`а(2)`: 11,395 in Russian, 11,543 in Swahili),
 the usual convention audit — and taking effect means a corpus rebuild and
 a retrain.
 
+**Staged 2026-11-29.** `scripts/stage_gruut_only.py` writes
+`staging/rus/`, `staging/ces/`, `staging/cat/`, `staging/swa/` from
+those gruut files, under three-letter tags like every other language and
+without touching the folders the published bundles are built from. It
+drops gruut's sense-numbered homograph variants (`а` and `а(2)`, `egypt`
+and `egypt(2)`: every numbered headword also has a plain one, and a one-
+answer-per-spelling model cannot use both) and headwords with digits or
+symbols (`mp3 → m`, `d??ivoire`); the Catalan apostrophe and `·` are
+orthography and stay. Kept: Russian 533,920 of 545,315; Czech 43,924 of
+43,987; Catalan 8,631 of 8,633; Swahili 69,658 of 81,219. After that no
+spelling has two pronunciations in any of the four. The corpus rebuilt
+with the same seed: 157 languages, 5,105,454 entries; the 153 earlier
+languages' splits are byte-identical to the first run's. That corpus is
+what v4 trains on.
+
 ### What the public model repos contain
 
 Found on 2026-11-29 while checking the logit scale below. The four
@@ -301,10 +320,10 @@ Consequences:
 - The small repos still carry training leftovers (`optimizer.pt` 2.4 GB,
   a duplicate `.bin`, scheduler and RNG state).
 - **The Hub's 2026-11-17 commit titles already call that model "v3".**
-  In this file "v3" is the word-family-split run of 2026-11-28/29. Pick
-  a name that does not collide before publishing, and publish each repo
-  as one model: weights in one format, the config and tokenizer that go
-  with them, ONNX exported from those weights, nothing else.
+  See "Naming" at the top of the run section. Whatever is published goes
+  up as one model per repo: weights in one format, the config and
+  tokenizer that go with them, ONNX exported from those weights, nothing
+  else.
 - The language tags need no care: `<spa>` is tokenized byte by byte in
   every generation. The only added tokens are T5's unused
   `<extra_id_N>`.

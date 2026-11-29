@@ -38,9 +38,11 @@ non-commercial.
    not v2). What is still weak, and every caveat: docs/byt5-training-
    evaluation.md ("v3: training run"). Found on the way: **Russian,
    Czech, Catalan and Swahili have never been in the corpus** — their
-   staging folders hold only gruut.tsv, and the builder reads merged.tsv
-   — so a v3.1 with those four needs a corpus rebuild and a retrain.
-   **The public model repos hold two generations:** a
+   staging folders hold only gruut.tsv, and the builder reads
+   merged.tsv. **Staged and rebuilt 2026-11-29:** rus, ces, cat and swa
+   are in the corpus now (157 languages, 5,105,454 entries, the 153
+   earlier languages' splits unchanged). **v4**, the run to publish,
+   trains on it. **The public model repos hold two generations:** a
    `model.safetensors` from 2026-08-31 beside a 2026-11-17 model titled
    "v3" in `pytorch_model.bin`, the config and `onnx/` — the same
    weights for the small sizes, different models for the tiny ones, and

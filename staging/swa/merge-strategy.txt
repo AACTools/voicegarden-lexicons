@@ -1,0 +1,3 @@
+gruut only, staged for the ByT5 corpus 2026-11-29 from staging/sw/gruut.tsv (CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)) by scripts/stage_gruut_only.py.
+69,658 of 81,219 rows kept. Dropped: 11,543 sense-numbered homograph variants; 18 headwords with digits or symbols.
+The published bundle is still built from that gruut.tsv and is unchanged; this directory exists so build_corpus.py sees the language.
