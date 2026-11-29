@@ -23,10 +23,10 @@ Each bundle is a `<lang>.tar.gz` with five files:
 | ru | 545,315 | | ka | 24,647 |
 | de | 277,912 | | sr | 23,169 |
 | en-GB | 172,495 | | sv | 22,766 |
-| zh | 147,316 | | mt | 15,789 |
+| zh | 274,813 | | mt | 15,789 |
 | en-cmudict | 135,166 | | cy | 14,579 |
 | en | 124,384 | | eu | 11,977 |
-| yue | 106,238 | | ga | 9,546 |
+| yue | 119,920 | | ga | 9,546 |
 | it | 91,133 | | ml | 9,477 |
 | fr | 90,114 | | ca | 8,633 |
 | sw | 81,219 | | sq | 4,866 |
@@ -45,6 +45,8 @@ Plus the gruut-sourced ca, cs, fa, it, nl, sw (sv builds from the folded staging
 Seventeen more Wiktionary-sourced bundles (CC BY-SA 4.0) were added on 2026-11-29 by `scripts/onboard_batch.py`: mk 63,424, ja 59,525, bg 49,115, be 10,140, rsk 8,218, az 6,121, ady 5,107, aii 5,095,
 ba 2,495, or 2,026, rif 1,788, mak 1,587, kw 1,214, nv 1,111, oc 1,081, gv 709, uz 521. They are in Wiktionary's own notation with stress kept, and are not in the ByT5 models until the next corpus
 rebuild and retrain (docs/coverage-ledger.md).
+
+Two bundles grew the same day with readings from Unihan and CC-CEDICT, converted into the lexicons' own notation by `scripts/build_chinese_readings.py` (docs/chinese-readings.md): `zh` from 147,316 to 274,813 entries (24,245 single characters, 103,253 words in both spellings) and `yue` from 106,238 to 119,920 (13,682 single characters). These too reach the ByT5 models with the next corpus rebuild and retrain.
 
 ## Expanded bundles: filling in the missing words
 

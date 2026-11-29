@@ -286,18 +286,28 @@ EXTRAS: dict[str, dict] = {
                    "nl_NL-alex-medium"},
     "yue": {"kind": "staging", "bcp47": "yue", "name": "Cantonese (Han script)",
             "path": "staging/yue/merged.tsv", "wikipron": True,
-            "source": "wikipron:yue_hani_standard_broad.tsv",
+            "source": "wikipron:yue_hani_standard_broad.tsv + unihan.tsv",
+            "license": "CC-BY-SA-4.0 (data: Wiktionary) + Unicode License V3 (data: Unihan) + MIT (package)",
             "train_params": {"order": 3, "iters": 6, "gmax": 2, "pmax": 2},
+            "more_sources": [
+                "also in this lexicon: 13,682 single characters read from Unihan 18.0.0 kCantonese "
+                "(staging/yue/unihan.tsv; its PROVENANCE.txt has the figures).\n"
+                "  Unicode License V3, https://www.unicode.org/license.txt"],
             "note": "Han WFST needs low n-gram order: order-7 hit 30% "
-                    "exact / 64% coverage at 19 MB; order-3 reaches "
-                    "38.5% exact / 88.4% trainer-coverage at 11 MB. "
-                    "RUNTIME caveat: floravox-g2p caps its search at "
-                    "65,536 pops — measured through the shipped runtime, "
-                    "yue decodes 68% of OOV words, and char-wise "
-                    "dictionary fallback completes the ladder (covers "
-                    "most, not all, chars: e.g. 设 has no standalone "
-                    "entry). Unihan kCantonese is the principled char "
-                    "tier (roadmap)"},
+                    "exact / 64% coverage at 19 MB; order-3 reaches 35.0% "
+                    "exact / 79.0% coverage at 13 MB on this lexicon "
+                    "(38.5% / 88.4% at 11 MB before the Unihan fill, which "
+                    "is all rare single characters: a WFST cannot read a "
+                    "character it has not seen). RUNTIME caveat: "
+                    "floravox-g2p caps its search at 65,536 pops — measured "
+                    "through the shipped runtime before the fill, yue "
+                    "decoded 68% of OOV words, and char-wise dictionary "
+                    "fallback completes the ladder; 设, which had no "
+                    "standalone entry, now reads t͡sʰ iː t̚ ³. Cantonese is "
+                    "the weaker fill: on 1,687 of the 16,209 characters the "
+                    "lexicon had, Unihan's reading is one Wiktionary does "
+                    "not list (Mandarin: 614 of 20,106). "
+                    "docs/chinese-readings.md"},
     "sv": {"kind": "staging", "bcp47": "sv-SE",
            "name": "Swedish",
            "path": "staging/swe/merged.tsv",
@@ -309,19 +319,30 @@ EXTRAS: dict[str, dict] = {
                    "tone digits the sv voices cannot consume (12,063 rows, "
                    "58.9% word-drop). scripts/fold_swedish.py + the "
                    "variants merge; audited vs sv_SE-alma"},
-    "zh": {"kind": "staging", "bcp47": "zh-CN", "name": "Mandarin Chinese (simplified Han)",
-           "path": "staging/cmn/wikipron.folded.tsv", "wikipron": True,
-           "source": "wikipron:cmn_hani_standard_broad.tsv",
+    "zh": {"kind": "staging", "bcp47": "zh-CN",
+           "name": "Mandarin Chinese (Han script, traditional and simplified)",
+           "path": "staging/cmn/merged.tsv", "wikipron": True,
+           "source": "wikipron:cmn_hani_standard_broad.tsv (folded) + unihan.tsv + cedict.tsv",
+           "license": "CC-BY-SA-4.0 (data: Wiktionary, CC-CEDICT) + Unicode License V3 (data: Unihan) + MIT (package)",
            "train_params": {"order": 3, "iters": 6, "gmax": 2, "pmax": 2},
-           "note": "Chao tone contours + sandhi folded to espeak tone digits (scripts/fold_mandarin.py); 0.005% drop vs "
-           "piper-zh_CN-huayan-medium (digit words excluded). Han "
-           "WFST needs low order: order-3 reaches 53.8% exact at "
-           "13 MB. RUNTIME caveat: floravox-g2p caps its search "
-           "at 65,536 pops — zh decodes 95% of OOV words through "
-           "the shipped runtime; char-wise dictionary fallback "
-           "completes the ladder (a few common chars lack "
-           "standalone entries — Unihan kMandarin is the "
-           "principled char tier, roadmap)"},
+           "more_sources": [
+               "also in this lexicon: 24,245 single characters read from Unihan 18.0.0 kMandarin "
+               "(staging/cmn/unihan.tsv).\n"
+               "  Unicode License V3, https://www.unicode.org/license.txt",
+               "also in this lexicon: 103,253 words from CC-CEDICT (2026-11-29), in both spellings "
+               "(staging/cmn/cedict.tsv).\n"
+               "  CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/"],
+           "note": "Chao tone contours + sandhi folded to espeak tone digits (scripts/fold_mandarin.py); "
+           "0.0004% drop vs piper-zh_CN-huayan-medium (digit words excluded). Five rows of the scrape "
+           "that carried a character where a syllable should be are repaired in staging/cmn/manual.tsv, "
+           "and one with a syllable missing its sounds is dropped. Han WFST needs low order: order-3 "
+           "reaches 55.2% exact / 84.0% coverage at 24 MB on this lexicon (53.8% exact at 13 MB before "
+           "the fill). P2G exact is low by nature here: a single-character reading has about 30 "
+           "spellings in this lexicon. RUNTIME caveat: floravox-g2p caps its search at 65,536 pops — "
+           "measured through the shipped runtime before the fill, zh decoded 95% of OOV words; "
+           "char-wise dictionary fallback completes the ladder, and with Unihan nearly every character "
+           "has an entry. A reading is one reading of a character, not always the one a word needs. "
+           "docs/chinese-readings.md"},
     # Wiktionary languages onboarded 2026-11-29 by scripts/onboard_language.py
     # (docs/coverage-ledger.md): 17 languages, each with its measured
     # holdout guesser score in the note. No fold: with Wiktionary as the only
@@ -686,6 +707,8 @@ def build_lang(
                     notice += f"note: {extra['small']}\n"
                 if extra.get("note"):
                     notice += f"note: {extra['note']}\n"
+            for line in extra.get("more_sources", ()):
+                notice += line + "\n"
             if ph_license:
                 notice += f"phonetisaurus.fst: {PHONETISAURUS_EN['url']} ({ph_license})\n"
             info = tarfile.TarInfo("NOTICE")

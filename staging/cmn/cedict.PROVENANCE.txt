@@ -1,0 +1,29 @@
+Mandarin readings for the words that staging/cmn did not have, in both spellings.
+Source: CC-CEDICT, a community-maintained free Chinese-English dictionary, published by MDBG
+  https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz
+  sha256 of the file 62acf9c12741c663265943b055ce5268de5417dbd06b63f9e91508ccf88ef27d
+  licence: CC BY-SA 4.0; the licence block of the file's header is kept in LICENSE.cedict
+Readings: 125,492 entries; 124,525 convert and 967 do not (pinyin that is not plain syllables). 35
+entries are not Han words (digits, Latin letters) and are left out.
+This file holds 103,253 rows:
+    41,903 are the other spelling of a word the lexicon has. They take the lexicon's reading, so
+    that the two spellings of one word are pronounced alike. 25 more share a spelling with a
+    different word and keep CC-CEDICT's reading.
+    61,301 are rows of 42,586 words new in both spellings, each with the reading of its entry.
+    24 are single characters that Unihan has no reading for.
+Where CC-CEDICT gives a word several readings, the first entry in the file wins.
+Conversion: scripts/chinese_readings/zh2ipa.py, whose syllable tables were learned from
+  kaikki.org's extraction of the English Wiktionary (dump sha256 abb01fd0088353df...):
+  179,523 aligned pinyin-IPA pairs gave 2,258 syllable-and-tone keys. The IPA is in the
+  notation of staging/cmn.
+Measured against the lexicon, on the 78,104 words it already has: 70,643 of 78,104 identical
+(90.4%); 3,972 more with the same sounds and another tone (95.5% together).
+Of the 7,461 that differ, 5,731 carry a reading Wiktionary also lists for the word; 1,730 carry
+one it does not. (962 lexicon rows are not among Wiktionary's current readings.)
+No tone change is applied to 一 and 不. The lexicon itself is inconsistent: before a fourth tone it
+writes 一 with tone 1 in 285, tone 2 in 480, tone 3 in 131, tone 4 in 588.
+A single character takes Unihan's reading first. On the 10,391 characters both sources read,
+Unihan's is the lexicon's in 81.0% against 80.5% for CC-CEDICT's first entry, and where the two
+differ (841 characters) in 44.1% against 37.3%.
+Format: word <TAB> phones, sorted by word. A fill for merge_sources.py: it never replaces a lexicon row.
+Built 2026-11-29 by scripts/build_chinese_readings.py.

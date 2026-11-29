@@ -37,7 +37,7 @@ AUDITS = {
     "staging/hun/merged.tsv": ("piper-hu_HU-anna-medium", 0.000, 0.01),
     "staging/kat/kaikki.folded.tsv": ("piper-ka_GE-natia-medium", 0.004, 0.05),
     "staging/kor/kaikki.folded.tsv": ("mimic3-ko_KO-kss_low", 0.13, 0.5),
-    "staging/cmn/wikipron.folded.tsv": ("piper-zh_CN-huayan-medium", 0.005, 0.05),
+    "staging/cmn/merged.tsv": ("piper-zh_CN-huayan-medium", 0.000, 0.05),   # with the Unihan and CC-CEDICT fill
     "staging/vie/kaikki.folded.tsv": ("piper-vi_VN-vais1000-medium", 0.010, 0.1),
     "staging/nep/kaikki.folded.tsv": ("piper-ne_NP-google-medium", 0.05, 0.3),
     "staging/ukr/kaikki.folded.tsv": ("piper-uk_UA-lada-x_low", 0.004, 0.05),

@@ -1,12 +1,22 @@
 #!/usr/bin/env python3
-"""Merge gruut + WikiPron staging TSVs into one lexicon.txt per language.
+"""Merge the staged sources of a language into one lexicon: merged.tsv.
 
-Inputs (any may be missing):
-  staging/<lang>/manual.tsv     word\tph1 ph2 ...   (curated fixes; wins over all)
-  staging/<lang>/gruut.tsv      word\tph1 ph2 ...   (segmented, stress-marked)
-  staging/<lang>/wikipron.tsv   word\tpʰ1 pʰ2 ...  (broad phonemic, spaced)
+Inputs, in staging/<lang>/ (any may be missing):
+  manual.tsv          word\tph1 ph2 ...   curated corrections and fills; wins
+                      over everything. A row with no pronunciation drops the
+                      word (a scrape row that cannot be repaired).
+  gruut.tsv           word\tph1 ph2 ...   gruut lexicon (segmented, stress-marked)
+  wikipron.tsv        word\tpʰ1 pʰ2 ...  (broad phonemic, spaced)
+  wikipron.folded.tsv the scrape after a fold script (scripts/fold_mandarin.py);
+                      preferred over wikipron.tsv
+  wikipron-*.tsv      script or dialect sidecars (e.g. wikipron-cyrl.tsv beside
+                      the Latin hbs file); union in behind the primary file
+  kaikki.tsv          Wiktionary extraction, same upstream as WikiPron, keeping
+                      inflected forms; kaikki.folded.tsv is preferred when present
+  unihan.tsv, cedict.tsv   systematic Chinese readings (scripts/build_chinese_readings.py)
 
-Output: staging/<lang>/merged.tsv
+Output: staging/<lang>/merged.tsv and merge-strategy.txt; with the
+variants strategy also variants.tsv.
 
 Rules:
 - manual.tsv rows win on word conflicts (hand-verified corrections and
@@ -20,12 +30,19 @@ Rules:
   dropped P2G exact from 50% (gruut-only) to 16% (union).
 - --strategy gruut-only (default when gruut exists): keep gruut alone.
 - --strategy wikipron-only: keep wikipron alone (for comparison rows).
+- --strategy kaikki-only: keep kaikki alone (what the automatic rule
+  picks when kaikki is the only source).
 - --strategy variants: merged.tsv follows the auto rule (bigger source
   wins), and a variants.tsv sidecar records every non-identical row of
   the OTHER source (real dialect variants + convention-clashed
   duplicates + words the primary lacks) so the variant-preserving
   lexicon and ranked-candidates API can use them without poisoning
   the primary training data.
+- Fills. kaikki.tsv, unihan.tsv and cedict.tsv only add words the
+  lexicon lacks: they never replace a gruut, wikipron or manual row, and
+  they are used only behind a lexicon whose primary source is a wikipron
+  file (kaikki is the same upstream; the Chinese readings are converted
+  into that lexicon's own notation and measured against it).
 - Both files normalised to NFC; word keys casefolded for Latin scripts.
 """
 
@@ -33,7 +50,11 @@ from __future__ import annotations
 
 import argparse
 import unicodedata
+from collections.abc import Sequence
 from pathlib import Path
+
+# sources that only fill, in the order they are applied
+FILLS = ("kaikki", "unihan", "cedict")
 
 
 def load(path: Path) -> dict[str, str]:
@@ -51,33 +72,49 @@ def load(path: Path) -> dict[str, str]:
     return rows
 
 
-def main() -> int:
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("lang")
-    ap.add_argument("--staging", default="staging")
-    ap.add_argument("--strategy", choices=["auto", "union", "gruut-only",
-                    "wikipron-only", "variants"], default="auto",
-                    help="auto = gruut-only when gruut exists, else wikipron-only")
-    args = ap.parse_args()
+def _key(word: str) -> str:
+    return word.lower() if word.isascii() else unicodedata.normalize("NFC", word)
 
-    d = Path(args.staging) / args.lang
+
+def manual_drops(d: Path) -> set[str]:
+    """Words whose manual.tsv row has no pronunciation."""
+    out: set[str] = set()
+    if not (d / "manual.tsv").exists():
+        return out
+    for line in (d / "manual.tsv").read_text(encoding="utf-8").splitlines():
+        word, _, pron = line.partition("\t")
+        if word.strip() and not pron.strip():
+            out.add(_key(word.strip()))
+    return out
+
+
+def load_sources(d: Path) -> tuple[dict[str, dict[str, str]], bool]:
+    """Every source merge knows about, by name: manual, gruut, wiki, and
+    one per name in FILLS; and whether wikipron.folded.tsv supplied the
+    wikipron rows."""
     manual = load(d / "manual.tsv")
     gruut = load(d / "gruut.tsv")
-    wiki = load(d / "wikipron.tsv")
+    folded = load(d / "wikipron.folded.tsv")
+    wiki = folded or load(d / "wikipron.tsv")
     # script/dialect sidecars (e.g. wikipron-cyrl.tsv beside the Latin
     # hbs file): union in; the primary file wins on key overlap.
     for side in sorted(d.glob("wikipron-*.tsv")):
         for w, p in load(side).items():
             wiki.setdefault(w, p)
-    # kaikki.tsv (Wiktionary extraction, same upstream as WikiPron but
-    # retaining inflected forms): fills words the wikipron files lack.
-    # A folded variant (kaikki.folded.tsv, produced by the per-language
-    # fold scripts) always wins over the raw harvest.
-    kaikki = load(d / "kaikki.folded.tsv")
-    if not kaikki:
-        kaikki = load(d / "kaikki.tsv")
+    kaikki = load(d / "kaikki.folded.tsv") or load(d / "kaikki.tsv")
+    out = {"manual": manual, "gruut": gruut, "wiki": wiki, "kaikki": kaikki}
+    for name in FILLS[1:]:
+        out[name] = load(d / f"{name}.tsv")
+    return out, bool(folded)
 
-    strategy = args.strategy
+
+def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> tuple[dict[str, str], dict[str, object]]:
+    """The merged lexicon of staging folder d, and what went into it:
+    strategy, note, counts, and `variants` (word, pronunciation, kind)
+    for the variants strategy. Nothing is written."""
+    src, wiki_folded = load_sources(d)
+    manual, gruut, wiki, kaikki = src["manual"], src["gruut"], src["wiki"], src["kaikki"]
+
     if strategy == "auto":
         if gruut and not wiki:
             strategy = "gruut-only"
@@ -86,83 +123,112 @@ def main() -> int:
         else:
             strategy = "gruut-only" if len(gruut) >= len(wiki) else "wikipron-only"
 
+    counts: dict[str, int] = {"new": 0}
+    variants: list[tuple[str, str, str]] = []
+    primary_is_gruut = len(gruut) >= len(wiki)
+    note = strategy
     if strategy == "variants":
         # primary follows the auto rule (bigger source keeps merged.tsv);
         # the sidecar preserves the OTHER source's non-identical rows.
-        primary_is_gruut = len(gruut) >= len(wiki)
         if primary_is_gruut:
-            source, source_name = gruut, "gruut"
-            other_name, other = "wikipron", wiki
+            source, source_name, other, other_name = gruut, "gruut", wiki, "wikipron"
         else:
-            source, source_name = wiki, "wikipron"
-            other_name, other = "gruut", gruut
-        new = 0
-        n_var = n_conflict = n_oov = 0
+            source, source_name, other, other_name = wiki, "wikipron", gruut, "gruut"
         src_cf = {k.casefold(): v for k, v in source.items()}
-        with (d / "variants.tsv").open("w", encoding="utf-8") as vf:
-            for w in sorted(other):
-                cf = w.casefold()
-                if cf in src_cf:
-                    if other[w] != src_cf[cf]:
-                        vf.write(f"{w}\t{other[w]}\n")
-                        n_conflict += 1
-                else:
-                    vf.write(f"{w}\t{other[w]}\n")
-                    n_oov += 1
-                n_var = n_conflict + n_oov
-        strategy_note = (f"primary {source_name}; variants {n_var} "
-                         f"({n_conflict} clashes, {n_oov} primary-OOV) "
-                         f"from {other_name}")
+        n_clash = n_oov = 0
+        for w in sorted(other):
+            cf = w.casefold()
+            if cf in src_cf:
+                if other[w] != src_cf[cf]:
+                    variants.append((w, other[w], "clash"))
+                    n_clash += 1
+            else:
+                variants.append((w, other[w], "oov"))
+                n_oov += 1
+        note = (f"primary {source_name}; variants {n_clash + n_oov} "
+                f"({n_clash} clashes, {n_oov} primary-OOV) from {other_name}")
     elif strategy == "gruut-only":
         source, source_name = gruut, "gruut"
-        new = 0
     elif strategy == "wikipron-only":
         source, source_name = wiki, "wikipron"
-        new = 0
     elif strategy == "kaikki-only":
         source, source_name = kaikki, "kaikki"
-        new = 0
     else:
-        source = dict(gruut)
-        source_name = "union(gruut+wikipron)"
-        new = 0
+        source, source_name = dict(gruut), "union(gruut+wikipron)"
         for w, p in wiki.items():
             if w not in source:
                 source[w] = p
-                new += 1
+                counts["new"] += 1
 
-    merged = source
-    n_manual = 0
+    merged = dict(source)
+    dropped = manual_drops(d)
     for w, p in manual.items():
         if merged.get(w) != p:
             merged[w] = p
-            n_manual += 1
-    # kaikki fills: only behind wikipron-primary lexicons (same
-    # upstream source); never override gruut or wikipron rows.
-    n_kaikki = 0
+            counts["manual"] = counts.get("manual", 0) + 1
     if strategy == "wikipron-only" or (strategy == "variants" and not primary_is_gruut):
-        for w, p in kaikki.items():
-            if w not in merged:
-                merged[w] = p
-                n_kaikki += 1
+        for name in fills:                       # each fills only what is still missing
+            for w, p in src[name].items():
+                if w not in merged and w not in dropped:
+                    merged[w] = p
+                    counts[name] = counts.get(name, 0) + 1
+    for w in dropped:
+        if merged.pop(w, None) is not None:
+            counts["dropped"] = counts.get("dropped", 0) + 1
 
-    out = d / "merged.tsv"
-    with out.open("w", encoding="utf-8") as f:
+    if wiki_folded:
+        note += " + mandarin fold (scripts/fold_mandarin.py)"
+    systematic = [f"{name} {counts[name]}" for name in fills if name != "kaikki" and counts.get(name)]
+    if systematic:
+        note += "; fills: " + ", ".join(systematic)
+    report: dict[str, object] = {
+        "strategy": strategy, "note": note, "counts": counts, "variants": variants,
+        "sources": {"gruut": len(gruut), "wikipron": len(wiki), "kaikki": len(kaikki), "manual": len(manual)},
+    }
+    return merged, report
+
+
+def base_lexicon(d: Path) -> dict[str, str]:
+    """merged.tsv as it would be without the systematic Chinese readings:
+    what build_chinese_readings.py measures new readings against, so that
+    a second run of that build starts from the same lexicon."""
+    return assemble(d, fills=("kaikki",))[0]
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("lang")
+    ap.add_argument("--staging", default="staging")
+    ap.add_argument("--strategy", choices=["auto", "union", "gruut-only",
+                    "wikipron-only", "kaikki-only", "variants"], default="auto",
+                    help="auto = gruut-only when gruut exists, else wikipron-only")
+    args = ap.parse_args()
+
+    d = Path(args.staging) / args.lang
+    merged, report = assemble(d, args.strategy)
+    counts, strategy = report["counts"], report["strategy"]
+
+    with (d / "merged.tsv").open("w", encoding="utf-8") as f:
         for w in sorted(merged):
             f.write(f"{w}\t{merged[w]}\n")
+    if strategy == "variants":
+        with (d / "variants.tsv").open("w", encoding="utf-8") as vf:
+            for w, pron, _kind in report["variants"]:
+                vf.write(f"{w}\t{pron}\n")
 
-    if n_manual:
-        print(f"  manual.tsv: {n_manual} entries applied (overrides + fills)")
-    if n_kaikki:
-        print(f"  kaikki.tsv: {n_kaikki} words filled in")
-
-    extra = f"; {strategy_note}" if strategy == "variants" else ""
+    if counts.get("manual"):
+        print(f"  manual.tsv: {counts['manual']} entries applied (overrides + fills)")
+    if counts.get("dropped"):
+        print(f"  manual.tsv: {counts['dropped']} words dropped")
+    for name in FILLS:
+        if counts.get(name):
+            print(f"  {name}.tsv: {counts[name]} words filled in")
+    extra = f"; {report['note']}" if strategy == "variants" else ""
     print(
-        f"{args.lang}: gruut {len(gruut)} + wikipron {len(wiki)} "
-        f"[{strategy}, +{new} new] -> {len(merged)} in {out}{extra}"
+        f"{args.lang}: gruut {report['sources']['gruut']} + wikipron {report['sources']['wikipron']} "
+        f"[{strategy}, +{counts['new']} new] -> {len(merged)} in {d / 'merged.tsv'}{extra}"
     )
-    note = strategy_note if strategy == "variants" else strategy
-    (d / "merge-strategy.txt").write_text(note + "\n")
+    (d / "merge-strategy.txt").write_text(report["note"] + "\n")
     return 0
 
 

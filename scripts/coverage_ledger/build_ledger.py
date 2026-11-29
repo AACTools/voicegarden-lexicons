@@ -211,6 +211,8 @@ def source_notes(folder):
     if any(f in files for f in ('wikipron.tsv', 'wikipron.folded.tsv', 'wikipron-cyrl.tsv')): parts.append('wikipron')
     if any(f in files for f in ('kaikki.tsv', 'kaikki.folded.tsv', 'lexicon.tsv')): parts.append('kaikki')
     if 'manual.tsv' in files: parts.append('manual')
+    if 'unihan.tsv' in files: parts.append('unihan')
+    if 'cedict.tsv' in files: parts.append('cedict')
     if any(f in files for f in ('gruut.tsv', 'gruut_us.tsv')): parts.append('gruut')
     ms = (REPO / 'staging' / folder / 'merge-strategy.txt').read_text(errors='replace').strip().splitlines()[0] if 'merge-strategy.txt' in files else ''
     if not parts:
@@ -292,7 +294,13 @@ for key, r in records.items():
     # a language can be harvested, even published as a bundle, and still be
     # waiting for the next corpus rebuild: that state went unnoticed for
     # four languages once, so it has a status of its own
+    # what staging holds now, against the rows the corpus was built from:
+    # a lexicon can grow after a corpus (the Chinese readings did), and
+    # the models then lack the difference until the next rebuild
     staged, staged_rows = False, None
+    if in_corpus and folder_main:
+        staged_lex = REPO / 'staging' / folder_main / 'merged.tsv'
+        staged_rows = sum(1 for _ in staged_lex.open(encoding='utf-8')) if staged_lex.exists() else None
     if not in_corpus and code:
         staged_lex = REPO / 'staging' / code / 'merged.tsv'
         staged = staged_lex.exists()
@@ -371,6 +379,7 @@ for key, r in records.items():
         wikipedia_native_table=({k: wn[k] for k in ('name', 'rank', 'l1')} if wn else None),
         tier=tier, thin_on_wiktionary=thin,
         in_corpus=in_corpus, corpus_tag=tag if in_corpus else None, corpus_rows=rows, staged_rows=staged_rows,
+        staging_ahead=bool(in_corpus and staged_rows and rows and staged_rows > rows * 1.01),
         corpus_variant_tags=variants, corpus_rows_all_tags=rows_all, corpus_related_tags=related or None,
         mapping_confidence=conf, mapping_note=why,
         bundle_id=bundles[0][0] if bundles else None, bundle_ids=[b[0] for b in bundles],
@@ -569,7 +578,7 @@ for r in sorted(out, key=lambda r: (tier_order[r['tier']], r['in_corpus'], -(r['
 # ----------------------------------------------------------------------------
 # 7. Validation
 # ----------------------------------------------------------------------------
-REQ = ['name', 'iso3', 'iso1', 'l1_speakers_m', 'total_speakers_m', 'in_corpus', 'corpus_tag', 'corpus_rows','staged_rows', 'bundle_id',
+REQ = ['name', 'iso3', 'iso1', 'l1_speakers_m', 'total_speakers_m', 'in_corpus', 'corpus_tag', 'corpus_rows','staged_rows', 'staging_ahead', 'bundle_id',
        'staging_folder', 'voice_audited', 'voice_names', 'source_notes', 'kaikki_entries', 'status', 'mapping_confidence', 'tier', 'thin_on_wiktionary', 'language_type']
 loaded = json.load(open(OUT / 'coverage-ledger.json'))
 assert len(loaded['languages']) == len(out)

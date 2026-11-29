@@ -58,7 +58,7 @@ All WikiPron-scraped (CC BY-SA 4.0), packaged as base bundles in
 | mt | mt | coqui-mt-cv (1) | mlt_latn_broad_filtered | 15,789 |
 | no | no | piper-no_NO (1×3) | nob_latn_broad_filtered + kaikki fill | 10,707 (Bokmål) |
 | sq | sq | piper-sq_AL (1×3) | sqi_latn_broad | 4,866 |
-| yue | yue | cantonese-yue-xiaomaiiwn (1) | yue_hani_standard_broad | 106,238 |
+| yue | yue | cantonese-yue-xiaomaiiwn (1) | yue_hani_standard_broad + Unihan fill | 119,920 |
 
 ## Second wave: kaikki harvest + convention folds
 
@@ -79,7 +79,7 @@ IPA-poor there — 5.6k); Finnish (4.4 GB dump) not yet pulled.
 | vi | vi | piper-vi_VN (3×3) | kaikki Vietnamese (Hanoi), folded | 28,749 | **0.010%** vs vais1000; Chao tone letters → espeak tone digits (ngang=1 huyền=2 sắc=3 hỏi=4 ngã=5 nặng=6, per espeak's ph_vietnam definitions — tone 7 is espeak's clause-final ngang variant, not a lexical tone) |
 | ne | ne | piper-ne_NP (3) + mimic3 (1) | kaikki Nepali, folded | 2,135 ⚠ | **0.047%** vs ne-google; aspiration as ʰ tokens, nasal vowels as vowel+̃ (both verified in the model inventory) |
 | lv | lv | piper-lv_LV (1×3) | kaikki Latvian folded + **CV27 full-corpus alignment fill** | 42,919 | **0.023%** vs aivars (fill itself 0.015%); the scoping pilot scaled up — words attested ≥2× across all 199,630 CV-27 clips (1.28m instances; 100% agreement on 881 shared words), MFA G2P trained on the seed, folded; guesser exact 38.6% → **83.3%** |
-| zh | zh-CN | piper-zh_CN (2×3+6) | WikiPron cmn, folded | 147,316 | **0.005%** vs huayan-medium (digit words excluded, the wrapper-audit method); dictionary-only (Han WFSTs are huge and weak — OOV falls back char-wise to the dictionary) |
+| zh | zh-CN | piper-zh_CN (2×3+6) | WikiPron cmn, folded + Unihan and CC-CEDICT fill | 274,813 | **0.0004%** vs huayan-medium (digit words excluded, the wrapper-audit method); dictionary-only (Han WFSTs are huge and weak — OOV falls back char-wise to the dictionary) |
 
 ## Third wave: wave-1 bundles audited against their voices
 

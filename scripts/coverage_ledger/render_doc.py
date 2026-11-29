@@ -54,6 +54,11 @@ def render() -> str:
                      key=lambda r: -r["kaikki_entries"])
     big = sorted([r for r in absent if (r.get("l1_speakers_m") or 0) >= 10], key=lambda r: -r["l1_speakers_m"])
     thin_in = [r for r in R if r.get("thin_on_wiktionary") and r["in_corpus"]]
+    grown = [r for r in R if r.get("staging_ahead")]
+    # one row per corpus language: several ISO codes can map onto one tag
+    grown_tags: dict[str, str] = {}
+    for r in grown:
+        grown_tags.setdefault(r["corpus_tag"], r["name"])
     hrow = sorted(harvested.items(), key=lambda kv: -kv[1]["rows"])
     parts = [
         "# Coverage ledger", "",
@@ -82,6 +87,9 @@ def render() -> str:
                f"**{len(absent)} absent.** Of the absent: {types['living']} living, "
                f"{types['proto-language / Wiktionary-only code']} proto-languages or Wiktionary-only codes, "
                f"{types['historical']} historical, {types['extinct']} extinct, {types['constructed']} constructed."),
+        bullet(f"**{len(grown_tags)} languages in the corpus have a staged lexicon that has grown since it was built** "
+               f"({', '.join(f'{n} `{t}`' for t, n in grown_tags.items())}): the models lack the difference "
+               "until the next corpus rebuild and retrain.") if grown_tags else "",
         bullet(f"**Wiktionary is the practical target list.** It has {S['b_kaikki']['dictionaries_ge_500']} "
                f"language dictionaries with at least 500 entries; {S['b_kaikki']['in_corpus']} are in the corpus. "
                f"Of the {S['b_kaikki']['not_in_corpus']} that are not, "
@@ -123,6 +131,13 @@ def render() -> str:
         "\n".join(bullet(f"**{r['name']}** (`{r['corpus_tag']}`, {r['corpus_rows']:,} rows): "
                          f"{format(r['kaikki_entries'], ',') if r['kaikki_entries'] else 'no'} Wiktionary entries for about "
                          f"{r['l1_speakers_m']:.0f} million first-language speakers.") for r in thin_in), "",
+        *(["### In the corpus, but staging has grown since it was built", "",
+           p("The models hold the corpus rows; the staged lexicon holds more. The difference reaches the models "
+             "with the next corpus rebuild and retrain."), "",
+           "| language | code | rows in the corpus | rows in staging now |", "|---|---|---|---|",
+           *(f"| {n} | `{t}` | {r['corpus_rows']:,} | {r['staged_rows']:,} |" for t, n in grown_tags.items()
+             for r in [next(x for x in grown if x["corpus_tag"] == t)]), ""]
+          if grown else []),
         "### Carried, but small", "",
         p(f"{len(S['d_corpus_long_tail'])} corpus languages are on neither speaker list and have fewer than 5,000 "
           "Wiktionary entries (the ledger lists them). They are in the models, but with that little data the "

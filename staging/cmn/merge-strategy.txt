@@ -1,1 +1,1 @@
-wikipron-only + mandarin fold (scripts/fold_mandarin.py)
+wikipron-only + mandarin fold (scripts/fold_mandarin.py); fills: unihan 24245, cedict 103253

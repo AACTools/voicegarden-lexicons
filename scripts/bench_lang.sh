@@ -10,6 +10,10 @@
 # already has both directions is skipped unless FORCE=1.
 #
 # Env: FLORAVOX_BIN (default: floravox checkout's target/debug)
+#      TRAIN_ARGS  extra trainer flags for both directions, word-split; use the
+#                  train_params build.py gives that bundle (Han scripts need a
+#                  low n-gram order: on defaults zh reads 5% of held-out words
+#                  at 4% exact). Recorded in the metrics row when set.
 
 set -euo pipefail
 
@@ -55,6 +59,7 @@ PY
 }
 
 ENTRIES=$(wc -l < "$LEX")
+TRAIN_ARGS="${TRAIN_ARGS:-}"
 
 if [ "${FORCE:-0}" != 1 ] && metrics_get "$LANG_CODE" g2p >/dev/null 2>&1 \
    && metrics_get "$LANG_CODE" p2g >/dev/null 2>&1; then
@@ -63,7 +68,7 @@ if [ "${FORCE:-0}" != 1 ] && metrics_get "$LANG_CODE" g2p >/dev/null 2>&1 \
 fi
 
 echo "== $LANG_CODE ($ENTRIES entries): G2P"
-"$TRAIN" "$LEX" "$OUT/wf-g2p.fst" 2>&1 | tee "$OUT/g2p.train.log" | grep "^eval:"
+"$TRAIN" $TRAIN_ARGS "$LEX" "$OUT/wf-g2p.fst" 2>&1 | tee "$OUT/g2p.train.log" | grep "^eval:"
 python3 - "$OUT/g2p.train.log" <<'PY'
 import json, re, sys
 log = open(sys.argv[1]).read()
@@ -74,9 +79,10 @@ open(sys.argv[1] + ".json", "w").write(json.dumps(row))
 PY
 metrics_set "$LANG_CODE" g2p "$(cat "$OUT/g2p.train.log.json")"
 metrics_set "$LANG_CODE" entries "$ENTRIES"
+[ -n "$TRAIN_ARGS" ] && metrics_set "$LANG_CODE" train_args "\"$TRAIN_ARGS\""
 
 echo "== $LANG_CODE: P2G"
-"$TRAIN" --reverse "$LEX" "$OUT/wf-p2g.fst" 2>&1 | tee "$OUT/p2g.train.log" | grep "^eval (p2g):"
+"$TRAIN" $TRAIN_ARGS --reverse "$LEX" "$OUT/wf-p2g.fst" 2>&1 | tee "$OUT/p2g.train.log" | grep "^eval (p2g):"
 python3 - "$OUT/p2g.train.log" <<'PY'
 import json, re, sys
 log = open(sys.argv[1]).read()

@@ -1,0 +1,31 @@
+Cantonese readings for the single characters that staging/yue did not have.
+Source: Unihan database, Unihan_Readings.txt, field kCantonese
+  https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip
+  Unicode 18.0.0, dated 2026-07-31; sha256 of the zip 4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e
+  licence: Unicode License V3, in LICENSE.unihan (https://www.unicode.org/license.txt)
+Readings: 29,936 characters have kCantonese; 29,912 convert and 24 do not (24 readings use a
+syllable the tables have never seen and 0 could not be read as jyutping). Compound characters,
+read as two syllables: 0. Compatibility ideographs, written in their unified form as the lexicon
+writes them: 21. That leaves 29,891 distinct spellings. A character with two readings takes the
+first that converts.
+This file holds the 13,682 characters the lexicon did not have; 16,209 were already there and are
+not repeated.
+Conversion: scripts/chinese_readings/zh2ipa.py, whose syllable tables were learned from
+  kaikki.org's extraction of the English Wiktionary (dump sha256 abb01fd0088353df...):
+  140,301 aligned jyutping-IPA pairs gave 2,336 syllable-and-tone keys. The IPA is in the
+  notation of staging/yue.
+Measured against the lexicon, on the 16,209 of its characters that Unihan also reads: 13,448 of
+16,209 identical (83.0%); 822 more with the same sounds and another tone (88.0% together).
+Of the 2,761 that differ, 1,074 carry a reading Wiktionary also lists for the character; 1,687
+carry one it does not. (640 lexicon rows are not among Wiktionary's current readings.)
+On the 165 single characters of the current test split (corpus/g2p.test.tsv, seed 7), Unihan's
+reading is the reference for 141 (85.5%) and has the same sounds for 3 more: a ceiling for any
+system that reads characters systematically, when scored against that split.
+A reading here is one reading of the character, not always the one a given word needs.
+Changed tones are not written: Unihan has none, and 3.9% of the lexicon rows carry one (4,126).
+Cantonese is the weaker of the two. Unihan's reading is one Wiktionary does not list for 1,687 of
+the 16,209 characters the lexicon has; for Mandarin, 614 of 20,106. In a sample these were other
+readings dictionaries give the character (a literary reading against a colloquial one: 蝙 bin1
+against bin2), not slips; they have not been checked one by one.
+Format: word <TAB> phones, sorted by word. A fill for merge_sources.py: it never replaces a lexicon row.
+Built 2026-11-29 by scripts/build_chinese_readings.py.

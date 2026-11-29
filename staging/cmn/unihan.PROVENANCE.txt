@@ -1,0 +1,26 @@
+Mandarin readings for the single characters that staging/cmn did not have.
+Source: Unihan database, Unihan_Readings.txt, field kMandarin
+  https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip
+  Unicode 18.0.0, dated 2026-07-31; sha256 of the zip 4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e
+  licence: Unicode License V3, in LICENSE.unihan (https://www.unicode.org/license.txt)
+Readings: 44,355 characters have kMandarin; 44,353 convert and 2 do not (2 readings use a syllable
+the tables have never seen and 0 could not be read as pinyin). Compound characters, read as two
+syllables: 1. Compatibility ideographs, written in their unified form as the lexicon writes them:
+2. That leaves 44,351 distinct spellings. A character with two readings takes the first that
+converts.
+This file holds the 24,245 characters the lexicon did not have; 20,106 were already there and are
+not repeated.
+Conversion: scripts/chinese_readings/zh2ipa.py, whose syllable tables were learned from
+  kaikki.org's extraction of the English Wiktionary (dump sha256 abb01fd0088353df...):
+  179,523 aligned pinyin-IPA pairs gave 2,258 syllable-and-tone keys. The IPA is in the
+  notation of staging/cmn.
+Measured against the lexicon, on the 20,106 of its characters that Unihan also reads: 16,992 of
+20,106 identical (84.5%); 850 more with the same sounds and another tone (88.7% together).
+Of the 3,114 that differ, 2,500 carry a reading Wiktionary also lists for the character; 614 carry
+one it does not. (18 lexicon rows are not among Wiktionary's current readings.)
+On the 209 single characters of the current test split (corpus/g2p.test.tsv, seed 7), Unihan's
+reading is the reference for 181 (86.6%) and has the same sounds for 7 more: a ceiling for any
+system that reads characters systematically, when scored against that split.
+A reading here is one reading of the character, not always the one a given word needs.
+Format: word <TAB> phones, sorted by word. A fill for merge_sources.py: it never replaces a lexicon row.
+Built 2026-11-29 by scripts/build_chinese_readings.py.

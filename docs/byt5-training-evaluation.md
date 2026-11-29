@@ -581,9 +581,15 @@ tag guards, reference consumers, checkpoint retention).
 1. **Wire the tiny-int8 into floravox** as the default OOV tier
    (18.5 MB, 77 ms — fits the piper embeddability profile).
 2. langs.json BCP-47 resolution + `from_voice()` in the Rust API.
-3. Homophone-credited P2G scorer for honest headline numbers.
+3. Homophone-credited P2G scorer for honest headline numbers. More
+   pressing since the Chinese readings were staged: a Mandarin
+   single-character reading has about 30 spellings
+   (docs/chinese-readings.md).
 4. KV-cache decoder export (the remaining big speed lever).
 5. Sinitic dictionary tier (graceful degradation for cmn/yue/...).
+   Staged 2026-11-29: 24,245 characters and 103,253 words for `cmn`,
+   13,682 characters for `yue` (docs/chinese-readings.md). It is in the
+   models with the next corpus rebuild and retrain.
 6. Consider byt5-base for the *small* slot only if English matters
    enough to chase the last points — else the tiny is the product.
 

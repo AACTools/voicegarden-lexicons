@@ -1,0 +1,29 @@
+{
+ "cmn": {
+  "aligned": 179523,
+  "bases": 659,
+  "contested_keys": 84,
+  "dropped": {
+   "romanisation unreadable": 18149
+  },
+  "keys": 2258,
+  "pairs": 197672,
+  "single_syllable_pairs": 41131
+ },
+ "dump": {
+  "bytes": 1214692243,
+  "file": "kaikki.org-dictionary-Chinese.jsonl",
+  "sha256": "abb01fd0088353df84d8696af049b94b99acfc28ad2d640c72267afc5463947c"
+ },
+ "yue": {
+  "aligned": 140301,
+  "bases": 752,
+  "contested_keys": 1608,
+  "dropped": {
+   "syllable counts differ": 52
+  },
+  "keys": 2336,
+  "pairs": 140353,
+  "single_syllable_pairs": 35483
+ }
+}

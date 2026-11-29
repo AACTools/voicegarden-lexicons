@@ -126,10 +126,14 @@ non-commercial.
    pronunciations (Norman: 157 of 11,614 entries, Ahtna: 3 of 5,719). The
    ledger's counts are senses; only a harvest shows how many have IPA.
    docs/coverage-ledger.md has both tables.
-2. **Unihan kCantonese / CC-CEDICT** — deterministic jyutping/pinyin →
-   IPA per Han char/word. Boosts `yue` heteronym resolution and `zh`
-   word coverage; Unihan is permissively licensed (Unicode terms),
-   CC-CEDICT is CC BY-SA 4.0 (chain-compatible).
+2. **Unihan kMandarin / kCantonese and CC-CEDICT** — done 2026-11-29.
+   Readings converted into the lexicons' own notation with syllable
+   tables learned from Wiktionary pairs, and measured against the
+   lexicon before anything was written
+   (`scripts/build_chinese_readings.py`, docs/chinese-readings.md).
+   Unihan is under the Unicode License V3, CC-CEDICT under CC BY-SA 4.0.
+   It adds 24,245 characters and 103,253 words to `cmn`, and 13,682
+   characters to `yue`.
 3. **Common Voice (CC0) + MFA forced alignment** — the classic route;
    now **two-track**:
    - *VoxCommunis track (done where covered)*: ~80 locales already

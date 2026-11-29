@@ -34,6 +34,9 @@ million first-language speakers but fewer than 5,000 Wiktionary entries.
   **17 harvested but not yet in the corpus**, **327 absent.** Of the
   absent: 231 living, 41 proto-languages or Wiktionary-only codes, 40
   historical, 12 extinct, 2 constructed.
+- **2 languages in the corpus have a staged lexicon that has grown since
+  it was built** (Mandarin Chinese `cmn`, Yue Chinese `yue`): the models
+  lack the difference until the next corpus rebuild and retrain.
 - **Wiktionary is the practical target list.** It has 471 language
   dictionaries with at least 500 entries; 131 are in the corpus. Of the
   340 that are not, 244 are living languages.
@@ -153,6 +156,16 @@ tried.
   million first-language speakers.
 - **Wu Chinese** (`wuu`, 12,546 rows): no Wiktionary entries for about
   83 million first-language speakers.
+
+### In the corpus, but staging has grown since it was built
+
+The models hold the corpus rows; the staged lexicon holds more. The
+difference reaches the models with the next corpus rebuild and retrain.
+
+| language | code | rows in the corpus | rows in staging now |
+|---|---|---|---|
+| Mandarin Chinese | `cmn` | 147,289 | 274,813 |
+| Yue Chinese | `yue` | 106,230 | 119,920 |
 
 ### Carried, but small
 

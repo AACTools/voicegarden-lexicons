@@ -1,0 +1,198 @@
+{
+ "cmn": {
+  "cedict": {
+   "against_lexicon": {
+    "identical": 70643,
+    "same_sounds_other_tone": 3972,
+    "words": 78104
+   },
+   "against_wiktionary": {
+    "lexicon row Wiktionary also lists": 6021,
+    "lexicon row Wiktionary no longer lists": 962,
+    "reading Wiktionary also lists": 5731,
+    "words where the reading differs": 7461
+   },
+   "converted": 124525,
+   "entries": 125492,
+   "lexicon_tone_change_yi_bu": {
+    "bu before a fourth tone": {
+     "1": 5,
+     "2": 382,
+     "3": 69,
+     "4": 227
+    },
+    "bu before another tone": {
+     "1": 12,
+     "2": 46,
+     "3": 109,
+     "4": 1763
+    },
+    "yi before a fourth tone": {
+     "1": 285,
+     "2": 480,
+     "3": 131,
+     "4": 588
+    },
+    "yi before another tone": {
+     "1": 531,
+     "2": 339,
+     "3": 237,
+     "4": 1359
+    }
+   },
+   "new_rows": 103253,
+   "not_converted": 967,
+   "single_characters_both_sources": {
+    "cedict_first_entry_identical": 8364,
+    "cedict_identical_where_they_differ": 314,
+    "characters": 10391,
+    "unihan_identical": 8421,
+    "unihan_identical_where_they_differ": 371,
+    "where_they_agree": 9550,
+    "where_they_differ": 841
+   },
+   "what": {
+    "entries converted": 124525,
+    "entries left out: not Han words": 35,
+    "entries new in both spellings": 42586,
+    "entries that do not convert": 967,
+    "entries with one spelling in the lexicon": 68423,
+    "rows of another word that shares a spelling": 25,
+    "rows of words new in both spellings": 61301,
+    "rows taking the lexicon reading": 41903,
+    "single characters Unihan does not read": 24
+   }
+  },
+  "lexicon_without_fill": {
+   "single_characters": 20954,
+   "words": 147315
+  },
+  "unihan": {
+   "against_lexicon": {
+    "identical": 16992,
+    "same_sounds_other_tone": 850,
+    "words": 20106
+   },
+   "against_test_split": {
+    "identical": 181,
+    "same_sounds_other_tone": 7,
+    "seed": 7,
+    "single_characters": 209,
+    "test": "corpus/g2p.test.tsv"
+   },
+   "against_wiktionary": {
+    "lexicon row Wiktionary also lists": 3081,
+    "lexicon row Wiktionary no longer lists": 18,
+    "reading Wiktionary also lists": 2500,
+    "words where the reading differs": 3114
+   },
+   "already_in_lexicon": 20106,
+   "characters_with_a_reading": 44355,
+   "converted": 44353,
+   "failures": {
+    "compatibility ideographs, keyed as their unified form": 2,
+    "no reading converts": 2,
+    "readings of more than one syllable (compound characters)": 1,
+    "unknown syllable": 2
+   },
+   "field": "kMandarin",
+   "new": 24245,
+   "not_converted": 2,
+   "spellings": 44351
+  }
+ },
+ "date": "2026-11-29",
+ "sources": {
+  "cedict": {
+   "entries": 125492,
+   "header": [
+    "# License:",
+    "# Creative Commons Attribution-ShareAlike 4.0 International License",
+    "# https://creativecommons.org/licenses/by-sa/4.0/",
+    "# ",
+    "# Referenced works:",
+    "# CEDICT - Copyright (C) 1997, 1998 Paul Andrew Denisowski",
+    "#! version=1",
+    "#! subversion=0",
+    "#! entries=125492",
+    "#! date=2026-11-29T02:31:55Z"
+   ],
+   "licence": "CC BY-SA 4.0",
+   "sha256": "62acf9c12741c663265943b055ce5268de5417dbd06b63f9e91508ccf88ef27d",
+   "url": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
+  },
+  "unihan": {
+   "dated": "2026-07-31",
+   "kCantonese": 29936,
+   "kMandarin": 44355,
+   "licence": "Unicode License V3",
+   "licence_url": "https://www.unicode.org/license.txt",
+   "sha256": "4c93ea9c1f636451729a840978f1667a53886af37ba854fdcce109721c63d43e",
+   "url": "https://www.unicode.org/Public/UCD/latest/ucd/Unihan.zip",
+   "version": "18.0.0"
+  }
+ },
+ "tables": {
+  "cmn": {
+   "aligned": 179523,
+   "bases": 659,
+   "contested_keys": 84,
+   "dropped": {
+    "romanisation unreadable": 18149
+   },
+   "keys": 2258,
+   "pairs": 197672,
+   "single_syllable_pairs": 41131
+  },
+  "yue": {
+   "aligned": 140301,
+   "bases": 752,
+   "contested_keys": 1608,
+   "dropped": {
+    "syllable counts differ": 52
+   },
+   "keys": 2336,
+   "pairs": 140353,
+   "single_syllable_pairs": 35483
+  }
+ },
+ "wiktionary_cross_check": "made",
+ "yue": {
+  "lexicon_without_fill": {
+   "single_characters": 17307,
+   "words": 106238
+  },
+  "unihan": {
+   "against_lexicon": {
+    "identical": 13448,
+    "same_sounds_other_tone": 822,
+    "words": 16209
+   },
+   "against_test_split": {
+    "identical": 141,
+    "same_sounds_other_tone": 3,
+    "seed": 7,
+    "single_characters": 165,
+    "test": "corpus/g2p.test.tsv"
+   },
+   "against_wiktionary": {
+    "lexicon row Wiktionary also lists": 2099,
+    "lexicon row Wiktionary no longer lists": 640,
+    "reading Wiktionary also lists": 1074,
+    "words where the reading differs": 2761
+   },
+   "already_in_lexicon": 16209,
+   "characters_with_a_reading": 29936,
+   "converted": 29912,
+   "failures": {
+    "compatibility ideographs, keyed as their unified form": 21,
+    "no reading converts": 24,
+    "unknown syllable": 24
+   },
+   "field": "kCantonese",
+   "new": 13682,
+   "not_converted": 24,
+   "spellings": 29891
+  }
+ }
+}
