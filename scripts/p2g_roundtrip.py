@@ -56,7 +56,9 @@ Inference follows scripts/train_byt5/onnx_reference.py's conventions
 (byte+3 ids, EOS appended to the encoder input, "<lang>:" tag, the
 length-2 decoder bootstrap under mask [1, 0]); --selftest proves the
 batched decoder here against that single-sequence reference before any
-number is reported.
+number is reported (a disagreement counts only if the top-two logits at
+the step where the two part are more than TIE_MARGIN apart on either
+path — below that, either token is a legitimate greedy choice).
 
 Models: HF willwade/byt5-{p2g,g2p}-multilingual[-tiny], `onnx/` dirs
 (fp32 = the v2 models; onnx-int8 is the v1 quantisation):
@@ -137,22 +139,29 @@ class Byt5:
             feeds["encoder_attention_mask"] = enc_mask
         return self.dec.run(None, feeds)[0]
 
-    def generate(self, texts: list[str]) -> list[str]:
+    def generate_ids(self, texts: list[str]) -> tuple[list[list[int]], list[list[float]]]:
+        """Greedy decode. Returns each row's token ids (EOS excluded)
+        and, per step, the gap between its top-two logits: the margin by
+        which that step's choice won."""
         if not texts:
-            return []
+            return [], []
         hidden, _ids, mask = self.encode(texts)
         n = len(texts)
         # length-2 bootstrap under mask [1, 0]: the true first decoder step
         dec_ids = np.zeros((n, 2), dtype=np.int64)
         dec_mask = np.array([[1, 0]] * n, dtype=np.int64)
-        out = [bytearray() for _ in range(n)]
+        out = [[] for _ in range(n)]
+        gaps = [[] for _ in range(n)]
         done = np.zeros(n, dtype=bool)
         for _ in range(MAX_GEN):
-            logits = self.decode_step(dec_ids, dec_mask, hidden, mask)
-            nxt = logits[:, -1, :].argmax(axis=-1)
+            logits = self.decode_step(dec_ids, dec_mask, hidden, mask)[:, -1, :]
+            nxt = logits.argmax(axis=-1)
+            top2 = np.partition(logits, -2, axis=-1)[:, -2:]
+            margin = top2[:, 1] - top2[:, 0]
             for i in range(n):
                 if not done[i]:
                     tok = int(nxt[i])
+                    gaps[i].append(float(margin[i]))
                     if tok == EOS:
                         done[i] = True
                     else:
@@ -165,21 +174,29 @@ class Byt5:
             dec_ids = np.concatenate([dec_ids, step], axis=1)
             dec_mask = np.concatenate(
                 [dec_mask, (~done).reshape(n, 1).astype(np.int64)], axis=1)
-        return [o.decode("utf-8", "replace") for o in out]
+        return out, gaps
 
-    def reference(self, text: str) -> str:
+    def generate(self, texts: list[str]) -> list[str]:
+        ids, _gaps = self.generate_ids(texts)
+        return [bytes(o).decode("utf-8", "replace") for o in ids]
+
+    def reference_ids(self, text: str) -> tuple[list[int], list[float]]:
         """The single-sequence path from onnx_reference.py, verbatim in
-        spirit — the oracle for --selftest."""
+        spirit — the oracle for --selftest. Same returns as generate_ids
+        for one row."""
         ids = [b + 3 for b in text.encode("utf-8")][:MAX_INPUT] + [EOS]
         inp = np.array([ids], dtype=np.int64)
         mask = np.ones_like(inp)
         hidden = self.enc.run(None, {"input_ids": inp, "attention_mask": mask})[0]
         dec_ids = np.zeros((1, 2), dtype=np.int64)
         dec_mask = np.array([[1, 0]], dtype=np.int64)
-        out = bytearray()
+        out: list[int] = []
+        gaps: list[float] = []
         for _ in range(MAX_GEN):
-            logits = self.decode_step(dec_ids, dec_mask, hidden, mask)
-            nxt = int(np.argmax(logits[0, -1]))
+            logits = self.decode_step(dec_ids, dec_mask, hidden, mask)[0, -1]
+            top2 = np.partition(logits, -2)[-2:]
+            gaps.append(float(top2[1] - top2[0]))
+            nxt = int(np.argmax(logits))
             if nxt == EOS:
                 break
             out.append(nxt - 3)
@@ -187,7 +204,10 @@ class Byt5:
                 [dec_ids, np.array([[nxt]], dtype=np.int64)], axis=1)
             dec_mask = np.concatenate(
                 [dec_mask, np.ones((1, 1), dtype=np.int64)], axis=1)
-        return out.decode("utf-8", "replace")
+        return out, gaps
+
+    def reference(self, text: str) -> str:
+        return bytes(self.reference_ids(text)[0]).decode("utf-8", "replace")
 
 
 def edit_distance(a: list[str], b: list[str]) -> int:
@@ -281,8 +301,26 @@ def model_dir(models: Path, task: str, size: str) -> Path:
     return models / f"{task}-multilingual{SUFFIX[size]}" / "onnx"
 
 
+# A greedy choice whose top-two logits are closer than this is a numerical
+# coin-flip: different kernels (batched CUDA vs. one sequence) round
+# differently and may legitimately pick either token. Observed flips have
+# gaps of ~0.004; a real batching bug (padding or masks leaking) moves
+# logits by O(1).
+TIE_MARGIN = 0.05
+
+
+def first_divergence(a: list[int], b: list[int]) -> int:
+    """Step at which two id sequences first differ (the length of the
+    shorter one when it is a prefix of the other)."""
+    return next((k for k, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+
+
 def selftest(models: Path, size: str, n: int, threads: int, provider: str) -> int:
-    """Batched decoder must agree with the single-sequence reference."""
+    """Batched decoder must agree with the single-sequence reference.
+
+    A disagreement is excused only when, at the step where the two
+    sequences part, BOTH paths saw the top-two logits within TIE_MARGIN
+    of each other. Every excused flip is printed with its gap."""
     p2g = Byt5(model_dir(models, "p2g", size), threads, provider)
     g2p = Byt5(model_dir(models, "g2p", size), threads, provider)
     split = load_split(REPO / "corpus" / "p2g.test.tsv")
@@ -293,19 +331,34 @@ def selftest(models: Path, size: str, n: int, threads: int, provider: str) -> in
     pool = [(l, w) for l, rows in split.items() for w, _ in rng.sample(rows, min(3, len(rows)))]
     for lang, word in rng.sample(pool, min(n, len(pool))):
         cases.append(f"<{lang}>: {word}")
-    bad = 0
+    bad = ties = 0
+    widest = 0.0
     for model, tag in ((p2g, "p2g"), (g2p, "g2p")):
-        batched = model.generate(cases)
-        for text, got in zip(cases, batched):
-            want = model.reference(text)
-            if got != want:
-                bad += 1
-                print(f"MISMATCH {tag} {text!r}: batched={got!r} reference={want!r}",
+        batched, b_gaps = model.generate_ids(cases)
+        for text, got, bg in zip(cases, batched, b_gaps):
+            want, rg = model.reference_ids(text)
+            if got == want:
+                continue
+            k = first_divergence(got, want)
+            gap = max(bg[k], rg[k])
+            shown = (bytes(got).decode("utf-8", "replace"),
+                     bytes(want).decode("utf-8", "replace"))
+            if gap < TIE_MARGIN:
+                ties += 1
+                widest = max(widest, gap)
+                print(f"TIE {tag} {text!r}: batched={shown[0]!r} reference={shown[1]!r} "
+                      f"(top-2 logit gap at the split {gap:.4f} < {TIE_MARGIN})",
                       file=sys.stderr)
+                continue
+            bad += 1
+            print(f"MISMATCH {tag} {text!r}: batched={shown[0]!r} reference={shown[1]!r} "
+                  f"(top-2 logit gap {gap:.3f})", file=sys.stderr)
     if bad:
         print(f"selftest FAILED: {bad} mismatches", file=sys.stderr)
         return 1
-    print(f"selftest OK: {len(cases)} inputs x 2 models agree with onnx_reference")
+    note = (f" ({ties} near-tie flips, widest gap {widest:.4f} < {TIE_MARGIN})"
+            if ties else "")
+    print(f"selftest OK: {len(cases)} inputs x 2 models agree with onnx_reference{note}")
     return 0
 
 
@@ -375,7 +428,8 @@ MIN_N = 100  # below this, a per-language number is too noisy to gate on
 
 def evaluate(models: Path, size: str, langs: list[str] | None, sample: int,
              batch: int, threads: int, out: Path | None, provider: str,
-             extra: dict[str, Path], train_split: str | None = None) -> int:
+             extra: dict[str, Path], train_split: str | None = None,
+             models_note: str = "onnx/, fp32 = v2") -> int:
     p2g = Byt5(model_dir(models, "p2g", size), threads, provider)
     g2p = Byt5(model_dir(models, "g2p", size), threads, provider)
     split = load_split(REPO / "corpus" / "p2g.test.tsv")
@@ -438,7 +492,7 @@ def evaluate(models: Path, size: str, langs: list[str] | None, sample: int,
         return round(sum(r[key] * r["n"] for r in results) / n_rows, 4) if n_rows else 0.0
 
     summary = {
-        "models": {t: f"willwade/byt5-{t}-multilingual{SUFFIX[size]} (onnx/, fp32 = v2)"
+        "models": {t: f"willwade/byt5-{t}-multilingual{SUFFIX[size]} ({models_note})"
                    for t in ("p2g", "g2p")},
         "split": "corpus/p2g.test.tsv (alphabetical word families assigned at "
                  "random; bound morphemes excluded; spellings compared "
@@ -509,7 +563,12 @@ def main() -> int:
     ap.add_argument("--provider", default="cpu", choices=("cpu", "cuda"),
                     help="cuda = CUDAExecutionProvider (rented GPU); the selftest "
                          "guards the batched decoder either way")
+    ap.add_argument("--models-note", default="onnx/, fp32 = v2",
+                    help="how to describe the models in the JSON (which run, "
+                         "which export)")
     ap.add_argument("--out", help="JSON path (default results/p2g-roundtrip-<size>.json)")
+    ap.add_argument("--overwrite", action="store_true",
+                    help="replace an existing output file (refused by default)")
     ap.add_argument("--selftest", type=int, default=8, metavar="N",
                     help="check N sampled inputs against the reference decoder "
                          "before measuring (0 disables)")
@@ -530,8 +589,15 @@ def main() -> int:
         return rc
     for size in sizes:
         out = Path(args.out) if args.out else REPO / f"results/p2g-roundtrip-{size}.json"
+        if out.exists() and not args.overwrite:
+            # a smoke run on a subset once silently replaced a committed
+            # baseline here; results files are never clobbered by default
+            print(f"refusing to overwrite {out} (pass --overwrite to replace it)",
+                  file=sys.stderr)
+            return 2
         rc |= evaluate(args.models, size, langs, args.sample, args.batch, threads,
-                        out, args.provider, extra, args.train_split or None)
+                        out, args.provider, extra, args.train_split or None,
+                        args.models_note)
     return rc
 
 
