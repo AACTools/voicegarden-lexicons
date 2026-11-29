@@ -177,6 +177,7 @@ You need python3, curl, and `cargo install --locked floravox-g2p --bin floravox-
 | [docs/distill-audit.md](docs/distill-audit.md) | how the expanded bundles were tested: per-language accuracy, the double-check filter, and the ten languages we rejected |
 | [docs/byt5-training-evaluation.md](docs/byt5-training-evaluation.md) | how the ByT5 models were trained and how well it worked (v1 + v2 harmonized retrain) |
 | [docs/coverage-ledger.md](docs/coverage-ledger.md) | which languages exist for this project and where each stands: in the corpus, absent, thin; `audit/coverage-ledger.json` |
+| [docs/measuring-pronunciations.md](docs/measuring-pronunciations.md) | how to tell a pronunciation is right: exact string match measures notation; a scorer by articulatory features; what a fair comparison needs |
 | [floravox examples](https://github.com/AACTools/floravox/tree/main/examples) | Python and Node.js examples for ByT5 ONNX inference |
 
 ## License
