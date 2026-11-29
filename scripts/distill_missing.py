@@ -197,6 +197,9 @@ def main() -> int:
                          "right. Repeatable.")
     ap.add_argument("--no-espeak", action="store_true",
                     help="skip the espeak-ng third voter even if the language has one")
+    ap.add_argument("--model-label", default="v2",
+                    help="which model generation the two voters are (goes "
+                         "into the provenance 'rule')")
     args = ap.parse_args()
 
     small = rt.Byt5(rt.model_dir(args.models, "g2p", "small"), args.threads, args.provider)
@@ -269,7 +272,7 @@ def main() -> int:
         "kept": len(kept), "kept_token_share": round(kept_share, 4),
         "disagreed": len(disagree), "not_in_voice_inventory": len(uncovered),
         "off_convention": len(off_convention), "espeak_disagreed": len(espeak_diff),
-        "rule": "willwade/byt5-g2p-multilingual v2 small+tiny agreement"
+        "rule": f"willwade/byt5-g2p-multilingual {args.model_label} small+tiny agreement"
                 + (" + espeak-ng segment skeleton (notation mapped from the seed)"
                    if voice else "")
                 + " + every phone in the target voice inventory"
