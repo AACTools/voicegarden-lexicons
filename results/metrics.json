@@ -1949,5 +1949,229 @@
    "coverage": 94.4,
    "exact": 1.9
   }
+ },
+ {
+  "entries": 59525,
+  "g2p": {
+   "coverage": 97.2,
+   "exact": 43.9,
+   "per": 24.4
+  },
+  "lang": "jpn",
+  "p2g": {
+   "cer": 81.8,
+   "coverage": 36.2,
+   "exact": 1.0
+  }
+ },
+ {
+  "entries": 49115,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 80.5,
+   "per": 5.6
+  },
+  "lang": "bul",
+  "p2g": {
+   "cer": 29.6,
+   "coverage": 99.8,
+   "exact": 39.5
+  }
+ },
+ {
+  "entries": 1111,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 60.0,
+   "per": 11.5
+  },
+  "lang": "nav",
+  "p2g": {
+   "cer": 59.5,
+   "coverage": 90.9,
+   "exact": 0.0
+  }
+ },
+ {
+  "entries": 6121,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 30.5,
+   "per": 15.4
+  },
+  "lang": "aze",
+  "p2g": {
+   "cer": 44.7,
+   "coverage": 98.0,
+   "exact": 4.6
+  }
+ },
+ {
+  "entries": 1788,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 57.3,
+   "per": 17.8
+  },
+  "lang": "rif",
+  "p2g": {
+   "cer": 55.0,
+   "coverage": 100.0,
+   "exact": 1.1
+  }
+ },
+ {
+  "entries": 10140,
+  "g2p": {
+   "coverage": 99.8,
+   "exact": 61.9,
+   "per": 7.3
+  },
+  "lang": "bel",
+  "p2g": {
+   "cer": 40.6,
+   "coverage": 99.8,
+   "exact": 13.2
+  }
+ },
+ {
+  "entries": 1214,
+  "g2p": {
+   "coverage": 98.4,
+   "exact": 11.5,
+   "per": 31.6
+  },
+  "lang": "cor",
+  "p2g": {
+   "cer": 57.9,
+   "coverage": 95.1,
+   "exact": 3.3
+  }
+ },
+ {
+  "entries": 1587,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 35.4,
+   "per": 14.7
+  },
+  "lang": "mak",
+  "p2g": {
+   "cer": 49.2,
+   "coverage": 100.0,
+   "exact": 7.6
+  }
+ },
+ {
+  "entries": 1081,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 14.8,
+   "per": 43.4
+  },
+  "lang": "oci",
+  "p2g": {
+   "cer": 58.0,
+   "coverage": 92.6,
+   "exact": 1.9
+  }
+ },
+ {
+  "entries": 709,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 31.4,
+   "per": 33.4
+  },
+  "lang": "glv",
+  "p2g": {
+   "cer": 59.0,
+   "coverage": 77.1,
+   "exact": 5.7
+  }
+ },
+ {
+  "entries": 2495,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 51.6,
+   "per": 12.8
+  },
+  "lang": "bak",
+  "p2g": {
+   "cer": 49.5,
+   "coverage": 92.6,
+   "exact": 1.6
+  }
+ },
+ {
+  "entries": 521,
+  "g2p": {
+   "coverage": 96.2,
+   "exact": 19.2,
+   "per": 26.4
+  },
+  "lang": "uzb",
+  "p2g": {
+   "cer": 53.3,
+   "coverage": 92.3,
+   "exact": 3.8
+  }
+ },
+ {
+  "entries": 2026,
+  "g2p": {
+   "coverage": 99.0,
+   "exact": 80.2,
+   "per": 3.8
+  },
+  "lang": "ori",
+  "p2g": {
+   "cer": 54.9,
+   "coverage": 95.0,
+   "exact": 0.0
+  }
+ },
+ {
+  "entries": 8218,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 49.3,
+   "per": 10.5
+  },
+  "lang": "rsk",
+  "p2g": {
+   "cer": 37.4,
+   "coverage": 98.0,
+   "exact": 18.7
+  }
+ },
+ {
+  "entries": 5095,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 14.5,
+   "per": 37.0
+  },
+  "lang": "aii",
+  "p2g": {
+   "cer": 58.2,
+   "coverage": 98.0,
+   "exact": 0.4
+  }
+ },
+ {
+  "entries": 5107,
+  "g2p": {
+   "coverage": 100.0,
+   "exact": 65.1,
+   "per": 8.5
+  },
+  "lang": "ady",
+  "p2g": {
+   "cer": 50.2,
+   "coverage": 98.8,
+   "exact": 7.5
+  }
  }
 ]

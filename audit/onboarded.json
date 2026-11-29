@@ -1,0 +1,414 @@
+{
+ "ady": {
+  "date": "2026-11-29",
+  "entries": 6343,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 65.1,
+    "per": 8.5
+   },
+   "p2g": {
+    "cer": 50.2,
+    "coverage": 98.8,
+    "exact": 7.5
+   }
+  },
+  "name": "West Circassian",
+  "rows": 5107,
+  "status": "onboarded",
+  "with_pronunciation": 5462
+ },
+ "aht": {
+  "date": "2026-11-29",
+  "entries": 5719,
+  "name": "Ahtna",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "aii": {
+  "date": "2026-11-29",
+  "entries": 7331,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 14.5,
+    "per": 37.0
+   },
+   "p2g": {
+    "cer": 58.2,
+    "coverage": 98.0,
+    "exact": 0.4
+   }
+  },
+  "name": "Assyrian Neo-Aramaic",
+  "rows": 5095,
+  "status": "onboarded",
+  "with_pronunciation": 7032
+ },
+ "aze": {
+  "date": "2026-11-29",
+  "entries": 16661,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 30.5,
+    "per": 15.4
+   },
+   "p2g": {
+    "cer": 44.7,
+    "coverage": 98.0,
+    "exact": 4.6
+   }
+  },
+  "name": "Azerbaijani",
+  "rows": 6121,
+  "status": "onboarded",
+  "with_pronunciation": 7437
+ },
+ "bak": {
+  "date": "2026-11-29",
+  "entries": 3416,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 51.6,
+    "per": 12.8
+   },
+   "p2g": {
+    "cer": 49.5,
+    "coverage": 92.6,
+    "exact": 1.6
+   }
+  },
+  "name": "Bashkir",
+  "rows": 2495,
+  "status": "onboarded",
+  "with_pronunciation": 2838
+ },
+ "bel": {
+  "date": "2026-11-29",
+  "entries": 11053,
+  "holdout": {
+   "g2p": {
+    "coverage": 99.8,
+    "exact": 61.9,
+    "per": 7.3
+   },
+   "p2g": {
+    "cer": 40.6,
+    "coverage": 99.8,
+    "exact": 13.2
+   }
+  },
+  "name": "Belarusian",
+  "rows": 10140,
+  "status": "onboarded",
+  "with_pronunciation": 10877
+ },
+ "bul": {
+  "date": "2026-11-29",
+  "entries": 58435,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 80.5,
+    "per": 5.6
+   },
+   "p2g": {
+    "cer": 29.6,
+    "coverage": 99.8,
+    "exact": 39.5
+   }
+  },
+  "name": "Bulgarian",
+  "rows": 49115,
+  "status": "onboarded",
+  "with_pronunciation": 52130
+ },
+ "cim": {
+  "date": "2026-11-29",
+  "entries": 4148,
+  "name": "Cimbrian",
+  "rows": 25,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 31
+ },
+ "cor": {
+  "date": "2026-11-29",
+  "entries": 8121,
+  "holdout": {
+   "g2p": {
+    "coverage": 98.4,
+    "exact": 11.5,
+    "per": 31.6
+   },
+   "p2g": {
+    "cer": 57.9,
+    "coverage": 95.1,
+    "exact": 3.3
+   }
+  },
+  "name": "Cornish",
+  "rows": 1214,
+  "status": "onboarded",
+  "with_pronunciation": 1557
+ },
+ "crh": {
+  "date": "2026-11-29",
+  "entries": 4783,
+  "name": "Crimean Tatar",
+  "rows": 16,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 18
+ },
+ "glv": {
+  "date": "2026-11-29",
+  "entries": 3627,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 31.4,
+    "per": 33.4
+   },
+   "p2g": {
+    "cer": 59.0,
+    "coverage": 77.1,
+    "exact": 5.7
+   }
+  },
+  "name": "Manx",
+  "rows": 709,
+  "status": "onboarded",
+  "with_pronunciation": 814
+ },
+ "jpn": {
+  "date": "2026-11-29",
+  "entries": 200030,
+  "holdout": {
+   "g2p": {
+    "coverage": 97.2,
+    "exact": 43.9,
+    "per": 24.4
+   },
+   "p2g": {
+    "cer": 81.8,
+    "coverage": 36.2,
+    "exact": 1.0
+   }
+  },
+  "name": "Japanese",
+  "rows": 59525,
+  "status": "onboarded",
+  "with_pronunciation": 75824
+ },
+ "lld": {
+  "date": "2026-11-29",
+  "entries": 6155,
+  "name": "Ladin",
+  "rows": 30,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 32
+ },
+ "mak": {
+  "date": "2026-11-29",
+  "entries": 7292,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 35.4,
+    "per": 14.7
+   },
+   "p2g": {
+    "cer": 49.2,
+    "coverage": 100.0,
+    "exact": 7.6
+   }
+  },
+  "name": "Makasar",
+  "rows": 1587,
+  "status": "onboarded",
+  "with_pronunciation": 2064
+ },
+ "mkd": {
+  "date": "2026-11-29",
+  "entries": 68930,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 64.3,
+    "per": 6.7
+   },
+   "p2g": {
+    "cer": 35.2,
+    "coverage": 99.9,
+    "exact": 27.1
+   }
+  },
+  "name": "Macedonian",
+  "rows": 63424,
+  "status": "onboarded",
+  "with_pronunciation": 68444
+ },
+ "nav": {
+  "date": "2026-11-29",
+  "entries": 25894,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 60.0,
+    "per": 11.5
+   },
+   "p2g": {
+    "cer": 59.5,
+    "coverage": 90.9,
+    "exact": 0.0
+   }
+  },
+  "name": "Navajo",
+  "rows": 1111,
+  "status": "onboarded",
+  "with_pronunciation": 1446
+ },
+ "nrf": {
+  "date": "2026-11-29",
+  "entries": 11614,
+  "name": "Norman",
+  "rows": 146,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 157
+ },
+ "oci": {
+  "date": "2026-11-29",
+  "entries": 7521,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 14.8,
+    "per": 43.4
+   },
+   "p2g": {
+    "cer": 58.0,
+    "coverage": 92.6,
+    "exact": 1.9
+   }
+  },
+  "name": "Occitan",
+  "rows": 1081,
+  "status": "onboarded",
+  "with_pronunciation": 1194
+ },
+ "ori": {
+  "date": "2026-11-29",
+  "entries": 2284,
+  "holdout": {
+   "g2p": {
+    "coverage": 99.0,
+    "exact": 80.2,
+    "per": 3.8
+   },
+   "p2g": {
+    "cer": 54.9,
+    "coverage": 95.0,
+    "exact": 0.0
+   }
+  },
+  "name": "Odia",
+  "rows": 2026,
+  "status": "onboarded",
+  "with_pronunciation": 2249
+ },
+ "pdt": {
+  "date": "2026-11-29",
+  "entries": 4689,
+  "name": "Plautdietsch",
+  "rows": 58,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 58
+ },
+ "rif": {
+  "date": "2026-11-29",
+  "entries": 18437,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 57.3,
+    "per": 17.8
+   },
+   "p2g": {
+    "cer": 55.0,
+    "coverage": 100.0,
+    "exact": 1.1
+   }
+  },
+  "name": "Tarifit",
+  "rows": 1788,
+  "status": "onboarded",
+  "with_pronunciation": 1908
+ },
+ "rsk": {
+  "date": "2026-11-29",
+  "entries": 9642,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 49.3,
+    "per": 10.5
+   },
+   "p2g": {
+    "cer": 37.4,
+    "coverage": 98.0,
+    "exact": 18.7
+   }
+  },
+  "name": "Pannonian Rusyn",
+  "rows": 8218,
+  "status": "onboarded",
+  "with_pronunciation": 9604
+ },
+ "rup": {
+  "date": "2026-11-29",
+  "entries": 4456,
+  "name": "Aromanian",
+  "rows": 202,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 220
+ },
+ "uzb": {
+  "date": "2026-11-29",
+  "entries": 4599,
+  "holdout": {
+   "g2p": {
+    "coverage": 96.2,
+    "exact": 19.2,
+    "per": 26.4
+   },
+   "p2g": {
+    "cer": 53.3,
+    "coverage": 92.3,
+    "exact": 3.8
+   }
+  },
+  "name": "Uzbek",
+  "rows": 521,
+  "status": "onboarded",
+  "with_pronunciation": 580
+ },
+ "vec": {
+  "date": "2026-11-29",
+  "entries": 4779,
+  "name": "Venetan",
+  "rows": 205,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 224
+ }
+}

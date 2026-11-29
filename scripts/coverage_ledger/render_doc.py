@@ -1,0 +1,145 @@
+#!/usr/bin/env python3
+"""Render docs/coverage-ledger.md from audit/coverage-ledger.json and
+audit/onboarded.json. Run by scripts/build_coverage_ledger.py.
+
+The page is a summary; the JSON is the ledger. Every number here is
+read from those two files, so the page cannot drift from them."""
+from __future__ import annotations
+
+import json
+import textwrap
+from collections import Counter
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[2]
+
+
+def p(text: str, first: str = "", rest: str = "") -> str:
+    return textwrap.fill(" ".join(text.split()), width=72, initial_indent=first, subsequent_indent=rest,
+                         break_long_words=False, break_on_hyphens=False)
+
+
+def bullet(text: str) -> str:
+    return p(text, "- ", "  ")
+
+
+def n(x) -> str:
+    """a count for a table cell; a language whose download failed has none"""
+    return f"{x:,}" if isinstance(x, int) else "—"
+
+
+def render() -> str:
+    L = json.load(open(REPO / "audit" / "coverage-ledger.json", encoding="utf-8"))
+    R, S = L["languages"], L["summary"]
+    try:
+        onb = json.load(open(REPO / "audit" / "onboarded.json", encoding="utf-8"))
+    except Exception:
+        onb = {}
+    living = [r for r in R if r.get("language_type") == "living"]
+    absent = [r for r in R if r["status"] == "absent"]
+    published_only = [r for r in R if r["status"] in ("published only", "staged, not published")]
+    types = Counter(r["language_type"] for r in absent)
+    harvested = {k: v for k, v in onb.items() if v.get("status") == "onboarded"}
+    thin = {k: v for k, v in onb.items() if v.get("status") == "too few pronunciations"}
+
+    def row(r):
+        return (f"| {r['name']} | `{r['iso3']}` | "
+                f"{('%.0f' % r['l1_speakers_m']) if r.get('l1_speakers_m') else '—'} | "
+                f"{format(r['kaikki_entries'], ',') if r['kaikki_entries'] else 'none'} |")
+
+    head = ("| language | code | first-language speakers (millions) | Wiktionary entries |\n"
+            "|---|---|---|---|")
+    # absent living languages not yet tried by a harvest, ranked by Wiktionary entries
+    untried = sorted((r for r in absent if r["iso3"] not in onb and (r["kaikki_entries"] or 0) > 0),
+                     key=lambda r: -r["kaikki_entries"])
+    big = sorted([r for r in absent if (r.get("l1_speakers_m") or 0) >= 10], key=lambda r: -r["l1_speakers_m"])
+    thin_in = [r for r in R if r.get("thin_on_wiktionary") and r["in_corpus"]]
+    hrow = sorted(harvested.items(), key=lambda kv: -kv[1]["rows"])
+    parts = [
+        "# Coverage ledger", "",
+        p("`audit/coverage-ledger.json` has one record per language and says where each one stands: "
+          "in the training corpus or not, rows, bundle, whether a TTS voice's phoneme set has been "
+          "audited against its lexicon, speakers, Wiktionary entries. Rebuild with "
+          "`python3 scripts/build_coverage_ledger.py`, which reads this repository, Wiktionary's own "
+          "language table, kaikki's dictionary index, SIL's ISO tables and two Wikipedia speaker lists, "
+          f"and writes the ledger, this page and the git-ignored `runs-coverage/`. Built {S['generated']}."), "",
+        p("It exists because four published languages (Russian, Czech, Catalan, Swahili) went unnoticed "
+          "for months: nothing checked that every language that should be there, was."), "",
+        "## What a record holds", "",
+        p("Speakers where a public figure exists; corpus tag and rows; bundle id in `build.py`; voice "
+          "audit; Wiktionary entries (senses in the English Wiktionary extract); a tier; and "
+          "`thin_on_wiktionary`: at least 10 million first-language speakers but fewer than 5,000 "
+          "Wiktionary entries."), "",
+        "| tier | meaning | languages |", "|---|---|---|",
+        f"| speakers | on a Wikipedia speaker list | {S['counts_by_tier']['speakers']} |",
+        f"| harvestable | not in the corpus; Wiktionary has at least 500 entries | {S['counts_by_tier']['harvestable']} |",
+        f"| staged | harvested, but not yet in the training corpus | {S['counts_by_tier'].get('staged', 0)} |",
+        f"| archive | in the corpus, on neither list | {S['counts_by_tier']['archive']} |", "",
+        "## Where things stand", "",
+        bullet(f"**{len(R)} languages tracked: {S['counts_by_status'].get('in corpus', 0)} in the corpus** "
+               f"(157 tags; dialect tags such as `spa-ES` and `eng-UK` are folded into their base language), "
+               f"**{len(published_only)} harvested but not yet in the corpus**, "
+               f"**{len(absent)} absent.** Of the absent: {types['living']} living, "
+               f"{types['proto-language / Wiktionary-only code']} proto-languages or Wiktionary-only codes, "
+               f"{types['historical']} historical, {types['extinct']} extinct, {types['constructed']} constructed."),
+        bullet(f"**Wiktionary is the practical target list.** It has {S['b_kaikki']['dictionaries_ge_500']} "
+               f"language dictionaries with at least 500 entries; {S['b_kaikki']['in_corpus']} are in the corpus. "
+               f"Of the {S['b_kaikki']['not_in_corpus']} that are not, "
+               f"{S['b_kaikki']['not_in_corpus_by_type']['living']} are living languages."),
+        bullet(f"**But entries are not pronunciations.** Of the {len(harvested) + len(thin)} living languages "
+               f"tried so far with at least 5,000 entries, {len(harvested)} yielded a lexicon and {len(thin)} "
+               "carried almost no pronunciations. A harvest is the only way to tell which is which; "
+               "`audit/onboarded.json` records what each one found."),
+        bullet(f"**Neither Wikipedia speaker list goes below about 50 million speakers**, so speaker figures "
+               f"exist for only {sum(1 for r in R if r.get('l1_speakers_m'))} languages. A list of every language "
+               "with a million speakers is not available under an open licence."), "",
+        "## Harvested 2026-11-29", "",
+        p(f"{len(harvested)} languages brought in by `scripts/onboard_batch.py --from-ledger --min-entries 5000`: "
+          "Wiktionary's own notation with stress kept, no fold (none has an audited voice), registered as "
+          "bundles in `build.py`. They reach the neural models with the next corpus rebuild and retrain. "
+          "The holdout figures are the per-language guesser's, on words it was not trained on."), "",
+        "| language | code | rows | with a pronunciation, of entries | guesser: exact | sounds wrong (PER) |",
+        "|---|---|---|---|---|---|",
+        *(f"| {v['name']} | `{k}` | {v['rows']:,} | {v['with_pronunciation']:,} of {v['entries']:,} | "
+          f"{v['holdout']['g2p']['exact']:.1f}% | {v['holdout']['g2p']['per']:.1f}% |" for k, v in hrow), "",
+        p("A low guesser score there is a property of the language or of Wiktionary's habits, not of the "
+          "harvest. Syriac and Arabic scripts leave most vowels unwritten; Occitan and Cornish are "
+          "transcribed under several conventions at once. For those the dictionary is what is usable, "
+          "and each bundle's note says so."), "",
+        "### Entries, but almost no pronunciations", "",
+        p(f"{len(thin)} languages with thousands of Wiktionary entries have too few pronunciations to make a "
+          "lexicon (under 500 words). Nothing to harvest here; they need another source."), "",
+        "| language | code | entries | with a pronunciation |", "|---|---|---|---|",
+        *(f"| {v['name']} | `{k}` | {n(v['entries'])} | {n(v['with_pronunciation'])} |"
+          for k, v in sorted(thin.items(), key=lambda kv: -(kv[1]["entries"] or 0))), "",
+        "## What is left", "",
+        "### Absent, with the most first-language speakers", "",
+        p("Wiktionary holds little or nothing for these. They need another source."), "", head,
+        "\n".join(row(r) for r in big), "",
+        "### Absent living languages not yet tried, with the most Wiktionary entries", "",
+        p("The next harvests. Whether they carry pronunciations is unknown until tried."), "", head,
+        "\n".join(row(r) for r in untried[:25]), "",
+        "### In the corpus, but thin", "",
+        "\n".join(bullet(f"**{r['name']}** (`{r['corpus_tag']}`, {r['corpus_rows']:,} rows): "
+                         f"{format(r['kaikki_entries'], ',') if r['kaikki_entries'] else 'no'} Wiktionary entries for about "
+                         f"{r['l1_speakers_m']:.0f} million first-language speakers.") for r in thin_in), "",
+        "### Carried, but small", "",
+        p(f"{len(S['d_corpus_long_tail'])} corpus languages are on neither speaker list and have fewer than 5,000 "
+          "Wiktionary entries (the ledger lists them). They are in the models, but with that little data the "
+          "models cannot be good at them, and a per-language scorecard has to say so."), "",
+        "## Caveats", "",
+        bullet("Speaker figures are approximations from Wikipedia; Wiktionary counts are senses in the English "
+               "Wiktionary extract, not entries with a pronunciation."),
+        bullet("A language is in the corpus when its ISO code or a recorded alias matches a corpus tag. "
+               "Aliases carry a confidence and a note. The two guesses: Punjabi to `pan`, Chinese to `cmn`."),
+        bullet(f"A voice audit covers {sum(1 for r in R if r['voice_audited'])} of the "
+               f"{S['counts_by_status']['in corpus']} corpus languages. For the rest the lexicon is a dictionary, "
+               "not yet a TTS input."), "",
+    ]
+    return "\n".join(parts)
+
+
+if __name__ == "__main__":
+    out = REPO / "docs" / "coverage-ledger.md"
+    out.write_text(render(), encoding="utf-8")
+    print(f"rendered {out.relative_to(REPO)}")

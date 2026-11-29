@@ -183,8 +183,9 @@ def resolve_corpus(code):
         return None, 'high', 'no ISO 639-3 code (Wiktionary-only language code)', {}
     if code in base_tags:
         return code, 'high', None, {}
-    if code.lower() in alias_to_tag:
-        return alias_to_tag[code.lower()], 'high', f"via langs.json alias of '{alias_to_tag[code.lower()]}'", {}
+    aliased = alias_to_tag.get(code.lower()) if code else None
+    if aliased in base_tags:
+        return aliased, 'high', f"via langs.json alias of '{aliased}'", {}
     M = macro_of.get(code)
     if M in base_tags:
         if (code, M) in MACRO_ACCEPT:
@@ -288,6 +289,18 @@ for key, r in records.items():
         if b[0] in PUBLISHED_FROM:
             bf.add(b[0])
     folder_main = tag if in_corpus and tag in staging else None
+    # a language can be harvested, even published as a bundle, and still be
+    # waiting for the next corpus rebuild: that state went unnoticed for
+    # four languages once, so it has a status of its own
+    staged, staged_rows = False, None
+    if not in_corpus and code:
+        staged_lex = REPO / 'staging' / code / 'merged.tsv'
+        staged = staged_lex.exists()
+        staged_rows = sum(1 for _ in staged_lex.open(encoding='utf-8')) if staged else None
+        for b in BUNDLES_FOR_TAG.get(code, []):
+            if b[0] not in seen:
+                seen.add(b[0])
+                bundles.append(b)
     pub_from = next((PUBLISHED_FROM[b[0]] for b in bundles if b[0] in PUBLISHED_FROM), None)
     notes, src_parts = source_notes(folder_main) if folder_main else ('none', [])
     var_notes = {v: source_notes(v)[0] for v in variants if v in staging}
@@ -314,8 +327,10 @@ for key, r in records.items():
     l1_src = ('native-speakers list' if wn and wn['l1'] is not None else ('total-speakers list' if wt else None))
     vs = vscope.get(bundles[0][0]) if bundles else None
     published = all((REPO / 'dist' / f'{b[0]}.tar.gz').exists() for b in bundles) if bundles else False
-    status = 'in corpus' if in_corpus else ('published only' if bundles else 'absent')
-    tier = 'speakers' if on_wiki else ('archive' if in_corpus else 'harvestable')
+    status = ('in corpus' if in_corpus else 'published only' if bundles
+              else 'staged, not published' if staged else 'absent')
+    tier = ('speakers' if on_wiki else 'archive' if in_corpus
+            else 'staged' if (bundles or staged) else 'harvestable')
     thin = bool(l1 is not None and l1 >= THIN_L1_M and (k_entries or 0) < THIN_SENSES)
     note_parts = []
     if why: note_parts.append(why)
@@ -355,7 +370,7 @@ for key, r in records.items():
         wikipedia_total_table=({k: wt[k] for k in ('name', 'l1', 'l2', 'total')} if wt else None),
         wikipedia_native_table=({k: wn[k] for k in ('name', 'rank', 'l1')} if wn else None),
         tier=tier, thin_on_wiktionary=thin,
-        in_corpus=in_corpus, corpus_tag=tag if in_corpus else None, corpus_rows=rows,
+        in_corpus=in_corpus, corpus_tag=tag if in_corpus else None, corpus_rows=rows, staged_rows=staged_rows,
         corpus_variant_tags=variants, corpus_rows_all_tags=rows_all, corpus_related_tags=related or None,
         mapping_confidence=conf, mapping_note=why,
         bundle_id=bundles[0][0] if bundles else None, bundle_ids=[b[0] for b in bundles],
@@ -446,7 +461,8 @@ summary = dict(
     records=len(out), set_a_corpus_base_languages=len(base_tags),
     counts_by_status=by_status, counts_by_tier=by_tier, counts_by_tier_and_status=by_tier_status,
     tier_definition=dict(speakers='on either Wikipedia list', archive='in corpus and on neither list (takes precedence over harvestable: nothing left to harvest)',
-                         harvestable='not in corpus, on neither list, >= %d kaikki senses' % HARVEST_MIN_SENSES),
+                         staged='harvested (a staged lexicon, with or without a bundle in build.py) but not yet in the training corpus: it gets there with the next corpus rebuild and retrain',
+                         harvestable='not in corpus, on neither list, not staged, >= %d kaikki senses' % HARVEST_MIN_SENSES),
     thin_on_wiktionary_definition=f'L1 >= {THIN_L1_M}M and own kaikki dictionary < {THIN_SENSES} senses (not listed counts as 0); parent/macrolanguage dictionaries are not counted',
     in_corpus_records_note=f'{len(base_tags)} corpus base languages + {len(aliased)} codes aliased onto corpus tags ({", ".join(f"{a}-> {b}" for a, b, _ in aliased)}); those records repeat the rows of the aliased tags',
     a_native_speakers=dict(source='Wikipedia "List of languages by number of native speakers"', revision_id=REVID_NATIVE, fetched=TODAY,
@@ -533,7 +549,7 @@ L.append('## Ledger\n')
 L.append('★ = on a Wikipedia speaker list. Sorted: speakers tier (in corpus last), then harvestable by kaikki senses, then archive by kaikki senses.\n')
 L.append('| Language | ISO | Tier | L1 (M) | Status | Corpus tag (rows) | Bundle | Voice audit | Sources | kaikki | Mapping / notes |')
 L.append('|---|---|---|---|---|---|---|---|---|---|---|')
-tier_order = {'speakers': 0, 'harvestable': 1, 'archive': 2}
+tier_order = {'speakers': 0, 'staged': 1, 'harvestable': 2, 'archive': 3}
 for r in sorted(out, key=lambda r: (tier_order[r['tier']], r['in_corpus'], -(r['kaikki_entries'] or 0), r['name'] or '')):
     tagc = f"`{r['corpus_tag']}` ({r['corpus_rows']:,})" if r['in_corpus'] else '—'
     if r['corpus_variant_tags']:
@@ -553,18 +569,19 @@ for r in sorted(out, key=lambda r: (tier_order[r['tier']], r['in_corpus'], -(r['
 # ----------------------------------------------------------------------------
 # 7. Validation
 # ----------------------------------------------------------------------------
-REQ = ['name', 'iso3', 'iso1', 'l1_speakers_m', 'total_speakers_m', 'in_corpus', 'corpus_tag', 'corpus_rows', 'bundle_id',
+REQ = ['name', 'iso3', 'iso1', 'l1_speakers_m', 'total_speakers_m', 'in_corpus', 'corpus_tag', 'corpus_rows','staged_rows', 'bundle_id',
        'staging_folder', 'voice_audited', 'voice_names', 'source_notes', 'kaikki_entries', 'status', 'mapping_confidence', 'tier', 'thin_on_wiktionary', 'language_type']
 loaded = json.load(open(OUT / 'coverage-ledger.json'))
 assert len(loaded['languages']) == len(out)
 for r in loaded['languages']:
     missing = [k for k in REQ if k not in r]
     assert not missing, (r['iso3'], missing)
-    assert r['status'] in ('in corpus', 'published only', 'absent') and r['tier'] in ('speakers', 'harvestable', 'archive')
+    assert r['status'] in ('in corpus', 'published only', 'staged, not published', 'absent') and r['tier'] in ('speakers', 'harvestable', 'archive', 'staged')
     assert r['mapping_confidence'] in ('high', 'guess') and isinstance(r['thin_on_wiktionary'], bool)
     assert (r['status'] == 'in corpus') == r['in_corpus']
     assert (r['tier'] == 'archive') == (r['in_corpus'] and not r['on_wikipedia_lists'])
-    assert (r['tier'] == 'harvestable') == (not r['in_corpus'] and not r['on_wikipedia_lists'])
+    assert (r['tier'] == 'harvestable') == (not r['in_corpus'] and not r['on_wikipedia_lists'] and r['status'] == 'absent')
+    assert (r['tier'] == 'staged') == (not r['in_corpus'] and not r['on_wikipedia_lists'] and r['status'] != 'absent')
 print('JSON loads; required keys present on all', len(loaded['languages']), 'records; corpus rows reconcile with meta.json')
 print('status', by_status, '| tier', by_tier)
 print('\n(a) native list:', len(wiki_native), 'rows; in corpus', len(native_in), '; not in corpus', len(native_out))

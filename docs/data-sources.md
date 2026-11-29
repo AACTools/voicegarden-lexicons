@@ -118,6 +118,14 @@ non-commercial.
    nep/lav (this PR). Finnish pulled and merged. Swedish-language
    wiktionary dump for swe enrichment (en.wiktionary is IPA-poor
    there).
+   **2026-11-29: a pipeline for every other Wiktionary language**,
+   `scripts/onboard_batch.py --from-ledger` (harvest with the stress marks
+   kept, no fold, validate, benchmark; `audit/onboarded.json` records what
+   each harvest found). Of the 25 living languages with at least 5,000
+   Wiktionary entries, 17 yielded a lexicon and 8 carry almost no
+   pronunciations (Norman: 157 of 11,614 entries, Ahtna: 3 of 5,719). The
+   ledger's counts are senses; only a harvest shows how many have IPA.
+   docs/coverage-ledger.md has both tables.
 2. **Unihan kCantonese / CC-CEDICT** — deterministic jyutping/pinyin →
    IPA per Han char/word. Boosts `yue` heteronym resolution and `zh`
    word coverage; Unihan is permissively licensed (Unicode terms),

@@ -1,0 +1,16 @@
+lexicon: 1786 entries
+split: 1697 train / 89 holdout
+inventories: 632 grapheme segments, 909 phone segments
+em iter 1: 342 distinct pairs
+em iter 2: 158 distinct pairs
+em iter 3: 120 distinct pairs
+em iter 4: 118 distinct pairs
+em iter 5: 117 distinct pairs
+em iter 6: 117 distinct pairs
+em iter 7: 117 distinct pairs
+em iter 8: 117 distinct pairs
+joint tokens: 119
+ngram entries: 25673
+states: 22004, arcs: 25673 (+22003 backoff)
+wrote /home/willwade/GitHub/AACTools/voicegarden-lexicons/staging/rif/wf-p2g.fst (1028882 bytes) in 0.2s
+eval (p2g): exact 1.1%, CER 55.0%, coverage 100.0%

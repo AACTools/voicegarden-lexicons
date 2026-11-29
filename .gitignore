@@ -14,3 +14,6 @@ expanded-v2/
 results-h/
 distill-v2/
 corpus-*/
+# benchmark models written by bench_lang.sh / onboard_language.py: reproducible
+# from the staged lexicons in seconds; nothing reads the staged copies
+staging/*/wf-*.fst

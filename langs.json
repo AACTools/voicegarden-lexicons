@@ -975,6 +975,102 @@
     "tsn"
    ],
    "bcp47": "tn"
+  },
+  "jpn": {
+   "aliases": [
+    "jpn"
+   ],
+   "bcp47": "ja"
+  },
+  "bul": {
+   "aliases": [
+    "bul"
+   ],
+   "bcp47": "bg"
+  },
+  "nav": {
+   "aliases": [
+    "nav"
+   ],
+   "bcp47": "nv"
+  },
+  "aze": {
+   "aliases": [
+    "aze"
+   ],
+   "bcp47": "az"
+  },
+  "rif": {
+   "aliases": [
+    "rif"
+   ],
+   "bcp47": "rif"
+  },
+  "bel": {
+   "aliases": [
+    "bel"
+   ],
+   "bcp47": "be"
+  },
+  "cor": {
+   "aliases": [
+    "cor"
+   ],
+   "bcp47": "kw"
+  },
+  "mak": {
+   "aliases": [
+    "mak"
+   ],
+   "bcp47": "mak"
+  },
+  "oci": {
+   "aliases": [
+    "oci"
+   ],
+   "bcp47": "oc"
+  },
+  "glv": {
+   "aliases": [
+    "glv"
+   ],
+   "bcp47": "gv"
+  },
+  "bak": {
+   "aliases": [
+    "bak"
+   ],
+   "bcp47": "ba"
+  },
+  "uzb": {
+   "aliases": [
+    "uzb"
+   ],
+   "bcp47": "uz"
+  },
+  "ori": {
+   "aliases": [
+    "ori"
+   ],
+   "bcp47": "or"
+  },
+  "rsk": {
+   "aliases": [
+    "rsk"
+   ],
+   "bcp47": "rsk"
+  },
+  "aii": {
+   "aliases": [
+    "aii"
+   ],
+   "bcp47": "aii"
+  },
+  "ady": {
+   "aliases": [
+    "ady"
+   ],
+   "bcp47": "ady"
   }
  },
  "note": "BCP-47 -> internal corpus tag resolution for the byt5 g2p/p2g models",

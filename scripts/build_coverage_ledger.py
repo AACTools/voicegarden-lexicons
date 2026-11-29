@@ -15,7 +15,10 @@ Three steps, each a script in scripts/coverage_ledger/:
   fetch_inputs.py       public read-only sources -> runs-coverage/ (git-ignored)
   resolve_kaikki_iso.py Wiktionary's language table -> ISO 639-3 for each dictionary
   build_ledger.py       the ledger -> runs-coverage/coverage-ledger.{json,md}
-then the JSON is copied to audit/coverage-ledger.json.
+  render_doc.py         docs/coverage-ledger.md, from the ledger and audit/onboarded.json
+then the JSON is copied to audit/coverage-ledger.json and
+scripts/coverage_ledger/render_doc.py writes docs/coverage-ledger.md from it
+and audit/onboarded.json.
 
   python3 scripts/build_coverage_ledger.py            # refetch and rebuild
   python3 scripts/build_coverage_ledger.py --no-fetch # rebuild from the cache
@@ -50,8 +53,15 @@ def main() -> int:
     args = ap.parse_args()
     if not args.no_fetch or not (CACHE / "_build_tables.json").exists():
         run(HERE / "fetch_inputs.py")
-    run(HERE / "resolve_kaikki_iso.py")
+    sys.path.insert(0, str(HERE))
+    import fetch_inputs
+    fetch_inputs.write_build_tables()      # build.py may have gained bundles since the cache
+    # resolve_kaikki_iso.py deletes its input (the expanded Wiktionary table) when
+    # done, so without a refetch it can only run if it never ran before
+    if not (CACHE / "_kaikki_iso.json").exists() or (CACHE / "_wikt_langs_raw.txt").exists():
+        run(HERE / "resolve_kaikki_iso.py")
     run(HERE / "build_ledger.py")
+    run(HERE / "render_doc.py")
     ledger = json.loads((CACHE / "coverage-ledger.json").read_text(encoding="utf-8"))
     shutil.copyfile(CACHE / "coverage-ledger.json", OUT)
     langs, s = ledger["languages"], ledger["summary"]

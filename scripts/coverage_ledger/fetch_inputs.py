@@ -82,6 +82,15 @@ def build_tables() -> dict:
     return out
 
 
+def write_build_tables() -> None:
+    """LANGUAGES and EXTRAS from build.py. Local and cheap, so the ledger
+    re-reads them on every run: a bundle registered since the last fetch
+    must show up without a refetch."""
+    OUT.mkdir(parents=True, exist_ok=True)
+    tables = build_tables()
+    (OUT / "_build_tables.json").write_text(json.dumps(tables, ensure_ascii=False), encoding="utf-8")
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     today = dt.date.today().isoformat()
@@ -93,8 +102,7 @@ def main() -> int:
     (OUT / "_iso639-3.json").write_text(json.dumps(table, ensure_ascii=False, indent=0), encoding="utf-8")
     (OUT / "_iso639-3-macrolanguages.tab").write_bytes(macro)
     (OUT / "_wikt_langs_raw.txt").write_text(wikt_languages(), encoding="utf-8")
-    tables = build_tables()
-    (OUT / "_build_tables.json").write_text(json.dumps(tables, ensure_ascii=False), encoding="utf-8")
+    write_build_tables()
     (OUT / "_sources.json").write_text(json.dumps({
         "fetched": today,
         "wikipedia": "https://en.wikipedia.org/w/api.php action=parse (two speaker lists)",
