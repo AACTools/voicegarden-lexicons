@@ -848,7 +848,7 @@
    "aliases": [
     "wuu"
    ],
-   "bcp47": "wuh"
+   "bcp47": "wuu"
   },
   "yid": {
    "aliases": [
@@ -927,6 +927,54 @@
     "lav"
    ],
    "bcp47": "lv"
+  },
+  "cat": {
+   "aliases": [
+    "cat"
+   ],
+   "bcp47": "ca"
+  },
+  "ces": {
+   "aliases": [
+    "ces"
+   ],
+   "bcp47": "cs"
+  },
+  "kaz": {
+   "aliases": [
+    "kaz"
+   ],
+   "bcp47": "kk"
+  },
+  "kur": {
+   "aliases": [
+    "kur"
+   ],
+   "bcp47": "ku"
+  },
+  "lit": {
+   "aliases": [
+    "lit"
+   ],
+   "bcp47": "lt"
+  },
+  "rus": {
+   "aliases": [
+    "rus"
+   ],
+   "bcp47": "ru"
+  },
+  "swa": {
+   "aliases": [
+    "swa"
+   ],
+   "bcp47": "sw"
+  },
+  "tsn": {
+   "aliases": [
+    "tsn"
+   ],
+   "bcp47": "tn"
   }
  },
  "note": "BCP-47 -> internal corpus tag resolution for the byt5 g2p/p2g models",
