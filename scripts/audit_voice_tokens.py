@@ -83,6 +83,9 @@ AUDITS = {
     # symbols, aspiration marks), and a Piper voice cannot be expected to say them.
     "staging/eng-US/merged.tsv": ("piper-en_US-lessac-high", 0.000, 0.05),
     "staging/eng-UK/merged.tsv": ("piper-en_GB-alan-medium", 0.000, 0.05),
+    # the backfilled lookup rows (scripts/backfill_english.py) are held to the same
+    "staging/eng-UK/backfill.tsv": ("piper-en_GB-alan-medium", 0.000, 0.05),
+    "staging/eng-US/backfill.tsv": ("piper-en_US-lessac-high", 0.000, 0.05),
     "staging/eng-AU/merged.tsv": ("piper-en_GB-alan-medium", 1.29, None),
     "staging/eng-NZ/merged.tsv": ("piper-en_GB-alan-medium", 2.97, None),
     "staging/eng-CA/merged.tsv": ("piper-en_US-lessac-high", 0.06, None),

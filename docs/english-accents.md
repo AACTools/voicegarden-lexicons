@@ -227,19 +227,41 @@ labels *England* and *Southern-England* were not taken. That brought 413
 British words in (409 net) and 402 American.
 
 What remains is the models' to fill until they are measured on it. For the
-lookup bundles it can be backfilled where two independent methods agree:
-espeak-ng's RP voice and the accent conversion of the American
-pronunciation are each right in about half of the attested words, but
-where they agree with each other they are right in 93.4% (96.4% in
-consonants and full vowels), on 29,628 words attested in both accents.
-espeak-ng is GPLv3; there it is a checker only, and no pronunciation of
-its own is kept or published.
+lookup bundles it is backfilled by `scripts/backfill_english.py`, where two
+independent methods agree. The American row of a word the British lexicon
+lacks is converted by the regular correspondences between the accents
+(GOAT, the r after a vowel, LOT and BATH and CLOTH by the spelling);
+espeak-ng's Received Pronunciation voice gives its own. Each alone is right
+in about half of the attested words. Where they agree exactly, they are
+right in 90.8% (British) and 90.4% (American), measured afresh on every
+run on the words attested in both accents; of the rest about half differ
+only in an unstressed vowel, and some are the better row (*accused*,
+*afar*: Wiktionary's is the odd one). The methods agree on 52% of words.
+
+| | words the lexicon lacks | kept | of the 20,000 most frequent |
+|---|---|---|---|
+| British | 96,581 | 42,989 | 2,429 of the 4,266 missing: with them 90.6% covered |
+| American | 12,662 | 3,390 | |
+
+The rows are in `staging/eng-UK/backfill.tsv` and
+`staging/eng-US/backfill.tsv`, behind the lexicon in their bundles
+(`extra_paths` in build.py): `en-GB` holds 122,738 entries and `en`
+167,058. They are never merged into `merged.tsv`, so they do not train the
+models, and the script refuses to write if the precision falls under 90%
+(`--check` compares the committed files with what it makes now).
+
+espeak-ng is GPLv3. Here it is a checker: each row kept is the American
+or British attested row converted, in the lexicon's own notation;
+espeak's string is compared with it and discarded. Nothing of espeak's
+data is copied out, and nothing derived from espeak is trained on.
 
 ## Files
 
 - `scripts/build_english_accents.py`: the builder (`--report` counts
   without writing). `scripts/test_english_accents.py`: its rules on fixed
   cases.
+- `scripts/backfill_english.py`: the lookup backfill (`--check`, `--report`);
+  `scripts/test_backfill_english.py`: its accent conversion on fixed cases.
 - `scripts/merge_sources.py` learned a fill in Wiktionary's notation
   (`*.in-kaikki.tsv`), the mirror of `*.in-gruut.tsv`.
 - `staging/<tag>/`: `kaikki.tsv` (Wiktionary's rows), `gruut.in-kaikki.tsv`

@@ -1,0 +1,8 @@
+backfill.tsv: 42,989 words for lookup, not for training.
+uk: the row is the other accent's attested pronunciation (Wiktionary, gruut's
+en-US from CMUdict) converted by the regular correspondences, kept only where
+espeak-ng's voice for this accent agrees with it exactly.
+Measured on this run, on the words attested in both accents: the two methods
+agree on 34,602 of 67,075 words, and of those 31,416 are exactly the
+attested pronunciation (90.8%). Never merged into merged.tsv.
+Made by scripts/backfill_english.py with eSpeak NG text-to-speech: 1.52.0.

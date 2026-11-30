@@ -103,20 +103,29 @@ EXTRAS: dict[str, dict] = {
         "license": "CC-BY-SA-4.0 (data: Wiktionary, kaikki and WikiPron) + MIT (gruut rows)",
         "name": "English (US)",
         "path": "staging/eng-US/merged.tsv", "kaikki": True,
+        # for lookup only, never in merged.tsv: the British rows of words the
+        # lexicon lacks, converted, kept where espeak-ng agrees (scripts/backfill_english.py)
+        "extra_paths": ["staging/eng-US/backfill.tsv"],
         "source": "kaikki:English (English Wiktionary extraction, US-labelled IPA) + gruut 2.0.0 en-us",
         "note": "Wiktionary's US-labelled IPA in one notation, primary stress before the vowel; gruut's en-US "
            "lexicon in front of it for every word it has, one dictionary and one convention. Holdout "
-           "guesser: g2p 57% exact, 12.7% PER; p2g 7.5% exact."},
+           "guesser: g2p 57% exact, 12.7% PER; p2g 7.5% exact. Behind the lexicon, for lookup only, 3,390 "
+           "words backfilled: the British pronunciation converted by rule, kept where espeak-ng agrees "
+           "(right in 90.4% of attested words; scripts/backfill_english.py)."},
     "en-GB": {
         "kind": "staging",
         "bcp47": "en-GB",
         "license": "CC-BY-SA-4.0 (data: Wiktionary, kaikki and WikiPron) + MIT (tooling)",
         "name": "English (UK)",
         "path": "staging/eng-UK/merged.tsv", "kaikki": True,
+        # for lookup only, never in merged.tsv (scripts/backfill_english.py)
+        "extra_paths": ["staging/eng-UK/backfill.tsv"],
         "source": "kaikki:English (English Wiktionary extraction, UK-labelled IPA) + WikiPron en_UK rows",
         "note": "Wiktionary's UK-labelled IPA, unlabelled pronunciations whose notation is British, and for the "
            "rest the stress of the American row by syllable position (counted apart in "
-           "staging/eng-UK/english-accents.json). Holdout guesser: g2p 45% exact, 15.9% PER; p2g 6.3% exact."},
+           "staging/eng-UK/english-accents.json). Holdout guesser: g2p 45% exact, 15.9% PER; p2g 6.3% exact. "
+           "Behind the lexicon, for lookup only, 42,989 words backfilled: the American pronunciation converted "
+           "by rule, kept where espeak-ng agrees (right in 90.8% of attested words; scripts/backfill_english.py)."},
     "en-AU": {"kind": "staging", "bcp47": "en-AU", "name": "English (Australia)",
               "path": "staging/eng-AU/merged.tsv", "kaikki": True,
               "source": "kaikki:English (Australian-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
