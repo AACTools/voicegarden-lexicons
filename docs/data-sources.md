@@ -126,6 +126,15 @@ non-commercial.
    pronunciations (Norman: 157 of 11,614 entries, Ahtna: 3 of 5,719). The
    ledger's counts are senses; only a harvest shows how many have IPA.
    docs/coverage-ledger.md has both tables.
+   Two further harvests on 2026-11-29 and 2026-11-30 took every other
+   living language Wiktionary holds a dictionary of (70 more lexicons,
+   among them Lao, Sinhala, Xhosa, Breton and Sorani) and then the
+   historical, extinct and constructed ones (`--any-type`: 14 more,
+   Latin with 72,783 words the largest). 101 languages are harvested in
+   all; 197 carried too few pronunciations to use.
+   scripts/register_onboarded.py registers them in build.py from the
+   records.
+   registers them in `build.py` from the records.
 2. **Unihan kMandarin / kCantonese and CC-CEDICT** — done 2026-11-29.
    Readings converted into the lexicons' own notation with syllable
    tables learned from Wiktionary pairs, and measured against the

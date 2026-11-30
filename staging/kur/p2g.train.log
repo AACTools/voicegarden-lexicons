@@ -1,0 +1,16 @@
+lexicon: 2467 entries
+split: 2344 train / 123 holdout
+inventories: 680 grapheme segments, 834 phone segments
+em iter 1: 152 distinct pairs
+em iter 2: 87 distinct pairs
+em iter 3: 87 distinct pairs
+em iter 4: 87 distinct pairs
+em iter 5: 87 distinct pairs
+em iter 6: 87 distinct pairs
+em iter 7: 87 distinct pairs
+em iter 8: 87 distinct pairs
+joint tokens: 89
+ngram entries: 30266
+states: 25381, arcs: 30266 (+25380 backoff)
+wrote staging/kur/wf-p2g.fst (1196654 bytes) in 0.3s
+eval (p2g): exact 4.9%, CER 44.8%, coverage 96.7%

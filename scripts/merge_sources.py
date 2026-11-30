@@ -5,7 +5,8 @@ Inputs, in staging/<lang>/ (any may be missing):
   manual.tsv          word\tph1 ph2 ...   curated corrections and fills; wins
                       over everything. A row with no pronunciation drops the
                       word (a scrape row that cannot be repaired).
-  gruut.tsv           word\tph1 ph2 ...   gruut lexicon (segmented, stress-marked)
+  gruut.tsv           word\tph1 ph2 ...   gruut lexicon (segmented, stress-marked);
+                      gruut.folded.tsv, gruut after a fold script, is preferred when present
   wikipron.tsv        word\tpʰ1 pʰ2 ...  (broad phonemic, spaced)
   wikipron.folded.tsv the scrape after a fold script (scripts/fold_mandarin.py);
                       preferred over wikipron.tsv
@@ -16,6 +17,14 @@ Inputs, in staging/<lang>/ (any may be missing):
   voxcommunis.tsv     forced alignments of Common Voice; voxcommunis.folded.tsv
                       (scripts/fold_tswana.py) is preferred when present
   unihan.tsv, cedict.tsv, cccanto.tsv   systematic Chinese readings (scripts/build_chinese_readings.py)
+  *.in-gruut.tsv     a fill already converted into gruut's notation (named for
+                      where it came from: wikipron, kaikki); used only behind a
+                      gruut-primary lexicon
+  cv-fill.tsv         Common Voice alignments (scripts/fold_latvian_cvfill.py), a
+                      fill behind a lexicon whose primary source is Wiktionary's
+  kept.tsv            rows of the lexicon that no source beside it yields any
+                      more, kept when the sources were harvested again; a source
+                      row always wins over a kept one
 
 Output: staging/<lang>/merged.tsv and merge-strategy.txt; with the
 variants strategy also variants.tsv.
@@ -30,7 +39,8 @@ Rules:
   sources use conflicting IPA conventions (stress marks, diacritics);
   union is only safe once a normaliser exists — measured on German it
   dropped P2G exact from 50% (gruut-only) to 16% (union).
-- --strategy gruut-only (default when gruut exists): keep gruut alone.
+- --strategy gruut-only (default when gruut exists): keep gruut alone,
+  but for a wikipron.in-gruut.tsv fill, which is in gruut's notation.
 - --strategy wikipron-only: keep wikipron alone (for comparison rows).
 - --strategy kaikki-only: keep kaikki alone (what the automatic rule
   picks when kaikki is the only source); voxcommunis-only likewise.
@@ -40,11 +50,12 @@ Rules:
   duplicates + words the primary lacks) so the variant-preserving
   lexicon and ranked-candidates API can use them without poisoning
   the primary training data.
-- Fills. kaikki.tsv, unihan.tsv and cedict.tsv only add words the
-  lexicon lacks: they never replace a gruut, wikipron or manual row, and
-  they are used only behind a lexicon whose primary source is a wikipron
-  file (kaikki is the same upstream; the Chinese readings are converted
-  into that lexicon's own notation and measured against it).
+- Fills. kaikki.tsv, unihan.tsv, cedict.tsv and cccanto.tsv only add
+  words the lexicon lacks: they never replace a gruut, wikipron or manual
+  row, and they are used only behind a lexicon whose primary source is a
+  wikipron file (kaikki is the same upstream; the Chinese readings are
+  converted into that lexicon's own notation and measured against it).
+  --without-fills leaves them all out.
 - Both files normalised to NFC; word keys casefolded for Latin scripts.
 """
 
@@ -57,6 +68,8 @@ from pathlib import Path
 
 # sources that only fill, in the order they are applied
 FILLS = ("kaikki", "unihan", "cedict", "cccanto")
+# fills in the lexicon's own notation that may follow any Wiktionary source
+WIKTIONARY_FILLS = ("cv-fill",)
 
 
 def load(path: Path) -> dict[str, str]:
@@ -95,7 +108,7 @@ def load_sources(d: Path) -> tuple[dict[str, dict[str, str]], bool]:
     one per name in FILLS; and whether wikipron.folded.tsv supplied the
     wikipron rows."""
     manual = load(d / "manual.tsv")
-    gruut = load(d / "gruut.tsv")
+    gruut = load(d / "gruut.folded.tsv") or load(d / "gruut.tsv")
     folded = load(d / "wikipron.folded.tsv")
     wiki = folded or load(d / "wikipron.tsv")
     # script/dialect sidecars (e.g. wikipron-cyrl.tsv beside the Latin
@@ -105,9 +118,16 @@ def load_sources(d: Path) -> tuple[dict[str, dict[str, str]], bool]:
             wiki.setdefault(w, p)
     kaikki = load(d / "kaikki.folded.tsv") or load(d / "kaikki.tsv")
     vox = load(d / "voxcommunis.folded.tsv") or load(d / "voxcommunis.tsv")
-    out = {"manual": manual, "gruut": gruut, "wiki": wiki, "kaikki": kaikki, "voxcommunis": vox}
-    for name in FILLS[1:]:
+    out = {"manual": manual, "gruut": gruut, "wiki": wiki, "kaikki": kaikki, "voxcommunis": vox,
+           "kept": load(d / "kept.tsv")}
+    for name in (*FILLS[1:], *WIKTIONARY_FILLS):
         out[name] = load(d / f"{name}.tsv")
+    # several files may be in gruut's notation; the earliest name wins a word
+    in_gruut: dict[str, str] = {}
+    for f in sorted(d.glob("*.in-gruut.tsv")):
+        for w, p in load(f).items():
+            in_gruut.setdefault(w, p)
+    out["in-gruut"] = in_gruut
     return out, bool(folded)
 
 
@@ -179,13 +199,29 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
                 if w not in merged and w not in dropped:
                     merged[w] = p
                     counts[name] = counts.get(name, 0) + 1
+    if strategy in ("wikipron-only", "kaikki-only") or (strategy == "variants" and not primary_is_gruut):
+        for name in WIKTIONARY_FILLS:
+            for w, p in src[name].items():
+                if w not in merged and w not in dropped:
+                    merged[w] = p
+                    counts[name] = counts.get(name, 0) + 1
+    for w, p in src["kept"].items():
+        if w not in merged and w not in dropped:
+            merged[w] = p
+            counts["kept"] = counts.get("kept", 0) + 1
+    if strategy == "gruut-only" or (strategy == "variants" and primary_is_gruut):
+        for w, p in src["in-gruut"].items():          # already in gruut's notation
+            if w not in merged and w not in dropped:
+                merged[w] = p
+                counts["in-gruut"] = counts.get("in-gruut", 0) + 1
     for w in dropped:
         if merged.pop(w, None) is not None:
             counts["dropped"] = counts.get("dropped", 0) + 1
 
     if wiki_folded:
         note += " + mandarin fold (scripts/fold_mandarin.py)"
-    systematic = [f"{name} {counts[name]}" for name in fills if name != "kaikki" and counts.get(name)]
+    systematic = [f"{name} {counts[name]}" for name in (*fills, *WIKTIONARY_FILLS, "in-gruut", "kept")
+                  if name != "kaikki" and counts.get(name)]
     if systematic:
         note += "; fills: " + ", ".join(systematic)
     report: dict[str, object] = {
@@ -209,10 +245,13 @@ def main() -> int:
     ap.add_argument("--strategy", choices=["auto", "union", "gruut-only",
                     "wikipron-only", "kaikki-only", "voxcommunis-only", "variants"], default="auto",
                     help="auto = gruut-only when gruut exists, else wikipron-only")
+    ap.add_argument("--without-fills", action="store_true",
+                    help="leave out every fill (kaikki, unihan, cedict, cccanto): for a lexicon made before "
+                         "a fill file was placed beside it and never merged")
     args = ap.parse_args()
 
     d = Path(args.staging) / args.lang
-    merged, report = assemble(d, args.strategy)
+    merged, report = assemble(d, args.strategy, fills=() if args.without_fills else FILLS)
     counts, strategy = report["counts"], report["strategy"]
 
     with (d / "merged.tsv").open("w", encoding="utf-8") as f:

@@ -1,0 +1,16 @@
+lexicon: 72781 entries
+split: 69142 train / 3639 holdout
+inventories: 574 grapheme segments, 1730 phone segments
+em iter 1: 1405 distinct pairs
+em iter 2: 668 distinct pairs
+em iter 3: 444 distinct pairs
+em iter 4: 419 distinct pairs
+em iter 5: 419 distinct pairs
+em iter 6: 420 distinct pairs
+em iter 7: 419 distinct pairs
+em iter 8: 419 distinct pairs
+joint tokens: 421
+ngram entries: 571592
+states: 377748, arcs: 571592 (+377747 backoff)
+wrote /home/willwade/GitHub/AACTools/voicegarden-lexicons/staging/lat/wf-g2p.fst (19727827 bytes) in 18.8s
+eval: exact 61.6%, PER 8.4%, coverage 100.0%

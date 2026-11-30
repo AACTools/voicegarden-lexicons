@@ -17,3 +17,8 @@ corpus-*/
 # benchmark models written by bench_lang.sh / onboard_language.py: reproducible
 # from the staged lexicons in seconds; nothing reads the staged copies
 staging/*/wf-*.fst
+# credentials belong in the environment (see ~/.bashrc), never in a file here
+.env
+.env.*
+*.env
+.envrc

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Onboard many Wiktionary languages at once, in parallel.
 
-  scripts/onboard_batch.py --from-ledger --min-entries 5000 [--workers 4]
+  scripts/onboard_batch.py --from-ledger --min-entries 5000 [--workers 4] [--any-type]
   scripts/onboard_batch.py --candidates list.json [--only mkd,bul]
 
 --from-ledger takes every living language that audit/coverage-ledger.json
@@ -31,10 +31,15 @@ REPO = Path(__file__).resolve().parent.parent
 REPORTS = REPO / "runs-onboard" / "reports"
 
 
-def from_ledger(min_entries: int) -> list[dict]:
+def from_ledger(min_entries: int, any_type: bool = False) -> list[dict]:
+    """Living languages by default; with any_type also the historical,
+    extinct and constructed ones (Latin, Old Norse, Classical Syriac).
+    Translingual is never taken: it is not a language, but symbols and
+    taxonomic names, and has no pronunciation lexicon."""
     L = json.load(open(REPO / "audit" / "coverage-ledger.json", encoding="utf-8"))["languages"]
-    c = [r for r in L if r["status"] == "absent" and r.get("language_type") == "living"
-         and (r.get("kaikki_entries") or 0) >= min_entries and r.get("kaikki_lang_name")]
+    c = [r for r in L if r["status"] == "absent" and (r.get("kaikki_entries") or 0) >= min_entries
+         and r.get("kaikki_lang_name") and r.get("iso3") and r["iso3"] != "mul"
+         and (any_type or r.get("language_type") == "living")]
     c.sort(key=lambda r: -(r["kaikki_entries"] or 0))
     return [{"name": r["kaikki_lang_name"], "iso3": r["iso3"], "iso1": r.get("iso1"), "entries": r["kaikki_entries"]} for r in c]
 
@@ -103,9 +108,10 @@ def main() -> int:
     ap.add_argument("--only")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--skip-bench", action="store_true")
+    ap.add_argument("--any-type", action="store_true", help="also historical, extinct and constructed languages")
     args = ap.parse_args()
     if args.from_ledger:
-        cands = from_ledger(args.min_entries)
+        cands = from_ledger(args.min_entries, args.any_type)
     elif args.candidates:
         cands = json.load(open(args.candidates, encoding="utf-8"))
     else:

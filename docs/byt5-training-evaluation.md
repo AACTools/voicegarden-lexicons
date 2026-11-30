@@ -590,7 +590,9 @@ tag guards, reference consumers, checkpoint retention).
    Staged 2026-11-29: 24,245 characters and 103,253 words for `cmn`,
    13,682 characters and 119,786 words for `yue`
    (docs/chinese-readings.md). It is in the models with the next corpus
-   rebuild and retrain.
+   rebuild and retrain. So are 101 other languages harvested from
+   Wiktionary (docs/coverage-ledger.md), among them Latin with 72,783
+   words.
 7. Vietnamese tones in the corpus. The first run and v4 were trained on
    a `merged.tsv` that predates the correction of 2026-11-16: the level
    tone is written 7, espeak's clause-final variant, on 17,827
@@ -598,6 +600,11 @@ tag guards, reference consumers, checkpoint retention).
    gives every level-tone syllable a clause-final fall. It is fixed in
    staging for the next corpus rebuild; until then a decoder rule that
    replaces 7 with 1 for `vie` corrects it.
+8. v4 is not released. It is measured, as the baseline for the
+   word-family split, and the release is v5: the same code trained on
+   the corpus as it stands after the harvests and the fixes above. v4
+   lacks 101 languages and the Chinese readings, and carries the
+   Vietnamese tone.
 6. Consider byt5-base for the *small* slot only if English matters
    enough to chase the last points — else the tiny is the product.
 
@@ -859,3 +866,6 @@ pronunciation assessment returns phoneme labels for en-US only (empty
 for every other locale tested, including en-GB), and MFA's published
 dictionaries have none for the weak locales (`swedish_mfa`, the one
 sizable overlap, agrees with our seed on 55% of shared words).
+No key is, or was ever, in this repository. One lives in a file under
+`~/.config`, outside every repository, and reaches a shell as
+`MICROSOFT_TOKEN` and `MICROSOFT_REGION`; `.env` files are ignored here.

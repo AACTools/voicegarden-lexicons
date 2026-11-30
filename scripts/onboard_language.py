@@ -109,6 +109,23 @@ def normalise(ipa: str) -> str:
     return " ".join(out)
 
 
+BARE_WORD = re.compile(r"\(?[A-Za-z]{4,}\)?")
+
+
+def first_ipa(entry: dict) -> str | None:
+    """The first pronunciation Wiktionary gives, skipping fields that are
+    not one: a template now and then leaks a label into them, as
+    '(singular' for Classical Syriac ܠܓܝܘܢܐ, ahead of the real readings.
+    The segmenter would take such a word apart into its letters, one
+    "phone" each. A bare Latin word of four letters or more, with or
+    without a stray bracket, is never IPA."""
+    for sound in entry.get("sounds") or []:
+        ipa = sound.get("ipa")
+        if ipa and not BARE_WORD.fullmatch(ipa.strip()):
+            return ipa
+    return None
+
+
 def harvest(dump: Path, iso: str) -> dict:
     rows: dict[str, str] = {}
     dropped: Counter[str] = Counter()
@@ -121,7 +138,7 @@ def harvest(dump: Path, iso: str) -> dict:
                 dropped["unparseable line"] += 1
                 continue
             entries += 1
-            ipa = next((s.get("ipa") for s in (e.get("sounds") or []) if s.get("ipa")), None)
+            ipa = first_ipa(e)
             if not ipa:
                 dropped["no IPA"] += 1
                 continue
@@ -262,6 +279,9 @@ def main() -> int:
     REPORTS.mkdir(parents=True, exist_ok=True)
     (REPORTS / f"{iso}.json").write_text(json.dumps(report, indent=1, ensure_ascii=False), encoding="utf-8")
     v, b = report.get("validate", {}), report.get("bench", {})
+    if "merge" not in report:                 # skipped, or failed before the merge
+        print(f"{iso} {args.name}: {report.get('skipped') or report.get('failed') or 'did not get as far as merging'}")
+        return rc
     if rc:
         print(f"{iso} {args.name}: FAILED, {report.get('failed') or report.get('merge', {}).get('error') or report.get('skipped')}")
     else:

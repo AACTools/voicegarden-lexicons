@@ -292,9 +292,41 @@ every other bundle does.
 
 `scripts/audit_lexicon_recipes.py` records the recipe of each lexicon
 and proves it, by running it in a scratch copy and comparing byte for
-byte (`audit/lexicon-recipes.json`). Of 174 lexicons, 149 reproduce. The
-25 that do not are listed there with the reason. It is not in CI; run it
-when a source or a fold changes.
+byte (`audit/lexicon-recipes.json`). It is not in CI; run it when a
+source or a fold changes.
+
+The first run found 25 lexicons that did not reproduce. They were made
+reproducible on 2026-11-30:
+
+- **Twelve variety folders** (spa-ES, por-PT, eng-US, eng-UK, cym-North
+  and the rest) had been brought back from a rented box as finished
+  files. Eight were scraped again from WikiPron and came out identical.
+  eng-UK is WikiPron's British file, merged without the kaikki.tsv that
+  was placed beside it and never merged in; eng-US is a copy of the gruut
+  English lexicon. spa-ES and por-PT cannot be remade: WikiPron has
+  withdrawn the files they came from and now lists a smaller Castilian
+  Spanish (137,542 entries against the 595,857 words here). They stand
+  as they are, and the record says why.
+- **Eight lexicons** (German, English, Persian, French, Italian, Dutch,
+  Portuguese, Spanish) are gruut plus a WikiPron fill converted into
+  gruut's notation by a pass that was not kept. A plain token map learned
+  from the rows reproduces 99.97% to 100% of the fill for five of them
+  and 72% and 95% for Portuguese and English, so the map alone would not
+  do. The converted fill is written out beside each as
+  `wikipron.in-gruut.tsv`, which the merge places behind gruut; Dutch
+  also needed `gruut.folded.tsv`, because the same pass changed its own
+  rows and dropped 172 of them. Swedish is the same case with a
+  Wiktionary fill.
+- **Afrikaans, Norwegian Bokmål, Kurdish and Latvian** had capitalised
+  headwords (Aarde, 2D, Pakistan) from a harvest that kept capitals, and
+  the merge lowercases Latin-script keys as it does for every language.
+  They are regenerated from their current sources, with the rows no
+  source yields kept in `kept.tsv`: every word is still there in some
+  case, a few words from the newer harvest came in (4, 703, 7 and 15),
+  and seven Norwegian readings follow the current source.
+
+Of 258 lexicons, 256 now reproduce byte for byte. The two that do not
+are spa-ES and por-PT.
 
 ## What is left
 

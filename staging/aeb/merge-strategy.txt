@@ -1,0 +1,1 @@
+kaikki-only: Wiktionary's own notation, stress kept. Harvested 2026-11-29 by scripts/onboard_language.py from kaikki.org-dictionary-Tunisian Arabic.jsonl. No fold: no audited target voice for this language.

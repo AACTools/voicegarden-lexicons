@@ -1,16 +1,16 @@
-lexicon: 2073 entries
-split: 1969 train / 104 holdout
-inventories: 459 grapheme segments, 850 phone segments
-em iter 1: 466 distinct pairs
-em iter 2: 254 distinct pairs
-em iter 3: 247 distinct pairs
-em iter 4: 242 distinct pairs
-em iter 5: 242 distinct pairs
-em iter 6: 242 distinct pairs
-em iter 7: 242 distinct pairs
-em iter 8: 242 distinct pairs
-joint tokens: 244
-ngram entries: 30863
-states: 26148, arcs: 30863 (+26147 backoff)
-wrote staging/afr/wf-g2p.fst (1228629 bytes) in 2.9s
-eval: exact 61.5%, PER 8.9%, coverage 100.0%
+lexicon: 2194 entries
+split: 2084 train / 110 holdout
+inventories: 480 grapheme segments, 759 phone segments
+em iter 1: 451 distinct pairs
+em iter 2: 245 distinct pairs
+em iter 3: 232 distinct pairs
+em iter 4: 227 distinct pairs
+em iter 5: 225 distinct pairs
+em iter 6: 225 distinct pairs
+em iter 7: 225 distinct pairs
+em iter 8: 225 distinct pairs
+joint tokens: 227
+ngram entries: 31156
+states: 26299, arcs: 31156 (+26298 backoff)
+wrote staging/afr/wf-g2p.fst (1237262 bytes) in 0.3s
+eval: exact 64.5%, PER 10.0%, coverage 100.0%

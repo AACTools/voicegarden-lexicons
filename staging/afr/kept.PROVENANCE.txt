@@ -1,0 +1,8 @@
+kept.tsv: rows of the lexicon that the sources beside it no longer yield as they stand.
+This lexicon was first made in November 2026 by a run that kept capital letters in its
+headwords (A, AWB, Aarde); harvested again since, those spellings come back
+lowercased, and merge_sources.py lowercases Latin-script keys as it does for every language.
+They are kept so that a word with no lowercase form in the sources is not lost; where the
+sources hold the lowercase form, that row wins. Written out on 2026-11-30 from the merged.tsv
+of the time, 105 rows, so that the recipe reproduces the lexicon
+(scripts/audit_lexicon_recipes.py).

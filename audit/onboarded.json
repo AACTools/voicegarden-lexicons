@@ -1,4 +1,51 @@
 {
+ "abk": {
+  "date": "2026-11-29",
+  "entries": 1681,
+  "holdout": {
+   "g2p": {
+    "coverage": 98.0,
+    "exact": 67.3,
+    "per": 8.3
+   },
+   "p2g": {
+    "cer": 49.9,
+    "coverage": 91.8,
+    "exact": 0.0
+   }
+  },
+  "name": "Abkhaz",
+  "rows": 1048,
+  "status": "onboarded",
+  "with_pronunciation": 1061
+ },
+ "ace": {
+  "date": "2026-11-29",
+  "entries": 661,
+  "name": "Acehnese",
+  "rows": 315,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 353
+ },
+ "acn": {
+  "date": "2026-11-29",
+  "entries": 559,
+  "name": "Achang",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1
+ },
+ "acy": {
+  "date": "2026-11-29",
+  "entries": 440,
+  "name": "Cypriot Arabic",
+  "rows": 2,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 2
+ },
  "ady": {
   "date": "2026-11-29",
   "entries": 6343,
@@ -19,11 +66,60 @@
   "status": "onboarded",
   "with_pronunciation": 5462
  },
+ "aeb": {
+  "date": "2026-11-29",
+  "entries": 857,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 13.3,
+    "per": 40.9
+   },
+   "p2g": {
+    "cer": 56.0,
+    "coverage": 86.7,
+    "exact": 6.7
+   }
+  },
+  "name": "Tunisian Arabic",
+  "rows": 606,
+  "status": "onboarded",
+  "with_pronunciation": 805
+ },
+ "afb": {
+  "date": "2026-11-29",
+  "entries": 830,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 0.0,
+    "per": 46.0
+   },
+   "p2g": {
+    "cer": 70.0,
+    "coverage": 93.1,
+    "exact": 0.0
+   }
+  },
+  "name": "Gulf Arabic",
+  "rows": 573,
+  "status": "onboarded",
+  "with_pronunciation": 713
+ },
  "aht": {
   "date": "2026-11-29",
   "entries": 5719,
   "name": "Ahtna",
   "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "aig": {
+  "date": "2026-11-29",
+  "entries": 628,
+  "name": "Antigua and Barbuda Creole English",
+  "rows": 3,
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 3
@@ -47,6 +143,196 @@
   "rows": 5095,
   "status": "onboarded",
   "with_pronunciation": 7032
+ },
+ "ain": {
+  "date": "2026-11-29",
+  "entries": 2078,
+  "holdout": {
+   "g2p": {
+    "coverage": 96.9,
+    "exact": 34.4,
+    "per": 22.6
+   },
+   "p2g": {
+    "cer": 49.4,
+    "coverage": 90.6,
+    "exact": 34.4
+   }
+  },
+  "name": "Ainu",
+  "rows": 630,
+  "status": "onboarded",
+  "with_pronunciation": 713
+ },
+ "aka": {
+  "date": "2026-11-29",
+  "entries": 2005,
+  "name": "Akan",
+  "rows": 28,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 44
+ },
+ "akk": {
+  "date": "2026-11-29",
+  "entries": 1353,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 42.9,
+    "per": 9.3
+   },
+   "p2g": {
+    "cer": 42.5,
+    "coverage": 97.1,
+    "exact": 2.9
+   }
+  },
+  "name": "Akkadian",
+  "rows": 708,
+  "status": "onboarded",
+  "with_pronunciation": 759
+ },
+ "alt": {
+  "date": "2026-11-29",
+  "entries": 1925,
+  "name": "Southern Altai",
+  "rows": 54,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 63
+ },
+ "amf": {
+  "date": "2026-11-29",
+  "entries": 669,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 90.0,
+    "per": 3.3
+   },
+   "p2g": {
+    "cer": 54.6,
+    "coverage": 100.0,
+    "exact": 0.0
+   }
+  },
+  "name": "Hamer-Banna",
+  "rows": 602,
+  "status": "onboarded",
+  "with_pronunciation": 656
+ },
+ "amh": {
+  "date": "2026-11-29",
+  "entries": 2477,
+  "name": "Amharic",
+  "rows": 416,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 491
+ },
+ "ami": {
+  "date": "2026-11-29",
+  "entries": 896,
+  "name": "Amis",
+  "rows": 14,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 18
+ },
+ "apc": {
+  "date": "2026-11-29",
+  "entries": 961,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 11.5,
+    "per": 39.0
+   },
+   "p2g": {
+    "cer": 64.9,
+    "coverage": 100.0,
+    "exact": 0.0
+   }
+  },
+  "name": "North Levantine Arabic",
+  "rows": 522,
+  "status": "onboarded",
+  "with_pronunciation": 659
+ },
+ "apw": {
+  "date": "2026-11-29",
+  "entries": 494,
+  "name": "Western Apache",
+  "rows": 153,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 167
+ },
+ "arn": {
+  "date": "2026-11-29",
+  "entries": 912,
+  "name": "Mapudungun",
+  "rows": 24,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 26
+ },
+ "arz": {
+  "date": "2026-11-29",
+  "entries": 1575,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 12.0,
+    "per": 44.7
+   },
+   "p2g": {
+    "cer": 64.8,
+    "coverage": 90.0,
+    "exact": 4.0
+   }
+  },
+  "name": "Egyptian Arabic",
+  "rows": 991,
+  "status": "onboarded",
+  "with_pronunciation": 1297
+ },
+ "atv": {
+  "date": "2026-11-29",
+  "entries": 1259,
+  "name": "Northern Altai",
+  "rows": 10,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 11
+ },
+ "ava": {
+  "date": "2026-11-29",
+  "entries": 565,
+  "name": "Avar",
+  "rows": 90,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 104
+ },
+ "awg": {
+  "date": "2026-11-29",
+  "entries": 495,
+  "name": "Anguthimri",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "axm": {
+  "date": "2026-11-29",
+  "entries": 478,
+  "name": "Middle Armenian",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
  },
  "aze": {
   "date": "2026-11-29",
@@ -88,6 +374,62 @@
   "status": "onboarded",
   "with_pronunciation": 2838
  },
+ "bal": {
+  "date": "2026-11-29",
+  "entries": 472,
+  "name": "Baluchi",
+  "rows": 52,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 81
+ },
+ "bam": {
+  "date": "2026-11-29",
+  "entries": 791,
+  "name": "Bambara",
+  "rows": 77,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 89
+ },
+ "ban": {
+  "date": "2026-11-29",
+  "entries": 1646,
+  "name": "Balinese",
+  "rows": 309,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 435
+ },
+ "bbj": {
+  "date": "2026-11-29",
+  "entries": 675,
+  "name": "Ghomala'",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "bbl": {
+  "date": "2026-11-29",
+  "entries": 563,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 24.0,
+    "per": 19.1
+   },
+   "p2g": {
+    "cer": 53.8,
+    "coverage": 64.0,
+    "exact": 4.0
+   }
+  },
+  "name": "Bats",
+  "rows": 507,
+  "status": "onboarded",
+  "with_pronunciation": 521
+ },
  "bel": {
   "date": "2026-11-29",
   "entries": 11053,
@@ -107,6 +449,73 @@
   "rows": 10140,
   "status": "onboarded",
   "with_pronunciation": 10877
+ },
+ "bew": {
+  "date": "2026-11-29",
+  "entries": 511,
+  "name": "Betawi",
+  "rows": 245,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 312
+ },
+ "blc": {
+  "date": "2026-11-29",
+  "entries": 814,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 69.4,
+    "per": 7.5
+   },
+   "p2g": {
+    "cer": 51.5,
+    "coverage": 91.7,
+    "exact": 2.8
+   }
+  },
+  "name": "Nuxalk",
+  "rows": 713,
+  "status": "onboarded",
+  "with_pronunciation": 765
+ },
+ "bni": {
+  "date": "2026-11-29",
+  "entries": 455,
+  "name": "Bangi",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "bre": {
+  "date": "2026-11-29",
+  "entries": 2336,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 10.9,
+    "per": 34.7
+   },
+   "p2g": {
+    "cer": 57.8,
+    "coverage": 95.7,
+    "exact": 0.0
+   }
+  },
+  "name": "Breton",
+  "rows": 929,
+  "status": "onboarded",
+  "with_pronunciation": 1007
+ },
+ "bua": {
+  "date": "2026-11-29",
+  "entries": 602,
+  "name": "Buryat",
+  "rows": 208,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 221
  },
  "bul": {
   "date": "2026-11-29",
@@ -128,6 +537,118 @@
   "status": "onboarded",
   "with_pronunciation": 52130
  },
+ "cbk": {
+  "date": "2026-11-29",
+  "entries": 1576,
+  "holdout": {
+   "g2p": {
+    "coverage": 97.1,
+    "exact": 32.4,
+    "per": 24.9
+   },
+   "p2g": {
+    "cer": 44.4,
+    "coverage": 97.1,
+    "exact": 5.9
+   }
+  },
+  "name": "Chavacano",
+  "rows": 670,
+  "status": "onboarded",
+  "with_pronunciation": 721
+ },
+ "che": {
+  "date": "2026-11-29",
+  "entries": 1133,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 40.7,
+    "per": 20.2
+   },
+   "p2g": {
+    "cer": 61.7,
+    "coverage": 70.4,
+    "exact": 0.0
+   }
+  },
+  "name": "Chechen",
+  "rows": 547,
+  "status": "onboarded",
+  "with_pronunciation": 587
+ },
+ "chg": {
+  "date": "2026-11-29",
+  "entries": 599,
+  "name": "Chagatai",
+  "rows": 4,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 8
+ },
+ "chk": {
+  "date": "2026-11-29",
+  "entries": 851,
+  "name": "Chuukese",
+  "rows": 9,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 11
+ },
+ "chl": {
+  "date": "2026-11-29",
+  "entries": 552,
+  "name": "Cahuilla",
+  "rows": 7,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 7
+ },
+ "cho": {
+  "date": "2026-11-29",
+  "entries": 996,
+  "name": "Choctaw",
+  "rows": 142,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 176
+ },
+ "chr": {
+  "date": "2026-11-29",
+  "entries": 2150,
+  "name": "Cherokee",
+  "rows": 221,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 236
+ },
+ "chu": {
+  "date": "2026-11-29",
+  "entries": 4635,
+  "name": "Old Church Slavonic",
+  "rows": 28,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 33
+ },
+ "chv": {
+  "date": "2026-11-29",
+  "entries": 1249,
+  "name": "Chuvash",
+  "rows": 188,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 248
+ },
+ "cic": {
+  "date": "2026-11-29",
+  "entries": 1103,
+  "name": "Chickasaw",
+  "rows": 442,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 601
+ },
  "cim": {
   "date": "2026-11-29",
   "entries": 4148,
@@ -136,6 +657,55 @@
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 31
+ },
+ "ckb": {
+  "date": "2026-11-29",
+  "entries": 1453,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 69.6,
+    "per": 11.6
+   },
+   "p2g": {
+    "cer": 55.9,
+    "coverage": 96.4,
+    "exact": 0.0
+   }
+  },
+  "name": "Central Kurdish",
+  "rows": 1118,
+  "status": "onboarded",
+  "with_pronunciation": 1164
+ },
+ "ckv": {
+  "date": "2026-11-29",
+  "entries": 848,
+  "name": "Kavalan",
+  "rows": 6,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 6
+ },
+ "cop": {
+  "date": "2026-11-29",
+  "entries": 3300,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 32.3,
+    "per": 27.1
+   },
+   "p2g": {
+    "cer": 61.7,
+    "coverage": 93.5,
+    "exact": 9.7
+   }
+  },
+  "name": "Coptic",
+  "rows": 628,
+  "status": "onboarded",
+  "with_pronunciation": 767
  },
  "cor": {
   "date": "2026-11-29",
@@ -157,6 +727,15 @@
   "status": "onboarded",
   "with_pronunciation": 1557
  },
+ "cos": {
+  "date": "2026-11-29",
+  "entries": 1012,
+  "name": "Corsican",
+  "rows": 484,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 568
+ },
  "crh": {
   "date": "2026-11-29",
   "entries": 4783,
@@ -165,6 +744,261 @@
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 18
+ },
+ "cub": {
+  "date": "2026-11-29",
+  "entries": 674,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 54.5,
+    "per": 7.8
+   },
+   "p2g": {
+    "cer": 48.5,
+    "coverage": 100.0,
+    "exact": 3.0
+   }
+  },
+  "name": "Cubeo",
+  "rows": 656,
+  "status": "onboarded",
+  "with_pronunciation": 669
+ },
+ "dak": {
+  "date": "2026-11-29",
+  "entries": 687,
+  "name": "Dakota",
+  "rows": 94,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 109
+ },
+ "dlm": {
+  "date": "2026-11-29",
+  "entries": 1224,
+  "name": "Dalmatian",
+  "rows": 185,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 192
+ },
+ "dum": {
+  "date": "2026-11-29",
+  "entries": 2342,
+  "name": "Middle Dutch",
+  "rows": 197,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 262
+ },
+ "duo": {
+  "date": "2026-11-29",
+  "entries": 704,
+  "name": "Dupaningan Agta",
+  "rows": 38,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 38
+ },
+ "egl": {
+  "date": "2026-11-29",
+  "entries": 3364,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 66.4,
+    "per": 8.4
+   },
+   "p2g": {
+    "cer": 51.4,
+    "coverage": 88.5,
+    "exact": 2.5
+   }
+  },
+  "name": "Emilian",
+  "rows": 2433,
+  "status": "onboarded",
+  "with_pronunciation": 2620
+ },
+ "ett": {
+  "date": "2026-11-29",
+  "entries": 498,
+  "name": "Etruscan",
+  "rows": 237,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 242
+ },
+ "eve": {
+  "date": "2026-11-29",
+  "entries": 734,
+  "name": "Even",
+  "rows": 8,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 8
+ },
+ "evn": {
+  "date": "2026-11-29",
+  "entries": 643,
+  "name": "Evenki",
+  "rows": 148,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 176
+ },
+ "ewe": {
+  "date": "2026-11-29",
+  "entries": 690,
+  "name": "Ewe",
+  "rows": 247,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 281
+ },
+ "fax": {
+  "date": "2026-11-29",
+  "entries": 931,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 44.1,
+    "per": 12.7
+   },
+   "p2g": {
+    "cer": 37.7,
+    "coverage": 97.1,
+    "exact": 5.9
+   }
+  },
+  "name": "Fala",
+  "rows": 672,
+  "status": "onboarded",
+  "with_pronunciation": 817
+ },
+ "fij": {
+  "date": "2026-11-29",
+  "entries": 747,
+  "name": "Fijian",
+  "rows": 47,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 76
+ },
+ "frm": {
+  "date": "2026-11-29",
+  "entries": 4956,
+  "name": "Middle French",
+  "rows": 73,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 80
+ },
+ "frp": {
+  "date": "2026-11-29",
+  "entries": 2762,
+  "name": "Franco-Provençal",
+  "rows": 251,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 251
+ },
+ "frr": {
+  "date": "2026-11-29",
+  "entries": 1546,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 34.6,
+    "per": 21.0
+   },
+   "p2g": {
+    "cer": 56.7,
+    "coverage": 76.9,
+    "exact": 3.8
+   }
+  },
+  "name": "North Frisian",
+  "rows": 527,
+  "status": "onboarded",
+  "with_pronunciation": 559
+ },
+ "ful": {
+  "date": "2026-11-29",
+  "entries": 1992,
+  "name": "Fula",
+  "rows": 40,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 42
+ },
+ "fur": {
+  "date": "2026-11-29",
+  "entries": 2098,
+  "name": "Friulian",
+  "rows": 182,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 195
+ },
+ "gag": {
+  "date": "2026-11-29",
+  "entries": 1110,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 51.9,
+    "per": 8.4
+   },
+   "p2g": {
+    "cer": 41.7,
+    "coverage": 100.0,
+    "exact": 3.7
+   }
+  },
+  "name": "Gagauz",
+  "rows": 545,
+  "status": "onboarded",
+  "with_pronunciation": 689
+ },
+ "gez": {
+  "date": "2026-11-29",
+  "entries": 527,
+  "name": "Ge'ez",
+  "rows": 7,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 7
+ },
+ "gho": {
+  "date": "2026-11-29",
+  "entries": 1629,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 79.0,
+    "per": 5.6
+   },
+   "p2g": {
+    "cer": 31.1,
+    "coverage": 100.0,
+    "exact": 27.2
+   }
+  },
+  "name": "Ghomara",
+  "rows": 1612,
+  "status": "onboarded",
+  "with_pronunciation": 1628
+ },
+ "gld": {
+  "date": "2026-11-29",
+  "entries": 599,
+  "name": "Nanai",
+  "rows": 100,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 114
  },
  "glv": {
   "date": "2026-11-29",
@@ -186,6 +1020,252 @@
   "status": "onboarded",
   "with_pronunciation": 814
  },
+ "gmy": {
+  "date": "2026-11-29",
+  "entries": 568,
+  "name": "Mycenaean Greek",
+  "rows": 75,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 117
+ },
+ "goh": {
+  "date": "2026-11-29",
+  "entries": 3744,
+  "name": "Old High German",
+  "rows": 262,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 292
+ },
+ "grt": {
+  "date": "2026-11-29",
+  "entries": 1114,
+  "name": "Garo",
+  "rows": 37,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 48
+ },
+ "gsw": {
+  "date": "2026-11-29",
+  "entries": 2673,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 34.6,
+    "per": 24.3
+   },
+   "p2g": {
+    "cer": 59.9,
+    "coverage": 92.3,
+    "exact": 0.0
+   }
+  },
+  "name": "Alemannic German",
+  "rows": 522,
+  "status": "onboarded",
+  "with_pronunciation": 555
+ },
+ "gug": {
+  "date": "2026-11-29",
+  "entries": 959,
+  "name": "Paraguayan Guarani",
+  "rows": 433,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 462
+ },
+ "gun": {
+  "date": "2026-11-29",
+  "entries": 399,
+  "name": "Mbya Guarani",
+  "rows": 28,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 40
+ },
+ "guw": {
+  "date": "2026-11-29",
+  "entries": 808,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 26.7,
+    "per": 32.7
+   },
+   "p2g": {
+    "cer": 47.8,
+    "coverage": 90.0,
+    "exact": 23.3
+   }
+  },
+  "name": "Gun",
+  "rows": 605,
+  "status": "onboarded",
+  "with_pronunciation": 785
+ },
+ "gwt": {
+  "date": "2026-11-29",
+  "entries": 961,
+  "name": "Gawar-Bati",
+  "rows": 3,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "hil": {
+  "date": "2026-11-29",
+  "entries": 2235,
+  "name": "Hiligaynon",
+  "rows": 493,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 602
+ },
+ "hit": {
+  "date": "2026-11-29",
+  "entries": 515,
+  "name": "Hittite",
+  "rows": 3,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "hnn": {
+  "date": "2026-11-29",
+  "entries": 520,
+  "name": "Hanunoo",
+  "rows": 401,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 469
+ },
+ "huu": {
+  "date": "2026-11-29",
+  "entries": 644,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 77.8,
+    "per": 5.0
+   },
+   "p2g": {
+    "cer": 46.1,
+    "coverage": 96.3,
+    "exact": 0.0
+   }
+  },
+  "name": "Murui Huitoto",
+  "rows": 548,
+  "status": "onboarded",
+  "with_pronunciation": 616
+ },
+ "iba": {
+  "date": "2026-11-29",
+  "entries": 1266,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 45.9,
+    "per": 16.3
+   },
+   "p2g": {
+    "cer": 53.5,
+    "coverage": 97.3,
+    "exact": 2.7
+   }
+  },
+  "name": "Iban",
+  "rows": 747,
+  "status": "onboarded",
+  "with_pronunciation": 871
+ },
+ "iku": {
+  "date": "2026-11-29",
+  "entries": 532,
+  "name": "Inuktitut",
+  "rows": 14,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 15
+ },
+ "ina": {
+  "date": "2026-11-29",
+  "entries": 3921,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 33.3,
+    "per": 19.4
+   },
+   "p2g": {
+    "cer": 41.5,
+    "coverage": 92.6,
+    "exact": 11.1
+   }
+  },
+  "name": "Interlingua",
+  "rows": 542,
+  "status": "onboarded",
+  "with_pronunciation": 565
+ },
+ "inh": {
+  "date": "2026-11-29",
+  "entries": 646,
+  "name": "Ingush",
+  "rows": 316,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 333
+ },
+ "ipk": {
+  "date": "2026-11-29",
+  "entries": 932,
+  "name": "Inupiaq",
+  "rows": 23,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 23
+ },
+ "ist": {
+  "date": "2026-11-29",
+  "entries": 1078,
+  "name": "Istriot",
+  "rows": 21,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 22
+ },
+ "jam": {
+  "date": "2026-11-29",
+  "entries": 1140,
+  "name": "Jamaican Creole",
+  "rows": 391,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 558
+ },
+ "jje": {
+  "date": "2026-11-29",
+  "entries": 1314,
+  "holdout": {
+   "g2p": {
+    "coverage": 86.4,
+    "exact": 13.6,
+    "per": 36.3
+   },
+   "p2g": {
+    "cer": 71.1,
+    "coverage": 49.2,
+    "exact": 0.0
+   }
+  },
+  "name": "Jeju",
+  "rows": 1187,
+  "status": "onboarded",
+  "with_pronunciation": 1274
+ },
  "jpn": {
   "date": "2026-11-29",
   "entries": 200030,
@@ -206,6 +1286,414 @@
   "status": "onboarded",
   "with_pronunciation": 75824
  },
+ "kas": {
+  "date": "2026-11-29",
+  "entries": 2391,
+  "holdout": {
+   "g2p": {
+    "coverage": 97.0,
+    "exact": 59.7,
+    "per": 20.2
+   },
+   "p2g": {
+    "cer": 42.3,
+    "coverage": 89.6,
+    "exact": 31.3
+   }
+  },
+  "name": "Kashmiri",
+  "rows": 1343,
+  "status": "onboarded",
+  "with_pronunciation": 1685
+ },
+ "kaw": {
+  "date": "2026-11-29",
+  "entries": 2348,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 82.4,
+    "per": 3.2
+   },
+   "p2g": {
+    "cer": 48.4,
+    "coverage": 98.0,
+    "exact": 5.9
+   }
+  },
+  "name": "Old Javanese",
+  "rows": 1022,
+  "status": "onboarded",
+  "with_pronunciation": 1338
+ },
+ "kbd": {
+  "date": "2026-11-29",
+  "entries": 1439,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 64.4,
+    "per": 9.3
+   },
+   "p2g": {
+    "cer": 47.7,
+    "coverage": 93.3,
+    "exact": 4.4
+   }
+  },
+  "name": "East Circassian",
+  "rows": 908,
+  "status": "onboarded",
+  "with_pronunciation": 946
+ },
+ "kea": {
+  "date": "2026-11-29",
+  "entries": 1112,
+  "name": "Kabuverdianu",
+  "rows": 17,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 17
+ },
+ "ket": {
+  "date": "2026-11-29",
+  "entries": 993,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 27.8,
+    "per": 46.6
+   },
+   "p2g": {
+    "cer": 57.0,
+    "coverage": 83.3,
+    "exact": 0.0
+   }
+  },
+  "name": "Ket",
+  "rows": 721,
+  "status": "onboarded",
+  "with_pronunciation": 974
+ },
+ "khb": {
+  "date": "2026-11-29",
+  "entries": 738,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 50.0,
+    "per": 15.2
+   },
+   "p2g": {
+    "cer": 41.1,
+    "coverage": 80.8,
+    "exact": 11.5
+   }
+  },
+  "name": "Lü",
+  "rows": 529,
+  "status": "onboarded",
+  "with_pronunciation": 636
+ },
+ "kin": {
+  "date": "2026-11-29",
+  "entries": 668,
+  "name": "Rwanda-Rundi",
+  "rows": 11,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 12
+ },
+ "kir": {
+  "date": "2026-11-29",
+  "entries": 4122,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 35.3,
+    "per": 16.2
+   },
+   "p2g": {
+    "cer": 49.5,
+    "coverage": 96.1,
+    "exact": 2.0
+   }
+  },
+  "name": "Kyrgyz",
+  "rows": 1049,
+  "status": "onboarded",
+  "with_pronunciation": 1158
+ },
+ "kjh": {
+  "date": "2026-11-29",
+  "entries": 452,
+  "name": "Khakas",
+  "rows": 60,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 64
+ },
+ "kld": {
+  "date": "2026-11-29",
+  "entries": 625,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 37.0,
+    "per": 15.0
+   },
+   "p2g": {
+    "cer": 48.2,
+    "coverage": 100.0,
+    "exact": 3.7
+   }
+  },
+  "name": "Gamilaraay",
+  "rows": 531,
+  "status": "onboarded",
+  "with_pronunciation": 555
+ },
+ "klj": {
+  "date": "2026-11-29",
+  "entries": 2028,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 33.3,
+    "per": 19.0
+   },
+   "p2g": {
+    "cer": 48.4,
+    "coverage": 93.8,
+    "exact": 4.2
+   }
+  },
+  "name": "Khalaj",
+  "rows": 954,
+  "status": "onboarded",
+  "with_pronunciation": 1086
+ },
+ "kls": {
+  "date": "2026-11-29",
+  "entries": 578,
+  "name": "Kalasha",
+  "rows": 58,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 62
+ },
+ "klw": {
+  "date": "2026-11-29",
+  "entries": 596,
+  "name": "Lindu",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "kne": {
+  "date": "2026-11-29",
+  "entries": 970,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 29.3,
+    "per": 18.5
+   },
+   "p2g": {
+    "cer": 50.1,
+    "coverage": 90.2,
+    "exact": 7.3
+   }
+  },
+  "name": "Kankanaey",
+  "rows": 827,
+  "status": "onboarded",
+  "with_pronunciation": 964
+ },
+ "kok": {
+  "date": "2026-11-29",
+  "entries": 1298,
+  "holdout": {
+   "g2p": {
+    "coverage": 97.6,
+    "exact": 40.5,
+    "per": 21.5
+   },
+   "p2g": {
+    "cer": 56.4,
+    "coverage": 92.9,
+    "exact": 4.8
+   }
+  },
+  "name": "Konkani",
+  "rows": 834,
+  "status": "onboarded",
+  "with_pronunciation": 876
+ },
+ "kpv": {
+  "date": "2026-11-29",
+  "entries": 1162,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 61.7,
+    "per": 9.6
+   },
+   "p2g": {
+    "cer": 65.5,
+    "coverage": 89.4,
+    "exact": 0.0
+   }
+  },
+  "name": "Komi-Zyrian",
+  "rows": 953,
+  "status": "onboarded",
+  "with_pronunciation": 1131
+ },
+ "krl": {
+  "date": "2026-11-29",
+  "entries": 1171,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 55.6,
+    "per": 10.7
+   },
+   "p2g": {
+    "cer": 62.6,
+    "coverage": 100.0,
+    "exact": 0.0
+   }
+  },
+  "name": "Karelian",
+  "rows": 721,
+  "status": "onboarded",
+  "with_pronunciation": 794
+ },
+ "ksw": {
+  "date": "2026-11-29",
+  "entries": 1200,
+  "name": "S'gaw Karen",
+  "rows": 184,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 215
+ },
+ "kum": {
+  "date": "2026-11-29",
+  "entries": 1525,
+  "name": "Kumyk",
+  "rows": 10,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 10
+ },
+ "kxd": {
+  "date": "2026-11-29",
+  "entries": 459,
+  "name": "Brunei Malay",
+  "rows": 324,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 367
+ },
+ "kyj": {
+  "date": "2026-11-29",
+  "entries": 919,
+  "name": "Karao",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1
+ },
+ "lad": {
+  "date": "2026-11-29",
+  "entries": 2762,
+  "name": "Ladino",
+  "rows": 186,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 216
+ },
+ "lao": {
+  "date": "2026-11-29",
+  "entries": 2751,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 54.3,
+    "per": 11.0
+   },
+   "p2g": {
+    "cer": 47.5,
+    "coverage": 99.1,
+    "exact": 11.2
+   }
+  },
+  "name": "Lao",
+  "rows": 2317,
+  "status": "onboarded",
+  "with_pronunciation": 2691
+ },
+ "lat": {
+  "date": "2026-11-29",
+  "entries": 893463,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 61.6,
+    "per": 8.4
+   },
+   "p2g": {
+    "cer": 39.6,
+    "coverage": 99.6,
+    "exact": 27.2
+   }
+  },
+  "name": "Latin",
+  "rows": 72783,
+  "status": "onboarded",
+  "with_pronunciation": 85850
+ },
+ "lij": {
+  "date": "2026-11-29",
+  "entries": 2102,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 40.9,
+    "per": 15.8
+   },
+   "p2g": {
+    "cer": 54.6,
+    "coverage": 97.7,
+    "exact": 4.5
+   }
+  },
+  "name": "Ligurian",
+  "rows": 886,
+  "status": "onboarded",
+  "with_pronunciation": 1121
+ },
+ "lin": {
+  "date": "2026-11-29",
+  "entries": 1608,
+  "name": "Lingala",
+  "rows": 60,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 63
+ },
+ "lkt": {
+  "date": "2026-11-29",
+  "entries": 890,
+  "name": "Lakota",
+  "rows": 78,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 83
+ },
  "lld": {
   "date": "2026-11-29",
   "entries": 6155,
@@ -214,6 +1702,109 @@
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 32
+ },
+ "lmo": {
+  "date": "2026-11-29",
+  "entries": 926,
+  "name": "Lombard",
+  "rows": 452,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 502
+ },
+ "lou": {
+  "date": "2026-11-29",
+  "entries": 732,
+  "name": "Louisiana Creole",
+  "rows": 277,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 340
+ },
+ "ltg": {
+  "date": "2026-11-29",
+  "entries": 609,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 50.0,
+    "per": 16.9
+   },
+   "p2g": {
+    "cer": 54.6,
+    "coverage": 84.6,
+    "exact": 0.0
+   }
+  },
+  "name": "Latgalian",
+  "rows": 521,
+  "status": "onboarded",
+  "with_pronunciation": 541
+ },
+ "lud": {
+  "date": "2026-11-29",
+  "entries": 663,
+  "name": "Ludian",
+  "rows": 37,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 40
+ },
+ "lus": {
+  "date": "2026-11-29",
+  "entries": 781,
+  "name": "Mizo",
+  "rows": 11,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 17
+ },
+ "lut": {
+  "date": "2026-11-29",
+  "entries": 873,
+  "name": "Lushootseed",
+  "rows": 92,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 98
+ },
+ "lzz": {
+  "date": "2026-11-29",
+  "entries": 3179,
+  "name": "Laz",
+  "rows": 264,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 300
+ },
+ "mag": {
+  "date": "2026-11-29",
+  "entries": 835,
+  "name": "Magahi",
+  "rows": 2,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 2
+ },
+ "mah": {
+  "date": "2026-11-29",
+  "entries": 1433,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 55.8,
+    "per": 16.3
+   },
+   "p2g": {
+    "cer": 45.5,
+    "coverage": 98.1,
+    "exact": 19.2
+   }
+  },
+  "name": "Marshallese",
+  "rows": 1057,
+  "status": "onboarded",
+  "with_pronunciation": 1352
  },
  "mak": {
   "date": "2026-11-29",
@@ -235,6 +1826,73 @@
   "status": "onboarded",
   "with_pronunciation": 2064
  },
+ "mch": {
+  "date": "2026-11-29",
+  "entries": 2109,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 73.5,
+    "per": 7.2
+   },
+   "p2g": {
+    "cer": 48.7,
+    "coverage": 99.0,
+    "exact": 2.0
+   }
+  },
+  "name": "Ye'kwana",
+  "rows": 1965,
+  "status": "onboarded",
+  "with_pronunciation": 2108
+ },
+ "mdf": {
+  "date": "2026-11-29",
+  "entries": 2566,
+  "name": "Moksha",
+  "rows": 338,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 386
+ },
+ "mfe": {
+  "date": "2026-11-29",
+  "entries": 1819,
+  "name": "Mauritian Creole",
+  "rows": 313,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 386
+ },
+ "mga": {
+  "date": "2026-11-29",
+  "entries": 794,
+  "name": "Middle Irish",
+  "rows": 359,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 396
+ },
+ "mhr": {
+  "date": "2026-11-29",
+  "entries": 1409,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 31.6,
+    "per": 15.2
+   },
+   "p2g": {
+    "cer": 47.9,
+    "coverage": 89.5,
+    "exact": 2.6
+   }
+  },
+  "name": "Eastern Mari",
+  "rows": 770,
+  "status": "onboarded",
+  "with_pronunciation": 990
+ },
  "mkd": {
   "date": "2026-11-29",
   "entries": 68930,
@@ -254,6 +1912,156 @@
   "rows": 63424,
   "status": "onboarded",
   "with_pronunciation": 68444
+ },
+ "mkj": {
+  "date": "2026-11-29",
+  "entries": 2193,
+  "name": "Mokilese",
+  "rows": 131,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 153
+ },
+ "mlg": {
+  "date": "2026-11-29",
+  "entries": 3912,
+  "name": "Malagasy",
+  "rows": 220,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 267
+ },
+ "mnc": {
+  "date": "2026-11-29",
+  "entries": 2660,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 98.7,
+    "per": 0.2
+   },
+   "p2g": {
+    "cer": 42.5,
+    "coverage": 100.0,
+    "exact": 1.3
+   }
+  },
+  "name": "Manchu",
+  "rows": 1562,
+  "status": "onboarded",
+  "with_pronunciation": 2053
+ },
+ "mni": {
+  "date": "2026-11-29",
+  "entries": 898,
+  "name": "Manipuri",
+  "rows": 384,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 540
+ },
+ "moh": {
+  "date": "2026-11-29",
+  "entries": 873,
+  "name": "Mohawk",
+  "rows": 14,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 30
+ },
+ "mqs": {
+  "date": "2026-11-29",
+  "entries": 896,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 35.0,
+    "per": 20.5
+   },
+   "p2g": {
+    "cer": 54.6,
+    "coverage": 95.0,
+    "exact": 2.5
+   }
+  },
+  "name": "West Makian",
+  "rows": 807,
+  "status": "onboarded",
+  "with_pronunciation": 893
+ },
+ "mrw": {
+  "date": "2026-11-29",
+  "entries": 1067,
+  "name": "Maranao",
+  "rows": 3,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "mwl": {
+  "date": "2026-11-29",
+  "entries": 671,
+  "name": "Mirandese",
+  "rows": 250,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 284
+ },
+ "mww": {
+  "date": "2026-11-29",
+  "entries": 1057,
+  "name": "White Hmong",
+  "rows": 492,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1031
+ },
+ "myv": {
+  "date": "2026-11-29",
+  "entries": 1071,
+  "name": "Erzya",
+  "rows": 288,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 315
+ },
+ "mzn": {
+  "date": "2026-11-29",
+  "entries": 475,
+  "name": "Mazanderani",
+  "rows": 46,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 50
+ },
+ "mzs": {
+  "date": "2026-11-29",
+  "entries": 756,
+  "name": "Macanese",
+  "rows": 269,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 322
+ },
+ "nap": {
+  "date": "2026-11-29",
+  "entries": 1619,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 25.9,
+    "per": 24.2
+   },
+   "p2g": {
+    "cer": 54.5,
+    "coverage": 100.0,
+    "exact": 0.0
+   }
+  },
+  "name": "Neapolitan",
+  "rows": 530,
+  "status": "onboarded",
+  "with_pronunciation": 583
  },
  "nav": {
   "date": "2026-11-29",
@@ -275,6 +2083,145 @@
   "status": "onboarded",
   "with_pronunciation": 1446
  },
+ "nbl": {
+  "date": "2026-11-29",
+  "entries": 655,
+  "name": "Southern Ndebele",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "nch": {
+  "date": "2026-11-29",
+  "entries": 779,
+  "name": "Central Huasteca Nahuatl",
+  "rows": 67,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 68
+ },
+ "nci": {
+  "date": "2026-11-29",
+  "entries": 4697,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 24.8,
+    "per": 22.4
+   },
+   "p2g": {
+    "cer": 35.3,
+    "coverage": 98.3,
+    "exact": 10.3
+   }
+  },
+  "name": "Classical Nahuatl",
+  "rows": 2330,
+  "status": "onboarded",
+  "with_pronunciation": 2558
+ },
+ "nde": {
+  "date": "2026-11-29",
+  "entries": 510,
+  "name": "Northern Ndebele",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "nds": {
+  "date": "2026-11-29",
+  "entries": 2322,
+  "name": "Low German",
+  "rows": 364,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 415
+ },
+ "ngh": {
+  "date": "2026-11-29",
+  "entries": 447,
+  "name": "Nǀuu",
+  "rows": 271,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 326
+ },
+ "nhe": {
+  "date": "2026-11-29",
+  "entries": 655,
+  "name": "Eastern Huasteca Nahuatl",
+  "rows": 25,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 25
+ },
+ "nhg": {
+  "date": "2026-11-29",
+  "entries": 565,
+  "name": "Tetelcingo Nahuatl",
+  "rows": 321,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 322
+ },
+ "nhn": {
+  "date": "2026-11-29",
+  "entries": 1775,
+  "name": "Central Nahuatl",
+  "rows": 286,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 288
+ },
+ "niv": {
+  "date": "2026-11-29",
+  "entries": 727,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 96.9,
+    "per": 0.5
+   },
+   "p2g": {
+    "cer": 55.5,
+    "coverage": 90.6,
+    "exact": 0.0
+   }
+  },
+  "name": "Nivkh",
+  "rows": 644,
+  "status": "onboarded",
+  "with_pronunciation": 699
+ },
+ "njh": {
+  "date": "2026-11-29",
+  "entries": 512,
+  "name": "Lotha Naga",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "nog": {
+  "date": "2026-11-29",
+  "entries": 484,
+  "name": "Nogai",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1
+ },
+ "non": {
+  "date": "2026-11-29",
+  "entries": 11403,
+  "name": "Old Norse",
+  "rows": 369,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 405
+ },
  "nrf": {
   "date": "2026-11-29",
   "entries": 11614,
@@ -283,6 +2230,15 @@
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 157
+ },
+ "nup": {
+  "date": "2026-11-29",
+  "entries": 502,
+  "name": "Nupe",
+  "rows": 396,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 495
  },
  "oci": {
   "date": "2026-11-29",
@@ -304,6 +2260,89 @@
   "status": "onboarded",
   "with_pronunciation": 1194
  },
+ "odt": {
+  "date": "2026-11-29",
+  "entries": 1876,
+  "name": "Old Dutch",
+  "rows": 20,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 22
+ },
+ "ofs": {
+  "date": "2026-11-29",
+  "entries": 654,
+  "name": "Old Frisian",
+  "rows": 199,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 223
+ },
+ "oge": {
+  "date": "2026-11-29",
+  "entries": 730,
+  "name": "Old Georgian",
+  "rows": 12,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 13
+ },
+ "oji": {
+  "date": "2026-11-29",
+  "entries": 1601,
+  "name": "Ojibwe",
+  "rows": 152,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 161
+ },
+ "ojp": {
+  "date": "2026-11-29",
+  "entries": 534,
+  "name": "Old Japanese",
+  "rows": 3,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "okm": {
+  "date": "2026-11-29",
+  "entries": 1033,
+  "holdout": {
+   "g2p": {
+    "coverage": 58.6,
+    "exact": 3.4,
+    "per": 58.9
+   },
+   "p2g": {
+    "cer": 84.8,
+    "coverage": 48.3,
+    "exact": 0.0
+   }
+  },
+  "name": "Middle Korean",
+  "rows": 588,
+  "status": "onboarded",
+  "with_pronunciation": 635
+ },
+ "okz": {
+  "date": "2026-11-29",
+  "entries": 510,
+  "name": "Old Khmer",
+  "rows": 180,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 244
+ },
+ "olo": {
+  "date": "2026-11-29",
+  "entries": 615,
+  "name": "Livvi",
+  "rows": 299,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 342
+ },
  "ori": {
   "date": "2026-11-29",
   "entries": 2284,
@@ -324,6 +2363,138 @@
   "status": "onboarded",
   "with_pronunciation": 2249
  },
+ "orm": {
+  "date": "2026-11-29",
+  "entries": 1254,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 53.6,
+    "per": 22.3
+   },
+   "p2g": {
+    "cer": 59.7,
+    "coverage": 82.1,
+    "exact": 3.6
+   }
+  },
+  "name": "Oromo",
+  "rows": 554,
+  "status": "onboarded",
+  "with_pronunciation": 603
+ },
+ "osp": {
+  "date": "2026-11-29",
+  "entries": 1501,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 31.6,
+    "per": 14.6
+   },
+   "p2g": {
+    "cer": 52.2,
+    "coverage": 97.4,
+    "exact": 2.6
+   }
+  },
+  "name": "Old Spanish",
+  "rows": 750,
+  "status": "onboarded",
+  "with_pronunciation": 789
+ },
+ "oss": {
+  "date": "2026-11-29",
+  "entries": 914,
+  "name": "Ossetian",
+  "rows": 110,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 118
+ },
+ "osx": {
+  "date": "2026-11-29",
+  "entries": 2337,
+  "name": "Old Saxon",
+  "rows": 258,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 287
+ },
+ "ota": {
+  "date": "2026-11-29",
+  "entries": 10016,
+  "name": "Ottoman Turkish",
+  "rows": 330,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 395
+ },
+ "otk": {
+  "date": "2026-11-29",
+  "entries": 470,
+  "name": "Old Turkic",
+  "rows": 3,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "oui": {
+  "date": "2026-11-29",
+  "entries": 446,
+  "name": "Old Uyghur",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "ovd": {
+  "date": "2026-11-29",
+  "entries": 464,
+  "name": "Elfdalian",
+  "rows": 31,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 36
+ },
+ "pam": {
+  "date": "2026-11-29",
+  "entries": 1674,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 38.1,
+    "per": 24.6
+   },
+   "p2g": {
+    "cer": 50.6,
+    "coverage": 95.2,
+    "exact": 14.3
+   }
+  },
+  "name": "Kapampangan",
+  "rows": 839,
+  "status": "onboarded",
+  "with_pronunciation": 1083
+ },
+ "pap": {
+  "date": "2026-11-29",
+  "entries": 1056,
+  "name": "Papiamentu",
+  "rows": 20,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 23
+ },
+ "pdc": {
+  "date": "2026-11-29",
+  "entries": 2399,
+  "name": "Pennsylvania German",
+  "rows": 436,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 589
+ },
  "pdt": {
   "date": "2026-11-29",
   "entries": 4689,
@@ -332,6 +2503,138 @@
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 58
+ },
+ "peo": {
+  "date": "2026-11-29",
+  "entries": 587,
+  "name": "Old Persian",
+  "rows": 7,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 7
+ },
+ "pli": {
+  "date": "2026-11-29",
+  "entries": 10706,
+  "name": "Pali",
+  "rows": 16,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 19
+ },
+ "pms": {
+  "date": "2026-11-29",
+  "entries": 1066,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 37.0,
+    "per": 16.9
+   },
+   "p2g": {
+    "cer": 49.8,
+    "coverage": 100.0,
+    "exact": 6.5
+   }
+  },
+  "name": "Piedmontese",
+  "rows": 918,
+  "status": "onboarded",
+  "with_pronunciation": 952
+ },
+ "pon": {
+  "date": "2026-11-29",
+  "entries": 686,
+  "name": "Pohnpeian",
+  "rows": 205,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 271
+ },
+ "pot": {
+  "date": "2026-11-29",
+  "entries": 895,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 91.2,
+    "per": 4.4
+   },
+   "p2g": {
+    "cer": 52.1,
+    "coverage": 100.0,
+    "exact": 5.9
+   }
+  },
+  "name": "Potawatomi",
+  "rows": 677,
+  "status": "onboarded",
+  "with_pronunciation": 833
+ },
+ "pox": {
+  "date": "2026-11-29",
+  "entries": 613,
+  "name": "Polabian",
+  "rows": 324,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 331
+ },
+ "pra": {
+  "date": "2026-11-29",
+  "entries": 2725,
+  "name": "Prakrit",
+  "rows": 4,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 4
+ },
+ "pro": {
+  "date": "2026-11-29",
+  "entries": 695,
+  "name": "Old Occitan",
+  "rows": 64,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 65
+ },
+ "quc": {
+  "date": "2026-11-29",
+  "entries": 372,
+  "name": "K'iche'",
+  "rows": 85,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 134
+ },
+ "que": {
+  "date": "2026-11-29",
+  "entries": 2861,
+  "name": "Quechua",
+  "rows": 207,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 248
+ },
+ "rgn": {
+  "date": "2026-11-29",
+  "entries": 1559,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 46.3,
+    "per": 26.2
+   },
+   "p2g": {
+    "cer": 40.4,
+    "coverage": 90.2,
+    "exact": 14.6
+   }
+  },
+  "name": "Romagnol",
+  "rows": 815,
+  "status": "onboarded",
+  "with_pronunciation": 925
  },
  "rif": {
   "date": "2026-11-29",
@@ -352,6 +2655,24 @@
   "rows": 1788,
   "status": "onboarded",
   "with_pronunciation": 1908
+ },
+ "roh": {
+  "date": "2026-11-29",
+  "entries": 2455,
+  "name": "Romansh",
+  "rows": 25,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 27
+ },
+ "rom": {
+  "date": "2026-11-29",
+  "entries": 1078,
+  "name": "Romani",
+  "rows": 134,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 140
  },
  "rsk": {
   "date": "2026-11-29",
@@ -382,6 +2703,779 @@
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 220
  },
+ "ryu": {
+  "date": "2026-11-29",
+  "entries": 1203,
+  "name": "Okinawan",
+  "rows": 401,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 443
+ },
+ "sah": {
+  "date": "2026-11-29",
+  "entries": 3551,
+  "name": "Yakut",
+  "rows": 327,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 379
+ },
+ "sat": {
+  "date": "2026-11-29",
+  "entries": 989,
+  "name": "Santali",
+  "rows": 456,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 539
+ },
+ "sdc": {
+  "date": "2026-11-29",
+  "entries": 518,
+  "name": "Sassarese",
+  "rows": 339,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 444
+ },
+ "shi": {
+  "date": "2026-11-29",
+  "entries": 2188,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 85.0,
+    "per": 3.5
+   },
+   "p2g": {
+    "cer": 59.7,
+    "coverage": 100.0,
+    "exact": 2.5
+   }
+  },
+  "name": "Tashelhit",
+  "rows": 799,
+  "status": "onboarded",
+  "with_pronunciation": 960
+ },
+ "sin": {
+  "date": "2026-11-29",
+  "entries": 1281,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 40.9,
+    "per": 22.3
+   },
+   "p2g": {
+    "cer": 56.4,
+    "coverage": 84.1,
+    "exact": 0.0
+   }
+  },
+  "name": "Sinhalese",
+  "rows": 874,
+  "status": "onboarded",
+  "with_pronunciation": 970
+ },
+ "sip": {
+  "date": "2026-11-29",
+  "entries": 1016,
+  "name": "Sikkimese",
+  "rows": 33,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 35
+ },
+ "sjd": {
+  "date": "2026-11-29",
+  "entries": 1549,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 48.6,
+    "per": 14.2
+   },
+   "p2g": {
+    "cer": 64.8,
+    "coverage": 81.1,
+    "exact": 0.0
+   }
+  },
+  "name": "Kildin Sami",
+  "rows": 759,
+  "status": "onboarded",
+  "with_pronunciation": 812
+ },
+ "sje": {
+  "date": "2026-11-29",
+  "entries": 531,
+  "name": "Pite Sami",
+  "rows": 37,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 37
+ },
+ "sjs": {
+  "date": "2026-11-29",
+  "entries": 1666,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 92.9,
+    "per": 1.3
+   },
+   "p2g": {
+    "cer": 31.9,
+    "coverage": 100.0,
+    "exact": 23.8
+   }
+  },
+  "name": "Senhaja de Srair",
+  "rows": 849,
+  "status": "onboarded",
+  "with_pronunciation": 887
+ },
+ "smj": {
+  "date": "2026-11-29",
+  "entries": 970,
+  "name": "Lule Sami",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "smn": {
+  "date": "2026-11-29",
+  "entries": 595,
+  "name": "Inari Sami",
+  "rows": 7,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 7
+ },
+ "smo": {
+  "date": "2026-11-29",
+  "entries": 678,
+  "name": "Samoan",
+  "rows": 18,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 22
+ },
+ "sms": {
+  "date": "2026-11-29",
+  "entries": 635,
+  "name": "Skolt Sami",
+  "rows": 124,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 126
+ },
+ "sna": {
+  "date": "2026-11-29",
+  "entries": 554,
+  "name": "Shona",
+  "rows": 20,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 20
+ },
+ "snd": {
+  "date": "2026-11-29",
+  "entries": 1835,
+  "holdout": {
+   "g2p": {
+    "coverage": 92.9,
+    "exact": 4.8,
+    "per": 42.5
+   },
+   "p2g": {
+    "cer": 50.9,
+    "coverage": 76.2,
+    "exact": 19.0
+   }
+  },
+  "name": "Sindhi",
+  "rows": 846,
+  "status": "onboarded",
+  "with_pronunciation": 900
+ },
+ "som": {
+  "date": "2026-11-29",
+  "entries": 1136,
+  "name": "Somali",
+  "rows": 263,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 283
+ },
+ "sot": {
+  "date": "2026-11-29",
+  "entries": 669,
+  "name": "Sotho",
+  "rows": 3,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "srd": {
+  "date": "2026-11-29",
+  "entries": 1447,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 52.8,
+    "per": 12.0
+   },
+   "p2g": {
+    "cer": 48.9,
+    "coverage": 100.0,
+    "exact": 2.8
+   }
+  },
+  "name": "Sardinian",
+  "rows": 711,
+  "status": "onboarded",
+  "with_pronunciation": 828
+ },
+ "srn": {
+  "date": "2026-11-29",
+  "entries": 1890,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 52.8,
+    "per": 11.8
+   },
+   "p2g": {
+    "cer": 42.2,
+    "coverage": 97.2,
+    "exact": 11.1
+   }
+  },
+  "name": "Sranan Tongo",
+  "rows": 728,
+  "status": "onboarded",
+  "with_pronunciation": 978
+ },
+ "ssw": {
+  "date": "2026-11-29",
+  "entries": 1652,
+  "name": "Swazi",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "stq": {
+  "date": "2026-11-29",
+  "entries": 2014,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 42.9,
+    "per": 13.3
+   },
+   "p2g": {
+    "cer": 49.8,
+    "coverage": 95.2,
+    "exact": 4.8
+   }
+  },
+  "name": "Saterland Frisian",
+  "rows": 836,
+  "status": "onboarded",
+  "with_pronunciation": 934
+ },
+ "str": {
+  "date": "2026-11-29",
+  "entries": 498,
+  "name": "Saanich",
+  "rows": 39,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 46
+ },
+ "sun": {
+  "date": "2026-11-29",
+  "entries": 3414,
+  "name": "Sundanese",
+  "rows": 431,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 486
+ },
+ "sux": {
+  "date": "2026-11-29",
+  "entries": 2503,
+  "name": "Sumerian",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "sva": {
+  "date": "2026-11-29",
+  "entries": 470,
+  "name": "Svan",
+  "rows": 43,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 44
+ },
+ "syc": {
+  "date": "2026-11-30",
+  "entries": 3911,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 18.1,
+    "per": 34.1
+   },
+   "p2g": {
+    "cer": 48.8,
+    "coverage": 96.9,
+    "exact": 3.9
+   }
+  },
+  "name": "Classical Syriac",
+  "rows": 2542,
+  "status": "onboarded",
+  "with_pronunciation": 3674
+ },
+ "syl": {
+  "date": "2026-11-29",
+  "entries": 956,
+  "name": "Sylheti",
+  "rows": 463,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 518
+ },
+ "szy": {
+  "date": "2026-11-29",
+  "entries": 718,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 71.4,
+    "per": 7.2
+   },
+   "p2g": {
+    "cer": 46.2,
+    "coverage": 97.1,
+    "exact": 0.0
+   }
+  },
+  "name": "Sakizaya",
+  "rows": 696,
+  "status": "onboarded",
+  "with_pronunciation": 717
+ },
+ "taa": {
+  "date": "2026-11-29",
+  "entries": 3638,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 73.8,
+    "per": 7.1
+   },
+   "p2g": {
+    "cer": 48.8,
+    "coverage": 98.1,
+    "exact": 4.7
+   }
+  },
+  "name": "Lower Tanana",
+  "rows": 2137,
+  "status": "onboarded",
+  "with_pronunciation": 2288
+ },
+ "tat": {
+  "date": "2026-11-29",
+  "entries": 2055,
+  "name": "Tatar",
+  "rows": 83,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 93
+ },
+ "tay": {
+  "date": "2026-11-29",
+  "entries": 647,
+  "name": "Atayal",
+  "rows": 66,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 67
+ },
+ "tdd": {
+  "date": "2026-11-29",
+  "entries": 472,
+  "name": "Tai Nüa",
+  "rows": 42,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 70
+ },
+ "tet": {
+  "date": "2026-11-29",
+  "entries": 712,
+  "name": "Tetum",
+  "rows": 2,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 3
+ },
+ "tfn": {
+  "date": "2026-11-29",
+  "entries": 1269,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 94.2,
+    "per": 1.0
+   },
+   "p2g": {
+    "cer": 42.9,
+    "coverage": 100.0,
+    "exact": 9.6
+   }
+  },
+  "name": "Dena'ina",
+  "rows": 1043,
+  "status": "onboarded",
+  "with_pronunciation": 1118
+ },
+ "tft": {
+  "date": "2026-11-29",
+  "entries": 1544,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 50.8,
+    "per": 10.7
+   },
+   "p2g": {
+    "cer": 53.1,
+    "coverage": 100.0,
+    "exact": 6.3
+   }
+  },
+  "name": "Ternate",
+  "rows": 1264,
+  "status": "onboarded",
+  "with_pronunciation": 1447
+ },
+ "tir": {
+  "date": "2026-11-29",
+  "entries": 942,
+  "name": "Tigrinya",
+  "rows": 27,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 29
+ },
+ "tkl": {
+  "date": "2026-11-29",
+  "entries": 814,
+  "name": "Tokelauan",
+  "rows": 394,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 707
+ },
+ "tli": {
+  "date": "2026-11-29",
+  "entries": 646,
+  "name": "Tlingit",
+  "rows": 216,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 229
+ },
+ "tly": {
+  "date": "2026-11-29",
+  "entries": 1682,
+  "name": "Talysh",
+  "rows": 5,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 5
+ },
+ "ton": {
+  "date": "2026-11-29",
+  "entries": 474,
+  "name": "Tongan",
+  "rows": 209,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 262
+ },
+ "tpi": {
+  "date": "2026-11-29",
+  "entries": 2078,
+  "name": "Tok Pisin",
+  "rows": 26,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 32
+ },
+ "tpw": {
+  "date": "2026-11-29",
+  "entries": 1563,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 46.3,
+    "per": 16.6
+   },
+   "p2g": {
+    "cer": 45.9,
+    "coverage": 92.7,
+    "exact": 2.4
+   }
+  },
+  "name": "Old Tupi",
+  "rows": 821,
+  "status": "onboarded",
+  "with_pronunciation": 1066
+ },
+ "tsg": {
+  "date": "2026-11-29",
+  "entries": 1281,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 84.2,
+    "per": 2.7
+   },
+   "p2g": {
+    "cer": 50.1,
+    "coverage": 100.0,
+    "exact": 0.0
+   }
+  },
+  "name": "Tausug",
+  "rows": 1145,
+  "status": "onboarded",
+  "with_pronunciation": 1247
+ },
+ "ttj": {
+  "date": "2026-11-29",
+  "entries": 701,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 62.1,
+    "per": 10.1
+   },
+   "p2g": {
+    "cer": 41.6,
+    "coverage": 93.1,
+    "exact": 6.9
+   }
+  },
+  "name": "Tooro",
+  "rows": 582,
+  "status": "onboarded",
+  "with_pronunciation": 655
+ },
+ "tuk": {
+  "date": "2026-11-29",
+  "entries": 2069,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 22.2,
+    "per": 23.5
+   },
+   "p2g": {
+    "cer": 56.6,
+    "coverage": 96.3,
+    "exact": 0.0
+   }
+  },
+  "name": "Turkmen",
+  "rows": 545,
+  "status": "onboarded",
+  "with_pronunciation": 613
+ },
+ "tum": {
+  "date": "2026-11-29",
+  "entries": 803,
+  "name": "Tumbuka",
+  "rows": 4,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 4
+ },
+ "twf": {
+  "date": "2026-11-29",
+  "entries": 527,
+  "name": "Taos",
+  "rows": 180,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 183
+ },
+ "txb": {
+  "date": "2026-11-29",
+  "entries": 2484,
+  "name": "Tocharian B",
+  "rows": 5,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 5
+ },
+ "txg": {
+  "date": "2026-11-29",
+  "entries": 1890,
+  "name": "Tangut",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "tyv": {
+  "date": "2026-11-29",
+  "entries": 910,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 25.9,
+    "per": 34.1
+   },
+   "p2g": {
+    "cer": 58.8,
+    "coverage": 100.0,
+    "exact": 3.7
+   }
+  },
+  "name": "Tuvan",
+  "rows": 540,
+  "status": "onboarded",
+  "with_pronunciation": 620
+ },
+ "tyz": {
+  "date": "2026-11-29",
+  "entries": 1515,
+  "name": "Tày",
+  "rows": 428,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1138
+ },
+ "tzm": {
+  "date": "2026-11-29",
+  "entries": 647,
+  "holdout": {
+   "g2p": {
+    "coverage": 96.8,
+    "exact": 87.1,
+    "per": 3.1
+   },
+   "p2g": {
+    "cer": 56.9,
+    "coverage": 83.9,
+    "exact": 0.0
+   }
+  },
+  "name": "Central Atlas Tamazight",
+  "rows": 615,
+  "status": "onboarded",
+  "with_pronunciation": 644
+ },
+ "uby": {
+  "date": "2026-11-29",
+  "entries": 1398,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 71.6,
+    "per": 7.7
+   },
+   "p2g": {
+    "cer": 51.3,
+    "coverage": 98.5,
+    "exact": 3.0
+   }
+  },
+  "name": "Ubykh",
+  "rows": 1332,
+  "status": "onboarded",
+  "with_pronunciation": 1383
+ },
+ "udm": {
+  "date": "2026-11-29",
+  "entries": 1421,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 49.2,
+    "per": 11.4
+   },
+   "p2g": {
+    "cer": 38.4,
+    "coverage": 96.7,
+    "exact": 14.8
+   }
+  },
+  "name": "Udmurt",
+  "rows": 1214,
+  "status": "onboarded",
+  "with_pronunciation": 1352
+ },
+ "uga": {
+  "date": "2026-11-29",
+  "entries": 1108,
+  "name": "Ugaritic",
+  "rows": 81,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 98
+ },
+ "unm": {
+  "date": "2026-11-29",
+  "entries": 2291,
+  "name": "Unami",
+  "rows": 242,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 262
+ },
+ "urk": {
+  "date": "2026-11-29",
+  "entries": 714,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 88.2,
+    "per": 3.2
+   },
+   "p2g": {
+    "cer": 58.7,
+    "coverage": 100.0,
+    "exact": 0.0
+   }
+  },
+  "name": "Urak Lawoi'",
+  "rows": 670,
+  "status": "onboarded",
+  "with_pronunciation": 710
+ },
+ "ush": {
+  "date": "2026-11-29",
+  "entries": 3054,
+  "name": "Ushojo",
+  "rows": 8,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 10
+ },
  "uzb": {
   "date": "2026-11-29",
   "entries": 4599,
@@ -410,5 +3504,292 @@
   "status": "too few pronunciations",
   "why": "fewer than 500 usable rows",
   "with_pronunciation": 224
+ },
+ "vep": {
+  "date": "2026-11-29",
+  "entries": 2228,
+  "name": "Veps",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 2
+ },
+ "vol": {
+  "date": "2026-11-29",
+  "entries": 4166,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 56.0,
+    "per": 10.1
+   },
+   "p2g": {
+    "cer": 47.5,
+    "coverage": 98.0,
+    "exact": 4.0
+   }
+  },
+  "name": "Volapük",
+  "rows": 1008,
+  "status": "onboarded",
+  "with_pronunciation": 1014
+ },
+ "vro": {
+  "date": "2026-11-29",
+  "entries": 614,
+  "name": "Võro",
+  "rows": 17,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 17
+ },
+ "wal": {
+  "date": "2026-11-29",
+  "entries": 639,
+  "name": "Wolaytta",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "war": {
+  "date": "2026-11-29",
+  "entries": 752,
+  "name": "Waray-Waray",
+  "rows": 405,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 427
+ },
+ "wlm": {
+  "date": "2026-11-29",
+  "entries": 1164,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 38.1,
+    "per": 15.6
+   },
+   "p2g": {
+    "cer": 39.4,
+    "coverage": 95.2,
+    "exact": 14.3
+   }
+  },
+  "name": "Middle Welsh",
+  "rows": 836,
+  "status": "onboarded",
+  "with_pronunciation": 981
+ },
+ "wol": {
+  "date": "2026-11-29",
+  "entries": 748,
+  "name": "Wolof",
+  "rows": 77,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 91
+ },
+ "wyi": {
+  "date": "2026-11-29",
+  "entries": 1772,
+  "name": "Woiwurrung",
+  "rows": 62,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 67
+ },
+ "wym": {
+  "date": "2026-11-29",
+  "entries": 1649,
+  "name": "Vilamovian",
+  "rows": 86,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 92
+ },
+ "xag": {
+  "date": "2026-11-29",
+  "entries": 683,
+  "name": "Aghwan",
+  "rows": 55,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 58
+ },
+ "xal": {
+  "date": "2026-11-29",
+  "entries": 632,
+  "name": "Kalmyk",
+  "rows": 346,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 408
+ },
+ "xcl": {
+  "date": "2026-11-29",
+  "entries": 8541,
+  "name": "Old Armenian",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "xho": {
+  "date": "2026-11-29",
+  "entries": 3463,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 17.0,
+    "per": 27.0
+   },
+   "p2g": {
+    "cer": 54.5,
+    "coverage": 87.2,
+    "exact": 4.3
+   }
+  },
+  "name": "Xhosa",
+  "rows": 933,
+  "status": "onboarded",
+  "with_pronunciation": 986
+ },
+ "xkz": {
+  "date": "2026-11-29",
+  "entries": 477,
+  "name": "Kurtöp",
+  "rows": 179,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 477
+ },
+ "xmf": {
+  "date": "2026-11-29",
+  "entries": 932,
+  "name": "Mingrelian",
+  "rows": 45,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 52
+ },
+ "xsa": {
+  "date": "2026-11-29",
+  "entries": 321,
+  "name": "Sabaean",
+  "rows": 4,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 5
+ },
+ "xsb": {
+  "date": "2026-11-29",
+  "entries": 531,
+  "name": "Sambali",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "xto": {
+  "date": "2026-11-29",
+  "entries": 504,
+  "name": "Tocharian A",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1
+ },
+ "xum": {
+  "date": "2026-11-29",
+  "entries": 531,
+  "name": "Umbrian",
+  "rows": 1,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 1
+ },
+ "yao": {
+  "date": "2026-11-29",
+  "entries": 444,
+  "name": "Yao (Africa)",
+  "rows": 2,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 2
+ },
+ "ykg": {
+  "date": "2026-11-29",
+  "entries": 2839,
+  "name": "Northern Yukaghir",
+  "rows": 8,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 8
+ },
+ "yog": {
+  "date": "2026-11-29",
+  "entries": 645,
+  "name": "Yogad",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "yrl": {
+  "date": "2026-11-29",
+  "entries": 432,
+  "name": "Nheengatu",
+  "rows": 266,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 318
+ },
+ "ysr": {
+  "date": "2026-11-29",
+  "entries": 1845,
+  "name": "Sirenik",
+  "rows": 0,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 0
+ },
+ "yua": {
+  "date": "2026-11-29",
+  "entries": 654,
+  "name": "Yucatec Maya",
+  "rows": 169,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 201
+ },
+ "yur": {
+  "date": "2026-11-29",
+  "entries": 632,
+  "holdout": {
+   "g2p": {
+    "coverage": 100.0,
+    "exact": 77.4,
+    "per": 6.3
+   },
+   "p2g": {
+    "cer": 48.3,
+    "coverage": 100.0,
+    "exact": 9.7
+   }
+  },
+  "name": "Yurok",
+  "rows": 617,
+  "status": "onboarded",
+  "with_pronunciation": 625
+ },
+ "zza": {
+  "date": "2026-11-29",
+  "entries": 1110,
+  "name": "Zazaki",
+  "rows": 255,
+  "status": "too few pronunciations",
+  "why": "fewer than 500 usable rows",
+  "with_pronunciation": 269
  }
 }

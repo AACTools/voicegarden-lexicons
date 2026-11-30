@@ -17,19 +17,19 @@ Conversion: scripts/chinese_readings/zh2ipa.py, whose syllable tables were learn
   kaikki.org's extraction of the English Wiktionary (dump sha256 abb01fd0088353df...):
   179,523 aligned pinyin-IPA pairs gave 2,258 syllable-and-tone keys. The IPA is in the
   notation of staging/cmn.
-Measured against the lexicon, on the 78,104 words it already has: 71,368 of 78,104 identical
-(91.4%); 3,247 more with the same sounds and another tone (95.5% together).
-Of the 6,736 that differ, 5,156 carry a reading Wiktionary also lists for the word; 1,580 carry
-one it does not. (431 lexicon rows are not among Wiktionary's current readings.)
+Measured against the lexicon, on the 78,104 words it already has: 71,377 of 78,104 identical
+(91.4%); 3,238 more with the same sounds and another tone (95.5% together).
+Of the 6,727 that differ, 5,156 carry a reading Wiktionary also lists for the word; 1,571 carry
+one it does not. (432 lexicon rows are not among Wiktionary's current readings.)
 一 and 不 take their spoken tones in these words: 一 is second tone before a fourth tone and fourth
 tone before any other, 不 second tone before a fourth tone, except in numbers and dates. CC-CEDICT
 writes citation tones. The lexicon holds the spoken form for the third-tone change everywhere, and
 for these two as a rule with exceptions (dates, a 一 that belongs to the word before it, and some
 slips of Wiktionary's).
 The lexicon itself: 不 before another tone: as the rule says in 1,232, otherwise in 11; 一 before a
-fourth tone: as the rule says in 272, otherwise in 90; 一 before another tone: as the rule says in
-493, otherwise in 128; 不 before a fourth tone: as the rule says in 325, otherwise in 44.
-Applied to CC-CEDICT's readings, the rule makes 803 more words agree with the lexicon and 78
+fourth tone: as the rule says in 280, otherwise in 82; 一 before another tone: as the rule says in
+494, otherwise in 127; 不 before a fourth tone: as the rule says in 334, otherwise in 35.
+Applied to CC-CEDICT's readings, the rule makes 813 more words agree with the lexicon and 67
 disagree.
 A single character takes Unihan's reading first. On the 10,391 characters both sources read,
 Unihan's is the lexicon's in 81.0% against 80.5% for CC-CEDICT's first entry, and where the two

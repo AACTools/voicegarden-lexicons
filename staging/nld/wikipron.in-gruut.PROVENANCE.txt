@@ -1,0 +1,9 @@
+wikipron.in-gruut.tsv: the WikiPron fill in gruut's notation.
+Source data: WikiPron scrape of Wiktionary, CC BY-SA 4.0 (https://github.com/CUNY-CL/wikipron),
+as held in wikipron.harmonized.tsv (45,234 words).
+Made by the harmonised retrain of 2026-11-16, which mapped every token into gruut's inventory for the
+language, learned from the words both hold (most of all: r for ɹ, aː for a, oː for o, eː for e).
+This file is the fill as it has stood in merged.tsv since then, written out on 2026-11-30 so that
+merge_sources.py (gruut primary, this file behind it) reproduces merged.tsv. The map itself is not
+kept: a plain token map learned from these rows reproduces 100% of them on a held-out
+tenth, which is not byte for byte. 37,350 rows.

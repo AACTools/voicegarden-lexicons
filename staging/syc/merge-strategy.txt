@@ -1,0 +1,1 @@
+kaikki-only: Wiktionary's own notation, stress kept. Harvested 2026-11-30 by scripts/onboard_language.py from kaikki.org-dictionary-Classical Syriac.jsonl. No fold: no audited target voice for this language.

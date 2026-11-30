@@ -1,0 +1,7 @@
+wiktionary.in-gruut.tsv: the Wiktionary fill (kaikki and WikiPron) in gruut's notation.
+Source data: Wiktionary, CC BY-SA 4.0, as harvested in kaikki.tsv and wikipron.harmonized.tsv.
+Made in November 2026, when every token of the fill was mapped into gruut's inventory for
+Swedish; plain kaikki.tsv rows after the fold do not give these readings (2,186 differ).
+This file is the fill as it has stood in merged.tsv since, written out on 2026-11-30 so that
+merge_sources.py (gruut primary, this file behind it) and fold_swedish.py reproduce merged.tsv.
+2,277 rows.

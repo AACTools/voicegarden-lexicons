@@ -1,14 +1,14 @@
 lexicon: 274813 entries
 split: 261072 train / 13741 holdout
 inventories: 260215 grapheme segments, 644 phone segments
-em iter 1: 58121 distinct pairs
-em iter 2: 67537 distinct pairs
-em iter 3: 70879 distinct pairs
+em iter 1: 58122 distinct pairs
+em iter 2: 67553 distinct pairs
+em iter 3: 70867 distinct pairs
 em iter 4: 73018 distinct pairs
-em iter 5: 74706 distinct pairs
-em iter 6: 75852 distinct pairs
-joint tokens: 75854
-ngram entries: 820979
-states: 337008, arcs: 820979 (+337007 backoff)
-wrote staging/cmn/wf-g2p.fst (23784624 bytes) in 34.4s
-eval: exact 55.5%, PER 9.2%, coverage 84.0%
+em iter 5: 74703 distinct pairs
+em iter 6: 75845 distinct pairs
+joint tokens: 75847
+ngram entries: 821145
+states: 337030, arcs: 821145 (+337029 backoff)
+wrote staging/cmn/wf-g2p.fst (23787955 bytes) in 34.9s
+eval: exact 55.6%, PER 9.1%, coverage 84.0%

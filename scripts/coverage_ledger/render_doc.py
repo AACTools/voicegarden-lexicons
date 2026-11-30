@@ -50,8 +50,12 @@ def render() -> str:
     head = ("| language | code | first-language speakers (millions) | Wiktionary entries |\n"
             "|---|---|---|---|")
     # absent living languages not yet tried by a harvest, ranked by Wiktionary entries
-    untried = sorted((r for r in absent if r["iso3"] not in onb and (r["kaikki_entries"] or 0) > 0),
-                     key=lambda r: -r["kaikki_entries"])
+    # the harvest takes living languages only
+    untried = sorted((r for r in absent if r.get("language_type") == "living" and r["iso3"] not in onb
+                      and (r["kaikki_entries"] or 0) > 0), key=lambda r: -r["kaikki_entries"])
+    untried_other = sorted((r for r in absent if r.get("language_type") != "living" and r["iso3"] not in onb
+                            and (r["kaikki_entries"] or 0) > 0), key=lambda r: -r["kaikki_entries"])
+    other_harvested = [r for r in R if r.get("language_type") != "living" and onb.get(r["iso3"], {}).get("status") == "onboarded"]
     big = sorted([r for r in absent if (r.get("l1_speakers_m") or 0) >= 10], key=lambda r: -r["l1_speakers_m"])
     thin_in = [r for r in R if r.get("thin_on_wiktionary") and r["in_corpus"]]
     grown = [r for r in R if r.get("staging_ahead")]
@@ -95,38 +99,49 @@ def render() -> str:
                f"Of the {S['b_kaikki']['not_in_corpus']} that are not, "
                f"{S['b_kaikki']['not_in_corpus_by_type']['living']} are living languages."),
         bullet(f"**But entries are not pronunciations.** Of the {len(harvested) + len(thin)} living languages "
-               f"tried so far with at least 5,000 entries, {len(harvested)} yielded a lexicon and {len(thin)} "
-               "carried almost no pronunciations. A harvest is the only way to tell which is which; "
+               f"tried so far, every one that Wiktionary holds a dictionary of, {len(harvested)} yielded a lexicon "
+               f"and {len(thin)} too few pronunciations to use. A harvest is the only way to tell which is which; "
                "`audit/onboarded.json` records what each one found."),
         bullet(f"**Neither Wikipedia speaker list goes below about 50 million speakers**, so speaker figures "
                f"exist for only {sum(1 for r in R if r.get('l1_speakers_m'))} languages. A list of every language "
                "with a million speakers is not available under an open licence."), "",
         "## Harvested 2026-11-29", "",
-        p(f"{len(harvested)} languages brought in by `scripts/onboard_batch.py --from-ledger --min-entries 5000`: "
-          "Wiktionary's own notation with stress kept, no fold (none has an audited voice), registered as "
-          "bundles in `build.py`. They reach the neural models with the next corpus rebuild and retrain. "
-          "The holdout figures are the per-language guesser's, on words it was not trained on."), "",
+        p(f"{len(harvested)} languages brought in by `scripts/onboard_batch.py --from-ledger`: the living ones "
+          "first, in two runs on 2026-11-29 (the dictionaries of at least 5,000 entries, then every other one; "
+          "kaikki.org keeps none below about 500), then on 2026-11-30 the historical, extinct and constructed "
+          "ones. Wiktionary's own notation with stress kept, no fold (none has an audited voice), "
+          "registered as bundles in `build.py` by `scripts/register_onboarded.py`. They reach the neural models "
+          "with the next corpus rebuild and retrain. The holdout figures are the per-language guesser's, on "
+          "words it was not trained on."), "",
         "| language | code | rows | with a pronunciation, of entries | guesser: exact | sounds wrong (PER) |",
         "|---|---|---|---|---|---|",
         *(f"| {v['name']} | `{k}` | {v['rows']:,} | {v['with_pronunciation']:,} of {v['entries']:,} | "
           f"{v['holdout']['g2p']['exact']:.1f}% | {v['holdout']['g2p']['per']:.1f}% |" for k, v in hrow), "",
         p("A low guesser score there is a property of the language or of Wiktionary's habits, not of the "
-          "harvest. Syriac and Arabic scripts leave most vowels unwritten; Occitan and Cornish are "
-          "transcribed under several conventions at once. For those the dictionary is what is usable, "
-          "and each bundle's note says so."), "",
+          "harvest: the Syriac and Arabic scripts leave most vowels unwritten, Occitan and Cornish are "
+          "transcribed under several conventions at once, and a Hangul syllable is one character to the "
+          "guesser. For those the dictionary is what is usable, and each bundle's note says so."), "",
         "### Entries, but almost no pronunciations", "",
-        p(f"{len(thin)} languages with thousands of Wiktionary entries have too few pronunciations to make a "
-          "lexicon (under 500 words). Nothing to harvest here; they need another source."), "",
+        p(f"{len(thin)} languages have a Wiktionary dictionary but too few pronunciations to make a lexicon "
+          "(under 500 words). Nothing to harvest here; they need another source. The largest by number of "
+          "entries:"), "",
         "| language | code | entries | with a pronunciation |", "|---|---|---|---|",
         *(f"| {v['name']} | `{k}` | {n(v['entries'])} | {n(v['with_pronunciation'])} |"
-          for k, v in sorted(thin.items(), key=lambda kv: -(kv[1]["entries"] or 0))), "",
+          for k, v in sorted(thin.items(), key=lambda kv: -(kv[1]["entries"] or 0))[:25]),
+        *(["", f"and {len(thin) - 25} more, all in `audit/onboarded.json`.", ""] if len(thin) > 25 else [""]), "",
         "## What is left", "",
         "### Absent, with the most first-language speakers", "",
         p("Wiktionary holds little or nothing for these. They need another source."), "", head,
         "\n".join(row(r) for r in big), "",
         "### Absent living languages not yet tried, with the most Wiktionary entries", "",
-        p("The next harvests. Whether they carry pronunciations is unknown until tried."), "", head,
-        "\n".join(row(r) for r in untried[:25]), "",
+        *( [p("None is left: every living language that Wiktionary holds a dictionary of has been tried.")]
+           if not untried else
+           [p("The next harvests. Whether they carry pronunciations is unknown until tried."), "", head,
+            "\n".join(row(r) for r in untried[:25])] ), "",
+        p(f"The historical, extinct and constructed languages were tried on 2026-11-30: {len(other_harvested)} of them "
+          "yielded a lexicon, Latin (72,783 words) the largest. " + (f"{len(untried_other)} with Wiktionary entries "
+          f"were left out: kaikki.org keeps no dictionary of theirs. " if untried_other else "")
+          + "None of them has an audited voice, and none is in the models yet."), "",
         "### In the corpus, but thin", "",
         "\n".join(bullet(f"**{r['name']}** (`{r['corpus_tag']}`, {r['corpus_rows']:,} rows): "
                          f"{format(r['kaikki_entries'], ',') if r['kaikki_entries'] else 'no'} Wiktionary entries for about "

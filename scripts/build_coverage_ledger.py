@@ -61,9 +61,11 @@ def main() -> int:
     if not (CACHE / "_kaikki_iso.json").exists() or (CACHE / "_wikt_langs_raw.txt").exists():
         run(HERE / "resolve_kaikki_iso.py")
     run(HERE / "build_ledger.py")
-    run(HERE / "render_doc.py")
     ledger = json.loads((CACHE / "coverage-ledger.json").read_text(encoding="utf-8"))
+    # the page is rendered from the committed copy, so that has to be the
+    # new ledger: rendered first, it always showed the previous build
     shutil.copyfile(CACHE / "coverage-ledger.json", OUT)
+    run(HERE / "render_doc.py")
     langs, s = ledger["languages"], ledger["summary"]
     from collections import Counter
     print(f"\n{OUT.relative_to(REPO)}: {len(langs)} records | status {dict(Counter(r['status'] for r in langs))} | "

@@ -45,7 +45,7 @@ AUDITS = {
     # lv cv-fill: CV27 alignment harvest (attestation >=2, G2P-in-seed-
     # conventions, fold_latvian_cvfill.py) — the pilot the scoping ranked
     "staging/lav/cv-fill.tsv": ("piper-lv_LV-aivars-medium", 0.000, 0.05),
-    "staging/lav/merged.tsv": ("piper-lv_LV-aivars-medium", 0.034, 1.0),
+    "staging/lav/merged.tsv": ("piper-lv_LV-aivars-medium", 0.023, 1.0),
     "staging/hbs/lexicon-sr.tsv": ("piper-sr_RS-serbski_institut-medium", 0.000, 0.05),
     # ku: wikipron kmr primary + kaikki fill — no convention fold needed
     # (97.6% seed agreement; one pron-side í fix, see merge-strategy.txt)
@@ -60,7 +60,7 @@ AUDITS = {
     "staging/hbs/lexicon-hr.tsv": ("coqui-hr-cv", 79.496, None),  # grapheme voice
     "staging/fin/merged.tsv": ("piper-fi_FI-harri-medium", 0.005, 0.05),
     # wave-1 WikiPron bundles, first audited 2026-11 (round 2)
-    "staging/afr/merged.tsv": ("mimic3-af_ZA-google-nwu_low", 0.434, 2.0),
+    "staging/afr/merged.tsv": ("mimic3-af_ZA-google-nwu_low", 0.409, 2.0),
     "staging/afr/kaikki.folded.tsv": ("mimic3-af_ZA-google-nwu_low", 0.273, 2.0),
     "staging/cym/merged.tsv": ("piper-cy_GB-bu_tts-medium", 0.014, 0.5),
     "staging/est/merged.tsv": ("coqui-et-cv", 92.137, None),  # grapheme voice
@@ -72,7 +72,7 @@ AUDITS = {
     "staging/lit/merged.tsv": ("coqui-lt-cv", 99.977, None),  # grapheme voice
     "staging/mal/merged.tsv": ("piper-ml_IN-arjun-medium", 0.021, 0.5),
     "staging/mlt/merged.tsv": ("coqui-mt-cv", 91.488, None),  # grapheme voice
-    "staging/nob/merged.tsv": ("piper-no_NO-talesyntese-medium", 0.009, 0.05),
+    "staging/nob/merged.tsv": ("piper-no_NO-talesyntese-medium", 0.010, 0.05),
     "staging/nob/kaikki.folded.tsv": ("piper-no_NO-talesyntese-medium", 0.009, 0.05),
     "staging/sqi/merged.tsv": ("piper-sq_AL-edon-medium", 0.452, 1.0),
     "staging/swe/merged.tsv": ("piper-sv_SE-alma-medium", 0.114, 0.5),

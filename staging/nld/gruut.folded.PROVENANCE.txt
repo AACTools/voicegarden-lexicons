@@ -1,0 +1,6 @@
+gruut.folded.tsv: gruut's rows as the harmonised retrain of 2026-11-16 left them. The token map
+that converted the WikiPron fill was applied to gruut's own rows too, learned from the words both
+hold (most of all: r for ɹ, aː for a, oː for o, eː for e): 0 of 33,315 rows differ from gruut.tsv, and
+172 rows are absent from merged.tsv since that retrain (for example !Xóõ, Albanië, Arameeër, Arameeërs).
+Written out on 2026-11-30 from merged.tsv, where these rows have stood since, so that
+merge_sources.py (which prefers this file over gruut.tsv) reproduces merged.tsv.

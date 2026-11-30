@@ -38,37 +38,37 @@ def merge(lang: str) -> str:
     return MERGE.format(lang=lang)
 
 
-# lang: (commands, how the file was made)
+def merge(lang: str, *flags: str) -> str:
+    return MERGE.format(lang=lang) + ("" if not flags else " " + " ".join(flags))
+
+
+# lang: (commands, how the file was made). A folder not listed here is
+# merged by merge_sources.py alone.
 RECIPES: dict[str, tuple[list[str], str]] = {
     # merged, then a fold that rewrites the merged file in place
     "cym": ([merge("cym"), "python3 scripts/fold_welsh.py"], "merge, then scripts/fold_welsh.py, which rewrites the merged file"),
     "mal": ([merge("mal"), "python3 scripts/fold_malayalam.py"], "merge, then scripts/fold_malayalam.py, which rewrites the merged file"),
     "fin": ([merge("fin"), "python3 scripts/fold_finnish.py"], "merge, then scripts/fold_finnish.py, which rewrites the merged file"),
     "nor": ([merge("nor"), "python3 scripts/fold_norwegian.py"], "merge, then scripts/fold_norwegian.py, which rewrites the merged file"),
-    "swe": ([merge("swe"), "python3 scripts/fold_swedish.py"], "merge, then scripts/fold_swedish.py, which rewrites the merged file"),
-    # merged, the kaikki fill folded and merged in, then the language fold
-    "afr": ([merge("afr"), "python3 scripts/fold_kaikki_fill.py --iso afr", merge("afr"), "python3 scripts/fold_afrikaans.py"],
-            "merge, fold_kaikki_fill.py, merge again, fold_afrikaans.py"),
-    "nob": ([merge("nob"), "python3 scripts/fold_kaikki_fill.py --iso nob", merge("nob"), "python3 scripts/fold_norwegian.py"],
-            "merge, fold_kaikki_fill.py, merge again, fold_norwegian.py"),
+    "swe": ([merge("swe"), "python3 scripts/fold_swedish.py"],
+            "merge (gruut primary, wiktionary.in-gruut.tsv behind it), then scripts/fold_swedish.py"),
+    "afr": ([merge("afr"), "python3 scripts/fold_afrikaans.py"], "merge, then scripts/fold_afrikaans.py, which rewrites the merged file"),
+    "nob": ([merge("nob"), "python3 scripts/fold_norwegian.py"], "merge, then scripts/fold_norwegian.py, which rewrites the merged file"),
+    # the merge alone, but not with its automatic strategy or fills
+    "ita": ([merge("ita", "--strategy", "gruut-only")], "merge with gruut primary and wikipron.in-gruut.tsv behind it"),
+    "nld": ([merge("nld", "--strategy", "gruut-only")], "merge with gruut.folded.tsv primary and wikipron.in-gruut.tsv behind it"),
+    "eng-UK": ([merge("eng-UK", "--without-fills")],
+               "WikiPron's en_UK scrape (scripts/harvest_wikipron.py --variants) merged alone; the kaikki.tsv beside it was never merged in"),
+    "eng-US": ([merge("eng-US")], "a copy of the gruut English lexicon (gruut.tsv here), merged as gruut-only"),
 }
 # staged from another folder's gruut.tsv by one script, not merged
 STAGED = {"cat": ("ca", "ca:cat"), "ces": ("cs", "cs:ces"), "rus": ("ru", "ru:rus"), "swa": ("sw", "sw:swa")}
-# brought back from a rented box on 2026-08-29 with only merged.tsv
-NO_SOURCES = "brought from a rented box on 2026-08-29 with only merged.tsv; its sources are not in the repository"
-# what the committed file holds that the committed sources cannot give back
+# finished files whose sources are gone: nothing in the repository can remake them
 NOT_REPRODUCED = {
-    "deu": "gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "eng": "gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "fas": "gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "fra": "gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "ita": "a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "nld": "a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "por": "gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "spa": "gruut's rows plus a WikiPron fill (wikipron.harmonized.tsv) cleaned by a pass that is not kept as a script",
-    "kur": "a WikiPron lexicon with a kaikki fill and a VoxCommunis harvest, combined by a later run of harvest_and_train.sh",
-    "lav": "kaikki with a Common Voice alignment fill (cv-fill.tsv) and a kaikki.folded.tsv that no longer matches it",
-    "eng-UK": NO_SOURCES, "eng-US": NO_SOURCES,
+    "spa-ES": "WikiPron's scrape of August 2026; upstream has since replaced the file (Castilian Spanish lists "
+              "137,542 entries now against the 595,857 words here), so nothing reproduces it",
+    "por-PT": "WikiPron's scrape of August 2026; upstream has since replaced the file (Portugal lists 87,240 entries "
+              "now, giving 56,305 words, against the 64,757 here), so nothing reproduces it",
 }
 
 
@@ -130,18 +130,16 @@ def main() -> int:
         else:
             commands, how, extra = [merge(lang)], "merge_sources.py alone", []
         if not sources_of(folder) and lang not in STAGED:
-            record[lang] = {"reproduced": False, "recipe": [], "how": "not made in this repository",
+            record[lang] = {"reproduced": False, "recipe": [], "how": "finished file, no sources",
                             "why": NOT_REPRODUCED.get(lang, "no sources beside the lexicon"),
                             "words": sum(1 for _ in (folder / "merged.tsv").open())}
-            print(f"{lang:10} {'DIFFERS':10} {record[lang]['words']:>8,} words  not made in this repository  !! {record[lang]['why'][:110]}")
+            print(f"{lang:10} {'DIFFERS':10} {record[lang]['words']:>8,} words  finished file, no sources  !! {record[lang]['why'][:110]}")
             continue
         ok, why = run_recipe(SCRATCH, lang, commands, extra)
         entry: dict[str, object] = {"reproduced": ok, "recipe": commands, "how": how,
                                     "words": sum(1 for _ in (folder / "merged.tsv").open())}
         if not ok:
             entry["why"] = why
-            if lang in NOT_REPRODUCED and lang not in RECIPES and lang not in STAGED:
-                entry["why"] = f"{why}; the committed file holds {NOT_REPRODUCED[lang]}"
         record[lang] = entry
         print(f"{lang:10} {'reproduced' if ok else 'DIFFERS':10} {entry['words']:>8,} words  {how[:64]}" + ("" if ok else f"  !! {why[:140]}"))
 

@@ -1071,6 +1071,510 @@
     "ady"
    ],
    "bcp47": "ady"
+  },
+  "kir": {
+   "aliases": [
+    "kir"
+   ],
+   "bcp47": "ky"
+  },
+  "taa": {
+   "aliases": [
+    "taa"
+   ],
+   "bcp47": "taa"
+  },
+  "egl": {
+   "aliases": [
+    "egl"
+   ],
+   "bcp47": "egl"
+  },
+  "xho": {
+   "aliases": [
+    "xho"
+   ],
+   "bcp47": "xh"
+  },
+  "kas": {
+   "aliases": [
+    "kas"
+   ],
+   "bcp47": "ks"
+  },
+  "lao": {
+   "aliases": [
+    "lao"
+   ],
+   "bcp47": "lo"
+  },
+  "mnc": {
+   "aliases": [
+    "mnc"
+   ],
+   "bcp47": "mnc"
+  },
+  "shi": {
+   "aliases": [
+    "shi"
+   ],
+   "bcp47": "shi"
+  },
+  "gsw": {
+   "aliases": [
+    "gsw"
+   ],
+   "bcp47": "gsw"
+  },
+  "bre": {
+   "aliases": [
+    "bre"
+   ],
+   "bcp47": "br"
+  },
+  "lij": {
+   "aliases": [
+    "lij"
+   ],
+   "bcp47": "lij"
+  },
+  "mch": {
+   "aliases": [
+    "mch"
+   ],
+   "bcp47": "mch"
+  },
+  "ain": {
+   "aliases": [
+    "ain"
+   ],
+   "bcp47": "ain"
+  },
+  "stq": {
+   "aliases": [
+    "stq"
+   ],
+   "bcp47": "stq"
+  },
+  "tuk": {
+   "aliases": [
+    "tuk"
+   ],
+   "bcp47": "tk"
+  },
+  "mhr": {
+   "aliases": [
+    "mhr"
+   ],
+   "bcp47": "mhr"
+  },
+  "tpw": {
+   "aliases": [
+    "tpw"
+   ],
+   "bcp47": "tpw"
+  },
+  "srn": {
+   "aliases": [
+    "srn"
+   ],
+   "bcp47": "srn"
+  },
+  "pam": {
+   "aliases": [
+    "pam"
+   ],
+   "bcp47": "pam"
+  },
+  "klj": {
+   "aliases": [
+    "klj"
+   ],
+   "bcp47": "klj"
+  },
+  "snd": {
+   "aliases": [
+    "snd"
+   ],
+   "bcp47": "sd"
+  },
+  "arz": {
+   "aliases": [
+    "arz"
+   ],
+   "bcp47": "arz"
+  },
+  "udm": {
+   "aliases": [
+    "udm"
+   ],
+   "bcp47": "udm"
+  },
+  "mah": {
+   "aliases": [
+    "mah"
+   ],
+   "bcp47": "mh"
+  },
+  "sjd": {
+   "aliases": [
+    "sjd"
+   ],
+   "bcp47": "sjd"
+  },
+  "nap": {
+   "aliases": [
+    "nap"
+   ],
+   "bcp47": "nap"
+  },
+  "rgn": {
+   "aliases": [
+    "rgn"
+   ],
+   "bcp47": "rgn"
+  },
+  "abk": {
+   "aliases": [
+    "abk"
+   ],
+   "bcp47": "ab"
+  },
+  "tft": {
+   "aliases": [
+    "tft"
+   ],
+   "bcp47": "tft"
+  },
+  "srd": {
+   "aliases": [
+    "srd"
+   ],
+   "bcp47": "sc"
+  },
+  "kbd": {
+   "aliases": [
+    "kbd"
+   ],
+   "bcp47": "kbd"
+  },
+  "ckb": {
+   "aliases": [
+    "ckb"
+   ],
+   "bcp47": "ckb"
+  },
+  "frr": {
+   "aliases": [
+    "frr"
+   ],
+   "bcp47": "frr"
+  },
+  "gag": {
+   "aliases": [
+    "gag"
+   ],
+   "bcp47": "gag"
+  },
+  "gho": {
+   "aliases": [
+    "gho"
+   ],
+   "bcp47": "gho"
+  },
+  "cbk": {
+   "aliases": [
+    "cbk"
+   ],
+   "bcp47": "cbk"
+  },
+  "kpv": {
+   "aliases": [
+    "kpv"
+   ],
+   "bcp47": "kpv"
+  },
+  "iba": {
+   "aliases": [
+    "iba"
+   ],
+   "bcp47": "iba"
+  },
+  "tsg": {
+   "aliases": [
+    "tsg"
+   ],
+   "bcp47": "tsg"
+  },
+  "sin": {
+   "aliases": [
+    "sin"
+   ],
+   "bcp47": "si"
+  },
+  "jje": {
+   "aliases": [
+    "jje"
+   ],
+   "bcp47": "jje"
+  },
+  "tfn": {
+   "aliases": [
+    "tfn"
+   ],
+   "bcp47": "tfn"
+  },
+  "kok": {
+   "aliases": [
+    "kok"
+   ],
+   "bcp47": "kok"
+  },
+  "krl": {
+   "aliases": [
+    "krl"
+   ],
+   "bcp47": "krl"
+  },
+  "orm": {
+   "aliases": [
+    "orm"
+   ],
+   "bcp47": "om"
+  },
+  "che": {
+   "aliases": [
+    "che"
+   ],
+   "bcp47": "ce"
+  },
+  "apc": {
+   "aliases": [
+    "apc"
+   ],
+   "bcp47": "apc"
+  },
+  "aeb": {
+   "aliases": [
+    "aeb"
+   ],
+   "bcp47": "aeb"
+  },
+  "kne": {
+   "aliases": [
+    "kne"
+   ],
+   "bcp47": "kne"
+  },
+  "pms": {
+   "aliases": [
+    "pms"
+   ],
+   "bcp47": "pms"
+  },
+  "ket": {
+   "aliases": [
+    "ket"
+   ],
+   "bcp47": "ket"
+  },
+  "tyv": {
+   "aliases": [
+    "tyv"
+   ],
+   "bcp47": "tyv"
+  },
+  "afb": {
+   "aliases": [
+    "afb"
+   ],
+   "bcp47": "afb"
+  },
+  "mqs": {
+   "aliases": [
+    "mqs"
+   ],
+   "bcp47": "mqs"
+  },
+  "pot": {
+   "aliases": [
+    "pot"
+   ],
+   "bcp47": "pot"
+  },
+  "fax": {
+   "aliases": [
+    "fax"
+   ],
+   "bcp47": "fax"
+  },
+  "ttj": {
+   "aliases": [
+    "ttj"
+   ],
+   "bcp47": "ttj"
+  },
+  "blc": {
+   "aliases": [
+    "blc"
+   ],
+   "bcp47": "blc"
+  },
+  "guw": {
+   "aliases": [
+    "guw"
+   ],
+   "bcp47": "guw"
+  },
+  "kld": {
+   "aliases": [
+    "kld"
+   ],
+   "bcp47": "kld"
+  },
+  "urk": {
+   "aliases": [
+    "urk"
+   ],
+   "bcp47": "urk"
+  },
+  "niv": {
+   "aliases": [
+    "niv"
+   ],
+   "bcp47": "niv"
+  },
+  "khb": {
+   "aliases": [
+    "khb"
+   ],
+   "bcp47": "khb"
+  },
+  "amf": {
+   "aliases": [
+    "amf"
+   ],
+   "bcp47": "amf"
+  },
+  "huu": {
+   "aliases": [
+    "huu"
+   ],
+   "bcp47": "huu"
+  },
+  "szy": {
+   "aliases": [
+    "szy"
+   ],
+   "bcp47": "szy"
+  },
+  "tzm": {
+   "aliases": [
+    "tzm"
+   ],
+   "bcp47": "tzm"
+  },
+  "cub": {
+   "aliases": [
+    "cub"
+   ],
+   "bcp47": "cub"
+  },
+  "ltg": {
+   "aliases": [
+    "ltg"
+   ],
+   "bcp47": "ltg"
+  },
+  "bbl": {
+   "aliases": [
+    "bbl"
+   ],
+   "bcp47": "bbl"
+  },
+  "lat": {
+   "aliases": [
+    "lat"
+   ],
+   "bcp47": "la"
+  },
+  "syc": {
+   "aliases": [
+    "syc"
+   ],
+   "bcp47": "syc"
+  },
+  "nci": {
+   "aliases": [
+    "nci"
+   ],
+   "bcp47": "nci"
+  },
+  "vol": {
+   "aliases": [
+    "vol"
+   ],
+   "bcp47": "vo"
+  },
+  "ina": {
+   "aliases": [
+    "ina"
+   ],
+   "bcp47": "ia"
+  },
+  "cop": {
+   "aliases": [
+    "cop"
+   ],
+   "bcp47": "cop"
+  },
+  "kaw": {
+   "aliases": [
+    "kaw"
+   ],
+   "bcp47": "kaw"
+  },
+  "akk": {
+   "aliases": [
+    "akk"
+   ],
+   "bcp47": "akk"
+  },
+  "sjs": {
+   "aliases": [
+    "sjs"
+   ],
+   "bcp47": "sjs"
+  },
+  "osp": {
+   "aliases": [
+    "osp"
+   ],
+   "bcp47": "osp"
+  },
+  "uby": {
+   "aliases": [
+    "uby"
+   ],
+   "bcp47": "uby"
+  },
+  "wlm": {
+   "aliases": [
+    "wlm"
+   ],
+   "bcp47": "wlm"
+  },
+  "okm": {
+   "aliases": [
+    "okm"
+   ],
+   "bcp47": "okm"
+  },
+  "yur": {
+   "aliases": [
+    "yur"
+   ],
+   "bcp47": "yur"
   }
  },
  "note": "BCP-47 -> internal corpus tag resolution for the byt5 g2p/p2g models",

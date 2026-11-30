@@ -5,19 +5,19 @@
    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers",
    "api": "action=parse&prop=text",
    "revision_id": 1388352436,
-   "fetched": "2026-11-29",
+   "fetched": "2026-11-30",
    "rows": 38
   },
   "wikipedia_native": {
    "url": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
    "api": "action=parse&prop=text",
    "revision_id": 1388693458,
-   "fetched": "2026-11-29",
+   "fetched": "2026-11-30",
    "rows": 29
   },
   "kaikki": {
    "url": "https://kaikki.org/dictionary/index.html",
-   "fetched": "2026-11-29",
+   "fetched": "2026-11-30",
    "last_modified": "Sat, 31 Oct 2026 05:15:18 GMT",
    "dump": "enwiktionary 2026-10-01, wiktextract 2026-10-30",
    "metric": "senses per language as shown on the index page (proxy for entries)",
@@ -34,8 +34,8 @@
   "iso6393": "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3.tab and iso-639-3-macrolanguages.tab (fetched 2026-11-29)"
  },
  "summary": {
-  "generated": "2026-11-29",
-  "repo_head_commit": "05cb979 (langs.json: resolve every corpus tag; wuu is Wu Chinese, not Wutunhua)",
+  "generated": "2026-11-30",
+  "repo_head_commit": "7b62bd3 (langs.json: resolve every corpus tag; wuu is Wu Chinese, not Wutunhua)",
   "corpus": {
    "entries": 5105454,
    "language_tags": 157,
@@ -50,14 +50,14 @@
   "set_a_corpus_base_languages": 145,
   "counts_by_status": {
    "in corpus": 149,
-   "published only": 17,
-   "absent": 327
+   "published only": 101,
+   "absent": 243
   },
   "counts_by_tier": {
    "archive": 118,
    "speakers": 39,
-   "harvestable": 320,
-   "staged": 16
+   "staged": 98,
+   "harvestable": 238
   },
   "counts_by_tier_and_status": {
    "archive": {
@@ -65,14 +65,14 @@
    },
    "speakers": {
     "in corpus": 31,
-    "published only": 1,
-    "absent": 7
-   },
-   "harvestable": {
-    "absent": 320
+    "published only": 3,
+    "absent": 5
    },
    "staged": {
-    "published only": 16
+    "published only": 98
+   },
+   "harvestable": {
+    "absent": 238
    }
   },
   "tier_definition": {
@@ -86,7 +86,7 @@
   "a_native_speakers": {
    "source": "Wikipedia \"List of languages by number of native speakers\"",
    "revision_id": 1388693458,
-   "fetched": "2026-11-29",
+   "fetched": "2026-11-30",
    "rows": 29,
    "in_corpus": 25,
    "not_in_corpus": 4,
@@ -843,8 +843,6 @@
    "Zulu [zul/zu] L1=n/aM kaikki=4864"
   ],
   "absent_on_wikipedia_lists_ge10m_l1": [
-   "Egyptian Arabic [arz] L1=83M kaikki=2075",
-   "Levantine Arabic [apc] L1=55M kaikki=1264",
    "Bhojpuri [bho] L1=53M kaikki=not listed",
    "Sudanese Arabic [apd] L1=43M kaikki=not listed",
    "Amharic [amh/am] L1=39M kaikki=3572",
@@ -885,6 +883,9 @@
   ],
   "published_only": [
    "Japanese",
+   "Egyptian Arabic",
+   "Levantine Arabic",
+   "Latin",
    "Macedonian",
    "Bulgarian",
    "Navajo",
@@ -895,12 +896,93 @@
    "Assyrian Neo-Aramaic",
    "Cornish",
    "Makasar",
+   "Classical Syriac",
    "Occitan",
    "West Circassian",
    "Manx",
    "Bashkir",
    "Uzbek",
-   "Odia"
+   "Classical Nahuatl",
+   "Odia",
+   "Kyrgyz",
+   "Volapük",
+   "Interlingua",
+   "Lower Tanana",
+   "Coptic",
+   "Emilian",
+   "Old Javanese",
+   "Xhosa",
+   "Kashmiri",
+   "Lao",
+   "Manchu",
+   "Tashelhit",
+   "Alemannic German",
+   "Breton",
+   "Ligurian",
+   "Ye'kwana",
+   "Ainu",
+   "Saterland Frisian",
+   "Turkmen",
+   "Eastern Mari",
+   "Old Tupi",
+   "Sranan Tongo",
+   "Akkadian",
+   "Kapampangan",
+   "Khalaj",
+   "Sindhi",
+   "Udmurt",
+   "Marshallese",
+   "Kildin Sami",
+   "Neapolitan",
+   "Romagnol",
+   "Abkhaz",
+   "Senhaja de Srair",
+   "Ternate",
+   "Sardinian",
+   "East Circassian",
+   "Central Kurdish",
+   "North Frisian",
+   "Gagauz",
+   "Ghomara",
+   "Chavacano",
+   "Old Spanish",
+   "Komi-Zyrian",
+   "Iban",
+   "Tausug",
+   "Sinhalese",
+   "Jeju",
+   "Dena'ina",
+   "Ubykh",
+   "Konkani",
+   "Karelian",
+   "Oromo",
+   "Chechen",
+   "Middle Welsh",
+   "Middle Korean",
+   "Tunisian Arabic",
+   "Kankanaey",
+   "Piedmontese",
+   "Ket",
+   "Tuvan",
+   "Gulf Arabic",
+   "West Makian",
+   "Potawatomi",
+   "Fala",
+   "Tooro",
+   "Nuxalk",
+   "Gun",
+   "Gamilaraay",
+   "Urak Lawoi'",
+   "Nivkh",
+   "Lü",
+   "Hamer-Banna",
+   "Murui Huitoto",
+   "Sakizaya",
+   "Central Atlas Tamazight",
+   "Cubeo",
+   "Latgalian",
+   "Yurok",
+   "Bats"
   ],
   "mapping_guesses": [
    {
@@ -1095,7 +1177,7 @@
    "in_corpus": true,
    "corpus_tag": "afr",
    "corpus_rows": 2303,
-   "staged_rows": 2303,
+   "staged_rows": 2202,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": 2303,
@@ -1872,7 +1954,7 @@
     "wikipedia-native",
     "kaikki"
    ],
-   "note": "variant tags: ben-Dhaka = derived variant split (merged.tsv only); ben-Rarh = derived variant split (merged.tsv only)"
+   "note": "variant tags: ben-Dhaka = wikipron; ben-Rarh = wikipron"
   },
   {
    "name": "Tibetan",
@@ -2622,7 +2704,7 @@
     "corpus",
     "kaikki"
    ],
-   "note": "variant tags: cym-North = derived variant split (merged.tsv only); cym-South = derived variant split (merged.tsv only)"
+   "note": "variant tags: cym-North = wikipron; cym-South = wikipron"
   },
   {
    "name": "Danish",
@@ -3130,7 +3212,7 @@
     "wikipedia-native",
     "kaikki"
    ],
-   "note": "variant tags: eng-UK = kaikki; eng-US = kaikki | corpus has eng, eng-US and eng-UK; bundles en (gruut), en-cmudict and en-GB"
+   "note": "variant tags: eng-UK = wikipron+kaikki; eng-US = kaikki+gruut | corpus has eng, eng-US and eng-UK; bundles en (gruut), en-cmudict and en-GB"
   },
   {
    "name": "Middle English",
@@ -5202,7 +5284,7 @@
     "corpus",
     "kaikki"
    ],
-   "note": "variant tags: hye-East = derived variant split (merged.tsv only); hye-West = derived variant split (merged.tsv only)"
+   "note": "variant tags: hye-East = wikipron; hye-West = wikipron"
   },
   {
    "name": "Ido",
@@ -6353,7 +6435,7 @@
    "in_corpus": true,
    "corpus_tag": "kur",
    "corpus_rows": 2559,
-   "staged_rows": 2559,
+   "staged_rows": 2507,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": 2559,
@@ -6431,7 +6513,7 @@
    "in_corpus": true,
    "corpus_tag": "lav",
    "corpus_rows": 42919,
-   "staged_rows": 42919,
+   "staged_rows": 42882,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": 42919,
@@ -7818,7 +7900,7 @@
    "in_corpus": true,
    "corpus_tag": "nob",
    "corpus_rows": 10707,
-   "staged_rows": 10707,
+   "staged_rows": 10468,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": 10707,
@@ -8413,7 +8495,7 @@
     "wikipedia-native",
     "kaikki"
    ],
-   "note": "variant tags: por-BR = derived variant split (merged.tsv only); por-PT = derived variant split (merged.tsv only)"
+   "note": "variant tags: por-BR = wikipron; por-PT = derived variant split (merged.tsv only)"
   },
   {
    "name": "Pushto",
@@ -9276,7 +9358,7 @@
     "wikipedia-native",
     "kaikki"
    ],
-   "note": "variant tags: spa-ES = derived variant split (merged.tsv only); spa-LatAm = derived variant split (merged.tsv only)"
+   "note": "variant tags: spa-ES = derived variant split (merged.tsv only); spa-LatAm = wikipron"
   },
   {
    "name": "Albanian",
@@ -11206,7 +11288,7 @@
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 991,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -11218,10 +11300,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage ara, which IS in corpus, but the corpus ara data is a different variety - NOT counted. Related corpus tags: {'acw': 1891, 'ajp': 2513, 'ara': 14272, 'ary': 1833}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "arz",
+   "bundle_ids": [
+    "arz"
+   ],
+   "bundle_bcp47": [
+    "arz"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -11244,7 +11332,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "wikipedia-total",
     "wikipedia-native",
@@ -11557,7 +11645,7 @@
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 522,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -11569,10 +11657,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage ara, which IS in corpus, but the corpus ara data is a different variety - NOT counted. Related corpus tags: {'acw': 1891, 'ajp': 2513, 'ara': 14272, 'ary': 1833}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "apc",
+   "bundle_ids": [
+    "apc"
+   ],
+   "bundle_bcp47": [
+    "apc"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -11595,7 +11689,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "wikipedia-total",
     "wikipedia-native",
@@ -11747,22 +11841,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 72783,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "la",
+   "bundle_ids": [
+    "la"
+   ],
+   "bundle_bcp47": [
+    "la"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -11785,7 +11885,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -12943,22 +13043,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 2542,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "syc",
+   "bundle_ids": [
+    "syc"
+   ],
+   "bundle_bcp47": [
+    "syc"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -12981,7 +13087,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14075,22 +14181,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 2330,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "nci",
+   "bundle_ids": [
+    "nci"
+   ],
+   "bundle_bcp47": [
+    "nci"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14113,7 +14225,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14255,22 +14367,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1049,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ky",
+   "bundle_ids": [
+    "ky"
+   ],
+   "bundle_bcp47": [
+    "ky"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14293,7 +14411,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14313,22 +14431,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1008,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "vo",
+   "bundle_ids": [
+    "vo"
+   ],
+   "bundle_bcp47": [
+    "vo"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14351,7 +14475,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14371,22 +14495,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 542,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ia",
+   "bundle_ids": [
+    "ia"
+   ],
+   "bundle_bcp47": [
+    "ia"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14409,7 +14539,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14719,22 +14849,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 2137,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "taa",
+   "bundle_ids": [
+    "taa"
+   ],
+   "bundle_bcp47": [
+    "taa"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14757,7 +14893,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14835,22 +14971,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 628,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "cop",
+   "bundle_ids": [
+    "cop"
+   ],
+   "bundle_bcp47": [
+    "cop"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14873,7 +15015,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -14951,22 +15093,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 2433,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "egl",
+   "bundle_ids": [
+    "egl"
+   ],
+   "bundle_bcp47": [
+    "egl"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -14989,7 +15137,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15009,22 +15157,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1022,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "kaw",
+   "bundle_ids": [
+    "kaw"
+   ],
+   "bundle_bcp47": [
+    "kaw"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15047,7 +15201,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15125,22 +15279,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 933,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "xh",
+   "bundle_ids": [
+    "xh"
+   ],
+   "bundle_bcp47": [
+    "xh"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15163,7 +15323,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15241,22 +15401,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1343,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ks",
+   "bundle_ids": [
+    "ks"
+   ],
+   "bundle_bcp47": [
+    "ks"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15279,7 +15445,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15299,22 +15465,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 2317,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "lo",
+   "bundle_ids": [
+    "lo"
+   ],
+   "bundle_bcp47": [
+    "lo"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15337,7 +15509,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15357,22 +15529,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1562,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "mnc",
+   "bundle_ids": [
+    "mnc"
+   ],
+   "bundle_bcp47": [
+    "mnc"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15395,7 +15573,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15705,22 +15883,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 799,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "shi",
+   "bundle_ids": [
+    "shi"
+   ],
+   "bundle_bcp47": [
+    "shi"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15743,7 +15927,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -15821,22 +16005,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 522,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "gsw",
+   "bundle_ids": [
+    "gsw"
+   ],
+   "bundle_bcp47": [
+    "gsw"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -15859,7 +16049,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16227,22 +16417,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 929,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "br",
+   "bundle_ids": [
+    "br"
+   ],
+   "bundle_bcp47": [
+    "br"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16265,7 +16461,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16285,22 +16481,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 886,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "lij",
+   "bundle_ids": [
+    "lij"
+   ],
+   "bundle_bcp47": [
+    "lij"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16323,7 +16525,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16459,22 +16661,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1965,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "mch",
+   "bundle_ids": [
+    "mch"
+   ],
+   "bundle_bcp47": [
+    "mch"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16497,7 +16705,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16633,22 +16841,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 630,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ain",
+   "bundle_ids": [
+    "ain"
+   ],
+   "bundle_bcp47": [
+    "ain"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16671,7 +16885,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16691,22 +16905,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 836,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "stq",
+   "bundle_ids": [
+    "stq"
+   ],
+   "bundle_bcp47": [
+    "stq"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16729,7 +16949,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16749,22 +16969,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 545,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tk",
+   "bundle_ids": [
+    "tk"
+   ],
+   "bundle_bcp47": [
+    "tk"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16787,7 +17013,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16807,22 +17033,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 770,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "mhr",
+   "bundle_ids": [
+    "mhr"
+   ],
+   "bundle_bcp47": [
+    "mhr"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -16845,7 +17077,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -16981,22 +17213,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 821,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tpw",
+   "bundle_ids": [
+    "tpw"
+   ],
+   "bundle_bcp47": [
+    "tpw"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -17019,7 +17257,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -17039,22 +17277,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 728,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "srn",
+   "bundle_ids": [
+    "srn"
+   ],
+   "bundle_bcp47": [
+    "srn"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -17077,7 +17321,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -17561,22 +17805,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 708,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "akk",
+   "bundle_ids": [
+    "akk"
+   ],
+   "bundle_bcp47": [
+    "akk"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -17599,7 +17849,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -17619,22 +17869,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 839,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "pam",
+   "bundle_ids": [
+    "pam"
+   ],
+   "bundle_bcp47": [
+    "pam"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -17657,7 +17913,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -17677,22 +17933,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 954,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "klj",
+   "bundle_ids": [
+    "klj"
+   ],
+   "bundle_bcp47": [
+    "klj"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -17715,7 +17977,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -17735,22 +17997,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 846,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "sd",
+   "bundle_ids": [
+    "sd"
+   ],
+   "bundle_bcp47": [
+    "sd"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -17773,7 +18041,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -18083,22 +18351,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1214,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "udm",
+   "bundle_ids": [
+    "udm"
+   ],
+   "bundle_bcp47": [
+    "udm"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -18121,7 +18395,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -18141,22 +18415,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1057,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "mh",
+   "bundle_ids": [
+    "mh"
+   ],
+   "bundle_bcp47": [
+    "mh"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -18179,7 +18459,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -18489,22 +18769,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 759,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "sjd",
+   "bundle_ids": [
+    "sjd"
+   ],
+   "bundle_bcp47": [
+    "sjd"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -18527,7 +18813,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -18663,22 +18949,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 530,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "nap",
+   "bundle_ids": [
+    "nap"
+   ],
+   "bundle_bcp47": [
+    "nap"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -18701,7 +18993,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -18953,22 +19245,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 815,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "rgn",
+   "bundle_ids": [
+    "rgn"
+   ],
+   "bundle_bcp47": [
+    "rgn"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -18991,7 +19289,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19069,22 +19367,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1048,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ab",
+   "bundle_ids": [
+    "ab"
+   ],
+   "bundle_bcp47": [
+    "ab"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19107,7 +19411,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19127,22 +19431,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 849,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "sjs",
+   "bundle_ids": [
+    "sjs"
+   ],
+   "bundle_bcp47": [
+    "sjs"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19165,7 +19475,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19185,22 +19495,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1264,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tft",
+   "bundle_ids": [
+    "tft"
+   ],
+   "bundle_bcp47": [
+    "tft"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19223,7 +19539,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19243,22 +19559,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 711,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "sc",
+   "bundle_ids": [
+    "sc"
+   ],
+   "bundle_bcp47": [
+    "sc"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19281,7 +19603,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19301,22 +19623,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 908,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "kbd",
+   "bundle_ids": [
+    "kbd"
+   ],
+   "bundle_bcp47": [
+    "kbd"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19339,7 +19667,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19359,12 +19687,12 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1118,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -19374,10 +19702,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage kur, which IS in corpus, but the corpus kur data is a different variety - NOT counted. Related corpus tags: {'kmr': 2132, 'kur': 2559}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ckb",
+   "bundle_ids": [
+    "ckb"
+   ],
+   "bundle_bcp47": [
+    "ckb"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19400,7 +19734,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19420,22 +19754,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 527,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "frr",
+   "bundle_ids": [
+    "frr"
+   ],
+   "bundle_bcp47": [
+    "frr"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19458,7 +19798,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19478,22 +19818,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 545,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "gag",
+   "bundle_ids": [
+    "gag"
+   ],
+   "bundle_bcp47": [
+    "gag"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19516,7 +19862,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19536,22 +19882,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1612,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "gho",
+   "bundle_ids": [
+    "gho"
+   ],
+   "bundle_bcp47": [
+    "gho"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19574,7 +19926,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19594,22 +19946,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 670,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "cbk",
+   "bundle_ids": [
+    "cbk"
+   ],
+   "bundle_bcp47": [
+    "cbk"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19632,7 +19990,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19652,22 +20010,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 750,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "osp",
+   "bundle_ids": [
+    "osp"
+   ],
+   "bundle_bcp47": [
+    "osp"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19690,7 +20054,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19710,22 +20074,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 953,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "kpv",
+   "bundle_ids": [
+    "kpv"
+   ],
+   "bundle_bcp47": [
+    "kpv"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19748,7 +20118,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19768,22 +20138,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 747,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "iba",
+   "bundle_ids": [
+    "iba"
+   ],
+   "bundle_bcp47": [
+    "iba"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19806,7 +20182,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19826,22 +20202,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1145,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tsg",
+   "bundle_ids": [
+    "tsg"
+   ],
+   "bundle_bcp47": [
+    "tsg"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19864,7 +20246,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -19942,22 +20324,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 874,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "si",
+   "bundle_ids": [
+    "si"
+   ],
+   "bundle_bcp47": [
+    "si"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -19980,7 +20368,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -20000,22 +20388,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1187,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "jje",
+   "bundle_ids": [
+    "jje"
+   ],
+   "bundle_bcp47": [
+    "jje"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -20038,7 +20432,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -20116,22 +20510,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1043,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tfn",
+   "bundle_ids": [
+    "tfn"
+   ],
+   "bundle_bcp47": [
+    "tfn"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -20154,7 +20554,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -20174,22 +20574,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 1332,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "uby",
+   "bundle_ids": [
+    "uby"
+   ],
+   "bundle_bcp47": [
+    "uby"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -20212,7 +20618,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -20232,22 +20638,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 834,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "kok",
+   "bundle_ids": [
+    "kok"
+   ],
+   "bundle_bcp47": [
+    "kok"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -20270,7 +20682,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -20580,22 +20992,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 721,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "krl",
+   "bundle_ids": [
+    "krl"
+   ],
+   "bundle_bcp47": [
+    "krl"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -20618,7 +21036,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -20870,22 +21288,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 554,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "om",
+   "bundle_ids": [
+    "om"
+   ],
+   "bundle_bcp47": [
+    "om"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -20908,7 +21332,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -21102,22 +21526,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 547,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ce",
+   "bundle_ids": [
+    "ce"
+   ],
+   "bundle_bcp47": [
+    "ce"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -21140,7 +21570,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -21218,22 +21648,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 836,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "wlm",
+   "bundle_ids": [
+    "wlm"
+   ],
+   "bundle_bcp47": [
+    "wlm"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -21256,7 +21692,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -22088,22 +22524,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 588,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "okm",
+   "bundle_ids": [
+    "okm"
+   ],
+   "bundle_bcp47": [
+    "okm"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -22126,7 +22568,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -22204,12 +22646,12 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 606,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -22221,10 +22663,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage ara, which IS in corpus, but the corpus ara data is a different variety - NOT counted. Related corpus tags: {'acw': 1891, 'ajp': 2513, 'ara': 14272, 'ary': 1833}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "aeb",
+   "bundle_ids": [
+    "aeb"
+   ],
+   "bundle_bcp47": [
+    "aeb"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -22247,7 +22695,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -22441,22 +22889,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 827,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "kne",
+   "bundle_ids": [
+    "kne"
+   ],
+   "bundle_bcp47": [
+    "kne"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -22479,7 +22933,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -22557,22 +23011,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 918,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "pms",
+   "bundle_ids": [
+    "pms"
+   ],
+   "bundle_bcp47": [
+    "pms"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -22595,7 +23055,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -22673,22 +23133,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 721,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ket",
+   "bundle_ids": [
+    "ket"
+   ],
+   "bundle_bcp47": [
+    "ket"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -22711,7 +23177,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -23021,22 +23487,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 540,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tyv",
+   "bundle_ids": [
+    "tyv"
+   ],
+   "bundle_bcp47": [
+    "tyv"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -23059,7 +23531,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -23195,12 +23667,12 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 573,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -23212,10 +23684,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage ara, which IS in corpus, but the corpus ara data is a different variety - NOT counted. Related corpus tags: {'acw': 1891, 'ajp': 2513, 'ara': 14272, 'ary': 1833}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "afb",
+   "bundle_ids": [
+    "afb"
+   ],
+   "bundle_bcp47": [
+    "afb"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -23238,7 +23716,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -23258,22 +23736,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 807,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "mqs",
+   "bundle_ids": [
+    "mqs"
+   ],
+   "bundle_bcp47": [
+    "mqs"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -23296,7 +23780,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -23432,22 +23916,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 677,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "pot",
+   "bundle_ids": [
+    "pot"
+   ],
+   "bundle_bcp47": [
+    "pot"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -23470,7 +23960,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -23664,22 +24154,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 672,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "fax",
+   "bundle_ids": [
+    "fax"
+   ],
+   "bundle_bcp47": [
+    "fax"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -23702,7 +24198,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -24070,22 +24566,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 582,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ttj",
+   "bundle_ids": [
+    "ttj"
+   ],
+   "bundle_bcp47": [
+    "ttj"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -24108,7 +24610,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -24418,22 +24920,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 713,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "blc",
+   "bundle_ids": [
+    "blc"
+   ],
+   "bundle_bcp47": [
+    "blc"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -24456,7 +24964,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -24650,22 +25158,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 605,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "guw",
+   "bundle_ids": [
+    "guw"
+   ],
+   "bundle_bcp47": [
+    "guw"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -24688,7 +25202,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -24882,22 +25396,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 531,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "kld",
+   "bundle_ids": [
+    "kld"
+   ],
+   "bundle_bcp47": [
+    "kld"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -24920,7 +25440,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -25056,12 +25576,12 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 670,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -25071,10 +25591,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage msa, which IS in corpus, but the corpus msa data is a different variety - NOT counted. Related corpus tags: {'ind': 17810, 'msa': 4862}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "urk",
+   "bundle_ids": [
+    "urk"
+   ],
+   "bundle_bcp47": [
+    "urk"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -25097,7 +25623,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -25175,22 +25701,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 644,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "niv",
+   "bundle_ids": [
+    "niv"
+   ],
+   "bundle_bcp47": [
+    "niv"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -25213,7 +25745,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -25291,22 +25823,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 529,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "khb",
+   "bundle_ids": [
+    "khb"
+   ],
+   "bundle_bcp47": [
+    "khb"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -25329,7 +25867,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -26161,22 +26699,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 602,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "amf",
+   "bundle_ids": [
+    "amf"
+   ],
+   "bundle_bcp47": [
+    "amf"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -26199,7 +26743,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -26511,22 +27055,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 548,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "huu",
+   "bundle_ids": [
+    "huu"
+   ],
+   "bundle_bcp47": [
+    "huu"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -26549,7 +27099,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -26743,22 +27293,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 696,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "szy",
+   "bundle_ids": [
+    "szy"
+   ],
+   "bundle_bcp47": [
+    "szy"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -26781,7 +27337,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -26975,22 +27531,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 615,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "tzm",
+   "bundle_ids": [
+    "tzm"
+   ],
+   "bundle_bcp47": [
+    "tzm"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -27013,7 +27575,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -27149,22 +27711,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 656,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "cub",
+   "bundle_ids": [
+    "cub"
+   ],
+   "bundle_bcp47": [
+    "cub"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -27187,7 +27755,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -27845,12 +28413,12 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 521,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
@@ -27859,10 +28427,16 @@
    },
    "mapping_confidence": "high",
    "mapping_note": "individual language under macrolanguage lav, which IS in corpus, but the corpus lav data is a different variety - NOT counted. Related corpus tags: {'lav': 42919}",
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "ltg",
+   "bundle_ids": [
+    "ltg"
+   ],
+   "bundle_bcp47": [
+    "ltg"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -27885,7 +28459,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -28427,22 +29001,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 617,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "yur",
+   "bundle_ids": [
+    "yur"
+   ],
+   "bundle_bcp47": [
+    "yur"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -28465,7 +29045,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
@@ -29181,22 +29761,28 @@
    "on_wikipedia_lists": null,
    "wikipedia_total_table": null,
    "wikipedia_native_table": null,
-   "tier": "harvestable",
+   "tier": "staged",
    "thin_on_wiktionary": false,
    "in_corpus": false,
    "corpus_tag": null,
    "corpus_rows": null,
-   "staged_rows": null,
+   "staged_rows": 507,
    "staging_ahead": false,
    "corpus_variant_tags": {},
    "corpus_rows_all_tags": null,
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": null,
-   "bundle_ids": [],
-   "bundle_bcp47": [],
-   "bundle_table": [],
+   "bundle_id": "bbl",
+   "bundle_ids": [
+    "bbl"
+   ],
+   "bundle_bcp47": [
+    "bbl"
+   ],
+   "bundle_table": [
+    "EXTRAS"
+   ],
    "published_from": null,
    "published_tarball": false,
    "staging_folder": null,
@@ -29219,7 +29805,7 @@
    "kaikki_note": null,
    "kaikki_parent_dictionary": null,
    "vocab_scoping": null,
-   "status": "absent",
+   "status": "published only",
    "origins": [
     "kaikki"
    ],
