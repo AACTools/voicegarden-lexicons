@@ -1,0 +1,29 @@
+{
+ "accent": "English (UK)",
+ "bcp47": "en-GB",
+ "words": 79340,
+ "stress_marked": 78425,
+ "sources": {
+  "WikiPron": 49,
+  "WikiPron, no stress mark": 723,
+  "WikiPron, stress carried over": 79,
+  "labelled": 37018,
+  "labelled, no stress mark": 48,
+  "labelled, stress carried over": 87,
+  "unlabelled": 41149,
+  "unlabelled, no stress mark": 97,
+  "unlabelled, stress carried over": 90
+ },
+ "symbols": 45,
+ "rare_symbols": [
+  "ɑ"
+ ],
+ "sign_test_on_labelled_entries": {
+  "us": 782,
+  "us_labelled": 56415,
+  "uk": 168,
+  "uk_labelled": 57391
+ },
+ "dump": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
+ "dump_sha256": "ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7"
+}

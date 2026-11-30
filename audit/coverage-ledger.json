@@ -35,7 +35,7 @@
  },
  "summary": {
   "generated": "2026-11-30",
-  "repo_head_commit": "7b62bd3 (langs.json: resolve every corpus tag; wuu is Wu Chinese, not Wutunhua)",
+  "repo_head_commit": "5c4d962 (langs.json: resolve every corpus tag; wuu is Wu Chinese, not Wutunhua)",
   "corpus": {
    "entries": 5105454,
    "language_tags": 157,
@@ -1208,7 +1208,7 @@
    "voice_audit_files": {
     "staging/afr/merged.tsv": {
      "voice": "mimic3-af_ZA-google-nwu_low",
-     "documented_drop_pct": 0.434
+     "documented_drop_pct": 0.409
     },
     "staging/afr/kaikki.folded.tsv": {
      "voice": "mimic3-af_ZA-google-nwu_low",
@@ -3140,7 +3140,7 @@
    "in_corpus": true,
    "corpus_tag": "eng",
    "corpus_rows": 168629,
-   "staged_rows": 168633,
+   "staged_rows": null,
    "staging_ahead": false,
    "corpus_variant_tags": {
     "eng-UK": 79337,
@@ -3150,49 +3150,48 @@
    "corpus_related_tags": null,
    "mapping_confidence": "high",
    "mapping_note": null,
-   "bundle_id": "en",
+   "bundle_id": "en-GB",
    "bundle_ids": [
-    "en",
     "en-GB",
+    "en",
     "en-cmudict"
    ],
    "bundle_bcp47": [
-    "en-US",
     "en-GB",
+    "en-US",
     "en-US"
    ],
    "bundle_table": [
-    "LANGUAGES",
+    "EXTRAS",
     "EXTRAS",
     "EXTRAS"
    ],
-   "published_from": "staging/en/gruut.tsv",
+   "published_from": null,
    "published_tarball": true,
-   "staging_folder": "eng",
+   "staging_folder": null,
    "staging_folders": [
     "eng",
     "eng-UK",
     "eng-US"
    ],
-   "bundle_staging_folders": [
-    "en",
-    "en-GB"
-   ],
+   "bundle_staging_folders": [],
    "voice_audited": true,
    "voice_names": [
-    "piper-en_GB-alan-medium"
+    "piper-en_GB-alan-medium",
+    "piper-en_US-lessac-high"
    ],
    "voice_audit_files": {
-    "staging/en-GB/lexicon.tsv": {
+    "staging/eng-UK/merged.tsv": {
      "voice": "piper-en_GB-alan-medium",
-     "documented_drop_pct": null
+     "documented_drop_pct": 0.0
+    },
+    "staging/eng-US/merged.tsv": {
+     "voice": "piper-en_US-lessac-high",
+     "documented_drop_pct": 0.0
     }
    },
-   "source_notes": "wikipron+gruut",
-   "source_parts": [
-    "wikipron",
-    "gruut"
-   ],
+   "source_notes": "none",
+   "source_parts": [],
    "kaikki_entries": 1795048,
    "kaikki_dictionaries": [
     {
@@ -3212,7 +3211,7 @@
     "wikipedia-native",
     "kaikki"
    ],
-   "note": "variant tags: eng-UK = wikipron+kaikki; eng-US = kaikki+gruut | corpus has eng, eng-US and eng-UK; bundles en (gruut), en-cmudict and en-GB"
+   "note": "variant tags: eng-UK = wikipron+kaikki; eng-US = kaikki | corpus has eng, eng-US and eng-UK; bundles en (gruut), en-cmudict and en-GB"
   },
   {
    "name": "Middle English",
@@ -6552,7 +6551,7 @@
     },
     "staging/lav/merged.tsv": {
      "voice": "piper-lv_LV-aivars-medium",
-     "documented_drop_pct": 0.034
+     "documented_drop_pct": 0.023
     }
    },
    "source_notes": "cv-alignment+kaikki",
@@ -7931,7 +7930,7 @@
    "voice_audit_files": {
     "staging/nob/merged.tsv": {
      "voice": "piper-no_NO-talesyntese-medium",
-     "documented_drop_pct": 0.009
+     "documented_drop_pct": 0.01
     },
     "staging/nob/kaikki.folded.tsv": {
      "voice": "piper-no_NO-talesyntese-medium",

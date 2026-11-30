@@ -20,6 +20,10 @@ Inputs, in staging/<lang>/ (any may be missing):
   *.in-gruut.tsv     a fill already converted into gruut's notation (named for
                       where it came from: wikipron, kaikki); used only behind a
                       gruut-primary lexicon
+  *.in-kaikki.tsv    the same behind a Wiktionary-primary lexicon: gruut's and
+                      WikiPron's rows converted into Wiktionary's notation by
+                      scripts/build_english_accents.py. Such a file also makes
+                      Wiktionary the primary, as an in-gruut fill makes gruut
   cv-fill.tsv         Common Voice alignments (scripts/fold_latvian_cvfill.py), a
                       fill behind a lexicon whose primary source is Wiktionary's
   kept.tsv            rows of the lexicon that no source beside it yields any
@@ -128,6 +132,12 @@ def load_sources(d: Path) -> tuple[dict[str, dict[str, str]], bool]:
         for w, p in load(f).items():
             in_gruut.setdefault(w, p)
     out["in-gruut"] = in_gruut
+    # the same in Wiktionary's notation, behind a Wiktionary-primary lexicon
+    in_kaikki: dict[str, str] = {}
+    for f in sorted(d.glob("*.in-kaikki.tsv")):
+        for w, p in load(f).items():
+            in_kaikki.setdefault(w, p)
+    out["in-kaikki"] = in_kaikki
     return out, bool(folded)
 
 
@@ -142,6 +152,10 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
         if gruut and not wiki:
             strategy = "gruut-only"
         elif not wiki and kaikki and not gruut:
+            strategy = "kaikki-only"
+        elif kaikki and not gruut and src["in-kaikki"]:
+            # rows of other sources converted into Wiktionary's notation:
+            # Wiktionary is the primary, as gruut is behind an in-gruut fill
             strategy = "kaikki-only"
         elif not wiki and not kaikki and not gruut and src["voxcommunis"]:
             strategy = "voxcommunis-only"
@@ -209,6 +223,11 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
         if w not in merged and w not in dropped:
             merged[w] = p
             counts["kept"] = counts.get("kept", 0) + 1
+    if strategy == "kaikki-only":
+        for w, p in src["in-kaikki"].items():          # already in Wiktionary's notation
+            if w not in merged and w not in dropped:
+                merged[w] = p
+                counts["in-kaikki"] = counts.get("in-kaikki", 0) + 1
     if strategy == "gruut-only" or (strategy == "variants" and primary_is_gruut):
         for w, p in src["in-gruut"].items():          # already in gruut's notation
             if w not in merged and w not in dropped:
@@ -220,7 +239,7 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
 
     if wiki_folded:
         note += " + mandarin fold (scripts/fold_mandarin.py)"
-    systematic = [f"{name} {counts[name]}" for name in (*fills, *WIKTIONARY_FILLS, "in-gruut", "kept")
+    systematic = [f"{name} {counts[name]}" for name in (*fills, *WIKTIONARY_FILLS, "in-gruut", "in-kaikki", "kept")
                   if name != "kaikki" and counts.get(name)]
     if systematic:
         note += "; fills: " + ", ".join(systematic)

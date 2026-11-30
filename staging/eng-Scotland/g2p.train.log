@@ -1,0 +1,16 @@
+lexicon: 2543 entries
+split: 2416 train / 127 holdout
+inventories: 516 grapheme segments, 850 phone segments
+em iter 1: 742 distinct pairs
+em iter 2: 465 distinct pairs
+em iter 3: 393 distinct pairs
+em iter 4: 372 distinct pairs
+em iter 5: 367 distinct pairs
+em iter 6: 365 distinct pairs
+em iter 7: 361 distinct pairs
+em iter 8: 361 distinct pairs
+joint tokens: 363
+ngram entries: 42476
+states: 36086, arcs: 42476 (+36085 backoff)
+wrote /home/willwade/GitHub/AACTools/voicegarden-lexicons/staging/eng-Scotland/wf-g2p.fst (1692649 bytes) in 0.4s
+eval: exact 35.4%, PER 21.5%, coverage 100.0%

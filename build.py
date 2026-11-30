@@ -57,10 +57,9 @@ LANGUAGES: dict[str, dict] = {
            "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
            "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
            "name": "German"},
-    "en": {"pkg": None, "bcp47": "en-US",
-           "data_license": "TBD (gruut core en lexicon, provenance under audit)",
-           "license": "MIT (package; data provenance under audit)",
-           "name": "English (US, gruut)"},
+    "en": None,  # moved to EXTRAS: rebuilt by scripts/build_english_accents.py from
+                 # Wiktionary's US-labelled IPA with gruut's en-US lexicon behind
+                 # it (see EXTRAS["en"] and docs/english-accents.md)
     "es": {"pkg": "gruut-lang-es", "bcp47": "es-ES",
            "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
            "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
@@ -94,18 +93,70 @@ LANGUAGES: dict[str, dict] = {
            "name": "Swahili"},
 }
 
+# English by accent (scripts/build_english_accents.py, docs/english-accents.md):
+# one lexicon per accent, each from the pronunciations Wiktionary labels for it.
 # English alternates / extras (not gruut).
 EXTRAS: dict[str, dict] = {
+    "en": {
+        "kind": "staging",
+        "bcp47": "en-US",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary, kaikki and WikiPron) + MIT (gruut rows)",
+        "name": "English (US)",
+        "path": "staging/eng-US/merged.tsv", "kaikki": True,
+        "source": "kaikki:English (English Wiktionary extraction, US-labelled IPA) + gruut 2.0.0 en-us",
+        "note": "Wiktionary's US-labelled IPA in one notation, primary stress before the vowel; gruut's en-US "
+           "lexicon in front of it for every word it has, one dictionary and one convention. Holdout "
+           "guesser: g2p 55% exact, 12.9% PER; p2g 5.9% exact."},
     "en-GB": {
         "kind": "staging",
-        # kaikki (Wiktionary) UK/RP IPA primary + gruut en-US fallback
-        # rows for words Wiktionary lacks UK tags for (function words,
-        # inflections). See staging/en-GB/ and NOTICE inside the bundle.
         "bcp47": "en-GB",
-        "license": "CC-BY-SA-3.0 (kaikki primary) + MIT (gruut fallback rows)",
-        "name": "English (UK/RP, Wiktionary IPA + gruut fills)",
-        "path": "staging/en-GB/lexicon.tsv",
-    },
+        "license": "CC-BY-SA-4.0 (data: Wiktionary, kaikki and WikiPron) + MIT (tooling)",
+        "name": "English (UK)",
+        "path": "staging/eng-UK/merged.tsv", "kaikki": True,
+        "source": "kaikki:English (English Wiktionary extraction, UK-labelled IPA) + WikiPron en_UK rows",
+        "note": "Wiktionary's UK-labelled IPA, unlabelled pronunciations whose notation is British, and for the "
+           "rest the stress of the American row by syllable position (counted apart in "
+           "staging/eng-UK/english-accents.json). Holdout guesser: g2p 44% exact, 15.7% PER; p2g 5.8% exact."},
+    "en-AU": {"kind": "staging", "bcp47": "en-AU", "name": "English (Australia)",
+              "path": "staging/eng-AU/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (Australian-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 36% exact, 21.2% PER; p2g 9% "
+              "exact. docs/english-accents.md."},
+    "en-NZ": {"kind": "staging", "bcp47": "en-NZ", "name": "English (New Zealand)",
+              "path": "staging/eng-NZ/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (New Zealand-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 47% exact, 18.7% PER; p2g 10% "
+              "exact. docs/english-accents.md."},
+    "en-CA": {"kind": "staging", "bcp47": "en-CA", "name": "English (Canada)",
+              "path": "staging/eng-CA/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (Canada-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 29% exact, 21.5% PER; p2g 8% "
+              "exact. docs/english-accents.md."},
+    "en-Scotland": {"kind": "staging", "bcp47": "en-Scotland", "name": "English (Scotland)",
+                    "path": "staging/eng-Scotland/merged.tsv", "kaikki": True,
+                    "source": "kaikki:English (Scotland-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 35% exact, 21.5% PER; p2g 7% "
+              "exact. docs/english-accents.md."},
+    "en-IN": {"kind": "staging", "bcp47": "en-IN", "name": "English (India)",
+              "path": "staging/eng-IN/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (India-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 10% exact, 40.7% PER; p2g 6% "
+              "exact. docs/english-accents.md."},
+    "en-IE": {"kind": "staging", "bcp47": "en-IE", "name": "English (Ireland)",
+              "path": "staging/eng-IE/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (Ireland-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 28% exact, 28.8% PER; p2g 11% "
+              "exact. docs/english-accents.md."},
+    "en-SG": {"kind": "staging", "bcp47": "en-SG", "name": "English (Singapore)",
+              "path": "staging/eng-SG/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (Singapore-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 9% exact, 55.6% PER; p2g 9% "
+              "exact. docs/english-accents.md."},
+    "en-ZA": {"kind": "staging", "bcp47": "en-ZA", "name": "English (South Africa)",
+              "path": "staging/eng-ZA/merged.tsv", "kaikki": True,
+              "source": "kaikki:English (South Africa-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
+              "looking words up, too small to guess from. Holdout guesser: g2p 0% exact, 39.9% PER; p2g 0% "
+              "exact. docs/english-accents.md."},
     "en-cmudict": {
         "kind": "cmudict",
         "bcp47": "en-US",
@@ -906,34 +957,18 @@ def build_lang(
         td = Path(td)
         if meta:
             pkg = meta["pkg"]
-            if pkg:
-                sdist = td / "s.tar.gz"
-                download(pypi_sdist(pkg), sdist)
-                subprocess.run(["tar", "xzf", str(sdist), "-C", str(td)], check=True)
-                # gruut_lang_de-2.0.1/gruut_lang_de/lexicon.db
-                dbs = list(td.rglob("lexicon.db"))
-                dbs = [d for d in dbs if "espeak" not in str(d)]
-                if not dbs:
-                    print(f"  !! no lexicon.db in {pkg}")
-                    return None
-                n = gruut_db_to_tsv(dbs[0], td / "lex.tsv")
-                source = f"PyPI:{pkg}"
-                license_ = meta["license"]
-            else:
-                # core gruut 2.0.0 sdist ships data/en-us/lexicon.db
-                # (2.4.0 dropped the bundled data)
-                sdist = td / "g.tar.gz"
-                download(pypi_sdist("gruut", pin="2.0.0"), sdist)
-                subprocess.run(["tar", "xzf", str(sdist), "-C", str(td),
-                                "--wildcards", "*/gruut/data/en-us/lexicon.db"],
-                               check=True)
-                dbs = list(td.rglob("lexicon.db"))
-                if not dbs:
-                    print("  !! core gruut has no en-us lexicon.db")
-                    return None
-                n = gruut_db_to_tsv(dbs[0], td / "lex.tsv")
-                source = "PyPI:gruut"
-                license_ = meta["license"]
+            sdist = td / "s.tar.gz"
+            download(pypi_sdist(pkg), sdist)
+            subprocess.run(["tar", "xzf", str(sdist), "-C", str(td)], check=True)
+            # gruut_lang_de-2.0.1/gruut_lang_de/lexicon.db
+            dbs = list(td.rglob("lexicon.db"))
+            dbs = [d for d in dbs if "espeak" not in str(d)]
+            if not dbs:
+                print(f"  !! no lexicon.db in {pkg}")
+                return None
+            n = gruut_db_to_tsv(dbs[0], td / "lex.tsv")
+            source = f"PyPI:{pkg}"
+            license_ = meta["license"]
         else:
             if not extra:
                 print(f"  !! unknown language {lang}")

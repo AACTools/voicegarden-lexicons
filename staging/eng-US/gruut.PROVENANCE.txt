@@ -1,4 +1,0 @@
-gruut.tsv here is a copy of staging/en/gruut.tsv: core gruut 2.0.0’s en-us lexicon.db,
-converted by build.py (gruut_db_to_tsv). staging/eng-US/merged.tsv was made from it on
-a rented box in August 2026 and brought back as a finished file; the copy was put here on
-2026-11-29 so that merge_sources.py reproduces the lexicon (scripts/audit_lexicon_recipes.py).

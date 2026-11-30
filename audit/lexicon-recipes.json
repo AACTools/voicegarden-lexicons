@@ -474,29 +474,95 @@
    "reproduced": true,
    "words": 19008
   },
-  "eng": {
-   "how": "merge_sources.py alone",
+  "eng-AU": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
    "recipe": [
-    "python3 scripts/merge_sources.py eng --staging staging"
+    "python3 scripts/build_english_accents.py --accents eng-AU --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-AU --staging staging"
    ],
    "reproduced": true,
-   "words": 168633
+   "words": 5507
+  },
+  "eng-CA": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-CA --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-CA --staging staging"
+   ],
+   "reproduced": true,
+   "words": 4791
+  },
+  "eng-IE": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-IE --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-IE --staging staging"
+   ],
+   "reproduced": true,
+   "words": 356
+  },
+  "eng-IN": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-IN --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-IN --staging staging"
+   ],
+   "reproduced": true,
+   "words": 623
+  },
+  "eng-NZ": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-NZ --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-NZ --staging staging"
+   ],
+   "reproduced": true,
+   "words": 3776
+  },
+  "eng-SG": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-SG --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-SG --staging staging"
+   ],
+   "reproduced": true,
+   "words": 221
+  },
+  "eng-Scotland": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-Scotland --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-Scotland --staging staging"
+   ],
+   "reproduced": true,
+   "words": 2543
   },
   "eng-UK": {
-   "how": "WikiPron's en_UK scrape (scripts/harvest_wikipron.py --variants) merged alone; the kaikki.tsv beside it was never merged in",
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
    "recipe": [
-    "python3 scripts/merge_sources.py eng-UK --staging staging --without-fills"
+    "python3 scripts/build_english_accents.py --accents eng-UK --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-UK --staging staging"
    ],
    "reproduced": true,
    "words": 79340
   },
   "eng-US": {
-   "how": "a copy of the gruut English lexicon (gruut.tsv here), merged as gruut-only",
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
    "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-US --dump runs-onboard/dumps/English.jsonl",
     "python3 scripts/merge_sources.py eng-US --staging staging"
    ],
    "reproduced": true,
-   "words": 124384
+   "words": 163266
+  },
+  "eng-ZA": {
+   "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
+   "recipe": [
+    "python3 scripts/build_english_accents.py --accents eng-ZA --dump runs-onboard/dumps/English.jsonl",
+    "python3 scripts/merge_sources.py eng-ZA --staging staging"
+   ],
+   "reproduced": true,
+   "words": 108
   },
   "enm": {
    "how": "merge_sources.py alone",
@@ -2071,11 +2137,11 @@
   }
  },
  "summary": {
-  "folders": 258,
+  "folders": 265,
   "not_reproduced": [
    "por-PT",
    "spa-ES"
   ],
-  "reproduced": 256
+  "reproduced": 263
  }
 }

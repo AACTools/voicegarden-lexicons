@@ -155,10 +155,10 @@ for bid, b in LANGUAGES.items():
         BUNDLES_FOR_TAG.setdefault(ISO1_TO_TAG.get(bid, bid), []).append((bid, b.get('bcp47'), 'LANGUAGES'))
 for bid, x in EXTRAS.items():
     if x.get('kind') == 'cmudict':
-        BUNDLES_FOR_TAG.setdefault('eng', []).append((bid, x.get('bcp47'), 'EXTRAS'))
+        BUNDLES_FOR_TAG.setdefault('eng-US', []).append((bid, x.get('bcp47'), 'EXTRAS'))   # CMUdict is American
         continue
-    key = 'eng' if x['path'].startswith('staging/en-GB/') else x['path'].split('/')[1]
-    BUNDLES_FOR_TAG.setdefault(key, []).append((bid, x.get('bcp47'), 'EXTRAS'))
+    # a staged bundle belongs to the tag of its folder: en to eng-US, en-GB to eng-UK
+    BUNDLES_FOR_TAG.setdefault(x['path'].split('/')[1], []).append((bid, x.get('bcp47'), 'EXTRAS'))
 PUBLISHED_FROM = {bid: f'staging/{bid}/gruut.tsv' for bid, b in LANGUAGES.items() if b is not None}
 
 # individual-language code -> macrolanguage corpus tag whose staged data really is that variety.

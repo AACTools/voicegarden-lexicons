@@ -15,17 +15,17 @@ Each bundle is a `<lang>.tar.gz` with five files:
 | `lexicon.txt` | the same dictionary as plain text (`word<TAB>phonemes`), in the format sherpa-onnx reads, so Python, C, C++, and Node programs can use it directly |
 | `NOTICE` | where the data came from and its license |
 
-`lexicons.json` lists every bundle with its download URL, SHA-256, size, entry count, and license. The manifest carries 41 languages (39 published as v0.6.1; `ku` and `tn` land with the next release):
+`lexicons.json` lists every bundle with its download URL, SHA-256, size, entry count, and license. The manifest carries 150 bundles; the largest:
 
 | Bundle | Entries | | Bundle | Entries |
 |---|---|---|---|---|
 | es | 595,857 | | lt | 25,748 |
 | ru | 545,315 | | ka | 24,647 |
 | de | 277,912 | | sr | 23,169 |
-| en-GB | 172,495 | | sv | 22,766 |
+| en | 163,266 | | sv | 22,766 |
 | zh | 274,813 | | mt | 15,789 |
 | en-cmudict | 135,166 | | cy | 14,579 |
-| en | 124,384 | | eu | 11,977 |
+| en-GB | 79,340 | | eu | 11,977 |
 | yue | 239,706 | | ga | 9,546 |
 | it | 91,133 | | ml | 9,477 |
 | fr | 90,114 | | ca | 8,633 |
@@ -46,6 +46,8 @@ Plus the gruut-sourced ca, cs, fa, it, nl, sw (sv builds from the folded staging
 
 
 Two bundles grew the same day with readings from Unihan and CC-CEDICT, converted into the lexicons' own notation by `scripts/build_chinese_readings.py` (docs/chinese-readings.md): `zh` from 147,316 to 274,813 entries (24,245 single characters, 103,253 words in both spellings) and `yue` from 106,238 to 239,706 (13,682 single characters, 119,786 words in both spellings). CC-Canto is CC BY-SA 3.0. The `vi` bundle now reads the merged file, which carries the corrected level tone (28,662 entries). These too reach the ByT5 models with the next corpus rebuild and retrain.
+
+English was rebuilt by accent on 2026-11-30 (`scripts/build_english_accents.py`, docs/english-accents.md). The old lexicons were the cause of English's scores: a quarter of the American rows were corrupt, more than half of both rested on pronunciations Wiktionary never labelled for any accent, and the British lexicon had no stress mark in it. `en` is now General American (163,266 entries: gruut's lexicon with Wiktionary's US-labelled IPA behind it) and `en-GB` British only (79,340: it had carried 93,155 American rows). Eight more accents follow, each from the pronunciations Wiktionary labels for it and too small to guess from: `en-AU` 5,507, `en-CA` 4,791, `en-NZ` 3,776, `en-Scotland` 2,543, `en-IN` 623, `en-IE` 356, `en-SG` 221, `en-ZA` 108.
 
 ## Expanded bundles: filling in the missing words
 
@@ -116,8 +118,8 @@ What we have not done: a fair accuracy comparison against espeak on the same tes
 |---|---|---|
 | [gruut](https://pypi.org/project/gruut/) | MIT | ca, cs, de, en, es, fa, fr, it, nl, pt, ru, sv, sw |
 | [CMUDict](https://github.com/cmusphinx/cmudict) | BSD-style | en (alternate `en-cmudict` bundle) |
-| [WikiPron](https://github.com/CUNY-CL/wikipron) (Wiktionary scrape) | CC BY-SA 4.0 | af, cy, et, eu, ga, gu, hr, kk, lb, lt, ml, mt, no, sq, sr, yue, zh |
-| [kaikki.org](https://kaikki.org/) (fuller Wiktionary extraction) | CC BY-SA 4.0 | hu, ka, ko, lv, ne, uk, vi |
+| [WikiPron](https://github.com/CUNY-CL/wikipron) (Wiktionary scrape) | CC BY-SA 4.0 | af, cy, et, eu, ga, gu, hr, kk, lb, lt, ml, mt, no, sq, sr, yue, zh, en-GB (851 rows) |
+| [kaikki.org](https://kaikki.org/) (fuller Wiktionary extraction) | CC BY-SA 4.0 | hu, ka, ko, lv, ne, uk, vi, and every English bundle: en, en-GB, en-AU, en-CA, en-IE, en-IN, en-NZ, en-SG, en-Scotland, en-ZA |
 
 gruut is the phonemizer piper's non-English voices were trained with, so its symbol choices match what those voices expect. As a check, we sampled 236,000 symbols from the German lexicon against piper's `de_DE-thorsten` voice: none failed to resolve.
 

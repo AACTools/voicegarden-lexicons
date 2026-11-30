@@ -1,0 +1,23 @@
+{
+ "accent": "English (US)",
+ "bcp47": "en-US",
+ "words": 163266,
+ "stress_marked": 162509,
+ "sources": {
+  "gruut": 124384,
+  "labelled": 17221,
+  "labelled, no stress mark": 188,
+  "unlabelled": 20948,
+  "unlabelled, no stress mark": 525
+ },
+ "symbols": 41,
+ "rare_symbols": [],
+ "sign_test_on_labelled_entries": {
+  "us": 782,
+  "us_labelled": 56415,
+  "uk": 168,
+  "uk_labelled": 57391
+ },
+ "dump": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
+ "dump_sha256": "ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7"
+}

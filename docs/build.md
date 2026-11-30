@@ -6,7 +6,10 @@ The build (`build.py`) is deterministic given its sources:
    - gruut languages: the `gruut-lang-<xx>` sdist from PyPI (MIT);
      `lexicon.db` is SQLite (`word_phonemes(word, phonemes, pron_order,
      role)`).
-   - `en`: core `gruut` sdist bundles `gruut/data/en-us/lexicon.db`.
+   - `en`: no download any more. It is built from `staging/eng-US/merged.tsv`,
+     gruut's en-US lexicon with Wiktionary's US-labelled IPA behind it
+     (`scripts/build_english_accents.py`, docs/english-accents.md), like
+     `en-GB` and the other English accents from `staging/eng-*/merged.tsv`.
    - `en-cmudict`: cmusphinx/cmudict master (BSD-2-style).
 2. Convert to floravox TSV: default pronunciation per word
    (`pron_order = 0`), whitespace-normalized phoneme strings.
@@ -30,7 +33,7 @@ script, four are staged from gruut by `stage_gruut_only.py`, and twelve
 were brought back from a rented box as finished files; most of those now
 have their sources again. `scripts/audit_lexicon_recipes.py` records the
 recipe of every lexicon and verifies it by running it in a scratch copy
-(`audit/lexicon-recipes.json`): 256 of 258 reproduce byte for byte, and
+(`audit/lexicon-recipes.json`): 263 of 265 reproduce byte for byte, and
 the two that do not are listed with the reason. Run it when a source or
 a fold changes. A fold that changes a source has to be followed by the
 merge, or the bundle and the corpus drift apart, as they did for

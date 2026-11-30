@@ -210,30 +210,111 @@
    ],
    "bcp47": "el"
   },
-  "eng": {
-   "aliases": [
-    "eng"
-   ],
-   "bcp47": "en"
-  },
   "eng-UK": {
    "aliases": [
     "en_GB",
+    "en-GB",
     "english-uk",
     "eng-uk",
     "en-RP"
    ],
    "bcp47": "en-GB",
-   "variety": "Received Pronunciation"
+   "variety": "British (Received Pronunciation)"
   },
   "eng-US": {
    "aliases": [
+    "en",
+    "eng",
+    "english",
     "en_US",
+    "en-US",
     "english-us",
     "eng-us"
    ],
    "bcp47": "en-US",
-   "variety": "General American"
+   "variety": "General American (the default for English without a region)"
+  },
+  "eng-AU": {
+   "aliases": [
+    "en_AU",
+    "en-au",
+    "australian",
+    "eng-au"
+   ],
+   "bcp47": "en-AU",
+   "variety": "Australian"
+  },
+  "eng-NZ": {
+   "aliases": [
+    "en_NZ",
+    "en-nz",
+    "new-zealand",
+    "eng-nz"
+   ],
+   "bcp47": "en-NZ",
+   "variety": "New Zealand"
+  },
+  "eng-CA": {
+   "aliases": [
+    "en_CA",
+    "en-ca",
+    "canadian",
+    "eng-ca"
+   ],
+   "bcp47": "en-CA",
+   "variety": "Canadian"
+  },
+  "eng-Scotland": {
+   "aliases": [
+    "en_GB-SCT",
+    "en-SCT",
+    "en-gb-sct",
+    "scottish",
+    "eng-scotland"
+   ],
+   "bcp47": "en-Scotland",
+   "variety": "Scottish"
+  },
+  "eng-IN": {
+   "aliases": [
+    "en_IN",
+    "en-in",
+    "indian",
+    "eng-in"
+   ],
+   "bcp47": "en-IN",
+   "variety": "Indian"
+  },
+  "eng-IE": {
+   "aliases": [
+    "en_IE",
+    "en-ie",
+    "irish",
+    "eng-ie"
+   ],
+   "bcp47": "en-IE",
+   "variety": "Irish"
+  },
+  "eng-SG": {
+   "aliases": [
+    "en_SG",
+    "en-sg",
+    "singaporean",
+    "singlish",
+    "eng-sg"
+   ],
+   "bcp47": "en-SG",
+   "variety": "Singaporean"
+  },
+  "eng-ZA": {
+   "aliases": [
+    "en_ZA",
+    "en-za",
+    "south-african",
+    "eng-za"
+   ],
+   "bcp47": "en-ZA",
+   "variety": "South African"
   },
   "enm": {
    "aliases": [
@@ -1577,6 +1658,6 @@
    "bcp47": "yur"
   }
  },
- "note": "BCP-47 -> internal corpus tag resolution for the byt5 g2p/p2g models",
- "version": 1
+ "note": "BCP-47 -> internal corpus tag resolution for the byt5 g2p/p2g models. Version 2 (2026-11-30): English has one tag per accent; `eng`, a regionless tag that held American rows, resolves to eng-US. docs/english-accents.md",
+ "version": 2
 }

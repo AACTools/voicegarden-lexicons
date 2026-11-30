@@ -1,0 +1,223 @@
+# English by accent
+
+*Rebuilt 2026-11-30 by `scripts/build_english_accents.py`. Nothing is
+published from it yet: the models that train on these lexicons are the
+next run, and they are measured before anything is released.*
+
+English had one regionless lexicon and two "varieties", and it scored
+worst of every language in the first evaluations (37–48% of round trips
+broken, every variety "do not ship"). The lexicons were the cause. There
+is now one lexicon per accent, each from the pronunciations Wiktionary
+labels for that accent, in one notation, with stress.
+
+## What there is now
+
+| tag | accent | words | with a stress mark | symbols | where the rows come from |
+|---|---|---|---|---|---|
+| `eng-US` | General American | 163,266 | 99.5% | 41 | gruut 124,384; Wiktionary's US-labelled IPA 17,221; unlabelled American 20,948; 713 without a mark |
+| `eng-UK` | British (RP) | 79,340 | 98.8% | 45 | UK-labelled IPA 37,018; unlabelled British 41,149; stress carried over from the American row 256; old WikiPron rows 851; 868 without a mark |
+| `eng-AU` | Australian | 5,507 | 98.6% | 71 | Wiktionary's Australia-labelled IPA |
+| `eng-NZ` | New Zealand | 3,776 | 97.6% | 71 | New Zealand-labelled IPA |
+| `eng-CA` | Canadian | 4,791 | 98.8% | 60 | Canada-labelled IPA |
+| `eng-Scotland` | Scottish | 2,543 | 98.0% | 54 | Scotland-labelled IPA |
+| `eng-IN` | Indian | 623 | 87.2% | 68 | India-labelled IPA |
+| `eng-IE` | Irish | 356 | 98.9% | 56 | Ireland-labelled IPA |
+| `eng-SG` | Singaporean | 221 | 94.1% | 48 | Singapore-labelled IPA |
+| `eng-ZA` | South African | 108 | 97.2% | 44 | South Africa-labelled IPA |
+
+Each folder's `english-accents.json` holds these counts for the dump it
+was built from. The bundles are `en` (US), `en-GB`, `en-AU`, `en-NZ`,
+`en-CA`, `en-Scotland`, `en-IN`, `en-IE`, `en-SG` and `en-ZA`; the tags
+are in `langs.json`, where `eng`, the old regionless tag, now resolves to
+`eng-US`.
+
+## What was wrong
+
+- **The US lexicon was corrupt in a quarter of its rows.** `eng` was
+  gruut's 124,384 rows behind a 44,249-word WikiPron fill that a
+  conversion had mangled: *windiness* was stored as *w ˈaɪ ɪ n d ɪ n ə s*,
+  *weybridge* as *w ˈeɪ ɪ b ɹ ɪ d͡ʒ*. Where a Wiktionary pronunciation
+  exists for a fill word, the old row had the same phones 41% of the time.
+  The fill is not used.
+- **The British lexicon was never British for half its words.** 72,082
+  words sit in both of WikiPron's "UK" and "US" files: the label was no
+  attestation. Of the old rows 3,529 were written in American notation
+  (*aborted* as *ə b ɔ ɹ t ɪ d*), 777 mixed; 48,024 showed no accent at all.
+- **Neither lexicon carried stress in a usable way.** The British one had
+  no stress mark in it. The American one glued the mark to the vowel while
+  Wiktionary's puts it before the syllable.
+- **The published `en-GB` bundle mixed the two accents**: 172,495 rows,
+  of which 93,155 were gruut's American rows standing in under a British
+  name.
+
+## How each lexicon is built
+
+All of it comes from one dump of English Wiktionary (kaikki's
+`kaikki.org-dictionary-English.jsonl`, sha256 `ce2b80e5…`, last modified
+2026-10-30), so that every accent is cut from the same corpus.
+
+**`eng-US`**: gruut's en-US lexicon first, for every word it has; then
+Wiktionary's US-labelled IPA; then Wiktionary's unlabelled IPA where its
+notation is American or accent-neutral. gruut goes first against the
+first plan, on the evidence. gruut is one dictionary with one convention;
+Wiktionary's American rows are editorially uneven. On the guesser's
+holdout (Phonetisaurus, the same trainer as every other language):
+
+| lexicon | G2P exact | P2G exact |
+|---|---|---|
+| gruut's rows alone, new notation | 63.9% | 10.0% |
+| gruut's rows alone, old notation | 63.2% | 9.0% |
+| Wiktionary's American rows alone (57,053) | 40.5% | 6.2% |
+| the whole US lexicon, gruut first | 55.0% | 5.9% |
+| the whole US lexicon, Wiktionary first | 53.4% | 5.5% |
+| the old `eng` (gruut + the corrupt fill) | 50.2% | 5.9% |
+
+So the notation change costs the guesser nothing, gruut first is the
+better order, and both beat the old lexicon. It is also the rule for
+every other gruut language (merge_sources.py: "gruut rows win on word
+conflicts").
+
+**`eng-UK`**: Wiktionary's UK-labelled IPA; then unlabelled IPA whose
+notation is British or accent-neutral; then, for a British row with
+several syllables and no mark, the stress of the American row; then the
+old WikiPron rows that nothing else yields, in British notation only.
+There is no British dictionary to put first: gruut has none, and CMUdict
+is American.
+
+**The other accents**: Wiktionary's IPA labelled for that accent, and
+nothing else. Each keeps its own notation. Australian is not British
+symbols under other names but another phonemic analysis (GOAT is *ə ʉ*,
+FACE *æ ɪ*), and no Piper voice exists in these accents to fold onto. A
+symbol that fewer than three of an accent's own rows use drops its row.
+
+**How a form is chosen.** A spelling's entries are taken in Wiktionary's
+order, words before names, letters and affixes, and the first that yields
+a row wins: *a* is the article, not the pronoun. Within an entry a
+phonemic form comes before a narrow one, one labelled for US or UK and
+nothing more before the rest, one with no note before one with a note.
+A form noted as strong or stressed comes first, so that a function word
+keeps its citation form (*you* is *j ˈ u*, not *j ə*); an article keeps
+its weak one (*the* is *ð ə*). The name of a letter and a range of
+pronunciations (*[bæθ~bɛəθ]*) are never taken. Combining forms
+(*-ism*, *ecto-*) are not words.
+
+## Notation decides an unlabelled pronunciation
+
+Wiktionary's largest group of English pronunciations carries no accent
+label at all: 92,537 of 289,712. They are what the old lexicons were
+mostly made of, without anyone saying so. One is now admitted only by its
+notation:
+
+- British signs: *ɒ*, *əʊ*, *ɑː*, *ɔː*, *ɜː*, a centring diphthong.
+- American signs: *ɝ*, *ɚ*, *oʊ*, a short *ɑ*, an *r* after a vowel with
+  none after it.
+- a form with signs of both is left out; with none it belongs to both.
+
+On the labelled entries the test contradicts the label in 1.4% of the
+US-labelled (782 of 56,415) and 0.3% of the UK-labelled (168 of
+57,391): editors' slips, a US form written with *ɒ*. A labelled form
+written in the other accent's vowels is passed over for the same reason,
+and the word takes its next source.
+
+## One notation
+
+- A stress mark is a token of its own, directly before the stressed vowel.
+  Wiktionary puts it before the syllable and gruut glues it to the vowel;
+  the mark can always be moved to the vowel, never reliably to the syllable,
+  since the onset is not marked.
+- Primary stress only. Wiktionary's editors mark the secondary one in one
+  form of a word and not in the next, and the `merged.tsv` every model has
+  trained on had already dropped it.
+- A diphthong is two tokens: gruut's *eɪ* is what Wiktionary writes *e ɪ*.
+- One syllable and no mark takes the mark (*cat* *k ˈ æ t*): Wiktionary
+  leaves it off 2,185 British and 2,449 American monosyllables. A bare *ə*
+  does not: that is a weak form.
+- An optional *(ɹ)* is read by the accent: said in the rhotic ones, not in
+  the others. Every other optional part is said.
+- In the American rows there is no length and a flap is *t*; the NURSE
+  vowel is *ɚ* stressed or not, the stress mark saying which, as in gruut
+  (Piper's lessac and ryan voices have no *ɝ*). Canada shares that. In the
+  British rows *ɛː*, *ɪː*, *ʊː* are the centring diphthongs Wiktionary
+  writes nine times in ten, and a stressed *əː* is *ɜː*.
+- The American and the British rows use English phonemes only. A row with
+  a French nasal vowel or a palatalised consonant is a foreign or a narrow
+  transcription and is not used.
+
+## What was measured
+
+- **Every word of both great accents is sayable.** Against Piper's
+  `en_GB-alan` (UK) and `en_US-lessac` (US) voices the drop is 0.00%
+  (`scripts/audit_voice_tokens.py`). The other accents have no voice of
+  their own; against the nearest English voice 0.3% (Scotland) to 8.5%
+  (India) of their words hold a symbol it lacks, mostly narrow ones.
+- **American stress predicts British stress on 97.1% of words.** On the
+  words Wiktionary labels in both accents the primary falls on the same
+  syllable in 21,888 of 22,540. The others are real differences
+  (*dictator*, *formidable*, *marzipan*, *croquet*), so a row whose stress
+  was carried over is counted apart, never as attested.
+- **gruut and Wiktionary disagree on a third of the words they share.**
+  Of 19,054 shared words the phones agree on 63% once the diphthongs are
+  split: nearly all of the rest is the vowel of an unstressed syllable
+  (*ɪ* against *ə*), a convention, not a pronunciation. This the rebuild
+  does not touch.
+- **All 240 words of a hand list of the commonest English are in both
+  lexicons**, with the accent differences where they belong (*car* *k ˈ ɑ ɹ*
+  against *k ˈ ɑː*, *were* *w ˈ ɚ* against *w ˈ ɜː*, *with* *θ* against *ð*).
+
+## What it costs
+
+- **7,793 words left the US lexicon, 3,794 the British one; 2,426 and
+  3,794 came in.** Nearly all of those that left had only a pronunciation
+  in the other accent's notation (6,045 of the US losses, 3,605 of the
+  British), so the old lexicons had been carrying another accent's rows.
+  Some are ordinary words: Wiktionary has no RP form for *abortion* or
+  *aborted*, and none at all for *colour* or *theatre* (their entries hold
+  an audio recording and nothing else). The British ones are listed with
+  the reason in `staging/eng-UK/without-a-row.txt`: a to-do list for
+  Wiktionary, and the way to find more words for the British lexicon.
+- **713 American and 868 British rows have several syllables and no stress
+  mark.** Wiktionary gives them none and there is no American row to carry
+  one from.
+- **The accents are small and their guessers weak.** The holdout guesser
+  scores, G2P exact then P2G exact: Australia 36% / 9%, New Zealand 47% /
+  10%, Canada 28% / 8%, Scotland 36% / 7%, India 10% / 7%, Ireland 28% /
+  11%, Singapore 9% / 9%, South Africa 0% / 0% (108 words). They are
+  dictionaries to look a word up in, not lexicons to guess from.
+  Ireland is `Ireland` alone (385 words); `Northern-Ireland` (753 entries)
+  is Ulster English, a different accent, and is not in it. South Africa,
+  with 108 words, is below the corpus builder's floor of 200 rows: it is a
+  bundle to look words up in and does not enter the training corpus.
+- **Australian and New Zealand hold more than one notation.** Wiktionary
+  writes the PRICE vowel of Australian as *ɑɪ*, *ɒɪ*, *ɑ̟ɪ* or *ɒ̈ɪ*
+  according to the entry. The rows are left as attested.
+- **No model has been trained on these lexicons yet.** The ByT5 run that
+  does is the next one, and English is to be reported by accent and by
+  source, on the words of the fixed test split.
+
+## Files
+
+- `scripts/build_english_accents.py`: the builder (`--report` counts
+  without writing). `scripts/test_english_accents.py`: its rules on fixed
+  cases.
+- `scripts/merge_sources.py` learned a fill in Wiktionary's notation
+  (`*.in-kaikki.tsv`), the mirror of `*.in-gruut.tsv`.
+- `staging/<tag>/`: `kaikki.tsv` (Wiktionary's rows), `gruut.in-kaikki.tsv`
+  or `wikipron.in-kaikki.tsv` (the other source, converted), `merged.tsv`,
+  `english-accents.json`, the benchmark's logs. `staging/eng-UK/wikipron.tsv`
+  is the old British scrape, kept as a source.
+- `audit/voice-tokens/piper-en_US-{lessac-high,hfc_female-medium,ryan-high}.txt`:
+  the American voices' inventories, from their `phoneme_id_map`.
+- `scripts/audit_lexicon_recipes.py` rebuilds each of the ten from the
+  dump, gruut and the old scrape, and compares byte for byte.
+- Gone: `staging/eng/` (the corrupt fill) and `staging/en-GB/`.
+  `staging/en/gruut.tsv` stays: it is gruut's lexicon, the builder's source.
+
+For the training corpus these lexicons bring one change of their own: a
+kept-out test word must stay out of every English accent's training rows,
+since *car* under `eng-AU` tells a model how `car` is spelled as surely as
+`eng-US` does. `build_corpus.py` in floravox-training does that. The corpus
+built from this staging has 264 languages and 5,621,040 rows (v5, cancelled:
+258 and 5,732,969). None of v4's 3,891 English test words (1,651 under `eng`,
+1,431 under `eng-US`, 809 under `eng-UK`) is in its training or validation
+rows; 3,706 of them are in its test split under `eng-US`, 1,773 under
+`eng-UK`, and the rest wherever an accent holds them.

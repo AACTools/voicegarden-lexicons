@@ -17,7 +17,9 @@ result goes to audit/lexicon-recipes.json.
   python3 scripts/audit_lexicon_recipes.py --check     # exit 1 if a verified recipe stops reproducing
 
 A recipe is a list of shell commands run from the root of the scratch
-copy. A folder with no recipe is merged by merge_sources.py alone.
+copy. A folder with no recipe is merged by merge_sources.py alone. The
+English lexicons (scripts/build_english_accents.py) need kaikki's English
+dump: runs-onboard/dumps/English.jsonl, downloaded by scripts/onboard_language.py.
 """
 from __future__ import annotations
 
@@ -57,10 +59,20 @@ RECIPES: dict[str, tuple[list[str], str]] = {
     # the merge alone, but not with its automatic strategy or fills
     "ita": ([merge("ita", "--strategy", "gruut-only")], "merge with gruut primary and wikipron.in-gruut.tsv behind it"),
     "nld": ([merge("nld", "--strategy", "gruut-only")], "merge with gruut.folded.tsv primary and wikipron.in-gruut.tsv behind it"),
-    "eng-UK": ([merge("eng-UK", "--without-fills")],
-               "WikiPron's en_UK scrape (scripts/harvest_wikipron.py --variants) merged alone; the kaikki.tsv beside it was never merged in"),
-    "eng-US": ([merge("eng-US")], "a copy of the gruut English lexicon (gruut.tsv here), merged as gruut-only"),
 }
+# English by accent: scripts/build_english_accents.py reads kaikki's English
+# dump (kept outside the repository) and gruut's lexicon from staging/en (the
+# American rows, and the stress they lend the British ones); merge_sources.py
+# then makes merged.tsv from what it wrote.
+ENGLISH_DUMP = "runs-onboard/dumps/English.jsonl"
+RECIPES.update({
+    tag: ([f"python3 scripts/build_english_accents.py --accents {tag} --dump {ENGLISH_DUMP}", merge(tag)],
+          f"scripts/build_english_accents.py from kaikki's English dump ({ENGLISH_DUMP}, sha256 in the script), "
+          "which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge")
+    for tag in ("eng-US", "eng-UK", "eng-AU", "eng-NZ", "eng-CA", "eng-Scotland", "eng-IN", "eng-IE", "eng-SG", "eng-ZA")})
+# what a recipe needs from outside its own folder: gruut's lexicon, for the
+# American rows and for the stress eng-UK carries over from them
+RECIPE_EXTRA = {"eng-US": ["staging/en/gruut.tsv"], "eng-UK": ["staging/en/gruut.tsv"]}
 # staged from another folder's gruut.tsv by one script, not merged
 STAGED = {"cat": ("ca", "ca:cat"), "ces": ("cs", "cs:ces"), "rus": ("ru", "ru:rus"), "swa": ("sw", "sw:swa")}
 # finished files whose sources are gone: nothing in the repository can remake them
@@ -91,6 +103,10 @@ def run_recipe(tree: Path, lang: str, commands: list[str], extra: list[Path]) ->
     made, committed = tree / "staging" / lang / "merged.tsv", REPO / "staging" / lang / "merged.tsv"
     if not made.exists():
         return False, "the recipe wrote no merged.tsv"
+    # the English dump is read where it is kept, not copied: 3.4 GB
+    (tree / ENGLISH_DUMP).parent.mkdir(parents=True, exist_ok=True)
+    if not (tree / ENGLISH_DUMP).exists() and (REPO / ENGLISH_DUMP).exists():
+        (tree / ENGLISH_DUMP).symlink_to(REPO / ENGLISH_DUMP)
     if made.read_bytes() == committed.read_bytes():
         return True, ""
     def load(p: Path) -> dict[str, str]:
@@ -126,7 +142,8 @@ def main() -> int:
             commands, how = [f"python3 scripts/stage_gruut_only.py {pair}"], f"staged by scripts/stage_gruut_only.py from staging/{parent}/gruut.tsv"
             extra = sources_of(REPO / "staging" / parent)
         elif lang in RECIPES:
-            commands, how, extra = RECIPES[lang][0], RECIPES[lang][1], []
+            commands, how = RECIPES[lang]
+            extra = [REPO / f for f in RECIPE_EXTRA.get(lang, ())]
         else:
             commands, how, extra = [merge(lang)], "merge_sources.py alone", []
         if not sources_of(folder) and lang not in STAGED:

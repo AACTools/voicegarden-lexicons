@@ -1,1 +1,1 @@
-gruut-only
+kaikki-only; fills: in-kaikki 124384

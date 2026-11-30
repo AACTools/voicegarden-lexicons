@@ -76,7 +76,21 @@ AUDITS = {
     "staging/nob/kaikki.folded.tsv": ("piper-no_NO-talesyntese-medium", 0.009, 0.05),
     "staging/sqi/merged.tsv": ("piper-sq_AL-edon-medium", 0.452, 1.0),
     "staging/swe/merged.tsv": ("piper-sv_SE-alma-medium", 0.114, 0.5),
-    "staging/en-GB/lexicon.tsv": ("piper-en_GB-alan-medium", None, 2.0),
+    # English by accent (scripts/build_english_accents.py, docs/english-accents.md).
+    # US and UK are gated against a voice of their own: every word is sayable.
+    # The other accents have no voice in their accent; they are reported against
+    # the nearest English one (the drop is the accent's own notation: narrow
+    # symbols, aspiration marks), and a Piper voice cannot be expected to say them.
+    "staging/eng-US/merged.tsv": ("piper-en_US-lessac-high", 0.000, 0.05),
+    "staging/eng-UK/merged.tsv": ("piper-en_GB-alan-medium", 0.000, 0.05),
+    "staging/eng-AU/merged.tsv": ("piper-en_GB-alan-medium", 1.29, None),
+    "staging/eng-NZ/merged.tsv": ("piper-en_GB-alan-medium", 2.97, None),
+    "staging/eng-CA/merged.tsv": ("piper-en_US-lessac-high", 0.06, None),
+    "staging/eng-Scotland/merged.tsv": ("piper-en_GB-alan-medium", 0.28, None),
+    "staging/eng-IN/merged.tsv": ("piper-en_GB-alan-medium", 8.51, None),
+    "staging/eng-IE/merged.tsv": ("piper-en_GB-alan-medium", 2.25, None),
+    "staging/eng-SG/merged.tsv": ("piper-en_GB-alan-medium", 2.26, None),
+    "staging/eng-ZA/merged.tsv": ("piper-en_GB-alan-medium", 0.00, None),
     "staging/ita/merged.tsv": ("piper-it_IT-dii-high", None, 1.0),
     "staging/nld/merged.tsv": ("piper-nl_NL-alex-medium", None, 1.0),
 }

@@ -173,11 +173,20 @@ def check_resolution(base: dict, expanded: dict | None) -> list[str]:
     return errs
 
 
+# A bundle that was rebuilt smaller on purpose: the floor it may not fall
+# below, and why. Anything else that shrinks fails the gate.
+SHRUNK_ON_PURPOSE: dict[str, tuple[int, str]] = {
+    "en-GB": (79_000, "rebuilt 2026-11-30 from British sources only (docs/english-accents.md); the old bundle "
+                     "carried 93,155 American fallback rows under a British name"),
+}
+
+
 def check_no_regression(candidate: dict, baseline: dict) -> list[str]:
     """PR rule: bundles only expand — no language disappears, no
     per-language entry count decreases. Entry *counts* may legitimately
     change when a dictionary is rebuilt from a better source; shrinking
-    still flags loudly so it can only ever happen deliberately."""
+    still flags loudly so it can only ever happen deliberately, and a
+    deliberate one is written down in SHRUNK_ON_PURPOSE with its floor."""
     errs: list[str] = []
     base = {e["lang"]: e for e in baseline["languages"]}
     cand = {e["lang"]: e for e in candidate["languages"]}
@@ -185,9 +194,12 @@ def check_no_regression(candidate: dict, baseline: dict) -> list[str]:
         if lang not in cand:
             errs.append(f"REGRESSION: bundle {lang!r} in baseline is gone")
         elif cand[lang]["entries"] < entry["entries"]:
-            errs.append(
-                f"REGRESSION: {lang} shrank {entry['entries']} -> {cand[lang]['entries']}"
-            )
+            floor, why = SHRUNK_ON_PURPOSE.get(lang, (entry["entries"], ""))
+            if cand[lang]["entries"] < floor:
+                errs.append(
+                    f"REGRESSION: {lang} shrank {entry['entries']} -> {cand[lang]['entries']}"
+                    + (f", below the {floor:,} it may shrink to ({why})" if why else "")
+                )
     return errs
 
 

@@ -1,0 +1,21 @@
+{
+ "accent": "English (India)",
+ "bcp47": "en-IN",
+ "words": 623,
+ "stress_marked": 543,
+ "sources": {
+  "labelled": 623
+ },
+ "symbols": 68,
+ "rare_symbols": [
+  "n̪"
+ ],
+ "sign_test_on_labelled_entries": {
+  "us": 782,
+  "us_labelled": 56415,
+  "uk": 168,
+  "uk_labelled": 57391
+ },
+ "dump": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
+ "dump_sha256": "ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7"
+}

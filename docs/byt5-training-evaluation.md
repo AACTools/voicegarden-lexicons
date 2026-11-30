@@ -601,10 +601,19 @@ tag guards, reference consumers, checkpoint retention).
    staging for the next corpus rebuild; until then a decoder rule that
    replaces 7 with 1 for `vie` corrects it.
 8. v4 is not released. It is measured, as the baseline for the
-   word-family split, and the release is v5: the same code trained on
-   the corpus as it stands after the harvests and the fixes above. v4
-   lacks 101 languages and the Chinese readings, and carries the
-   Vietnamese tone.
+   word-family split. v4 lacks 101 languages and the Chinese readings,
+   and carries the Vietnamese tone.
+9. v5 is not released either. It was launched on 2026-11-30 at 00:42Z
+   on the corpus after the harvests and the fixes above and cancelled
+   the same morning, three and a half hours in, when the English
+   lexicons were found to be the cause of English's scores
+   (docs/english-accents.md): a quarter of the American rows were
+   corrupt, more than half of both lexicons rested on pronunciations
+   Wiktionary never labelled, and the British one had no stress mark.
+   English was rebuilt by accent, `eng` giving way to `eng-US`, and the
+   release is the next run: the same code on the corpus with those
+   lexicons, v4's test words kept out of every accent's training rows,
+   English reported by accent and by source.
 6. Consider byt5-base for the *small* slot only if English matters
    enough to chase the last points — else the tiny is the product.
 
