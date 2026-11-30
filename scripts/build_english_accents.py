@@ -51,19 +51,22 @@ not the pronoun). Within an entry: a form noted "strong" or "stressed"
 first, so that a function word keeps its citation form (you is j ˈ u);
 then phonemic before narrow, labelled for nothing beyond US and UK before
 the rest, no note before a note. An article is the exception and keeps
-its weak form (the is ð ə). A pronunciation of a letter's name or of a
-phoneme is never taken for the word's. A form that gives a range (~) is
-left alone. A combining form (-ism, ecto-) is not a word.
+its weak form (the is ð ə). Every form is tried until one reads cleanly.
+A pronunciation of a letter's name or of a phoneme is never taken for the
+word's. A form that gives a range (~) is left alone. A combining form
+(-ism, ecto-) is not a word.
 
 Notation decides an unlabelled pronunciation
   Wiktionary's largest group of English pronunciations carries no accent
   label. One is admitted only by its notation. British signs: ɒ, əʊ, ɑː,
   ɔː, ɜː, a centring diphthong. American: ɝ, ɚ, oʊ, a short ɑ, an r after a
-  vowel with none after it. On the labelled entries the test contradicts
-  the label in 1.4% of the US-labelled (782 of 56,415) and 0.3% of the
-  UK-labelled (168 of 57,391): editors' slips, a US form written with ɒ.
-  A labelled form written in the other accent's vowels is passed over for
-  the same reason, and the word takes its next source.
+  vowel with none after it; an optional schwa after an r and an optional r
+  are no sign. On the labelled entries the test contradicts the label in
+  2.1% of the US-labelled (1,186 of 56,415) and 0.2% of the UK-labelled
+  (109 of 57,462): editors' slips, a US form written with ɒ. A labelled
+  form written in the other accent's vowels is passed over for the same
+  reason, and the word takes its next source; an r after a vowel is not
+  held against a labelled form, since RP is written with a linking r.
 
 One notation, for every English row from every source
   - a stress mark is a token of its own, directly before the stressed
@@ -159,7 +162,10 @@ ACCENTS: dict[str, dict] = {
     "eng-US": {"name": "English (US)", "bcp47": "en-US", "variety": "General American",
                "labels": {"General-American", "US"}, "rhotic": True, "unlabelled": "us"},
     "eng-UK": {"name": "English (UK)", "bcp47": "en-GB", "variety": "British (Received Pronunciation)",
-               "labels": {"Received-Pronunciation", "UK"}, "rhotic": False, "unlabelled": "uk"},
+               # England and Southern-England are what Wiktionary labels the standard British
+               # pronunciation with in some entries (card, become); Northern-England and
+               # Northumbria are other accents and are not taken
+               "labels": {"Received-Pronunciation", "UK", "England", "Southern-England"}, "rhotic": False, "unlabelled": "uk"},
     "eng-AU": {"name": "English (Australia)", "bcp47": "en-AU", "variety": "Australian",
                "labels": {"Australia", "General-Australian"}, "rhotic": False},
     "eng-NZ": {"name": "English (New Zealand)", "bcp47": "en-NZ", "variety": "New Zealand",
@@ -306,7 +312,10 @@ def nurse(tokens: list[str]) -> list[str]:
 def american(tokens: list[str]) -> list[str]:
     """General American as Wiktionary writes it: no length, a flap is t, the
     NURSE vowel of nurse()"""
-    flat = {"iː": "i", "uː": "u", "ɑː": "ɑ", "ɔː": "ɔ", "eː": "e", "æː": "æ", "oː": "o", "ɝː": "ɝ", "ɾ": "t"}
+    # iː, uː, ɑː and ɔː are the long vowels of another notation for the same
+    # sounds; eː, æː and oː are not American phonemes (eː is how some write
+    # the FACE vowel) and are left to be refused
+    flat = {"iː": "i", "uː": "u", "ɑː": "ɑ", "ɔː": "ɔ", "ɝː": "ɝ", "ɾ": "t"}
     return nurse([flat.get(t, t) for t in plain(tokens)])
 
 
@@ -368,42 +377,60 @@ def carry_stress(target: list[str], source: list[str]) -> list[str] | None:
 
 
 def signs(tokens: list[str]) -> tuple[list[str], list[str]]:
-    """the British and the American signs in a token list; optional parts do not count"""
-    p: list[str] = []
+    """the British and the American signs in a token list. An optional part
+    counts for what follows an r (bæɹ(ə)l has a vowel after it) but an
+    optional r is itself no sign (kɑː(ɹ))."""
+    marks: list[tuple[int, str]] = []           # (index, token) of what is said, brackets excluded
     depth = 0
     for t in tokens:
         if t == "(":
             depth += 1
         elif t == ")":
             depth -= 1
-        elif not depth and t not in (PRIMARY, SECONDARY):
-            p.append("ɹ" if t == "r" else t)
+        elif t not in (PRIMARY, SECONDARY):
+            marks.append((depth, "ɹ" if t == "r" else t))
     uk: list[str] = []
     us: list[str] = []
-    for i, x in enumerate(p):
-        vowel_before = i > 0 and is_vowel(p[i - 1])
-        vowel_after = i + 1 < len(p) and is_vowel(p[i + 1])
+    for n, (depth, x) in enumerate(marks):
+        vowel_before = n > 0 and is_vowel(marks[n - 1][1])
+        vowel_after = n + 1 < len(marks) and is_vowel(marks[n + 1][1])
         if x == "ɒ" or x in ("ɑː", "ɔː", "ɜː"):
             uk.append(x)
-        if x == "ə" and i + 1 < len(p) and p[i + 1] == "ʊ":
+        if x == "ə" and n + 1 < len(marks) and marks[n + 1][1] == "ʊ":
             uk.append("əʊ")
-        if x in ("ɪ", "ɛ", "ʊ") and i + 1 < len(p) and p[i + 1] == "ə" and not vowel_before:
+        if x in ("ɪ", "ɛ", "ʊ") and n + 1 < len(marks) and marks[n + 1][1] == "ə" and not vowel_before:
             uk.append(x + "ə")
-        if x in ("ɝ", "ɚ") or (x == "o" and i + 1 < len(p) and p[i + 1] == "ʊ") or x == "ɑ":
+        if x in ("ɝ", "ɚ") or (x == "o" and n + 1 < len(marks) and marks[n + 1][1] == "ʊ") or x == "ɑ":
             us.append(x)
-        if x == "ɹ" and vowel_before and not vowel_after:
+        if x == "ɹ" and not depth and vowel_before and not vowel_after:
             us.append("r")
     return uk, us
 
 
-def side(tokens: list[str]) -> str:
-    """which accent's notation a pronunciation shows: British, American, both or none"""
+def side(tokens: list[str], rhotic: bool = True) -> str:
+    """which accent's notation a pronunciation shows: British, American,
+    both or none. The r after a vowel is a sign only when `rhotic`: a form
+    Wiktionary labels for an accent is not doubted for its r, since RP is
+    written with a linking r and now and then a rhotic one (spɜːɹsən)."""
     uk, us = signs(tokens)
+    if not rhotic:
+        us = [x for x in us if x != "r"]
     if uk and not us:
         return "British"
     if us and not uk:
         return "American"
     return "both" if uk and us else "none"
+
+
+def usable(entry: dict, accent: dict) -> tuple[list[str], list[str]]:
+    """the entry's labelled forms and its unlabelled ones, each only when its
+    notation is the accent's own or neutral (US and UK only), best first"""
+    own = OWN_SIDE.get(accent.get("unlabelled"))
+    lab, unl = labelled_forms(entry, accent["labels"]), unlabelled_forms(entry)
+    if own:
+        lab = [ipa for ipa in lab if side(toks(ipa), rhotic=False) in (own, "none")]
+        unl = [ipa for ipa in unl if side(toks(ipa)) in (own, "none")]
+    return lab, unl
 
 
 def read(ipa: str, accent: dict) -> list[str]:
@@ -500,43 +527,39 @@ def note_rank(note: str, entry: dict) -> int:
     return 0 if STRONG.search(note) else 1 if not note else 2
 
 
-def labelled(entry: dict, labels: set[str]) -> str | None:
-    """the form to prefer among an entry's forms for the accent"""
-    best: tuple | None = None
+def labelled_forms(entry: dict, labels: set[str]) -> list[str]:
+    """the entry's forms labelled for the accent, the one to prefer first"""
+    out = []
     for tags, ipa, note in entry["sounds"]:
         if set(tags) & labels and not set(tags) & (REJECTED | NOT_THE_WORD) and not AMBIGUOUS.search(ipa):
-            r = (0 if phonemic(ipa) else 1, 0 if set(tags) - NEUTRAL <= labels | MAIN else 1, note_rank(note, entry))
-            if best is None or r < best[0]:
-                best = (r, ipa)
-    return None if best is None else best[1]
+            out.append(((0 if phonemic(ipa) else 1, 0 if set(tags) - NEUTRAL <= labels | MAIN else 1, note_rank(note, entry)), ipa))
+    return [ipa for _, ipa in sorted(out, key=lambda x: x[0])]
+
+
+def unlabelled_forms(entry: dict) -> list[str]:
+    """the entry's pronunciations with no label at all, or with only the label unstressed, the one to prefer first"""
+    out = []
+    for tags, ipa, note in entry["sounds"]:
+        if set(tags) <= NEUTRAL and not AMBIGUOUS.search(ipa):
+            out.append(((0 if phonemic(ipa) else 1, note_rank(note, entry)), ipa))
+    return [ipa for _, ipa in sorted(out, key=lambda x: x[0])]
+
+
+def labelled(entry: dict, labels: set[str]) -> str | None:
+    """the form to prefer among an entry's forms for the accent"""
+    forms = labelled_forms(entry, labels)
+    return forms[0] if forms else None
 
 
 def unlabelled(entry: dict) -> str | None:
-    """a pronunciation with no label at all, or with only the label unstressed"""
-    forms = [ipa for tags, ipa, note in entry["sounds"]
-             if set(tags) <= NEUTRAL and not AMBIGUOUS.search(ipa)]
-    if not forms:
-        return None
-    return min(forms, key=lambda ipa: (0 if phonemic(ipa) else 1,
-                                        note_rank(next(n for t, i, n in entry["sounds"] if i == ipa), entry)))
+    """the pronunciation to prefer among those with no label"""
+    forms = unlabelled_forms(entry)
+    return forms[0] if forms else None
 
 
 def ordered(entries: dict[str, list[dict]], k: str) -> list[dict]:
     """a spelling's entries: words before names, letters and affixes, then file order"""
     return sorted(entries[k], key=lambda e: (e["pos"] in NOT_A_WORD or e["affix"], e["n"]))
-
-
-def usable(entry: dict, accent: dict) -> tuple[str | None, str | None]:
-    """the entry's labelled form and its unlabelled one, each only when its
-    notation is the accent's own or neutral (US and UK only)"""
-    own = OWN_SIDE.get(accent.get("unlabelled"))
-    lab, unl = labelled(entry, accent["labels"]), unlabelled(entry)
-    if own:
-        if lab and side(toks(lab)) not in (own, "none"):
-            lab = None
-        if unl and side(toks(unl)) not in (own, "none"):
-            unl = None
-    return lab, unl
 
 
 # ---------- building the lexicons ----------
@@ -645,9 +668,10 @@ def build(entries: dict[str, list[dict]], gruut: dict[str, str], old_uk: dict[st
         # every word any source holds: Wiktionary's, gruut's, the old British lexicon's
         for k in sorted(set(entries) | set(gruut) | set(old_uk)):
             american = out["eng-US"][k][0].split() if k in out.get("eng-US", {}) else None
-            # (entry order, pronunciation, source) for every form the accent may take
+            # (entry order, pronunciation, source) for every form the accent may take:
+            # each entry's labelled forms, then its unlabelled ones, the best first
             forms = [(n, ipa, source) for n, e in enumerate(ordered(entries, k) if k in entries else ())
-                     for ipa, source in zip(usable(e, accent), (LABELLED, UNLABELLED)) if ipa]
+                     for ipas, source in zip(usable(e, accent), (LABELLED, UNLABELLED)) for ipa in ipas]
             if kind is None:
                 row = first(accent_row(ipa, accent) for n, ipa, source in forms if source == LABELLED)
             else:
@@ -683,7 +707,7 @@ def without_a_row(old_uk: dict[str, str], lex: dict[str, tuple[str, str]], entri
         es = entries.get(k, [])
         if not es:
             why = "no pronunciation in Wiktionary's dump"
-        elif any(any(usable(e, ACCENTS["eng-UK"])) for e in es):
+        elif any(us[0] or us[1] for us in (usable(e, ACCENTS["eng-UK"]) for e in es)):
             why = "a British form is recorded but could not be used as it stands"
         else:
             why = "only an American pronunciation is recorded"
@@ -709,7 +733,7 @@ def sign_check(entries: dict[str, list[dict]]) -> dict[str, int]:
                 ipa = labelled(e, accent["labels"])
                 if ipa:
                     back[f"{which}_labelled"] += 1
-                    if side(toks(ipa)) == ("British" if which == "us" else "American"):
+                    if side(toks(ipa), rhotic=False) == ("British" if which == "us" else "American"):
                         back[which] += 1
     return back
 

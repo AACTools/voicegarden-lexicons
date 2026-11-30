@@ -22,3 +22,4 @@ staging/*/wf-*.fst
 .env.*
 *.env
 .envrc
+.~lock.*#

@@ -614,6 +614,20 @@ tag guards, reference consumers, checkpoint retention).
    release is the next run: the same code on the corpus with those
    lexicons, v4's test words kept out of every accent's training rows,
    English reported by accent and by source.
+10. v4, the baseline, finished on 2026-11-30. On the fixed test split
+    of 50,848 rows: spelling to pronunciation 83.8% exact for the small
+    model (83.1% leak-free) and 79.8% for the tiny; pronunciation to
+    spelling 77.7% (81.0% leak-free) and 69.1%.
+11. v6 is that next run, launched on 2026-11-30 from the corpus built
+    after three faults in the English rebuild were fixed (every form of
+    a word is tried, an optional schwa after an r is no American sign,
+    England and Southern-England are British labels): 264 languages and
+    5,621,851 rows. Its English is to be read with the frequency table
+    in docs/english-accents.md: the British lexicon covers 78% of the
+    20,000 most frequent words against the American lexicon's 97%, and
+    what it lacks is mostly inflections and words Wiktionary records only
+    in American pronunciation. The models fill those gaps at run time;
+    how well is the first thing v6 is to be asked.
 6. Consider byt5-base for the *small* slot only if English matters
    enough to chase the last points — else the tiny is the product.
 

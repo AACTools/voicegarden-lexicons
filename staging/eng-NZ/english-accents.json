@@ -12,10 +12,10 @@
   "õː"
  ],
  "sign_test_on_labelled_entries": {
-  "us": 782,
+  "us": 1186,
   "us_labelled": 56415,
-  "uk": 168,
-  "uk_labelled": 57391
+  "uk": 109,
+  "uk_labelled": 57462
  },
  "dump": "https://kaikki.org/dictionary/English/kaikki.org-dictionary-English.jsonl",
  "dump_sha256": "ce2b80e5ad1132f14cedd2f531a606e1f0c6aeab422d50515e88db13a16a59a7"

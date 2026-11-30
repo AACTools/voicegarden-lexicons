@@ -18,7 +18,7 @@
 'mater	m ˈ e ɪ t ɚ
 'mong	m ˈ ʌ ŋ
 'murica	m ˈ ɚ ɪ k ə
-'n	n
+'n	ˈ ə n
 'n'	ə n
 'nuff	n ˈ ʌ f
 'rents	ɹ ˈ ɛ n t s
@@ -41,7 +41,7 @@
 'ud	ˈ u d
 'ull	ə l
 'un	ˈ ʌ n
-'ve	v
+'ve	ə v
 'zackly	z ˈ æ k l i
 a'n't	ˈ æ n t
 a-alike	ˈ e ɪ ə l ˈ a ɪ k
@@ -68,7 +68,6 @@ aach	ˈ æ k
 aacom	ˈ e ɪ k ɑ m
 aacpa	e ɪ e ɪ s i p i ˈ e ɪ
 aacu	æ k ʊ
-aagh	ˈ æ
 aalborg	ˈ ɔ l b ɔ ɹ ɡ
 aalii	ɑ l ˈ i i
 aalst	ˈ ɑ l s t
@@ -136,6 +135,7 @@ abandoner	ə b ˈ æ n d ə n ɚ
 abangan	ə b ˈ æ ŋ ɡ ə n
 abanic	ə b ˈ æ n ɪ k
 abapical	æ b ˈ æ p ɪ k ə l
+abaptiston	æ b æ p t ˈ ɪ s t ɑ n
 abarognosis	æ b ə ɹ ə ɡ n ˈ o ʊ s ɪ s
 abarthrosis	æ b ɑ ɹ θ ɹ ˈ o ʊ s ɪ s
 abarticular	æ b ɑ ɹ t ˈ ɪ k j u l ɚ
@@ -393,7 +393,7 @@ abjunction	æ b d͡ʒ ˈ ʌ ŋ k ʃ ə n
 abjunctive	æ b d͡ʒ ˈ ʌ ŋ k t ɪ v
 abjuration	æ b d͡ʒ ɚ ˈ e ɪ ʃ ə n
 abjuratory	æ b d͡ʒ ˈ ʊ ɹ ə t ɔ ɹ i
-abjure	æ b d͡ʒ ˈ ʊ ɚ
+abjure	ə b
 abjurer	æ b d͡ʒ ˈ ʊ ɹ ɚ
 abjurers	æ b d͡ʒ ˈ ʊ ɹ ɚ
 abkar	ˈ ɑ b k ɑ ɹ
@@ -715,6 +715,7 @@ abthane	ə b t ˈ e ɪ n
 abubble	ə b ˈ ʌ b ə l
 abud	ə b ˈ ʌ d
 abuela	ɑ b w ˈ e ɪ l ə
+abugida	æ b u ɡ ˈ i d ə
 abuilding	ə b ˈ ɪ l d ɪ ŋ
 abuja	ə b ˈ u d͡ʒ ə
 abukir	ɑ b u k ˈ ɪ ɹ
@@ -969,6 +970,7 @@ acephalocyst	ɑ s ˈ ɛ f ə l o ʊ s ɪ s t
 acephalocystic	e ɪ s ɛ f ə l o ʊ s ˈ ɪ s t ɪ k
 acephalous	ə s ˈ ɛ f ə l ə s
 acephalus	e ɪ s ˈ ɛ f ə l ə s
+acequia	ə s ˈ e ɪ k j ə
 acerate	ˈ æ s ə ɹ e ɪ t
 acerb	ə s ˈ ɚ b
 acerbate	ˈ æ s ɚ b e ɪ t
@@ -1036,6 +1038,7 @@ achiral	e ɪ k ˈ a ɪ ɹ ə l
 achkan	ˈ ɑ t͡ʃ k ə n
 achlys	ˈ æ k l ə s
 acholi	ə t͡ʃ ˈ o ʊ l i
+achondroplasia	ə
 achondroplastic	e ɪ k ɑ n d ɹ ə p l ˈ æ s t ɪ k
 achromatic	æ k ɹ ə m ˈ æ t ɪ k
 achroous	e ɪ k ɹ ˈ o ʊ ə s
@@ -1191,6 +1194,7 @@ adhocrat	æ d h ə k ɹ ˈ æ t
 adhocratic	æ d h ə k ɹ ˈ æ d ɪ k
 adhocratical	æ d h ə k ɹ ˈ æ d ɪ k ə l
 adhocratically	æ d h ə k ɹ ˈ æ d ɪ k ə l i
+adiabatic	e ɪ d a ɪ ə b ˈ æ t ɪ k
 adiaphanous	æ d ɪ ˈ æ f ə n ə s
 adiaphoron	æ d i ˈ æ f ə ɹ ə n
 adiapneustia	æ d i ə p n ˈ u s t i ə
@@ -1217,7 +1221,7 @@ adjudicatress	æ d͡ʒ u d ɪ k ˈ e ɪ t ɹ ɛ s
 adjudicatrices	æ d͡ʒ u d ɪ k ˈ e ɪ t ɹ ɪ s i z
 adjudicatrix	æ d͡ʒ u d ɪ k ˈ e ɪ t ɹ ɪ k s
 adjument	ˈ æ d͡ʒ ʊ m ə n t
-adjure	ə d͡ʒ ˈ ʊ ɚ
+adjure	ˈ æ
 adjustings	ə d͡ʒ ˈ ʌ s t ɪ ŋ z
 adjutants	ˈ æ d͡ʒ ə t ə n t s
 adjute	ə d͡ʒ ˈ u t
@@ -1339,7 +1343,7 @@ aeolian	i ˈ o ʊ l i ə n
 aeolis	ˈ i ə l ɪ s
 aeolodicon	i ə l ˈ æ d ə k ə n
 aeolodion	i ə l ˈ o ʊ d i ə n
-aeolsklavier	i o ʊ l s k l æ v i ɹ
+aeolsklavier	ˈ e ɪ
 aerarian	i ɹ ˈ ɛ ɹ i ə n
 aerian	e ɪ ˈ ɪ ɹ i ə n
 aerobe	ˈ ɛ ɹ o ʊ b
@@ -1354,7 +1358,6 @@ aerophyte	ˈ ɛ ɹ o ʊ f a ɪ t
 aerophytes	ˈ ɛ ɹ o ʊ f a ɪ t s
 aeroplane	ˈ ɛ ɹ ə p l e ɪ n
 aeroplanes	ˈ e ə ɹ ə p l e ɪ n z
-aerostatic	e ɪ ə ɹ ə ʊ s t ˈ æ t ɪ k
 aerugo	i ɹ ˈ u ɡ o ʊ
 aes	ˈ e ɪ z
 aesacus	ˈ i s ə k ə s
@@ -1464,6 +1467,7 @@ agarita	æ ɡ ɚ ˈ i t ə
 agartala	ə ɡ ˈ ɚ t ə l ə
 agateware	ˈ æ ɡ ə t w ɛ ɚ
 agathokakological	ə ɡ æ θ o ʊ k æ k ə l ˈ ɑ d͡ʒ ɪ k ə l
+agave	ə ɡ ˈ e ɪ v i
 agbada	æ ɡ b ˈ ɑ d ə
 agdistis	æ ɡ d ɪ s t ɪ s
 age-mate	ˈ e ɪ d͡ʒ m e ɪ t
@@ -1495,7 +1499,6 @@ agglutinin	ə ɡ l ˈ u t ɪ n ɪ n
 aggrace	ə ɡ ɹ ˈ e ɪ s
 aggregator	ˈ æ ɡ ɹ ɪ ɡ e ɪ t ɚ
 aggro	ˈ æ ɡ ɹ o ʊ
-agh	ˈ æ x
 aghighi	ˈ æ k i k i
 agible	ˈ æ d͡ʒ ɪ b ə l
 agilely	ˈ æ d͡ʒ a ɪ l l i
@@ -1577,6 +1580,7 @@ aguise	ə ɡ ˈ a ɪ z
 agush	ə ɡ ˈ ʌ ʃ
 aharonian	æ h ɚ ˈ o ʊ n i ə n
 aheap	ə h ˈ i p
+ahegao	ə h ˈ e ɪ ɡ a ʊ
 aheight	ə h ˈ a ɪ t
 ahem	ə h ˈ ɛ m
 ahemeral	e ɪ h ˈ ɛ m ə ɹ ə l
@@ -1619,7 +1623,6 @@ ailurophobia	a ɪ l ʊ ɹ ə f ˈ o ʊ b i ə
 aimer	ˈ e ɪ m ɚ
 aimings	ˈ e ɪ m ɪ ŋ z
 aimée	ˈ e ɪ m i
-ain	ˈ e n
 ain'tcha	ˈ e ɪ n t͡ʃ ə
 aintree	ˈ e ɪ n t ɹ i
 aioli	a ɪ ˈ o ʊ l i
@@ -1677,6 +1680,7 @@ akwesasne	æ k w ə s ˈ æ s n e ɪ
 al-andalus	ɑ l æ n d ə l ˈ u s
 al-khwarizmi	æ l x w ˈ ɑ ɹ ɪ z m i
 al-qaeda	ɑ l k ˈ a ɪ d ə
+al-quds	æ l k ˈ ʊ d z
 alabamian	æ l ə b ˈ æ m i ə n
 alabarch	ˈ æ l ə b ɑ ɹ k
 alac	ə l ˈ æ k
@@ -1740,6 +1744,7 @@ aldehyde	ˈ æ l d ɪ h a ɪ d
 aldehydes	ˈ æ l d ɪ h a ɪ d z
 alderliefest	ˈ ɔ l d ɚ l i f ɪ s t
 aldermanic	ɔ l d ɚ m ˈ æ n ɪ k
+alderperson	ˈ ɔ l d ɚ p ɚ s ə n
 alders	ˈ ɔ l d ɚ z
 aldington	ˈ ɔ l d ɪ ŋ t ə n
 aldosterone	æ l d ˈ ɑ s t ə ɹ o ʊ n
@@ -1870,6 +1875,7 @@ allodian	ə l ˈ o ʊ d i ə n
 allogeneic	æ l ə d͡ʒ ə n ˈ i ɪ k
 allogenic	æ l ə d͡ʒ ˈ ɛ n ɪ k
 allograft	ˈ æ l o ʊ ɡ ɹ æ f t
+allohistorical	æ l o ʊ
 allohistory	æ l ə h ˈ ɪ s t ə ɹ i
 allokelping	ˈ æ l ə k ɛ l p ɪ ŋ
 allolalia	æ l ə l ˈ e ɪ l i ə
@@ -1910,6 +1916,7 @@ almain	ˈ æ l m e ɪ n
 almandine	ˈ æ l m ə n d i n
 almere	æ l m ˈ ɛ ɹ ə
 almería	æ l m ɚ ˈ i ə
+almondine	ˈ æ l m ə n d i n
 almoravid	æ l m ɚ ˈ æ v ɪ d
 almucantar	æ l m ə k ˈ æ n t ɚ
 almude	æ l m ˈ u d ə
@@ -2054,6 +2061,7 @@ ambitus	ˈ æ m b ɪ t ə s
 ambiversion	æ m b ə v ˈ ɚ ʃ ə n
 ambivert	ˈ æ m b ə v ɚ t
 ambiverted	æ m b ə v ˈ ɚ t ɪ d
+amblyopic	æ m b l i o ʊ p ɪ k
 amborella	æ m b ɚ ˈ ɛ l ə
 ambrisentan	æ m b ɹ ɪ s ˈ ɛ n t æ n
 ambsace	ˈ e ɪ m z e ɪ s
@@ -2097,7 +2105,7 @@ amethopterin	æ m ə θ ˈ ɑ p t ə ɹ ɪ n
 amethysts	ˈ æ m ə θ ɪ s t s
 ametrine	ˈ æ m ə t ɹ i n
 amexed	ˈ e ɪ m ɛ k s t
-amfilochia	æ m f ɪ l ə ʊ k ˈ i ə
+amfilochia	x ˈ i ə
 amhara	æ m h ˈ æ ɹ ə
 amherstonian	æ m h ɚ s t ˈ o ʊ n i ə n
 amicability	æ m ɪ k ə b ˈ ɪ l ɪ t i
@@ -2229,6 +2237,7 @@ anagen	ˈ æ n ə d͡ʒ ə n
 anaglyphic	æ n ə ɡ l ˈ ɪ f ɪ k
 anaglyptic	æ n ə ɡ l ˈ ɪ p t ɪ k
 anagoge	ˈ æ n ə ɡ o ʊ d͡ʒ i
+anagogy	ˈ æ n ə ɡ o ʊ d͡ʒ i
 anagrammer	ˈ æ n ə ɡ ɹ æ m ɚ
 anagrams	ˈ æ n ə ɡ ɹ æ m s
 anagrind	ˈ æ n ə ɡ ɹ ɪ n d
@@ -2268,6 +2277,7 @@ anaphalantiasis	æ n æ f ə l æ n t ˈ a ɪ ə s ɪ s
 anaphase	ˈ æ n ə f e ɪ z
 anaphonesis	æ n ə f ˈ ɑ n ə s ɪ s
 anaphor	ˈ æ n ə f ɔ ɹ
+anaphoric	ə n ˈ æ f ə ɹ ɪ k
 anaphylactic	æ n ə f ə l ˈ æ k t ɪ k
 anaptotic	æ n ə p t ˈ ɑ t ɪ k
 anaptyctic	æ n ə p t ˈ ɪ k t ə k
@@ -2278,7 +2288,6 @@ anarkid	ˈ æ n ɑ ɹ k ɪ d
 anarthrous	æ n ˈ ɑ ɹ θ ɹ ə s
 anasheed	æ n ə ʃ ˈ i d
 anaspeptic	æ n ə s p ˈ ɛ p t ɪ k
-anastasis	ə n ˈ æ s t ə s ɪ s
 anastasius	æ n ə s t ˈ e ɪ ʃ i ə s
 anastate	ˈ æ n ə s t e ɪ t
 anastenaria	ə n æ s t ə n ˈ ɛ ɹ i ə
@@ -2428,10 +2437,10 @@ animé	ˈ æ n ɪ m e ɪ
 anionic	æ n a ɪ ˈ ɑ n ɪ k
 anipal	ˈ æ n ɪ p æ l
 anisocoria	æ n a ɪ s ə k ˈ ɔ ɹ i ə
-anisomorphism	æ n a ɪ s ə ʊ m ˈ ɔ ɹ f ɪ z ə m
 anisong	ˈ æ n ɪ s ɔ ŋ
 anisopoikilocytosis	ə n a ɪ s o ʊ p ɔ ɪ k ə l o ʊ s a ɪ t ˈ o ʊ s ɪ s
 anisotropic	æ n a ɪ s ə t ɹ ˈ ɑ p ɪ k
+anisotropy	æ n ˈ a ɪ s ə t ɹ o ʊ p i
 anituber	ˈ æ n ɪ t u b ɚ
 aniṭ	ˈ ʌ n ɪ t
 ankerite	ˈ ɑ ŋ k ɚ a ɪ t
@@ -2487,6 +2496,7 @@ anotherguess	ə n ˈ ʌ ð ɚ ɡ ɪ s
 anoxia	æ n ˈ ɑ k s i ə
 anput	ˈ æ n p ʊ t
 ans	ˈ æ n z
+anschauung	ˈ æ n
 anstruther	ˈ æ n s t ɹ ʌ ð ɚ
 answerer	ˈ æ n s ə ɹ ɚ
 ant-hill	ˈ æ n t h ɪ l
@@ -2537,6 +2547,7 @@ anthropologian	æ n θ ɹ ə p ə l ˈ o ʊ d͡ʒ ə n
 anthropologic	æ n θ ɹ o ʊ p o ʊ l ˈ ɑ d͡ʒ ɪ k
 anthropometric	æ n θ ɹ ə p ə m ˈ ɛ t ɹ ɪ k
 anthropometry	æ n θ ɹ ə p ˈ ɑ m ɪ t ɹ ɪ
+anthropomorphization	f a ɪ z ˈ e ɪ ʃ ə n
 anthroposophic	æ n θ ɹ ə p ə s ˈ ɑ f ɪ k
 anthroposophical	æ n θ ɹ ə p ə s ˈ ɑ f ɪ k ə l
 anthroposophist	æ n θ ɹ ə p ˈ ɑ s ə f ɪ s t
@@ -2564,12 +2575,14 @@ antichrist	ˈ æ n t a ɪ k ɹ a ɪ s t
 anticistamines	æ n t i s ˈ ɪ s t ə m i n z
 anticlimax	ˈ æ n t i k l a ɪ m æ k s
 anticlockwise	æ n t ɪ k l ˈ ɑ k w a ɪ z
+anticodon	æ n t a ɪ
 anticolonial	æ n t a ɪ k ə l ˈ o ʊ n i ə l
 anticonvulsant	æ n t i k ə n v ˈ ʌ l s ə n t
 anticonvulsion	æ n t i k ə n v ˈ ʌ l ʒ ə n
 antidentite	æ n t a ɪ d ˈ ɛ n t a ɪ t
 antidiarrheal	ˈ æ n t a ɪ d a ɪ ə ɹ i ə l
 antidictionary	æ n t i d ˈ ɪ k ʃ ə n ɛ ɹ i
+antidisestablishmentarianistic	æ n t a ɪ
 antidoron	ɑ n d ˈ i ð ɔ ɹ ɔ n
 antiegalitarian	æ n t i ɪ ɡ æ l ɪ t ˈ ɛ ɹ i ə n
 antiemetic	æ n t i ə m ˈ ɛ t ɪ k
@@ -2693,6 +2706,7 @@ aped	ˈ e ɪ p t
 apefly	ˈ e ɪ p f l a ɪ
 apefrica	ˈ e ɪ p f ɹ ɪ k ə
 apefrican	ˈ e ɪ p f ɹ ɪ k ə n
+apeiron	p ˈ e ɪ
 apelanta	e ɪ p l ˈ æ n t ə
 apennines	ˈ æ p ə n a ɪ n z
 aper	ˈ e ɪ p ɚ
@@ -2724,6 +2738,7 @@ apiarist	ˈ e ɪ p i ə ɹ ɪ s t
 apiary	ˈ e ɪ p i ɛ ɹ i
 apices	ˈ e ɪ p ɪ s i z
 apician	ə p ˈ ɪ ʃ ə n
+apikoros	ˈ ʊ s
 apings	ˈ e ɪ p ɪ ŋ z
 apish	ˈ e ɪ p ɪ ʃ
 apix	ˈ æ p ɪ k s
@@ -2737,10 +2752,8 @@ apocrine	ˈ æ p ə k ɹ ɪ n
 apocrisarius	æ p ə k ɹ ə s ˈ ɛ ɹ i ə s
 apocrisiarius	æ p ə k ɹ ɪ z i ˈ ɛ ɹ i ə s
 apodeictic	a p ə d ˈ a ɪ k t ɪ k
-apodict	ˈ a p ə ʊ d ɪ k t
 apodictic	æ p ə d ˈ ɪ k t ɪ k
 apodicticism	æ p ə d ˈ ɪ k t ɪ k ɪ z ə m
-apodixis	æ p ə ʊ d ˈ ɪ k s ɪ s
 apogeal	æ p ə d͡ʒ ˈ i ə l
 apogees	ˈ æ p ə d͡ʒ i z
 apograph	ˈ æ p ə ɡ ɹ æ f
@@ -2760,7 +2773,7 @@ apophthegm	ˈ æ p ə θ ɛ m
 apophysis	ə p ˈ ɑ f ɪ s ɪ s
 aporetic	æ p ɚ ˈ ɛ t ɪ k
 aporia	ə p ˈ ɔ ɹ i ə
-aposematic	æ p ə ʊ s ɪ m ˈ æ t ɪ k
+aposematic	s ˈ ɛ
 aposematism	æ p o ʊ s ɪ m ˈ æ t ɪ z ə m
 aposiopesis	æ p ə s a ɪ ə p ˈ i s ɪ s
 apostasy	ə p ˈ ɔ s t ə s i
@@ -2794,7 +2807,7 @@ appetence	ˈ æ p ɪ t ə n s
 appetent	ˈ æ p ə t ə n t
 appetibility	æ p ə t ɪ b ˈ ɪ l ɪ t i
 appetible	ˈ æ p ə t ɪ b ə l
-appetitive	ə p ˈ ɛ t ɪ t ɪ v
+appetitive	ˈ æ p ɪ t a ɪ t ɪ v
 appetizingly	ˈ æ p ə t a ɪ z ɪ ŋ l i
 appisode	ˈ æ p ə s o ʊ d
 applanche	ˈ æ p ə l æ n t͡ʃ
@@ -2859,6 +2872,7 @@ apurímac	ɑ p u ɹ ˈ i m ɑ k
 apus	ˈ e ɪ p ə s
 apush	ˈ e ɪ p ʊ ʃ
 apyrase	ˈ æ p ɪ ɹ e ɪ z
+apéritif	ə p ɛ ɹ ɪ t ˈ i f
 aqabamycin	ɑ k ə b ə m ˈ a ɪ s ɪ n
 aquabatics	æ k w ə b ˈ æ t ɪ k s
 aquabib	ˈ e ɪ k w ə b ɪ b
@@ -2937,6 +2951,7 @@ arborolatry	ɑ ɹ b ɚ ˈ ɑ l ə t ɹ i
 arborvitae	ɑ ɹ b ɚ v ˈ a ɪ t i
 arbroath	ɑ ɹ b ɹ ˈ o ʊ θ
 arcadey	ɑ ɹ k ˈ e ɪ d i
+arcangel	ˈ ɑ ɹ k e ɪ n d͡ʒ ə l
 arcdegree	ˈ ɑ ɹ k d ɪ ɡ ɹ i
 archaea	ɑ ɹ k ˈ i ə
 archaean	ɑ ɹ k ˈ i ə n
@@ -2990,6 +3005,7 @@ areca	ɚ ˈ i k ə
 arecibo	æ ɹ ə s ˈ i b o ʊ
 areek	ɚ ˈ i k
 arefaction	æ ɹ ɪ f ˈ æ k ʃ ə n
+arefy	ˈ æ ɹ ɪ f a ɪ
 arenaceous	ɛ ɹ ə n ˈ e ɪ ʃ ə s
 arenarious	æ ɹ ə n ˈ ɛ ɹ i ə s
 arene	ˈ æ ɹ i n
@@ -3021,6 +3037,7 @@ aridity	ɚ ˈ ɪ d ə t i
 arielian	æ ɹ i ˈ i l i ə n
 arietiform	ɛ ɹ i ˈ ɛ t ɪ f ɔ ɹ m
 arietta	æ ɹ i ˈ ɛ t ə
+arigato	ˈ æ
 arikara	ɚ ˈ ɪ k ə ɹ ə
 aril	ˈ æ ɹ ɪ l
 arimasp	ˈ æ ɹ ə m æ s p
@@ -3067,7 +3084,10 @@ arnaut	ˈ ɑ ɹ n a ʊ t
 aro-allo	ˈ æ ɹ o ʊ ˈ æ l o ʊ
 aroint	ɚ ˈ ɔ ɪ n t
 aromanian	æ ɹ o ʊ m ˈ e ɪ n i ə n
+aromanticism	e ɪ ɹ ə
+aromanticity	ˈ æ
 aromatase	ɚ ˈ o ʊ m ə t e ɪ s
+arospec	ˈ æ
 arow	ɚ ˈ o ʊ
 arpeggio	ɑ ɹ p ˈ ɛ d͡ʒ i o ʊ
 arpitan	ˈ ɑ ɹ p ɪ t ə n
@@ -3114,6 +3134,7 @@ artesia	ɑ ɹ t ˈ i ʒ ə
 artfag	ˈ ɑ ɹ t f æ ɡ
 arthra	æ ɹ θ ɹ ˈ ɑ
 arthralgia	ɑ ɹ θ ɹ ˈ æ l d͡ʒ i ə
+arthrodesis	a ɹ θ ɹ o ʊ d ˈ i s ɪ s
 arthron	æ ɹ θ ɹ ˈ o ʊ n
 arthrosis	ɑ ɹ θ ɹ ˈ o ʊ s ɪ s
 artic	ɑ ɹ t ˈ ɪ k
@@ -3182,6 +3203,7 @@ asenath	ˈ æ s ɪ n æ θ
 aseptic	ə s ˈ ɛ p t ɪ k
 asexuality	e ɪ s ɛ k ʃ u ˈ æ l ə t i
 ashake	ə ʃ ˈ e ɪ k
+ashanti	ə ʃ ˈ æ n t i
 ashby-de-la-zouch	æ ʃ b ɪ d ə l ə z ˈ u ʃ
 ashed	ˈ æ ʃ t
 asherah	ˈ æ ʃ ə ɹ ə
@@ -3237,6 +3259,7 @@ aspheterism	æ s f ˈ ɛ t ə ɹ ɪ z ə m
 asphodel	ˈ æ s f ə d ɛ l
 asphyxia	æ z f ˈ ɪ k s i ə
 asphyxiation	æ s f ɪ k s i ˈ e ɪ ʃ ə n
+asphyxiophilia	f ˈ ɪ l i ə
 asphyxy	æ s f ˈ ɪ k s i
 aspic	ˈ æ s p ɪ k
 aspie	ˈ æ s p i
@@ -3350,6 +3373,7 @@ asylums	ə s ˈ a ɪ l ə m z
 asyndetic	æ s ɪ n d ˈ ɛ t ɪ k
 asyndeton	ə s ˈ ɪ n d ə t ə n
 at's	ˈ æ t s
+atabaque	æ t ə b ˈ æ k i
 atacms	ə t ˈ æ k ə m s
 atajo	ə t ˈ ɑ h o ʊ
 ataman	ˈ æ t ə m ə n
@@ -3441,6 +3465,7 @@ atropatian	æ t ɹ ə p ˈ e ɪ ʃ ə n
 atrophic	e ɪ t ɹ ˈ o ʊ f ɪ k
 atropine	ˈ æ t ɹ ə p i n
 atrous	ˈ e ɪ t ɹ ə s
+attacca	ə t ˈ æ k ə
 attachable	ə t ˈ æ t͡ʃ ə b ə l
 attaché	æ t æ ʃ ˈ e ɪ
 attainments	ə t ˈ e ɪ n m ə n t s
@@ -3504,6 +3529,7 @@ aui	ˈ a u i
 auk	ˈ ɔ k
 aukštaitija	a ʊ k ʃ t ˈ a ɪ t i ə
 auletic	ɔ l ˈ ɛ t ɪ k
+aulis	ˈ a ʊ l ɪ s
 auncle	ˈ ɑ ŋ k ə l
 aurally	ˈ o ɹ ə l i
 auratic	o ɹ ˈ æ t ɪ k
@@ -3587,6 +3613,7 @@ avanyu	ə v ˈ ɑ n j u
 avapritinib	e ɪ v ə p ɹ ˈ ɪ t ɪ n ɪ b
 avaricious	æ v ɚ ˈ ɪ ʃ ə s
 avast	ə v ˈ æ s t
+avdiivka	ə v d ˈ i ɪ v k ə
 avel	ə v ˈ ɛ l
 avempace	ˈ e ɪ v ə m p e ɪ s
 avengers	ə v ˈ ɛ n d͡ʒ ɚ z
@@ -3813,7 +3840,7 @@ badine	b ə d ˈ i n
 badinerie	b ˈ æ d ɪ n ɹ i
 badmin	b ˈ æ d m ɪ n
 badmouth	b ˈ æ d m a ʊ θ
-badong	b ə d ɔ ŋ
+badong	b ˈ ɑ
 badonkadonk	b ə d ˈ ɔ ŋ k ə d ɔ ŋ k
 badonker	b ə d ˈ ɑ ŋ k ɚ
 bads	b ˈ æ d z
@@ -3848,7 +3875,7 @@ baguio	b ˈ ɑ ɡ i o ʊ
 bagwyn	b ˈ æ ɡ w ɪ n
 bahatyr	b ə h ə t ˈ ɪ ɚ
 bahut	b ə h ˈ ʊ t
-baicheng	b a ɪ t͡ʃ ɛ ŋ
+baicheng	t͡ʃ ˈ ɪ ŋ
 baidu	b a ɪ d ˈ u
 baihe	b a ɪ h i
 baiji	b ˈ a ɪ d͡ʒ i
@@ -3858,7 +3885,7 @@ bailings	b ˈ e ɪ l ɪ ŋ z
 bain-marie	b æ n m ɚ ˈ i
 baining	b ˈ a ɪ n ɪ ŋ
 bairi	b ˈ a ɪ ɹ i
-baishan	b a ɪ ʃ æ n
+baishan	ʃ ˈ ɑ n
 baitings	b ˈ e ɪ t ɪ ŋ z
 baitly	b ˈ e ɪ t l i
 baiyang	b a ɪ j æ ŋ
@@ -4001,10 +4028,11 @@ bantery	b ˈ æ n t ə ɹ i
 bantoid	b ˈ æ n t ɔ ɪ d
 bantustan	b æ n t u s t ˈ æ n
 banxring	b ˈ æ ŋ k s ɹ ɪ ŋ
+banzai	b ˈ æ n z ˈ a ɪ
 banzhudang	b æ n d͡ʒ u d æ ŋ
 banzsl	b æ n z ə l
 baobab	b ˈ e ɪ o ʊ b æ b
-baode	b a ʊ d i
+baode	d ə
 baoding	b a ʊ d ɪ ŋ
 baoji	b a ʊ d͡ʒ ˈ i
 baoshan	b a ʊ ʃ æ n
@@ -4054,7 +4082,7 @@ bardolator	b ɑ ɹ d ˈ ɑ l ə t ɚ
 bards	b ˈ ɑ ɹ d z
 bareback	b ˈ ɛ ɚ b æ k
 barefooted	b ˈ ɛ ɚ f ʊ t ɪ d
-baren	b ɑ ɹ ɛ n
+baren	ɹ ˈ ɪ n
 bareness	b ˈ ɛ ɚ n ə s
 barff	b ˈ ɑ ɹ f
 barfly	b ɑ ɹ f l a ɪ
@@ -4105,6 +4133,7 @@ basest	b ˈ e ɪ s ɪ s t
 basheer	b ə ʃ ˈ i ɹ
 bashi-bazouk	b æ ʃ i b ə z ˈ u k
 bashings	b ˈ æ ʃ ɪ ŋ z
+bashkortostan	s t ˈ ɑ n
 bashlyk	b ˈ æ ʃ l ɪ k
 bashy	b ˈ æ ʃ i
 basihyal	b e ɪ s ɪ h ˈ a ɪ ə l
@@ -4191,6 +4220,7 @@ bavaroy	b ˈ æ v ə ɹ ɔ ɪ
 bavin	b ˈ æ v ɪ n
 bayamón	b a ɪ ə m ˈ o ʊ n
 baybayin	b a ɪ b ˈ a ɪ j ɪ n
+bayeux	b a ɪ j ˈ u
 bayfront	b ˈ e ɪ f ɹ ʌ n t
 bayhead	b ˈ e ɪ h ɛ d
 baylin	b ˈ e ɪ l ɪ n
@@ -4244,6 +4274,7 @@ beatifical	b i ə t ˈ ɪ f ɪ k ə l
 beatitude	b i ˈ æ t ɪ t u d
 beatlesque	b i t ə l ˈ ɛ s k
 beauceron	b ˈ o ʊ s ə ɹ ɑ n
+beaufet	b j ˈ u f e ɪ
 beaumaris	b o ʊ m ˈ æ ɹ ɪ s
 beaune	b ˈ o n
 beaus	b ˈ o ʊ z
@@ -4484,6 +4515,7 @@ benzyl	b ˈ ɛ n z ɪ l
 benzylate	b ˈ ɛ n z ə l e ɪ t
 benzylpenicillin	b ɛ n z ə l p ɛ n ɪ s ˈ ɪ l ɪ n
 beoley	b ˈ i l i
+beothuk	b ˈ e ɪ ə θ ʊ k
 beour	b i j ˈ ɔ ɹ
 bepinch	b ɪ p ˈ ɪ n t͡ʃ
 beplague	b ɪ p l ˈ e ɪ ɡ
@@ -4508,6 +4540,7 @@ beresque	b ɚ ˈ ɛ s k
 berestology	b ɛ ɹ ə s t ˈ ɑ l ə d͡ʒ i
 berezne	b ɛ ɹ ˈ ɛ z n ɛ
 bergamot	b ˈ ɚ ɡ ə m ɑ t
+bergy	b ɚ ɡ i
 berimbau	b ɛ ɹ ɪ m b ˈ a ʊ
 beringia	b ɚ ˈ ɪ n d͡ʒ i ə
 berisp	b ɚ ˈ ɪ s p
@@ -4547,6 +4580,7 @@ besot	b ɪ s ˈ ɑ t
 besotten	b ɪ s ˈ ɑ t ə n
 bespatter	b i s p ˈ æ t ɚ
 bespawl	b ɪ s p ˈ ɔ l
+bespokeness	b ˈ ə s p ˈ o ʊ k n ə s
 besprenge	b ɪ s p ɹ ˈ ɛ n d͡ʒ
 bessarabia	b ɛ s ɚ ˈ e ɪ b i ə
 bestiarian	b i s t i ˈ ɛ ɹ i ə n
@@ -4697,7 +4731,6 @@ bidonville	b ˈ i d ɔ n v i l
 bidpai	b ˈ ɪ d p a ɪ
 biebs	b ˈ i b z
 bielliptic	b a ɪ ɪ l ˈ ɪ p t ɪ k
-bielsko-biała	b j ɛ l s k ə ʊ b j ˈ a ʊ ə
 biennium	b a ɪ ˈ ɛ n i ə m
 biełaruś	b ɛ l ɑ ɹ ˈ u s
 bifenthrin	b a ɪ f ˈ ɛ n θ ɹ ɪ n
@@ -4705,6 +4738,7 @@ biffin	b ˈ ɪ f ɪ n
 biffy	b ˈ ɪ f i
 bifid	b ˈ a ɪ f ɪ d
 biflagellated	b a ɪ f l ˈ æ d͡ʒ ə l e ɪ t ɪ d
+bifrost	b a ɪ f ɹ ɔ s t
 bifrost-riverton	b ˈ a ɪ f ɹ ɑ s t ɹ ˈ ɪ v ɚ t ə n
 bifshtek	b ɪ f ʃ t ˈ ɛ k
 bifta	b ˈ ɪ f t ə
@@ -4725,6 +4759,7 @@ bighead	b ˈ ɪ ɡ h ɛ d
 bigheadedness	b ɪ ɡ h ˈ ɛ d ɪ d n ə s
 bights	b ˈ a ɪ t s
 bigly	b ˈ ɪ ɡ l i
+bih	b ˈ ɪ h
 bihar	b ɪ h ˈ ɑ ɹ
 bijection	b a ɪ d͡ʒ ˈ ɛ k ʃ ə n
 biketard	b ˈ a ɪ k t ɑ ɹ d
@@ -4796,7 +4831,6 @@ binturong	b ˈ ɪ n t u ɹ ɔ ŋ
 bio-break	b ˈ a ɪ o ʊ b ɹ e ɪ k
 bioanalytical	b a ɪ o ʊ æ n ə l ˈ ɪ t ɪ k ə l
 bioanalytics	b a ɪ o ʊ æ n ə l ˈ ɪ t ɪ k s
-biocidal	b a ɪ ə ʊ s ˈ a ɪ d ə l
 biocide	b ˈ a ɪ o ʊ s a ɪ d
 bioclimatology	b a ɪ o ʊ k l a ɪ m ɪ t ˈ ɑ l ə d͡ʒ i
 biodoc	b ˈ a ɪ ə d ɑ k
@@ -4812,6 +4846,7 @@ biologies	b a ɪ ˈ ɑ l ə d͡ʒ i z
 bioluminescence	b a ɪ o ʊ l u m ə n ˈ ɛ s ə n s
 biomarker	b ˈ a ɪ o ʊ m ɑ ɹ k ɚ
 bionomical	b a ɪ ə n ˈ ɑ m ə k ə l
+bionym	b ˈ a ɪ ə n ɪ m
 bioorganism	b a ɪ o ʊ ˈ ɔ ɹ ɡ ə n ɪ z ə m
 bioplastic	b a ɪ o ʊ p l ˈ æ s t ɪ k
 biorhythm	b ˈ a ɪ o ʊ ɹ ɪ ð ə m
@@ -4864,6 +4899,7 @@ bishishta	b ə ʃ ˈ ɪ ʃ t ə
 bishopess	b ɪ ʃ ə p ˈ ɛ s
 bishopric	b ˈ ɪ ʃ ə p ɹ ɪ k
 bisibelebath	b ˈ ɪ s i b ɛ l ə b æ θ
+bismillah	b ɪ s m ˈ ɪ l ə
 bisoprolol	b ɪ s o ʊ p ɹ ˈ o ʊ l ɔ l
 bispecific	b a ɪ s p ɪ s ˈ ɪ f ɪ k
 bispecificity	b a ɪ s p ɛ s ɪ f ˈ ɪ s ɪ t i
@@ -4968,6 +5004,7 @@ blancher	b l ˈ æ n t͡ʃ ɚ
 blandiment	b l ˈ æ n d ɪ m ə n t
 blandish	b l ˈ æ n d ɪ ʃ
 blanker	b l ˈ æ ŋ k ɚ
+blanquette	b l ɑ ŋ k ˈ ɛ t
 blanquillo	b l ɑ ŋ k ˈ i l j o ʊ
 blarney	b l ˈ ɑ ɹ n i
 blasian	b l ˈ e ɪ ʒ ə n
@@ -5075,6 +5112,7 @@ blort	b l ˈ ɔ ɹ t
 blotto	b l ˈ ɑ t o ʊ
 blound	b l ˈ a ʊ n d
 blountsville	b l ˈ ʌ n t s v ɪ l
+blouson	b l ˈ a ʊ z ə n
 blousy	b l ˈ a ʊ s i
 bloviate	b l ˈ o ʊ v i e ɪ t
 bloviation	b l o ʊ v ɪ ˈ e ɪ ʃ ə n
@@ -5153,6 +5191,7 @@ bobster	b ˈ ɑ b s t ɚ
 bobtail	b ˈ ɑ b t e ɪ l
 bobèche	b o ʊ b ˈ ɛ ʃ
 bocal	b ˈ o ʊ k ə l
+boccaccian	b ə k ˈ æ t͡ʃ i ə n
 boccaccio	b o ʊ k ˈ ɑ t͡ʃ i o ʊ
 bochur	b ˈ ʌ x ɚ
 bockety	b ˈ ɑ k ə t i
@@ -5189,6 +5228,7 @@ boho-chic	b ˈ o ʊ h o ʊ ʃ i k
 bohol	b ˈ o ʊ h ɔ l
 bohunk	b ˈ o ʊ h ʌ ŋ k
 boi	b ˈ ɔ ɪ
+boiarka	b ˈ ɔ ɪ ɚ k ə
 boid	b ˈ ɔ ɪ d
 boii	b ˈ ɔ ɪ a ɪ
 boikivka	b ˈ ɔ ɪ k i v k ə
@@ -5208,6 +5248,7 @@ boldo	b ˈ o ʊ l d o ʊ
 bolete	b o ʊ l ˈ i t
 bolgia	b ˈ o ʊ l d͡ʒ ə
 bolide	b ˈ o ʊ l a ɪ d
+boligee	b ˈ o ʊ l ə d͡ʒ i
 bolingbroke	b ˈ ʊ l ɪ ŋ b ɹ ʊ k
 bolis	b ˈ o ʊ l ɪ s
 bolivarian	b o ʊ l ɪ v ˈ ɛ ɹ i ə n
@@ -5218,6 +5259,7 @@ bolshesoldatsky	b ə l ʃ ɪ s ə l d ˈ a t s k i
 bolt-on	b o l t ˈ ɔ n
 bolth	b ˈ o ʊ l θ
 bomberman	b ˈ ɑ m ɚ m ə n
+bombilla	b o ʊ m b ˈ i ʃ ə
 bonaci	b o ʊ n ə s ˈ i
 bonapartism	b o ʊ n ə p ˈ ɑ ɹ t ɪ z ə m
 bonavista	b o ʊ n ə v ˈ ɪ s t ə
@@ -5324,6 +5366,7 @@ borrovian	b ɚ ˈ o ʊ v i ə n
 bortezomib	b ɔ ɹ t ˈ ɛ z o ʊ m ɪ b
 borussia	b o ʊ ɹ ˈ ʌ ʃ ə
 borzoi	b ˈ ɔ ɹ z ɔ ɪ
+borås	b u ɹ ˈ o ʊ s
 bosal	b o ʊ s ˈ æ l
 bosanquet	b ˈ o ʊ z ə n k ɛ t
 boscage	b ɑ s k ɪ d͡ʒ
@@ -5347,10 +5390,12 @@ botryoid	b ˈ ɑ t ɹ i ɔ ɪ d
 botryoidal	b ɑ t ɹ i ˈ ɔ ɪ d ə l
 botter	b ˈ ɑ t ɚ
 bottomhood	b ˈ ɑ t ə m h ʊ d
+botty	b ˈ ɑ t i
 botw	b ˈ ɔ t w ə
 bouclé	b u k l ˈ e ɪ
 bouctouche	b ˈ ʌ k t u ʃ
 boud	b ˈ a ʊ d
+boudica	b ˈ u d ɪ k ə
 bouffe	b ˈ u f
 bougar	b ˈ u ɡ ɚ
 bouge	b ˈ u d͡ʒ
@@ -5464,6 +5509,7 @@ braggart	b ɹ ˈ æ ɡ ɚ t
 bragget	b ɹ ˈ æ ɡ ɪ t
 braggie	b ɹ ˈ æ ɡ i
 braggle	b ɹ ˈ æ ɡ ə l
+brahmadanda	b ɹ ʌ h m ə d ˈ ʌ n d ə
 brahminical	b ɹ ə m ˈ ɪ n ə k ə l
 braidings	b ɹ ˈ e ɪ d ɪ ŋ z
 braies	b ɹ ˈ e ɪ
@@ -5600,6 +5646,7 @@ bricking	b ɹ ˈ ɪ k ɪ ŋ
 bricklay	b ɹ ˈ ɪ k l e ɪ
 brickwork	b ɹ ˈ ɪ k w ɚ k
 bricolage	b ɹ i k o ʊ l ˈ ɑ ʒ
+bricole	b ɹ ˈ ɪ k ə l
 brided	b ɹ ˈ a ɪ d ɪ d
 bridely	b ɹ ˈ a ɪ d l i
 bridezilla	b ɹ a ɪ d z ˈ ɪ l ə
@@ -5954,6 +6001,7 @@ burgonet	b ˈ ɚ ɡ ə n ɛ t
 burgrave	b ˈ ɚ ɡ ɹ e ɪ v
 burh	b ˈ ɚ
 burien	b j ˈ u ɹ i ə n
+burin	b ˈ ɚ ɪ n
 burka	b ˈ ɚ k ə
 burkean	b ˈ ɚ k i ə n
 burkinabe	b ɚ k i n ə b ˈ e ɪ
@@ -6057,6 +6105,7 @@ bydgoszcz	b ˈ ɪ d ɡ ɔ ʃ t͡ʃ
 bye-bye	b a ɪ b ˈ a ɪ
 byelorussian	b j ɛ l ɚ ˈ ʌ ʃ ə n
 byen	b j ˈ ɛ n
+byion	b ˈ a ɪ a ɪ ə n
 bylina	b ə l ˈ i n ə
 byname	b ˈ a ɪ n e ɪ m
 byng	b ˈ ɪ ŋ
@@ -6080,6 +6129,7 @@ c'mere	k ə m ˈ ɪ ɹ
 c'waam	t͡ʃ w ˈ ɑ m
 c-pop	s ˈ i p ɑ p
 cabaletta	k æ b ə l ˈ ɛ t ə
+cabalize	k ˈ æ b ə l a ɪ z
 caballer	k ə b ˈ æ l ɚ
 caballerial	k æ b ə l ˈ ɛ ɹ i ə l
 cabanatuan	k ɑ b æ n æ t w ˈ ɑ n
@@ -6125,6 +6175,7 @@ caddie	k ˈ æ d i
 caddiegal	k ˈ æ d ɪ ɡ ə l
 caddis	k ˈ æ d ɪ s
 caddish	k ˈ æ d ɪ ʃ
+caddr	k ˈ ɑ d ə d ɚ
 cadel	k ˈ e ɪ d ə l
 caden	k ˈ e ɪ d ə n
 cadenza	k ə d ˈ ɛ n z ə
@@ -6132,6 +6183,7 @@ cadette	k ə d ˈ ɛ t
 cadger	k ˈ æ d͡ʒ ɚ
 cadigal	k ˈ æ d ɪ ɡ ə l
 cadmea	k æ d m ˈ i ə
+cadr	k ˈ ɑ d ɚ
 caduce	k ə d j ˈ u s
 caduceus	k ə d ˈ u s i ə s
 caducous	k ə d j ˈ u k ə s
@@ -6176,6 +6228,7 @@ caiman	k ˈ e ɪ m ə n
 cain't	k ˈ e ɪ n t
 caipirinha	k a ɪ p ɪ ɹ ˈ i n j ə
 caipirinhas	k a ɪ p ɪ ɹ ˈ i n j ə z
+caique	k a ɪ ˈ i k
 caithness	k ˈ e ɪ θ n ɪ s
 caitiff	k ˈ e ɪ t ɪ f
 caitive	k ˈ e ɪ t ɪ v
@@ -6221,7 +6274,7 @@ calcrete	k ˈ æ l k ɹ i t
 calcs	k ˈ æ l k s
 calcu	k ˈ æ l k j ʊ
 calculable	k ˈ æ l k j ə l ə b l
-calculatable	k æ l k j ə l e ɪ t ə b l
+calculatable	k æ l k j ə l ˈ e ɪ t ə b ə l
 calcule	k ˈ æ l k j u l
 calculi	k ˈ æ l k j ə l a ɪ
 caldarium	k æ l d ˈ ɛ ɹ i ə m
@@ -6359,7 +6412,6 @@ campshot	k ˈ æ m p ʃ ɑ t
 camrip	k ˈ æ m ɹ ɪ p
 camwhore	k ˈ æ m h ɔ ɹ
 can't've	k ˈ æ n t ə v
-canadarian	k æ n ə d ˈ ɛ ə ɹ i ə n
 canader	k ˈ æ n ə d ɚ
 canadia	k ə n ˈ e ɪ d i ə
 canadianise	k ə n ˈ e ɪ d i ə n a ɪ z
@@ -6417,7 +6469,6 @@ cannibalise	k ˈ æ n ɪ b ə l a ɪ z
 cannibalistic	k æ n ə b ə l ˈ ɪ s t ɪ k
 cannoli	k ə n ˈ o ʊ l i
 cannonade	k æ n ə n ˈ e ɪ d
-cannoneer	k æ n ə n ˈ ɪ ɚ
 cannula	k ˈ æ n j ə l ə
 cannulae	k ˈ æ n j ə l i
 cannulate	k ˈ æ n j ə l e ɪ t
@@ -6431,6 +6482,7 @@ canouan	k ˈ æ n ə w ə n
 canrenone	k ˈ æ n ɹ ə n o ʊ n
 canst	k ə n s t
 cantabria	k æ n t ˈ æ b ɹ i ə
+cantatrice	k a n t ə t ɹ ˈ i t͡ʃ e ɪ
 canthal	k ˈ æ n θ ə l
 cantharis	k æ n θ ˈ æ ɹ ɪ s
 canthus	k ˈ æ n θ ə s
@@ -6445,6 +6497,7 @@ cantrail	k æ n t ɹ ˈ e ɪ l
 cantrip	k ˈ æ n t ɹ ɪ p
 canute	k ə n j ˈ u t
 cany	k ˈ e ɪ n i
+caolan	k ˈ e ɪ l ə n
 caoshu	t s a ʊ ʃ ˈ u
 caoutchouc	k ˈ a ʊ t͡ʃ ʊ k
 cap'n	k ˈ æ p ə n
@@ -6499,7 +6552,6 @@ capuchin	k ˈ æ p ə t͡ʃ ɪ n
 capy	k ˈ æ p i
 capybara	k æ p i b ˈ ɛ ɹ ə
 carabine	k ˈ æ ɹ ə b ɪ n
-carabineer	k æ ɹ ə b ə n ˈ ɪ ɚ
 caracal	k ˈ æ ɹ ə k æ l
 caracalla	k æ ɹ ə k ˈ æ l ə
 caradog	k ɚ ˈ æ d ə ɡ
@@ -6572,12 +6624,13 @@ carindacillin	k ə ɹ ɪ n d ə s ˈ ɪ l ɪ n
 carinthia	k ɚ ˈ ɪ n θ i ə
 carinthian	k ɚ ˈ ɪ n θ i ə n
 cariole	k ˈ æ ɹ i o ʊ l
-carious	k ˈ ɛ ɹ i ə s
+carious	k ˈ æ ɹ i ə s
 caritative	k ˈ æ ɹ ɪ t e ɪ t ɪ v
 carline	k ˈ ɑ ɹ l ɪ n
 carlovingian	k ɑ ɹ l ə v ˈ ɪ n d͡ʒ i ə n
 carmagnole	k ˈ ɑ ɹ m ə n j o ʊ l
 carmanville	k ˈ ɑ ɹ m ə n v ɪ l
+carmarthenshire	k ɚ
 carnaroli	k ɑ ɹ n ɚ ˈ o ʊ l i
 carnatic	k ɑ ɹ n ˈ æ t ɪ k
 carnaval	k ɑ ɹ n ə v ˈ ɑ l
@@ -6628,6 +6681,7 @@ caruncle	k ˈ ɛ ɹ ʌ ŋ k ə l
 caruncula	k ɚ ˈ ʌ ŋ k j ə l ə
 carvedilol	k ˈ ɑ ɹ v ə d ɪ l ɔ l
 carwyn	k ˈ ɑ ɹ w ɪ n
+caryatid	k æ ɹ i ˈ æ t ɪ d
 cas'	k ˈ æ ʒ
 casamance	k ˈ æ z ə m æ n s
 cascabel	k ˈ æ s k ə b ɛ l
@@ -6766,6 +6820,7 @@ catless	k ˈ æ t l ə s
 catling	k ˈ æ t l ɪ ŋ
 catloaf	k ˈ æ t l o ʊ f
 catmint	k ˈ æ t m ɪ n t
+catoblepas	k ˈ æ
 catonian	k ə t ˈ o ʊ n i ə n
 catpaw	k ˈ æ t p ɔ
 catridge	k ˈ æ t ɹ ɪ d͡ʒ
@@ -6852,7 +6907,6 @@ ceili	k e ɪ l i
 ceilidh	k ˈ e ɪ l i
 ceilidhean	k ˈ e ɪ l i ə n
 ceilinged	s ˈ i l ɪ ŋ d
-ceinture	s æ n t j ˈ ʊ ɚ
 celature	s ˈ ɛ l ə t j ʊ ɚ
 celbridge	s ˈ ɛ l b ɹ ɪ d͡ʒ
 celebes	s ɪ l ˈ i b i z
@@ -6869,8 +6923,8 @@ cellulite	s ˈ ɛ l j ə l a ɪ t
 cellulitis	s ɛ l j ə l ˈ a ɪ t ɪ s
 celly	s ˈ ɛ l i
 celta	s ˈ ɛ l t ə
-celtiberian	k ɛ l t ɪ b ˈ ɪ ə ɹ i ə n
 celto-germanic	k ɛ l t o ʊ d͡ʒ ɚ m ˈ æ n ɪ k
+celtomania	k ɛ l t o ʊ m ˈ e ɪ n i ə
 celtuce	s ˈ ɛ l t ə s
 cembrene	s ˈ ɛ m b ɹ i n
 cemental	s ə m ˈ ɛ n t ə l
@@ -6934,7 +6988,6 @@ cerambycid	s ɚ ɹ ˈ æ m b ɪ s ɪ d
 ceramide	s ˈ ɪ ɹ ə m a ɪ d
 ceramist	s ɚ ˈ a m ɪ s t
 cerastes	s ɚ ˈ æ s t i z
-ceratium	s ɪ ɹ ˈ e ɪ ʃ ɪ ə m
 cerberus	s ˈ ɚ b ə ɹ ə s
 cercal	s ˈ ɚ k ə l
 cercarial	s ɚ k ˈ ɛ ɹ i ə l
@@ -6957,6 +7010,7 @@ cerrial	s ˈ ɛ ɹ i ə l
 cerrigceinwen	k ɛ ɹ ɪ ɡ k ˈ e ɪ n w ɛ n
 certes	s ˈ ɚ t i z
 certificant	s ɚ t ˈ ɪ f ɪ k ə n t
+certiorari	s ɚ ʃ ɚ ˈ ɑ ɹ i
 cerulean	s ɚ ˈ u l i ə n
 cerumen	s ɚ ˈ u m ɛ n
 cervelliere	s ɛ ɹ v ə l j ˈ ɛ ɚ
@@ -7011,6 +7065,7 @@ chairness	t͡ʃ ˈ ɛ ɹ n ə s
 chairoplane	t͡ʃ ˈ ɛ ɹ ə p l e ɪ n
 chaiwallah	t͡ʃ ˈ a ɪ w ɑ l ə
 chajnantor	ʃ a n a n t ˈ o ɹ
+chakra	t͡ʃ ˈ æ k ɹ ə
 chakravartin	t͡ʃ ʌ k ɹ ə v ˈ ɑ ɹ t ɪ n
 chal	t͡ʃ ˈ æ l
 chalant	ʃ ə l ˈ ɑ n t
@@ -7018,6 +7073,7 @@ chalaza	k ə l ˈ e ɪ z ə
 chalazion	k ə l ˈ e ɪ z i ə n
 chalcanthite	k æ l k ˈ æ n θ a ɪ t
 chalcanthitic	k æ l k æ n θ ˈ ɪ t ɪ k
+chalcedon	k æ l s ˈ i d ə n
 chalcedonian	k æ l s ə d ˈ o ʊ n i ə n
 chalcid	k ˈ æ l s ɪ d
 chalcidice	k æ l s ˈ ɪ d ɪ s i
@@ -7034,6 +7090,7 @@ chaldo	k ˈ æ l d ˈ o ʊ
 chalicist	t͡ʃ ˈ æ l ɪ s ɪ s t
 challah	x ˈ ɑ l ə
 challoch	t͡ʃ ˈ æ l ə x
+chalutz	h
 chalybeate	k ə l ˈ ɪ b i ə t
 chamaephyte	k ˈ æ m i f a ɪ t
 chamberer	t͡ʃ ˈ e ɪ m b ɚ ɚ
@@ -7060,8 +7117,9 @@ chandlery	t͡ʃ ˈ æ n d l ə ɹ i
 chandrayaan	t͡ʃ ˈ ʌ n d ɹ ə j ɑ n
 chandry	t͡ʃ ˈ æ n d ɹ i
 chang'an	t͡ʃ ˈ ɑ ŋ ɑ n
+chang'e	t͡ʃ ˈ æ ŋ
 changbai	t͡ʃ æ ŋ b a ɪ
-changde	t͡ʃ æ ŋ d i
+changde	t͡ʃ ˈ ɑ ŋ
 change-up	t͡ʃ ˈ e ɪ n d͡ʒ ʌ p
 change-ups	t͡ʃ ˈ e ɪ n d͡ʒ ʌ p s
 changeling	t͡ʃ ˈ e ɪ n d͡ʒ l ɪ ŋ
@@ -7096,7 +7154,7 @@ chansonnette	ʃ ɑ n s ə n ˈ ɛ t
 chantage	ʃ ɑ n t ˈ ɑ ʒ
 chanter	t͡ʃ ˈ æ n t ɚ
 chanteuse	ʃ ɑ n t ˈ u z
-chanticleer	t͡ʃ æ n t ə k l ɪ ɹ
+chanticleer	ʃ ˈ æ n t ə k l ɪ ɹ
 chantment	t͡ʃ ˈ æ n t m ə n t
 chantwell	t͡ʃ ˈ æ n t w ɛ l
 chaoyang	t͡ʃ ˈ a ʊ j ˈ æ ŋ
@@ -7175,6 +7233,7 @@ chaver	x ɑ v ˈ ɛ ɹ
 chavette	t͡ʃ æ v ˈ ɛ t
 chavs	t͡ʃ ˈ æ v z
 chavtastic	t͡ʃ æ v t ˈ æ s t ɪ k
+chavurah	x ə
 chavvy	t͡ʃ ˈ æ v i
 chawdron	t͡ʃ ˈ ɔ d ɹ ə n
 chawush	t͡ʃ ɑ w ˈ ʊ ʃ
@@ -7253,13 +7312,14 @@ chemtrail	k ˈ ɛ m t ɹ e ɪ l
 chemtrails	k ˈ ɛ m t ɹ e ɪ l s
 chemung	ʃ ə m ˈ ʌ ŋ
 chenab	t͡ʃ ˈ ɪ n ɑ b
-cheng'an	t͡ʃ ɛ ŋ ɑ n
-chengbei	t͡ʃ ɛ ŋ b e ɪ
+cheng'an	t͡ʃ ˈ ɑ ŋ
+chengbei	t͡ʃ ˈ ʌ ŋ
 chengcheng	t͡ʃ æ ŋ t͡ʃ æ ŋ
-chengde	t͡ʃ ɛ ŋ d ə
-chengfei	t͡ʃ ɛ ŋ f e ɪ
-chenggu	t͡ʃ ɛ ŋ ɡ u
+chengde	t͡ʃ ˈ ʌ ŋ
+chengfei	t͡ʃ ˈ ʌ ŋ
+chenggu	t͡ʃ ˈ ʌ ŋ
 chengyu	t͡ʃ ʌ ŋ j ˈ u
+chengzhong	t͡ʃ ʌ ŋ d͡ʒ ˈ ʊ ŋ
 chenille	ʃ ə n ˈ i l
 cheondoism	t͡ʃ ˈ ʌ n d o ʊ ɪ z ə m
 chequebook	t͡ʃ ˈ ɛ k b ʊ k
@@ -7410,6 +7470,7 @@ chinlone	t͡ʃ ˈ ɪ n l o ʊ n
 chinned	t͡ʃ ˈ ɪ n d
 chinning	t͡ʃ ˈ ɪ n ɪ ŋ
 chinny	t͡ʃ ˈ ɪ n i
+chinoiserie	ʃ ˈ i n
 chinquapin	t͡ʃ ˈ ɪ n k ə p ɪ n
 chinrest	t͡ʃ ˈ ɪ n ɹ ɛ s t
 chins	t͡ʃ ˈ ɪ n z
@@ -7479,6 +7540,7 @@ chockstone	t͡ʃ ˈ ɑ k s t o ʊ n
 chocolatier	t͡ʃ ˈ ɔ k l ɪ t i ɚ
 chocolaty	t͡ʃ ˈ ɔ k l ɪ t i
 chocomilk	t͡ʃ ˈ ɑ k ə m ɪ l k
+chocotini	t͡ʃ ɔ k ə t ˈ i n i
 choctaw	t͡ʃ ˈ ɑ k t ɔ
 choda	t͡ʃ ˈ o ʊ d ə
 chode	t͡ʃ ˈ o ʊ d
@@ -7583,6 +7645,7 @@ chromebook	k ɹ ˈ o ʊ m b ʊ k
 chromist	k ɹ ˈ o ʊ m ɪ s t
 chromonym	k ɹ ˈ o ʊ m ə n ɪ m
 chromosphere	k ɹ ˈ o ʊ m ə s f ɪ ɚ
+chromothriptic	k ɹ o ʊ m ə θ ɹ ˈ ɪ p t ɪ k
 chronicity	k ɹ ɑ n ˈ ɪ s ɪ t i
 chronify	k ɹ ˈ ɑ n ɪ f a ɪ
 chronoception	k ɹ ɑ n o ʊ s ˈ ɛ p ʃ ə n
@@ -7652,7 +7715,6 @@ churchianity	t͡ʃ ɚ t͡ʃ i ˈ æ n ɪ t i
 churchical	t͡ʃ ˈ ɚ t͡ʃ ɪ k ə l
 churchish	t͡ʃ ˈ ɚ t͡ʃ ɪ ʃ
 churchly	t͡ʃ ɚ t͡ʃ l i
-churchwear	t͡ʃ ˈ ɚ t͡ʃ w ɛ ɚ
 churel	t͡ʃ ʊ ɹ ˈ e ɪ l
 churiuk	t͡ʃ ʊ ɚ j ˈ u k
 churl	t͡ʃ ˈ ɚ l
@@ -7679,7 +7741,6 @@ chymous	k ˈ a ɪ m ə s
 chyorny	t͡ʃ ˈ ɔ ɹ n i
 chytrid	k ˈ ɪ t ɹ ɪ d
 château	ʃ æ t ˈ o ʊ
-châteaux	ʃ æ t ˈ o ʊ z
 châtelperronian	ʃ æ t ɛ l p ɚ ˈ o ʊ n i ə n
 chèvre	ʃ ˈ ɛ v ɹ ə
 chéticamp	ʃ ˈ ɛ t ɪ k æ m p
@@ -7725,7 +7786,6 @@ cimbal	s ˈ ɪ m b ə l
 cimbalom	s ˈ ɪ m b ə l ə m
 cimbrian	s ˈ ɪ m b ɹ i ə n
 cimetidine	s a ɪ m ˈ ɛ t ɪ d i n
-cimmerian	s ɪ m ˈ ɪ ə ɹ i ə n
 cinacalcet	s ɪ n ə k ˈ æ l s ɛ t
 cinchable	s ˈ ɪ n t͡ʃ ə b ə l
 cinches	s ˈ ɪ n t͡ʃ ɪ z
@@ -8030,6 +8090,7 @@ clodhopper	k l ˈ ɑ d h ɑ p ɚ
 clofazimine	k l o ʊ f ˈ æ z ɪ m i n
 cloffice	k l ˈ ɔ f ɪ s
 clofibrate	k l o ʊ f ˈ a ɪ b ɹ e ɪ t
+clogwyn	k l ˈ ɔ ɡ w ɪ n
 clomidazole	k l o ʊ m ˈ ɪ d ə z o ʊ l
 clomifene	k l ˈ o ʊ m ɪ f i n
 clomp	k l ˈ ɑ m p
@@ -8051,7 +8112,6 @@ clorgiline	k l ˈ ɔ ɹ d͡ʒ ɪ l i n
 close-knit	k l o ʊ s n ˈ ɪ t
 closen	k l ˈ o ʊ s ə n
 closeout	k l ˈ o ʊ z a ʊ t
-cloth-eared	k l ɔ θ ˈ ɪ ɚ d
 clothedst	k l ˈ o ʊ ð d s t
 clothesline	k l ˈ o ʊ ð z l a ɪ n
 clotho	k l ˈ o ʊ θ o ʊ
@@ -8101,6 +8161,7 @@ clutter-free	k l ˈ ʌ t ɚ f ɹ i
 clutton	k l ˈ ʌ t ə n
 clydach	k l ˈ ʌ d ə x
 clypei	k l ˈ ɪ p ɪ a ɪ
+clypeus	k l a ɪ p ˈ e ɪ ə s
 clyster	k l ˈ ɪ s t ɚ
 clytemnestra	k l a ɪ t ɪ m n ˈ ɛ s t ɹ ə
 cmene	ʃ m ˈ e n e
@@ -8150,6 +8211,7 @@ cochlearium	k ɑ k l i ˈ ɛ ɹ i ə m
 cock-a-doodle-doo	k ɑ k ə d u d ə l d ˈ u
 cock-stand	k ˈ ɑ k s t æ n d
 cockade	k ɑ k ˈ e ɪ d
+cockaigne	k ə k ˈ e ɪ n
 cockarouse	k ˈ ɑ k ə ɹ a ʊ s
 cockerel	k ˈ ɑ k ə ɹ ə l
 cockfight	k ˈ ɑ k f a ɪ t
@@ -8193,6 +8255,7 @@ coevolve	k o ʊ ɪ v ˈ ɑ l v
 coextensive	k o ʊ ɛ k s t ˈ ɛ n s ɪ v
 coextinct	k o ʊ ɪ k s t ˈ ɪ ŋ k t
 cofeoffee	k o ʊ f ɛ f ˈ i
+coff	k ˈ ɔ f
 coffa	k ɔ f ə
 coffeeholic	k ɔ f i h ˈ ɔ l ɪ k
 coffeemaker	k ˈ ɑ f i m e ɪ k ɚ
@@ -8205,6 +8268,7 @@ coffle	k ˈ ɔ f ə l
 cogitable	k ˈ ɑ d͡ʒ ɪ t ə b ə l
 cogitabund	k ˈ ɑ d͡ʒ ɪ t ə b ʌ n d
 cognate	k ˈ ɑ ɡ n e ɪ t
+cognation	k ə ɡ n ˈ e ɪ ʃ ə n
 cognitariat	k ɑ ɡ n ɪ t ˈ ɛ ɹ i ə t
 cognite	k ˈ ɑ ɡ n a ɪ t
 cognitively	k ˈ ɑ ɡ n ɪ t ɪ v l i
@@ -8333,6 +8397,7 @@ commendably	k ə m ˈ ɛ n d ə b l i
 commensal	k ə m ˈ ɛ n s ə l
 commensalism	k ə m ˈ ɛ n s ə l ɪ z ə m
 commentarial	k ɑ m ə n t ˈ ɛ ɹ i ə l
+commentative	k ə m ˈ ɛ n t ə t ɪ v
 commiecrat	k ˈ ɑ m i k ɹ æ t
 commiefornia	k ɑ m ɪ f ˈ o ɹ n i ə
 comminute	k ˈ ɑ m ɪ n j u t
@@ -8389,6 +8454,7 @@ composedly	k ə m p ˈ o ʊ z ɪ d l i
 composedness	k ə m p ˈ o ʊ z d n ə s
 composter	k ɑ m p ˈ o ʊ s t ɚ
 composture	k ə m p ˈ ɑ s t͡ʃ ɚ
+compotator	t ˈ ɚ
 compounder	k ə m p ˈ a ʊ n d ɚ
 comprehensiveness	k ɑ m p ɹ ɪ h ˈ ɛ n s ɪ v n ə s
 compresence	k ə m p ɹ ˈ ɛ z ə n s
@@ -8434,7 +8500,9 @@ conclusory	k ə n k l ˈ u z ɔ ɹ i
 concordance	k ə n k ˈ ɔ ɹ d ə n s
 concordia	k ə n k ˈ ɔ ɹ d i ə
 concordski	k ə n k ˈ o ɹ d s k i
+concretics	k ə n k ɹ ˈ ɛ t ɪ k s
 conculture	k ˈ ɑ n k ʌ l t͡ʃ ɚ
+concupiscent	k ə n k j ˈ u p ə s ə n t
 concurrency	k ə ŋ k ˈ ʌ ɹ ə n s i
 cond	k ˈ ɑ n d
 condemnable	k ə n d ˈ ɛ m n ə b ə l
@@ -8486,6 +8554,7 @@ confuzzlement	k ə n f ˈ ʌ z ə l m ə n t
 confuzzling	k ə n f ˈ ʌ z ə l ɪ ŋ
 congee	k ˈ ɑ n d͡ʒ i
 congelifraction	k ə n d͡ʒ ˈ ɛ l ɪ f ɹ æ k ʃ ə n
+congener	k ə n d͡ʒ ˈ i n ɚ
 congenially	k ə n d͡ʒ ˈ i n i ə l i
 congiaria	k ɑ n d͡ʒ i ˈ ɛ ɹ i ə
 congiary	k ˈ ɑ n d͡ʒ i ɛ ɹ i
@@ -8493,6 +8562,7 @@ congkak	t͡ʃ ˈ o ʊ ŋ k ʌ k
 conglobe	k ə ŋ ɡ l ˈ o ʊ b
 conglutinate	k ə ŋ ɡ l ˈ u t ɪ n e ɪ t
 congradulations	k ə n ɡ ɹ æ d͡ʒ ə l ˈ e ɪ ʃ ə n z
+congree	k ə ŋ ɡ ɹ ˈ i
 congregationalism	k ɑ ŋ ɡ ɹ ə ɡ ˈ e ɪ ʃ ə n ə l ɪ z ə m
 congregationalist	k ɑ ŋ ɡ ɹ ə ɡ ˈ e ɪ ʃ ə n ə l ɪ s t
 congregationalistic	k ɑ ŋ ɡ ɹ ə ɡ e ɪ ʃ ə n ə l ˈ ɪ s t ɪ k
@@ -8571,6 +8641,7 @@ consumptive	k ə n s ˈ ʌ m p t ɪ v
 contactor	k ˈ ɑ n t æ k t ɚ
 contango	k ə n t ˈ æ ŋ ɡ o ʊ
 contemper	k ə n t ˈ ɛ m p ɚ
+contemperature	k ə n t ˈ ɛ m p ə ɹ ə t͡ʃ ɚ
 contemptive	k ə n t ˈ ɛ m p t ɪ v
 contenter	k ə n t ˈ ɛ n t ɚ
 contentful	k ˈ ɑ n t ɛ n t f ə l
@@ -8588,6 +8659,7 @@ continuist	k ə n t ˈ ɪ n j ʊ ɪ s t
 contrabass	k ˈ ɑ n t ɹ ə b e ɪ s
 contractant	k ə n t ɹ ˈ æ k t ə n t
 contractants	k ə n t ɹ ˈ æ k t ə n t s
+contracture	k ə n t ɹ ˈ æ k t͡ʃ ɚ
 contradistinction	k ɑ n t ɹ ə d ɪ s t ˈ ɪ ŋ k ʃ ə n
 contralateral	k ɑ n t ɹ ə l ˈ æ t ə ɹ ə l
 contranym	k ˈ ɑ n t ɹ ə n ɪ m
@@ -8853,7 +8925,7 @@ cousinship	k ˈ ʌ z ə n ʃ ɪ p
 couter	k ˈ u t ɚ
 couth	k ˈ u θ
 couturière	k u t ˈ ʊ ɹ i ɚ
-couverture	k ˈ u v ɚ t͡ʃ ʊ ɚ
+couvade	k u v ˈ æ d
 covariate	k o ʊ v ˈ ɛ ɹ i e ɪ t
 covelo	k ˈ o ʊ v ə l o ʊ
 covenstead	k ˈ ʌ v ə n s t ɛ d
@@ -8943,6 +9015,7 @@ craptastic	k ɹ æ p t ˈ æ s t ɪ k
 crapula	k ɹ ˈ a p j ʊ l ə
 crapulous	k ɹ ˈ æ p j ʊ l ə s
 crapy	k ɹ ˈ e ɪ p i
+craquelure	k ɹ æ k ə l ˈ ʊ ɹ
 crases	k ɹ ˈ e ɪ s i z
 crashings	k ɹ ˈ æ ʃ ɪ ŋ z
 crashy	k ɹ ˈ æ ʃ i
@@ -9138,6 +9211,7 @@ crosscut	k ɹ ˈ ɔ s k ʌ t
 crossguard	k ɹ ˈ ɔ s ɡ ɑ ɹ d
 crossmember	k ɹ ˈ ɔ s m ɛ m b ɚ
 crotalaria	k ɹ ɑ t ə l ˈ ɛ ɹ i ə
+crotale	k ɹ ˈ o ʊ t ə l
 crotchet	k ɹ ˈ ɑ t͡ʃ ɪ t
 croton	k ɹ ˈ o ʊ t ə n
 crouches	k ɹ ˈ a ʊ t͡ʃ ɪ z
@@ -9287,6 +9361,7 @@ cuissette	k w i s ɛ t
 cuju	t s ˈ u d͡ʒ u
 cuke	k j ˈ u k
 cul-de-sac	k ˈ ʌ l d ə s æ k
+culantro	k u l ˈ æ n t ɹ o ʊ
 culch	k ˈ ʌ l t͡ʃ
 culcheth	k ˈ ʌ l t͡ʃ ə θ
 culchie	k ˈ ʌ l t͡ʃ i
@@ -9441,6 +9516,7 @@ cyanidin	s a ɪ ˈ æ n ə d ɪ n
 cyanobiont	s a ɪ ə n o ʊ b ˈ a ɪ ɑ n t
 cyanogen	s a ɪ ˈ æ n ə d͡ʒ ɪ n
 cyanosis	s a ɪ ə n ˈ o ʊ s ɪ s
+cyanotype	s a ɪ ˈ æ n ə t a ɪ p
 cyattie	k j ˈ æ t i
 cybele	s ˈ ɪ b ɪ l i
 cybelean	s ɪ b ə l ˈ i ə n
@@ -9538,11 +9614,13 @@ człuchów	t͡ʃ ˈ u k ʊ f
 célé	s ˈ ɛ l e ɪ
 d'ja	d͡ʒ ə
 d'y'all	d͡ʒ ˈ ɔ l
+d'y'ask	d j ˈ a s k
 d'y'ave	d j ˈ æ v
 d'ya	d͡ʒ j ˈ ʌ
 d'you	d͡ʒ ə
 da'an	d ɑ ˈ ɑ n
 daan	d ɑ ˈ ɑ n
+dabancheng	t͡ʃ ˈ ʌ ŋ
 dabba	d ˈ æ b ə
 dabbed	d ˈ æ b d
 dabbings	d ˈ æ b ɪ ŋ z
@@ -9592,7 +9670,6 @@ daimyo	d ˈ a ɪ m j o ʊ
 daingean	d ˈ æ ŋ ɡ ə n
 daint	d ˈ e ɪ n t
 daintiness	d ˈ e ɪ n t ɪ n ə s
-dair	d ˈ ɛ ɚ
 daishiki	d a ɪ ʃ ˈ i k i
 daisy-chain	d ˈ e ɪ z i t͡ʃ e ɪ n
 daith	d ˈ ɑ θ
@@ -9605,6 +9682,7 @@ dalfopristin	d æ l f o ʊ p ɹ ˈ ɪ s t ɪ n
 dalgona	d æ l ɡ ˈ o ʊ n ə
 dalhousie	d æ l h ˈ a ʊ z i
 daliao	d ɑ l i ˈ ɑ ʊ
+dalit	d ˈ ʌ l ɪ t
 daliu	d ɑ l i ˈ o ʊ
 dalles	d ˈ æ l z
 dalmatia	d æ l m ˈ e ɪ ʃ ə
@@ -9684,6 +9762,7 @@ darkey	d ˈ ɑ ɹ k i
 darkle	d ˈ ɑ ɹ k ə l
 darkside	d ˈ ɑ ɹ k s a ɪ d
 darksided	d ˈ ɑ ɹ k s a ɪ d ə d
+darksome	d ˈ ɑ ɹ k s ə m
 darlin'	d ˈ ɑ ɹ l ɪ n
 darnley	d ˈ ɑ ɹ n l i
 darrein	d ɚ ˈ e ɪ n
@@ -9691,6 +9770,7 @@ darry	d ˈ æ ɹ i
 dartos	d ˈ ɑ ɹ t ɑ s
 darusentan	d æ ɹ ə s ˈ ɛ n t æ n
 darvo	d ˈ ɑ ɹ v o ʊ
+darwen	d ˈ æ ɹ ə n
 dasein	d ɑ z a ɪ n
 dashcam	d ˈ æ ʃ k æ m
 dasheen	d æ ʃ ˈ i n
@@ -9716,7 +9796,6 @@ datebook	d ˈ e ɪ t b ʊ k
 dateless	d ˈ e ɪ t l ɪ s
 datem	d ˈ e ɪ t ə m
 dater	d ˈ e ɪ t ɚ
-datewear	d ˈ e ɪ t w ɛ ɚ
 dative	d ˈ e ɪ t ɪ v
 daunomycin	d ɔ n ə m ˈ a ɪ s ə n
 daunorubicin	d ɔ n ɚ ˈ u b ɪ s ə n
@@ -9750,6 +9829,7 @@ daysman	d ˈ e ɪ z m ə n
 dayson	d ˈ e ɪ s ə n
 daystar	d ˈ e ɪ s t ɑ ɹ
 daytonian	d e ɪ t ˈ o ʊ n i ə n
+dayum	d ˈ e ə j ə m
 daywork	d ˈ e ɪ w ɚ k
 dazedly	d ˈ e ɪ z ə d l i
 dazes	d ˈ e ɪ z ɪ z
@@ -9972,6 +10052,7 @@ deheat	d i h ˈ i t
 dehisce	d ɪ h ˈ ɪ s
 dehiscence	d ɪ h ˈ ɪ s ə n s
 dehnstufe	d ˈ e ɪ n ʃ t u f ə
+dehort	d ˈ i
 dehull	d i h ˈ ʌ l
 dehulled	d i h ˈ ʌ l d
 dehydroemetine	d ɪ h a ɪ d ɹ o ʊ ˈ ɛ m ə t i n
@@ -10099,6 +10180,7 @@ demurral	d ɪ m ˈ ɚ ə l
 demydivka	d ɛ m ˈ ɪ d ɪ v k ə
 denarian	d ɪ n ˈ ɛ ɹ i ə n
 denary	d ɪ n ˈ ɛ ɹ i
+denaskulo	d ˈ e ɪ
 denaskuloj	d ɛ n ə s k ˈ u l ɔ ɪ
 denbigh	d ˈ ɛ n b i
 dench	d ˈ ɛ n t͡ʃ
@@ -10107,7 +10189,7 @@ dendron	d ˈ ɛ n d ɹ ə n
 dene	d ˈ i n
 deneisha	d ɪ n ˈ i ʃ ə
 dengfeng	d ʌ ŋ f ʌ ŋ
-denier	d ɪ n ˈ a ɪ ɚ
+denier	d ˈ ɛ n ɪ e ɪ
 denigrator	d ˈ ɛ n ɪ ɡ ɹ e ɪ t ɚ
 denigrators	d ˈ ɛ n ɪ ɡ ɹ e ɪ t ɚ z
 denize	d ɪ n ˈ a ɪ z
@@ -10145,6 +10227,7 @@ depoliticize	d i p ə l ˈ ɪ t ɪ s a ɪ z
 depolymerization	d i p ɑ l i m ə ɹ ɪ z ˈ e ɪ ʃ ə n
 depone	d ɪ p ˈ o ʊ n
 deponent	d ɪ p ˈ o ʊ n ə n t
+depopulative	d i p ˈ o p j ʊ l e ɪ t ɪ v
 deprecable	d ˈ ɛ p ɹ ə k ə b ə l
 deprecation	d ɛ p ɹ ɪ k ˈ e ɪ ʃ ə n
 deprecatory	d ˈ ɛ p ɹ ɪ k ə t ɔ ɹ i
@@ -10235,6 +10318,7 @@ destine	d ˈ ɛ s t ɪ n
 destituent	d ə s t ˈ ɪ t͡ʃ u ə n t
 destitutions	d ɛ s t ɪ t ˈ u ʃ ə n z
 destress	d i s t ɹ ˈ ɛ s
+destrier	d ˈ ɛ s t ɹ i e ɪ
 destroyable	d ɪ s t ɹ ˈ ɔ ɪ ə b ə l
 destructible	d ɪ s t ɹ ˈ ʌ k t ɪ b ə l
 desuete	d ˈ ɛ s w ɪ t
@@ -10318,9 +10402,11 @@ dhimwit	d ˈ ɪ m w ɪ t
 dhivehi	d ɪ v ˈ ɛ h i
 dhollywood	d ˈ ɑ l i w ʊ d
 dhow	d ˈ a ʊ
+dhuhr	ð ˈ ʊ h ɚ
 dhurrie	d ˈ ʌ ɹ i
 dhye	d ˈ a ɪ
 diabeetus	d a ɪ ə b ˈ i t ə s
+diablerie	d i ˈ æ b l ə ɹ i
 diabolist	d ɑ ɪ ˈ æ b ə l ɪ s t
 diacetylmorphine	d a ɪ æ s ɪ t ə l m ˈ ɔ ɹ f i n
 diachronic	d a ɪ ə k ɹ ˈ ɑ n ɪ k
@@ -10516,6 +10602,7 @@ digoxin	d ɪ d͡ʒ ˈ ɑ k s ɪ n
 digraph	d ˈ a ɪ ɡ ɹ æ f
 digraphia	d a ɪ ɡ ɹ ˈ æ f i ə
 digue	d ˈ i ɡ
+dih	d ˈ ɪ h
 dihedral	d a ɪ h ˈ i d ɹ ə l
 dihydrogen	d a ɪ h ˈ a ɪ d ɹ ə d͡ʒ ə n
 diiamb	d a ɪ ˈ a ɪ æ m
@@ -10581,6 +10668,8 @@ dinky-di	d ɪ ŋ k i d ˈ a ɪ
 dinna	d ˈ ɪ n ə
 dinned	d ˈ ɪ n d
 dinnet	d ˈ ɪ n ə t
+dinocarid	d a ɪ n ə k ˈ æ ɹ ɪ d
+dinocaridid	d a ɪ n ə k ˈ æ ɹ ɪ d ɪ d
 dinoprostone	d a ɪ n ə p ɹ ˈ ɑ s t o ʊ n
 dinorwig	d ɪ n ˈ ɔ ɹ w ɪ ɡ
 dinq	d ˈ ɪ ŋ k
@@ -10651,6 +10740,7 @@ disambiguator	d ˈ i s a m b ɪ ɡ j u e ɪ t ɚ
 disanimation	d ɪ s æ n ɪ m ˈ e ɪ ʃ ə n
 disanthropic	d ɪ s æ n θ ɹ ˈ ɑ p ɪ k
 disanthropy	d ɪ s ˈ æ n θ ɹ ə p i
+disassociation	ʃ i ˈ e ɪ ʃ ə n
 disastrophe	d ɪ z ˈ æ s t ɹ ə f i
 disavowal	d ɪ s ə v ˈ a ʊ ə l
 disbase	d ɪ s b ˈ e ɪ s
@@ -10701,6 +10791,7 @@ disestablishmentarianism	d ˈ ɪ s ə s t æ b l ɪ ʃ m ə n t ɛ ɹ i ə n ɪ 
 disesteem	d ɪ s ə s t ˈ i m
 disesteemer	d ɪ s ɪ s t ˈ i m ɚ
 disfixation	d ɪ s f ɪ k s ˈ e ɪ ʃ ə n
+disfluency	d ɪ s f l ˈ u ə n s i
 disfranchisement	d ɪ s f ɹ ˈ æ n t͡ʃ ɪ z m ə n t
 disgruntle	d ɪ s ɡ ɹ ˈ ʌ n t ə l
 dishabille	d ɪ s ə b ˈ i l
@@ -10911,8 +11002,8 @@ does't	d ˈ ʌ z t
 doest	d ˈ u ɪ s t
 doeth	d ˈ u ɪ θ
 dofetilide	d o ʊ f ˈ ɛ t ə l a ɪ d
-dog-ear	d ˈ ɔ ɡ ɪ ɚ
-dog-eared	d ˈ ɔ ɡ ɪ ɚ d
+dog-ear	d ˈ ɑ ɡ
+dog-eared	d ˈ ɑ ɡ
 doga	d ˈ o ʊ ɡ ə
 dogal	d ˈ o ʊ ɡ ə l
 dogaressa	d o ʊ ɡ ɚ ˈ ɛ s ə
@@ -10956,6 +11047,8 @@ dolma	d ˈ o ʊ l m ə
 dolmen	d ˈ ɔ l
 dolo	d ˈ o ʊ l o ʊ
 doloriferous	d ʌ l ɚ ˈ ɪ f ə ɹ ə s
+dolorific	d ɑ l ɚ ˈ ɪ f ɪ k
+dolorous	d ˈ o ʊ l ə ɹ ə s
 dolour	d ˈ o ʊ l ɚ
 dolt	d ˈ o ʊ l t
 dolts	d ˈ o ʊ l t s
@@ -10973,6 +11066,7 @@ dommy	d ˈ ɑ m i
 domperidone	d ɑ m p ˈ ɛ ɹ ɪ d o ʊ n
 dompt	d ˈ ɑ m p t
 domy	d ˈ o ʊ m i
+donbas	b ˈ æ s
 donegal	d ˈ ɑ n ɪ ɡ ɔ l
 donepezil	d ɑ n ˈ ɛ p ə z ɪ l
 donetsk	d ə n ˈ ɛ t s k
@@ -10980,7 +11074,7 @@ dong'an	d ˈ ɔ ŋ æ n
 donga	d ˈ ɔ ŋ ɡ ə
 dongbao	d ɔ ŋ b a ʊ
 dongcheng	d ʊ ŋ t͡ʃ ˈ ʌ ŋ
-donggang	d ɔ ŋ ɡ æ ŋ
+donggang	ɡ ˈ ɑ ŋ
 dongguan	d ˈ ʊ ŋ ɡ w ˈ ɑ n
 dongjin	d ɔ ŋ d͡ʒ ɪ n
 dongle	d ˈ ɑ ŋ ɡ ə l
@@ -10988,9 +11082,10 @@ dongning	d ɔ ŋ n ɪ ŋ
 dongsaeng	d ˈ ɔ ŋ s ɛ ŋ
 dongsha	d ɔ ŋ ʃ ɑ
 dongshan	d ɔ ŋ ʃ æ n
-dongsheng	d ɔ ŋ ʃ ɛ ŋ
+dongsheng	ʃ ˈ ʌ ŋ
 dongsong	d ɔ ŋ s ɔ ŋ
 dongting	d ɔ ŋ t ɪ ŋ
+dongxiang	ʃ ˈ æ ŋ
 dongxihu	d ʊ ŋ ʃ i h ˈ u
 dongyin	d ɔ ŋ j ɪ n
 dongying	d ɔ ŋ j ɪ ŋ
@@ -11042,6 +11137,7 @@ dorsum	d ˈ o ɹ s ə m
 dorty	d ˈ ɔ ɹ t i
 dosa	d ˈ o ʊ s ə
 dossard	d ˈ ɑ s ɑ ɹ
+dossière	d ɔ s i ˈ ɛ ɚ
 dota	d ˈ o ʊ t ə
 dotage	d ˈ o ʊ t ɪ d͡ʒ
 dotard	d ˈ o ʊ t ɚ d
@@ -11065,6 +11161,7 @@ douchy	d ˈ u ʃ i
 dought	d ˈ a ʊ t
 doughtiness	d ˈ a ʊ t i n ə s
 douglasville	d ˈ ʌ ɡ l ə s v ɪ l
+dougong	d o ʊ ɡ ˈ ʊ ŋ
 doujin	d ˈ o ʊ d͡ʒ ɪ n
 doujinshi	d o ʊ d͡ʒ ˈ ɪ n ʃ i
 doula	d ˈ u l ə
@@ -11168,6 +11265,7 @@ drawal	d ɹ ˈ ɔ ə l
 drawbar	d ɹ ˈ ɔ b ɑ ɹ
 drayhorse	d ɹ ˈ e ɪ h ɔ ɹ s
 draytonian	d ɹ e ɪ t ˈ o ʊ n i ə n
+drc	d i ɑ ɹ s ˈ i
 dre	d ɹ ˈ e ɪ
 dreadlock	d ɹ ˈ ɛ d l ɑ k
 dreadlocks	d ɹ ˈ ɛ d l ɑ k s
@@ -11182,6 +11280,7 @@ dreamware	d ɹ ˈ i m w ɛ ɹ
 dreamworker	d ɹ ˈ i m w ɚ k ɚ
 drear	d ɹ ˈ ɪ ɚ
 drearily	d ɹ ˈ ɪ ɹ ɪ l i
+drearisome	d ɹ ˈ ɪ ɹ i s ə m
 dreck	d ɹ ˈ ɛ k
 dree	d ɹ ˈ i
 dreg	d ɹ ˈ ɛ ɡ
@@ -11330,6 +11429,7 @@ duilian	t w ɛ i l ˈ i ɛ n
 dukedoms	d j ˈ u k d ə m z
 dukkha	d ˈ ʊ k ə
 dulcify	d ˈ ʌ l s ɪ f a ɪ
+dullaghan	d ˈ ʌ l ə h æ n
 dullard	d ˈ ʌ l ɚ d
 dullen	d ˈ ʌ l ə n
 dulls	d ˈ ʌ l z
@@ -11376,7 +11476,8 @@ duntroon	d ʌ n t ɹ ˈ u n
 dunzo	d ˈ ʌ n z o ʊ
 duodecet	d j u ə d ɛ s ˈ ɛ t
 duodecillion	d j u o ʊ d ə s ˈ ɪ l i ə n
-duoplural	d j u o ʊ p l ˈ ʊ ə ɹ ə l
+duodenary	d j u ə d ˈ ɛ n ə ɹ i
+duoplural	p l ˈ ɚ ə l
 dup	d ˈ ʌ p
 dupatta	d ʊ p ˈ ʌ t ə
 duple	d j ˈ u p ə l
@@ -11388,6 +11489,7 @@ duppy	d ˈ ʌ p i
 dur	d ˈ u ɹ
 dural	d j ˈ ʊ ɹ ə l
 durationally	d ɚ ˈ e ɪ ʃ ə n ə l i
+durazzo	d ʊ ɹ ˈ æ t s o ʊ
 durendal	d ˈ ɚ ə n d ɑ l
 durex	d ˈ ʌ ɹ ɛ k s
 durf	d ˈ ɚ f
@@ -11497,6 +11599,7 @@ dzud	d z ˈ u d
 dzūkija	d z ˈ u k i ə
 débutant	d ˈ ɛ b j ə t a n t
 décolletage	d ɛ k ə l ə t ˈ ɑ ʒ
+déjeuner	d ɛ ʒ n e ɪ
 déjeuné	d e ɪ ʒ ə n ˈ e ɪ
 démarche	d e ɪ m ˈ ɑ ɹ ʃ
 dénouement	d e ɪ n u m ˈ ɑ n t
@@ -11534,7 +11637,6 @@ eardrum	ˈ i ɚ d ɹ ʌ m
 eargasm	ˈ ɪ ɚ ɡ æ z ə m
 earnie	ˈ ɚ n i
 earnt	ˈ ɚ n t
-earsh	ˈ æ ɹ ʃ
 earthan	ˈ ɚ θ ə n
 earthdin	ˈ ɚ θ d ɪ n
 earthdrake	ˈ ɚ θ d ɹ e ɪ k
@@ -11551,7 +11653,6 @@ earthscraper	ˈ ɚ θ s k ɹ e ɪ p ɚ
 earthset	ˈ ɚ θ s ɛ t
 earthwoman	ˈ ɚ θ w ʊ m ə n
 earwitness	ˈ ɪ ɹ w ɪ t n ə s
-earworm	ˈ ɪ ɚ w ɚ m
 easesome	ˈ i z s ə m
 easie	ˈ i z i
 easiness	ˈ i z ɪ n ə s
@@ -11603,6 +11704,7 @@ eclaire	ɪ k l ˈ ɛ ɹ
 eclampsia	ɪ k l ˈ æ m p s i ə
 eclipsis	ɪ k l ˈ ɪ p s ɪ s
 eclipta	ɛ k l ˈ ɪ p t ə
+eclogue	ˈ ɛ k l ɔ ɡ
 ecma	ˈ ɛ k m ə
 ecmascript	i s i ɛ m ˈ e ɪ s k ɹ ɪ p t
 ecoduct	ˈ i k o ʊ d ʌ k t
@@ -11781,6 +11883,7 @@ eigne	ˈ e ɪ n
 eilish	ˈ e ɪ l ɪ ʃ
 eina	ˈ e ɪ n ə
 einherjar	e ɪ n h ˈ ɛ ɹ j ɑ ɹ
+einsatzgruppe	z ˈ æ t s
 einsteinium	a ɪ n s t ˈ a ɪ n i ə m
 einsteiny	ˈ a ɪ n s t a ɪ n i
 eirene	a ɪ ɹ ˈ i n i
@@ -11831,6 +11934,7 @@ electroanalysis	ɪ l ɛ k t ɹ o ʊ ə n ˈ æ l ɪ s ɪ s
 electrocutioner	ɪ l ɛ k t ɹ ə k j ˈ u ʃ ə n ɚ
 electroencephalogram	ə l ɛ k t ɹ o ʊ ɛ n s ˈ ɛ f l o ʊ ɡ ɹ æ m
 electroencephalograph	ə l ɛ k t ɹ o ʊ ɛ n s ˈ ɛ f l o ʊ ɡ ɹ æ f
+electrolier	ə l ɛ k t ɹ ə l ˈ ɪ ɹ
 electroporation	ɪ l ɛ k t ɹ o ʊ p ɔ ɹ ˈ e ɪ ʃ ə n
 electrotech	ə l ˈ ɛ k t ɹ o ʊ t ɛ k
 electrum	ɪ l ˈ ɛ k t ɹ ə m
@@ -11871,6 +11975,7 @@ elnath	ɛ l n ˈ æ θ
 elo	ˈ i l o ʊ
 elohim	ɛ l ˈ o ʊ h ɪ m
 eloi	ˈ i l ɔ ɪ
+elois	ˈ ɛ l ə w i z
 elopement	ɪ l ˈ o ʊ p m ə n t
 eloquate	ˈ ɛ l ə k w e ɪ t
 elote	ɛ l ˈ o ʊ t e ɪ
@@ -12055,7 +12160,6 @@ endolymphatic	ɛ n d ə l ɪ m f ˈ æ t ɪ k
 endometritis	ɛ n d o ʊ m i t ɹ ˈ a ɪ t ɪ s
 endometrium	ɛ n d ə m ˈ i t ɹ i ə m
 endonym	ˈ ɛ n d ə n ɪ m
-endoparasite	ɛ n d ə ʊ p ˈ ɛ ɹ ə s a ɪ t
 endophloeum	ɛ n d o ʊ f l ˈ i ə m
 endophoric	ɛ n d ˈ ɑ f ə ɹ ɪ k
 endorheic	ɛ n d o ʊ ɹ ˈ i ɪ k
@@ -12174,6 +12278,7 @@ entremet	ˈ ɑ n t ɹ ə m e ɪ
 entreprenerd	ɑ n t ɹ ə p ɹ ə n ˈ ɚ d
 entreprenertia	ɑ n t ɹ ə p ɹ ə n ˈ ɚ ʃ ə
 entrepôt	ɑ n t ɹ ə p ˈ o ʊ
+entrée	ˈ ɑ n t ɹ e ɪ
 enucleate	ɪ n ˈ u k l i e ɪ t
 enuf	ə n ˈ ʌ f
 enum	ˈ i n ʌ m
@@ -12311,6 +12416,7 @@ eponym	ˈ ɛ p ə n ɪ m
 eponymic	ɛ p ə n ˈ ɪ m ɪ k
 epopee	ˈ ɛ p ə p i
 epoprostenol	ɛ p ə p ɹ ˈ ɑ s t ə n ɔ l
+eportal	ˈ i p ɔ ɹ t ə l
 epoxide	ˈ i p ɑ k s a ɪ d
 eppstein	ˈ ɛ p ʃ t a ɪ n
 eprix	i p ɹ ˈ i
@@ -12352,7 +12458,6 @@ erdoğan	ˈ ɛ ɹ d ə w ɑ n
 erebos	ˈ ɛ ɹ ə b ə s
 erebus	ˈ ɛ ɹ ə b ə s
 erectile	ɚ ˈ ɛ k t a ɪ l
-eredivisie	ˈ e ɹ ə d i v i z i
 eremite	ˈ ɛ ɹ ə m a ɪ t
 eremitic	ɛ ɹ ə m ˈ ɪ t ɪ k
 eremitical	ɛ ɹ ə m ˈ ɪ t ɪ k ə l
@@ -12363,6 +12468,7 @@ erg	ˈ ɚ ɡ
 ergative	ˈ ɚ ɡ ə t ɪ v
 ergodic	ɚ ɡ ˈ ɑ d ɪ k
 ergonomist	ɚ ɡ ˈ ɑ n ə m ɪ s t
+erhu	ɚ h ˈ u
 ericksonian	ɛ ɹ ɪ k s ˈ o ʊ n i ə n
 eridanus	ɚ ˈ ɪ d ə n ə s
 eridian	ɛ ɹ ˈ ɪ d i ə n
@@ -12370,6 +12476,7 @@ eriksonian	ɛ ɹ ɪ k s ˈ o ʊ n i ə n
 erinaceous	ɛ ɹ ɪ n ˈ e ɪ ʃ ə s
 erinyes	ɪ ɹ ˈ ɪ n i i z
 erinys	ɪ ɹ ˈ ɪ n ɪ s
+eris	ˈ ɛ ɹ ɪ s
 erisian	ɚ ˈ ɪ ʒ ə n
 eriskay	ˈ ɛ ɹ ɪ s k e ɪ
 erlian	ˈ ɚ l i ɛ n
@@ -12409,7 +12516,6 @@ erythrite	ɪ ɹ ˈ ɪ θ ɹ a ɪ t
 erythrocyte	ɚ ˈ ɪ θ ɹ ə s a ɪ t
 erythrocythemia	ə ɹ ɪ θ ɹ o ʊ s a ɪ θ ˈ i m i ə
 erythroid	ɪ ɹ ˈ ɪ θ ɹ ɔ ɪ d
-erythromelalgia	ɪ ɹ ɪ θ ɹ ə m ɛ l ˈ æ l d͡ʒ ɪ ə
 erythromycin	ɪ ɹ ɪ θ ɹ ə m ˈ a ɪ s ə n
 esav	ˈ e ɪ s a v
 esbjerg	ˈ ɛ s b j ɚ
@@ -12449,6 +12555,7 @@ eskie	ˈ ɛ s k i
 eskimo-aleut	ˈ ɛ s k ɪ m o ʊ ˈ æ l i u t
 esky	ˈ ɛ s k i
 esloin	ɪ s l ˈ ɔ ɪ n
+esmeralda	ɛ z m ɚ ˈ ɛ l d ə
 esmolol	ˈ ɛ z m ə l ɔ l
 esomeprazole	ɛ s o ʊ m ˈ ɛ p ɹ ə z o ʊ l
 esophagogastroduodenoscopy	ɪ s ɑ f ə ɡ o ʊ ɡ æ s t ɹ o ʊ d u o ʊ d ə n ˈ ɑ s k ə p i
@@ -12502,6 +12609,7 @@ etanercept	ɪ t ˈ æ n ɚ s ɛ p t
 etatism	ɛ t ˈ ɑ t ɪ z m
 etendue	e ɪ t ɑ n d ˈ u
 eterne	ɪ t ˈ ɚ n
+etesian	ɪ t ˈ i ʒ ə n
 eth	ˈ ɛ ð
 ethambutol	ɛ θ ˈ æ m b j ə t ɔ l
 ethanoyl	ˈ ɛ θ ə n ɔ ɪ l
@@ -12563,7 +12671,6 @@ eucalypt	j ˈ u k ə l ɪ p t
 eucalyptic	j u k ə l ˈ ɪ p t ɪ k
 eucatastrophe	j u k ə t ˈ æ s t ɹ ə f i
 euchite	j ˈ u k a ɪ t
-euchlorine	j u k l ˈ o ɹ ɪ n
 euchymy	j ˈ u k ə m i
 euclidean	j u k l ˈ ɪ d i ə n
 euclideanness	j u k l ˈ ɪ d i ə n n ɛ s
@@ -12616,6 +12723,7 @@ euphuistic	j u f j u ˈ ɪ s t ɪ k
 eupnea	j u p n ˈ i ə
 eupnoea	j u p n ˈ i ə
 eupyrion	j u p ˈ ɪ ɹ i ə n
+eurabia	j ɚ ˈ e ɪ b i ə
 eurafrican	j ɚ ˈ æ f ɹ ə k ə n
 euripides	j ʊ ɹ ˈ ɪ p ɪ d i z
 euripus	j ɚ ˈ a ɪ p ə s
@@ -12727,6 +12835,7 @@ excentric	ɛ k s ˈ ɛ n t ɹ ɪ k
 exceptionalistic	ɪ k s ɛ p ʃ ə n ə l ˈ ɪ s t ɪ k
 exceptionlessly	ɪ k s ˈ ɛ p ʃ ə n l ə s l i
 exceptious	ɪ k s ˈ ɛ p ʃ ə s
+excipient	ɛ k s ˈ ɪ p i ə n t
 exciplex	ˈ ɛ k s ɪ p l ɛ k s
 excitance	ɪ k s ˈ a ɪ t ə n s
 exciton	ˈ ɛ k s ɪ t ə n
@@ -12773,6 +12882,7 @@ exenterate	ɪ ɡ z ˈ ɛ n t ə ɹ e ɪ t
 exenteration	ɛ k s ɛ n t ɚ ˈ e ɪ ʃ ə n
 exequy	ˈ ɛ k s ɪ k w i
 exergasia	ɛ k s ɚ ɡ ˈ a s i ə
+exergue	ɛ k s ˈ ɚ ɡ
 exesion	ɪ ɡ z ˈ i ʒ ə n
 exessive	ɪ k s ˈ ɛ s ɪ v
 exestuate	ɛ ɡ z ˈ ɛ s t͡ʃ u e ɪ t
@@ -13014,9 +13124,8 @@ fainaigue	f ə n ˈ e ɪ ɡ
 faineance	f ˈ e ɪ n i ə n s
 faineant	f ˈ e ɪ n i ə n t
 fainty	f ˈ e ɪ n t i
-fair-minded	f ɛ ɚ m ˈ a ɪ n d ɪ d
 fairing	f ˈ ɛ ɹ ɪ ŋ
-fairywren	f ˈ i ə ɹ i ɹ ɛ n
+fairywren	f ˈ ɛ ɹ ɹ i ɹ ɛ n
 faithed	f ˈ e ɪ θ d
 faithlessly	f ˈ e ɪ θ l ə s l i
 faitour	f ˈ e ɪ t ə
@@ -13114,7 +13223,8 @@ fareway	f ˈ ɛ ɹ w e ɪ
 farfalle	f ɑ ɹ f ˈ ɑ l e ɪ
 farinaceous	f æ ɹ ə n ˈ e ɪ ʃ ə s
 fark	f ˈ ɑ ɹ k
-faroese	f ɛ ə ɹ o ʊ ˈ i z
+faroe	f ˈ æ ɹ o ʊ
+faroese	f æ ɹ o ʊ ˈ i z
 farofa	f ɚ ˈ o ʊ f ə
 farouche	f ɚ ˈ u ʃ
 farrago	f ɚ ˈ e ɪ ɡ o ʊ
@@ -13125,6 +13235,7 @@ farseer	f ˈ ɑ ɹ s i ɚ
 farspeak	f ˈ ɑ ɹ s p i k
 farspeaker	f ˈ ɑ ɹ s p i k ɚ
 fartlek	f ˈ ɑ ɹ t l ə k
+faröe	f ˈ æ ɹ o ʊ
 fasces	f ˈ æ s i z
 fascia	f ˈ æ ʃ ə
 fasciae	f ˈ æ ʃ i
@@ -13170,7 +13281,6 @@ fattish	f ˈ æ t ɪ ʃ
 fatuity	f ə t ˈ u ɪ t i
 fatuously	f ˈ æ t͡ʃ u ə s l i
 fatx	f æ t ˈ ɛ k s
-faujasite	f ˈ o d͡ʒ ə z a ɪ t
 fauld	f ˈ ɔ l d
 faultlessly	f ˈ ɔ l t l ə s l i
 faun	f ˈ ɔ n
@@ -13182,12 +13292,16 @@ fauxstalgia	f o ʊ s t ˈ æ l d͡ʒ ə
 fauxtato	f o ʊ t ˈ e ɪ t o ʊ
 fauxtatoes	f o ʊ t ˈ e ɪ t o ʊ z
 fauxthentic	f o ʊ θ ˈ ɛ n t ɪ k
+fauzia	f ˈ a ʊ z i ə
 faversham	f ˈ æ v ɚ ʃ ə m
 faves	f ˈ e ɪ v z
 favomancy	f ˈ æ v ə m æ n s i
 favourless	f ˈ e ɪ v ɚ l ə s
 favus	f ˈ e ɪ v ə s
 fawaffle	f ə w ˈ ɑ f ə l
+fawzi	f ˈ a ʊ z i
+fawzia	f ˈ a ʊ z i ə
+fawzy	f ˈ a ʊ z i
 faxlore	f ˈ æ k s l ɔ ɹ
 fazenda	f ə z ˈ ɛ n d ə
 fazzolet	f æ z ə l ˈ ɛ t
@@ -13316,6 +13430,7 @@ fermeture	f ˈ ɚ m ə t͡ʃ ɚ
 fermeuse	f ɚ m j ˈ u z
 fermoy	f ɚ m ˈ ɔ ɪ
 fernet	f ɚ n ˈ ɛ t
+ferous	f ˈ ɛ ɹ ə s
 ferriage	f ˈ ɛ ɹ i ɪ d͡ʒ
 ferric	f ˈ ɛ ɹ ɪ k
 ferriday	f ˈ ɛ ɹ ɪ d e ɪ
@@ -13360,7 +13475,7 @@ feudalize	f j ˈ u d ə l a ɪ z
 feuillemort	f ɔ ɪ m ɔ ɹ
 feuillemorte	f ɔ ɪ m ɔ ɹ t
 feuilleton	f ə ɪ t ˈ ɔ n
-feuilleté	f ə j ə t e ɪ
+feuilleté	f ˈ ɔ ɪ ɪ t e ɪ
 feverishness	f ˈ i v ə ɹ ə ʃ n ə s
 fewter	f j ˈ u t ə
 fewtrils	f j ˈ u t ɹ ɪ l z
@@ -13415,6 +13530,7 @@ fiendess	f ˈ i n d ɛ s
 fiendishly	f ˈ i n d ɪ ʃ l i
 fientive	f i j ˈ ɛ n t ɪ v
 fierté	f j ɛ ɹ t e ɪ
+fifeshire	f ˈ a ɪ f ʃ ɚ
 fifo	f ˈ a ɪ f o ʊ
 fifty-eight	f ˈ ɪ f t i e ɪ t
 fifty-eighth	f ɪ f t i ˈ e ɪ t θ
@@ -13448,6 +13564,7 @@ figlet	f ˈ ɪ ɡ l ə t
 figuline	f ˈ ɪ ɡ j ʊ l a ɪ n
 figural	f ˈ ɪ ɡ j ə ɹ ə l
 figwort	f ˈ ɪ ɡ w ɚ t
+fih	f ˈ ɪ h
 fijagh	f ˈ i d͡ʒ æ ɡ
 fika	f ˈ i k ə
 filaceous	f ɪ l ˈ e ɪ ʃ ə s
@@ -13556,6 +13673,7 @@ fisnoga	f ɪ s n o ʊ ɡ ə
 fissilingual	f ɪ s ɪ l ˈ ɪ ŋ ɡ w ə l
 fissiparous	f ɪ s ˈ ɪ p ə ɹ ə s
 fistfight	f ˈ ɪ s t f a ɪ t
+fistiana	f ɪ s t ɪ ˈ æ n ə
 fistic	f ɪ s t ɪ k
 fisting	f ˈ ɪ s t ɪ ŋ
 fistle	f ˈ ɪ s ə l
@@ -13564,7 +13682,9 @@ fistula	f ˈ ɪ s t j ə l ə
 fistularioid	f ɪ s t j ʊ l ɚ ˈ ɔ ɪ d
 fistulate	f ˈ ɪ s t j ʊ l e ɪ t
 fitchley	f ˈ ɪ t͡ʃ l i
+fitra	f ˈ ɪ t t a
 fittily	f ˈ ɪ t ɪ l i
+fitty	f ɪ t i
 fitzgordon	f ɪ t s ɡ ˈ ɔ ɹ d ə n
 fiveish	f ˈ a ɪ v ɪ ʃ
 fivek	f ˈ a ɪ v k
@@ -13811,7 +13931,7 @@ flunge	f l ˈ ʌ n d͡ʒ
 flunitrazepam	f l u n ə t ɹ ˈ æ z ə p æ m
 flunixin	f l u n ˈ ɪ k s ɪ n
 flunkey	f l ˈ ʌ ŋ k i
-fluorate	f l ˈ ʊ ə ɹ e ɪ t
+fluorate	f l ˈ o ɹ e ɪ t
 fluorinous	f l ˈ o ɹ ɪ n ə s
 fluoroalkyl	f l ɔ ɹ o ʊ ˈ æ l k ɪ l
 fluorophilic	f l ɔ ɹ ə f ˈ ɪ l ɪ k
@@ -13829,6 +13949,7 @@ fluttersome	f l ˈ ʌ t ɚ s ə m
 fluttery	f l ˈ ʌ t ə ɹ i
 fluvoxamine	f l u v ˈ ɑ k s ə m i n
 fluxion	f l ˈ ʌ k ʃ ə n
+fluxure	f l ˈ ʌ k ʃ ɚ
 fluxus	f l ˈ ʌ k s ə s
 flyable	f l ˈ a ɪ ə b ə l
 flyblown	f l ˈ a ɪ b l o ʊ n
@@ -13843,6 +13964,7 @@ flèche	f l ˈ ɛ ʃ
 fmz	f ˈ ɛ m z
 fnaf	f ə n æ f
 fndm	f ˈ æ n d ə m
+fnord	f ə n ˈ ɔ ɹ d
 fo'c's'le	f ˈ o ʊ k s ə l
 fo'c's'les	f ˈ o ʊ k s ə l z
 fo'c'sles	f ˈ o ʊ k s ə l z
@@ -13944,6 +14066,7 @@ foreknow	f ɔ ɹ n ˈ o ʊ
 foreknower	f ɔ ɹ n ˈ o ʊ ɚ
 foreleg	f ˈ ɔ ɹ l ɛ ɡ
 forelook	f ɔ ɹ l ˈ ʊ k
+foremast	m ə s t
 foremath	f ˈ ɔ ɹ m æ θ
 forename	f ˈ ɔ ɹ n e ɪ m
 forenoon	f ˈ ɔ ɹ n u n
@@ -13986,6 +14109,7 @@ forspeak	f ɔ ɹ s p ˈ i k
 forstand	f ɚ s t ˈ æ n d
 forsyte	f ˈ ɔ ɹ s a ɪ t
 fortaleza	f ɔ ɹ t ə l ˈ e ɪ z ə
+forteach	f ɚ t ˈ i t͡ʃ
 fortean	f ˈ ɔ ɹ t i ə n
 forteau	f ˈ ɔ ɹ t o ʊ
 fortepiano	f o ɹ t e ɪ p i ˈ æ n o ʊ
@@ -14033,6 +14157,7 @@ founds	f ˈ a ʊ n d z
 fount	f ˈ a ʊ n t
 foup	f ˈ u p
 four-eyed	f ˈ ɔ ɹ a ɪ d
+four-hundredth	f ˈ ɔ ɹ h ˈ ʌ n d ɹ ɪ d θ
 fourgie	f ˈ o ʊ ɹ d͡ʒ i
 fourragère	f ʊ ɹ ə ʒ ɛ ɹ
 fourscore	f ˈ ɔ ɹ s k o ɹ
@@ -14093,6 +14218,7 @@ francosphere	f ɹ ˈ æ ŋ k ə s f ɪ ɹ
 frangent	f ɹ ˈ æ n d͡ʒ ə n t
 frangible	f ɹ ˈ æ n d͡ʒ ə b ə l
 frangipane	f ɹ ˈ æ n d͡ʒ ɪ p e ɪ n
+frangipani	f ɹ æ n d͡ʒ ɪ p ˈ æ n i
 franglais	f ɹ ɑ ŋ ɡ l ˈ e ɪ
 frankenpie	f ɹ ˈ æ ŋ k ə n p a ɪ
 frankenpies	f ɹ ˈ æ ŋ k ə n p a ɪ z
@@ -14243,6 +14369,7 @@ froggy	f ɹ ˈ ɑ ɡ i
 frogpole	f ɹ ˈ ɑ ɡ p o ʊ l
 frolleague	f ɹ ˈ ɑ l i ɡ
 fromenty	f ɹ ˈ ɑ m ə n t i
+fromwards	f ɹ ˈ ʌ m w ɚ d z
 frondent	f ɹ ˈ ɑ n d ə n t
 frondesce	f ɹ ɑ n d ˈ ɛ s
 frons	f ɹ ˈ ɑ n z
@@ -14556,6 +14683,7 @@ fym	ɛ f w a ɪ ɛ m
 fyrd	f ˈ ɚ d
 fyrom	f ɪ ɹ ə m
 fyshwick	f ˈ ɪ ʃ w ɪ k
+féerie	f ˈ e ɪ ə ɹ i
 fête	f ˈ e ɪ t
 fútbol	f ˈ ʊ t b o ʊ l
 führer	f j ˈ ʊ ɹ ɚ
@@ -14729,7 +14857,7 @@ gangsteress	ɡ æ ŋ s t ɚ ˈ ɛ s
 gangue	ɡ ˈ æ ŋ
 gangway	ɡ ˈ æ ŋ w e ɪ
 ganister	ɡ ˈ æ n ɪ s t ɚ
-ganj	ɡ ˈ ʌ n d͡ʒ
+ganj	ɡ ˈ æ n d͡ʒ
 ganja	ɡ ˈ ɑ n d͡ʒ ə
 gank	ɡ ˈ e ɪ ŋ k
 ganked	ɡ ˈ æ ŋ k t
@@ -14740,9 +14868,11 @@ ganoine	ɡ ˈ æ n o ʊ ɪ n
 ganymedean	ɡ æ n ə m ɪ d ˈ i ə n
 ganymedes	ɡ ˈ æ n ɪ m i d z
 ganymedian	ɡ æ n ə m ˈ i d i ə n
+ganzfeld	ɡ ˈ æ n s
 ganzhou	ɡ ɑ n d͡ʒ ˈ o ʊ
 gaokao	ɡ a ʊ k ˈ a ʊ
 gaol	d͡ʒ ˈ e ɪ l
+gaon	ɡ ˈ ɔ ɪ n
 gaonic	ɡ e ɪ ˈ ɑ n ɪ k
 gapan	ɡ ə p ˈ ɑ n
 gaped	ɡ ˈ e ɪ p t
@@ -14767,6 +14897,7 @@ garniture	ɡ ˈ ɑ ɹ n ɪ t͡ʃ ɚ
 garrigue	ɡ ɚ ˈ i ɡ
 garrisonian	ɡ æ ɹ ɪ s ˈ o ʊ n i ə n
 garrot	ɡ ˈ æ ɹ ə t
+garrote	ɡ ɚ ˈ o ʊ t
 garum	ɡ ˈ æ ɹ ə m
 garw	ɡ ˈ æ ɹ u
 garçonnière	ɡ ɑ ɹ s ə n j ˈ ɛ ɚ
@@ -14834,9 +14965,11 @@ gaytastic	ɡ e ɪ t ˈ æ s t ɪ k
 gaytonian	ɡ e ɪ t ˈ o ʊ n i ə n
 gaytopia	ɡ e i t ˈ o ʊ p i ə
 gazaean	ɡ ə z ˈ i ə n
+gazan	ɡ ˈ æ z ə n
 gazehound	ɡ ˈ e ɪ z h a ʊ n d
 gazillion	ɡ ə z ˈ ɪ l j ə n
 gazonga	ɡ ə z ˈ ɔ ŋ ɡ ə
+gazoz	ɡ ə
 gazump	ɡ ə z ˈ ʌ m p
 gazunder	ɡ ə z ˈ ʌ n d ɚ
 gci	d͡ʒ i s i ˈ a ɪ
@@ -14890,6 +15023,7 @@ gelotophile	d͡ʒ ˈ ɛ l ə t ə f a ɪ l
 gelotophobe	d͡ʒ ˈ ɛ l ə t ə f o ʊ b
 gematria	ɡ ɪ m ˈ e ɪ t ɹ i ə
 gemcitabine	d͡ʒ ɛ m s ˈ a ɪ t ə b i n
+gemeinschaft	ɡ ə m ˈ a ɪ n ʃ æ f t
 gemel	d͡ʒ ˈ ɛ m ə l
 gemerald	d͡ʒ ˈ ɛ m ɹ ə l d
 geminal	d͡ʒ ˈ ɛ m ɪ n ə l
@@ -14946,7 +15080,6 @@ genizoth	ɡ ɪ n ˈ i z o ʊ θ
 genkan	ɡ ˈ ɛ ŋ k ɑ n
 gennaker	d͡ʒ ˈ ɛ n ə k ɚ
 genny	d͡ʒ ˈ ɛ n i
-genocidaire	ʒ ɛ n ə s i d ˈ ɛ ɚ
 gentamicin	d͡ʒ ɛ n t ə m ˈ a ɪ s ɪ n
 gentes	d͡ʒ ˈ ɛ n t i z
 gentianella	d͡ʒ ɛ n t i ə n ˈ ɛ l ə
@@ -14970,7 +15103,6 @@ geoglyphic	d͡ʒ i ə ɡ l ˈ ɪ f ɪ k
 geolect	d͡ʒ ˈ i o ʊ l ɛ k t
 geolocate	d͡ʒ i o ʊ l ˈ o ʊ k e ɪ t
 geologies	d͡ʒ i ˈ ɑ l ə d͡ʒ i z
-geomatics	d͡ʒ i ə ʊ m ˈ æ t ɪ k s
 geometer	d͡ʒ i ˈ ɑ m ə t ɚ
 geophagia	d͡ʒ i ə f ˈ e ɪ d͡ʒ ə
 geophilia	d͡ʒ i ə f ˈ ɪ l i ə
@@ -15033,6 +15165,7 @@ ghat	ɡ ˈ ɑ t
 ghats	ɡ ˈ ɑ t s
 ghazal	ɡ ˈ æ z æ l
 ghazeeyeh	ɡ ə z ˈ i j e ɪ
+gheada	x ˈ e ɪ
 gheg	ɡ ˈ ɛ ɡ
 gherao	ɡ ɛ ɹ ˈ a ʊ
 gherkin	ɡ ˈ ɚ k ɪ n
@@ -15143,6 +15276,7 @@ girlblogger	ɡ ɚ l b l ˈ ɔ ɡ ɚ
 girlblogging	ɡ ɚ l b l ˈ ɔ ɡ i ŋ
 girlbulge	ɡ ˈ ɚ l b ʊ l d͡ʒ
 girlcock	ɡ ˈ ɚ l k ɑ k
+girlcott	ɡ ˈ ɚ ə l k ɔ t
 girldick	ɡ ˈ ɚ l d ɪ k
 girlf	ɡ ˈ ɚ l f
 girlfag	ɡ ˈ ɚ l f æ ɡ
@@ -15202,6 +15336,7 @@ glams	ɡ l ˈ æ m z
 glandule	ɡ l ˈ æ n d j u l
 glans	ɡ l ˈ æ n z
 glareous	ɡ l ˈ ɛ ɚ i ə s
+glassen	ɡ l ˈ æ s ə n
 glassful	ɡ l ˈ æ s f ə l
 glasshouse	ɡ l ˈ æ s h a ʊ s
 glassless	ɡ l ˈ æ s l ə s
@@ -15410,6 +15545,7 @@ godsib	ɡ ˈ ɑ d s ɪ b
 godson	ɡ ˈ ɑ d s ʌ n
 godwit	ɡ ˈ ɑ d w ɪ t
 godzone	ɡ ˈ ɑ d z o ʊ n
+goethite	ɡ ˈ o ʊ θ a ɪ t
 goetic	ɡ o ʊ ˈ ɛ t ɪ k
 goetta	ɡ ˈ ɛ t ə
 goety	ɡ ˈ o ʊ ɪ t i
@@ -15437,6 +15573,8 @@ gonagra	ɡ ɑ n ˈ æ ɡ ɹ ə
 gonangium	ɡ o ʊ n ˈ æ n d͡ʒ i ə m
 gondar	ɡ ˈ ɑ n d ɚ
 gone-zo	ɡ ˈ ɑ n z o ʊ
+gonfalon	l ə n
+gonfanon	n ə n
 gong'an	ɡ ˈ ɔ ŋ ɑ n
 gonggong	ɡ ˈ ɔ ŋ ɡ ˈ ɔ ŋ
 gonial	ɡ ˈ o ʊ n i ə l
@@ -15582,6 +15720,7 @@ graith	ɡ ɹ ˈ e ɪ θ
 gralloch	ɡ ɹ ˈ æ l ə x
 gramarye	ɡ ɹ ˈ æ m ə ɹ i
 graminivorous	ɡ ɹ æ m ɪ n ˈ ɪ v ə ɹ ə s
+gramma	ɡ ɹ ˈ æ m ə
 grammarless	ɡ ɹ ˈ æ m ɚ l ə s
 grammaticalization	ɡ ɹ ə m æ t ɪ k ə l ɪ z ˈ e ɪ ʃ ə n
 grammatology	ɡ ɹ æ m ə t ˈ ɑ l ə d͡ʒ i
@@ -15642,6 +15781,7 @@ gratiot	ɡ ɹ ˈ æ ʃ ɪ t
 graton	ɡ ɹ ˈ e ɪ t ə n
 gratulate	ɡ ɹ ˈ æ t j ʊ l e ɪ t
 gratulation	ɡ ɹ æ t͡ʃ ə l ˈ e ɪ ʃ ə n
+grauniad	ə d
 graupel	ɡ ɹ ˈ a ʊ p ə l
 gravadlax	ɡ ɹ ˈ ɑ v ə d l ɑ k s
 gravamina	ɡ ɹ ə v ˈ e ɪ m ɪ n ə
@@ -15736,6 +15876,7 @@ grievings	ɡ ɹ ˈ i v ɪ ŋ z
 grievious	ɡ ɹ ˈ i v i ə s
 grif	ɡ ɹ ˈ ɪ f
 griffe	ɡ ɹ ˈ ɪ f
+griffonage	ɡ ɹ ˈ ɪ f ə n æ ʒ
 grift	ɡ ɹ ˈ ɪ f t
 grifter	ɡ ɹ ˈ ɪ f t ɚ
 grifting	ɡ ɹ ˈ ɪ f t ɪ ŋ
@@ -15856,6 +15997,7 @@ grège	ɡ ɹ ˈ ɛ ʒ
 gskew	d͡ʒ ˈ i s k j u
 gsoc	d͡ʒ ˈ i s ɑ k
 gss	d͡ʒ i ɛ s ˈ ɛ s
+guac	ɡ w ˈ æ k
 guadalquivir	ɡ w ɑ d ə l k i v ˈ ɪ ɹ
 guadiana	ɡ w ɑ d i ˈ ɑ n ə
 guaifenesin	ɡ w a ɪ f ˈ ɛ n ɪ s ɪ n
@@ -16018,6 +16160,7 @@ gwolla	ɡ w ɑ l ə
 gwop	ɡ w ˈ ɑ p
 gwynedd	ɡ w ˈ ɪ n ɛ ð
 gwyniad	ɡ w ˈ ɪ n i æ d
+gyaru	ɡ j ˈ æ ɹ u
 gyatso	ɡ j ˈ ɑ t s o ʊ
 gyatt	ɡ j ˈ æ t
 gybe	d͡ʒ ˈ a ɪ b
@@ -16038,6 +16181,7 @@ gynesexuality	ɡ a ɪ n ə s ɛ k ʃ u ˈ æ l ɪ t i
 gyno	ɡ ˈ a ɪ n o ʊ
 gynoecium	ɡ a ɪ n ˈ i s i ə m
 gynoid	ɡ ˈ a ɪ n ɔ ɪ d
+gyoza	ɡ j ˈ o ʊ z ə
 gypset	d͡ʒ ˈ ɪ p s ɛ t
 gypsid	d͡ʒ ˈ ɪ p s ɪ d
 gyrationally	d͡ʒ a ɪ ɹ ˈ e ɪ ʃ ə n ə l i
@@ -16046,7 +16190,6 @@ gyre	d͡ʒ ˈ a ɪ ɚ
 gyrfalcon	d͡ʒ ˈ ɚ f æ l k ə n
 gyri	d͡ʒ ˈ a ɪ ɹ a ɪ
 gyrinid	d͡ʒ ˈ a ɪ ɹ ɪ n ɪ d
-gyroi	ɡ ˈ ɪ ə ɹ i
 gyroplane	d͡ʒ ˈ a ɪ ɹ o ʊ p l e ɪ n
 gyrotactic	d͡ʒ a ɪ ɹ ə t ˈ æ k t ɪ k
 gyrotron	d͡ʒ ˈ a ɪ ɹ ə t ɹ ɑ n
@@ -16125,6 +16268,7 @@ haemophilia	h i m ə f ˈ ɪ l i ə
 haemorrhage	h ˈ ɛ m ə ɹ ɪ d͡ʒ
 haemorrhoids	h ˈ ɛ m ə ɹ ɔ ɪ d z
 haemus	h ˈ i m ə s
+haftarah	h ə f t ˈ ʌ ɹ ə
 haggai	h ˈ æ ɡ a ɪ
 haggardly	h ˈ æ ɡ ɚ d l i
 hagged	h ˈ æ ɡ ɪ d
@@ -16150,6 +16294,7 @@ haitch	h ˈ e ɪ t͡ʃ
 haixi	h a ɪ ʃ ˈ i
 hajji	h ˈ æ d͡ʒ i
 haka	h ˈ ɑ k ə
+hakafah	h ə k ˈ ʌ f ə
 hakapik	h ˈ ɑ k ə p ɪ k
 haked	h ˈ e ɪ k t
 haking	h ˈ e ɪ k ɪ ŋ
@@ -16187,6 +16332,7 @@ halidom	h ˈ æ l ɪ d ə m
 haligonian	h æ l ɪ ɡ ˈ o ʊ n i ə n
 halimedean	h æ l ə m ə d ˈ i ə n
 halitosis	h æ l ɪ t ˈ o ʊ s ɪ s
+halitzah	h
 hallecret	h ˈ æ l ɪ k ɹ ɛ t
 hallewell	h ˈ æ l ɪ w ɛ l
 halloo	h ə l ˈ u
@@ -16260,7 +16406,9 @@ hanja	h ˈ ɑ n d͡ʒ ə
 hanked	h ˈ æ ŋ k t
 hannelore	h ˈ æ n ə l o ɹ ə
 hannibalic	h æ n ɪ b ˈ æ l ɪ k
+hanoian	h ə n ˈ ɔ ɪ ə n
 hanse	h ˈ æ n s
+hanukkiah	x ə
 hanzi	h æ n d z i
 haojing	h ˈ a ʊ d͡ʒ ɪ ŋ
 haole	h ˈ a ʊ l i
@@ -16268,7 +16416,6 @@ hap'orth	h ˈ e ɪ p ɚ θ
 hapa	h ˈ ɑ p ə
 hapchance	h ˈ æ p t͡ʃ æ n t s
 haplogy	h ˈ æ p l ə d͡ʒ i
-haplotype	h ˈ a p l ə ʊ t a ɪ p
 haply	h ˈ æ p l i
 happed	h ˈ æ p t
 happiless	h ˈ æ p i l ə s
@@ -16317,6 +16464,7 @@ hasbian	h ˈ æ z b i ə n
 hasdrubal	h ˈ æ z d ɹ ʊ b ə l
 hashflag	h ˈ æ ʃ f l æ ɡ
 hashgacha	h ə ʃ ɡ ˈ ʌ x ə
+hashkafah	h ə ʃ k ˈ ʌ f ə
 hashy	h ˈ æ ʃ i
 haslet	h ˈ e ɪ z l ɪ t
 hasmonean	h æ z m ə n ˈ i ə n
@@ -16343,6 +16491,7 @@ hatshepsut	h æ t͡ʃ ˈ ɛ p s ʊ t
 hattemer	h ˈ æ t ə m ɚ
 hattonian	h æ t ˈ o ʊ n i ə n
 haudenosaunee	h o ʊ d ɪ n o ʊ ʃ ˈ o ʊ n i
+haumea	h a ʊ m ˈ e ɪ ə
 haunch	h ˈ ɔ n t͡ʃ
 haunchy	h ɔ n t͡ʃ i
 hausdorff	h ˈ a ʊ s d ɔ ɹ f
@@ -16380,6 +16529,7 @@ hazelbrook	h ˈ e ɪ z ə l b ɹ ʊ k
 hazily	h ˈ e ɪ z ɪ l i
 haziness	h ˈ e ɪ z i n ə s
 hazmat	h ˈ æ z m æ t
+hazzan	h
 hbo	e ɪ t͡ʃ b i ˈ o ʊ
 hdd	ˈ e ɪ t͡ʃ d i d i
 he'd've	h ˈ i d ə v
@@ -16476,6 +16626,7 @@ hedera	h ˈ ɛ d ə ɹ ə
 hedgings	h ˈ ɛ d͡ʒ ɪ ŋ z
 hedgy	h ˈ ɛ d͡ʒ i
 hednesford	h ˈ ɛ n z f ɚ d
+hedon	h ˈ i d ə n
 hedonist	h ˈ i d ə n ɪ s t
 heead	ˈ i ə d
 heebie-jeebies	h i b i d͡ʒ ˈ i b i z
@@ -16596,6 +16747,8 @@ hemorrhagiparous	h ɛ m ə ɹ ɪ d͡ʒ ˈ ɪ p ə ɹ ə s
 hemostasis	h i m ə s t ˈ e ɪ s ɪ s
 hemostyptic	h i m ə s t ˈ ɪ p t ɪ k
 hemroid	h ˈ ɛ m ɹ ɔ ɪ d
+henagon	h ˈ ɛ n ə ɡ ə n
+henan	h ə n ˈ æ n
 henceforward	h ɛ n s f ˈ ɔ ɹ w ɚ d
 hend	h ˈ ɛ n d
 hendecad	h ɛ n d ˈ ɛ k a d
@@ -16686,6 +16839,7 @@ hest	h ˈ ɛ s t
 hesternal	h ɛ s t ˈ ɚ n ə l
 hesychast	h ˈ ɛ s ɪ k æ s t
 het	h ˈ ɛ t
+hetaera	h ɪ t ˈ a ɪ ɹ ə
 hetero	h ˈ ɛ t ɚ o ʊ
 heterodont	h ˈ ɛ t ə ɹ ə d ɑ n t
 heterographic	h ɛ t ə ɹ o ʊ ɡ ɹ ˈ æ f i k
@@ -16765,6 +16919,7 @@ hiation	h a ɪ ˈ e ɪ ʃ ə n
 hib	h ˈ ɪ b
 hibakusha	h i b ə k ˈ u ʃ ə
 hibernaculum	h a ɪ b ɚ n ˈ æ k j ə l ə m
+hibernicize	h ˈ a ɪ
 hiberno-english	h a ɪ b ˈ ɚ n o ʊ ˈ ɪ ŋ ɡ l ɪ ʃ
 hibiscus	h ɪ b ˈ ɪ s k ə s
 hic	h ˈ ɪ k
@@ -16805,6 +16960,7 @@ highth	h ˈ a ɪ θ
 higson	h ˈ ɪ ɡ s ə n
 hiiche	h ˈ i j t͡ʃ e ɪ
 hiit	h ˈ ɪ t
+hijab	h ɪ d͡ʒ ˈ æ b
 hijra	h ˈ i d͡ʒ ɹ ə
 hikikomori	h ɪ k i k o ʊ m ˈ ɔ ɹ i
 hikoi	h ˈ i k ɔ ɪ
@@ -16891,6 +17047,7 @@ hitchin	h ˈ ɪ t͡ʃ ɪ n
 hitchiness	h ˈ ɪ t͡ʃ i n ə s
 hitchy	h ˈ ɪ t͡ʃ i
 hithe	h ˈ ʌ ɪ ð
+hitlerian	h ɪ t l ˈ ɪ ɹ i ə n
 hitlery	h ˈ ɪ t l ə ɹ i
 hittings	h ˈ ɪ t ɪ ŋ z
 hiv	e ɪ t͡ʃ a ɪ v ˈ i
@@ -16951,6 +17108,7 @@ hologonic	h ɑ l ə ɡ ˈ ɑ n ɪ k
 holonym	h ˈ ɑ l ə n ɪ m
 holophrastic	h ɑ l o ʊ f ɹ ˈ æ s t ɪ k
 holopresence	h ɑ l o ʊ p ɹ ˈ ɛ z ə n s
+holp	h ˈ o ʊ p
 holystone	h ˈ o ʊ l i s t o ʊ n
 homebody	h ˈ o ʊ m b ɔ d i
 homeboy	h ˈ o ʊ m b ɔ ɪ
@@ -16976,11 +17134,13 @@ homoerotic	h o ʊ m o ʊ ɚ ˈ ɑ t ɪ k
 homoeroticism	h o ʊ m o ʊ ɪ ɹ ˈ ɑ t ɪ s ɪ z ə m
 homogenesis	h o ʊ m o ʊ d͡ʒ ˈ ɛ n ə s ɪ s
 homoglyph	h ˈ o ʊ m ə ɡ l ɪ f
+homograph	h ˈ o ʊ m ə ɡ ɹ æ f
 homologate	h ə m ˈ ɑ l ə ɡ e ɪ t
 homonormative	h o ʊ o ʊ n ˈ o ɹ m ə t ɪ v
 homophobe	h ˈ o ʊ m ə f o ʊ b
 homophonous	h ə m ˈ ɑ f ə n ə s
 homophony	h ə m ˈ ɑ f ə n i
+homopolar	h o ʊ m o ʊ p ˈ o ʊ l ɚ
 homorganic	h ˈ o ʊ m o ɹ ɡ ˈ æ n ɪ k
 homoromantic	h o ʊ m o ʊ ɹ o ʊ m ˈ æ n t ɪ k
 homoscedasticity	h o ʊ m o ʊ s ɪ d æ s t ˈ ɪ s ɪ t i
@@ -16999,7 +17159,9 @@ honfidence	h ˈ ʌ n f ɪ d ə n s
 hongbao	h ˈ ɔ ŋ b a ʊ
 hongerblom	h ˈ ɑ ŋ ɚ b l ɑ m
 honghu	h ɔ ŋ h u
+hongtong	h ʊ ŋ t ˈ ʊ ŋ
 honiton	h ˈ ʌ n i t ə n
+honky-tonk	h ˈ ɑ ŋ k i t ɑ ŋ k
 honorificabilitudinitatibus	ɑ n ə ɹ ɪ f ɪ k ə b ɪ l ə t j u d ɪ n ɪ t ˈ e ɪ t ɪ b ə s
 honyock	h ˈ ɑ n j ɑ k
 hoodie	h ˈ ʊ d i
@@ -17112,7 +17274,7 @@ how'm	h ˈ a ʊ m
 how't	h ˈ a ʊ t
 how've	h ˈ a ʊ v
 howandever	h a ʊ ə n d ˈ ɛ v ɚ
-howay	h a w ˈ e
+howay	h a w ˈ ɛ
 howbeit	h a ʊ b ˈ i ɪ t
 howdah	h ˈ a ʊ d ə
 howf	h ˈ a ʊ f
@@ -17152,7 +17314,7 @@ hubber	h ˈ ʌ b ɚ
 hubbies	h ˈ ʌ b i z
 hubbite	h ˈ ʌ b a ɪ t
 hubei	h ˈ u b e ɪ
-hubin	h u b i n
+hubin	b ˈ ɪ n
 huboon	h j ˈ u b u n
 hubrid	h j ˈ u b ɹ ɪ d
 hubristic	h j u b ɹ ˈ ɪ s t ɪ k
@@ -17286,7 +17448,7 @@ hydrangea	h a ɪ d ɹ ˈ e ɪ n d͡ʒ ə
 hydria	h ˈ a ɪ d ɹ i ə
 hydrian	h ˈ a ɪ d ɹ i ə n
 hydrocele	h ˈ a ɪ d ɹ ə s i l
-hydrocephalous	h a ɪ d ɹ ə ʊ s ˈ ɛ f ə l ə s
+hydrochloric	h a ɪ d ɹ ə
 hydrochlorothiazide	h a ɪ d ɹ ə k l ɔ ɹ ə θ ˈ a ɪ ə z a ɪ d
 hydrocodone	h a ɪ d ɹ o ʊ k ˈ o ʊ d o ʊ n
 hydrocortisone	h a ɪ d ɹ o ʊ k ˈ ɔ ɹ t ɪ s o ʊ n
@@ -17421,6 +17583,7 @@ hyphy	h ˈ a ɪ f i
 hypnagogia	h ɪ p n ə ɡ ˈ ɑ d͡ʒ i ə
 hypnagogic	h ɪ p n ə ɡ ˈ ɑ d͡ʒ ɪ k
 hypnic	h ˈ ɪ p n ɪ k
+hypnos	h ˈ ɪ p n o ʊ s
 hypnotherapy	h ɪ p n o ʊ θ ˈ ɛ ɹ ə p i
 hypoactivate	h a ɪ p o ʊ ˈ æ k t ɪ v e ɪ t
 hypoallergenic	h a ɪ p o ʊ æ l ɚ d͡ʒ ˈ ɛ n ɪ k
@@ -17429,7 +17592,7 @@ hypocorism	h a ɪ p ˈ ɑ k ə ɹ ɪ z ə m
 hypocoristic	h a ɪ p ə k ɚ ˈ ɪ s t ɪ k
 hypocretin	h a ɪ p o ʊ k ɹ ˈ i t ə n
 hypodiastole	h a ɪ p ə d a ɪ ˈ æ s t ə l i
-hypodigm	h ˈ a ɪ p ə ʊ d a ɪ m
+hypodigm	d ˈ ɪ m
 hypoglossal	h a ɪ p ə ɡ l ˈ ɑ s ə l
 hypoglossus	h a ɪ p ə ɡ l ˈ ɑ s ə s
 hypolemma	h a ɪ p o ʊ l ˈ ɛ m ə
@@ -17500,7 +17663,6 @@ ibisbill	ˈ a ɪ b ɪ s b ɪ l
 ibizan	ɪ b ˈ i z ə n
 iblis	i b l ˈ i s
 ibm	ʌ ɪ b i ˈ ɛ m
-ibotenic	i b ə ʊ t ˈ ɛ n ɪ k
 ibrik	ˈ ɪ b ɹ i k
 ibs	a ɪ b i ˈ ɛ s
 ibu	ˈ a ɪ b j u
@@ -17574,6 +17736,7 @@ idiophone	ˈ ɪ d i ə f o ʊ n
 idioted	ˈ ɪ d i ə t ɪ d
 idioticon	ɪ d i ˈ o ʊ t ə k ə n
 idiotorial	ɪ d i ə t ˈ ɔ ɹ i ə l
+idiotropic	ɪ d i ə t ɹ ˈ o ʊ p ɪ k
 idiotype	ˈ ɪ d i o ʊ t a ɪ p
 idjit	ˈ ɪ d͡ʒ ə t
 idlesse	ˈ a ɪ d l ə s
@@ -17591,7 +17754,7 @@ idva	ˈ ɪ d v ə
 idvas	ˈ ɪ d v ə z
 idée	i d ˈ e ɪ
 ied	a ɪ i d ˈ i
-iee	a ɪ d ʌ b ə l i
+iee	ˈ a ɪ i i
 ielts	ˈ a ɪ ɛ l t s
 iero	a ɪ ˈ ɛ ɹ o ʊ
 if't	ˈ ɪ f t
@@ -17742,6 +17905,7 @@ imperator	ɪ m p ɚ ˈ e ɪ t ɚ
 imperfective	ɪ m p ɚ f ˈ ɛ k t ɪ v
 imperium	ɪ m p ˈ ɪ ɹ i ə m
 impermeability	ɪ m p ɚ m i ə b ˈ ɪ l ɪ t i
+impermeable	ɪ m p ˈ ɚ m i ə b ə l
 impertinence	ɪ m p ˈ ɚ t ɪ n ə n s
 imperturbable	ɪ m p ɚ t ˈ ɚ b ə b ə l
 impetigo	ɪ m p ə t ˈ a ɪ ɡ o ʊ
@@ -18014,7 +18178,6 @@ infract	ɪ n f ɹ ˈ æ k t
 infraglottic	ɪ n f ɹ ə ɡ l ˈ ɑ t ɪ k
 infrahyoid	ɪ n f ɹ ə h ˈ a ɪ ɔ ɪ d
 infralapsarian	ɪ n f ɹ ə l æ p s ˈ ɛ ɹ i ə n
-infralapsarianism	ɪ n f ɹ ə l æ p s ˈ ɛ ə ɹ i ə n ɪ z ə m
 infrangible	ɪ n f ɹ ˈ æ n d͡ʒ ɪ b ə l
 infraorbital	ɪ n f ɹ ə ˈ ɔ ɹ b ə t ə l
 infraorder	ˈ ɪ n f ɹ ə ɔ ɹ d ɚ
@@ -18106,6 +18269,7 @@ innumerate	ɪ n j ˈ u m ə ɹ ə t
 innumerous	ɪ n n j ˈ u m ɚ ə s
 inoculent	ɪ n ˈ ɑ k j ə l ə n t
 inosite	ˈ ɪ n ə s a ɪ t
+inositol	ɪ n ˈ o ʊ s ə t o ʊ l
 inotropic	i n ə t ɹ ˈ o ʊ p ɪ k
 inpat	ˈ ɪ n p æ t
 inquiet	ɪ ŋ k w ˈ a ɪ ə t
@@ -18207,7 +18371,7 @@ intercostal	ɪ n t ɚ k ˈ ɔ s t ə l
 intercrural	ɪ n t ɚ k ɹ ˈ u ɹ ə l
 interdepositional	ɪ n t ɚ d ɛ p ə z ˈ ɪ ʃ ə n ə l
 interdiscipline	ɪ n t ɚ d ˈ ɪ s ɪ p l ɪ n
-interferase	ɪ n t ɚ f ɪ ɹ e ɪ s
+interferase	ˈ e ɪ z
 interferometry	ɪ n t ɚ f ɚ ˈ ɑ m ɪ t ɹ i
 interfrastically	ɪ n t ɚ f ɹ ˈ æ s t ɪ k ʌ l i
 intergermarial	ɪ n t ɚ d͡ʒ ɚ m ˈ ɛ ɹ i ə l
@@ -18312,7 +18476,6 @@ intraresidue	ɪ n t ɹ ɚ ˈ ɛ z ɪ d u
 intratribal	ɪ n t ɹ ə t ɹ ˈ a ɪ b ə l
 intravital	ɪ n t ɹ ə v ˈ a ɪ t ə l
 introit	ˈ ɪ n t ɹ ɔ ɪ t
-introject	ɪ n t ɹ ə ʊ d͡ʒ ˈ ɛ k t
 intromission	ɪ n t ɹ ə m ˈ ɪ ʃ ə n
 intromit	ɪ n t ɹ ə m ˈ ɪ t
 introversion	ɪ n t ɹ ə v ˈ ɚ ʒ ə n
@@ -18342,6 +18505,7 @@ inveresk	ˈ ɪ n v ə ɹ ɛ s k
 inverisimilitude	ɪ n v ɛ ɹ ɪ s ɪ m ˈ ɪ l ɪ t j u d
 inverter	ɪ n v ˈ ɚ t ɚ
 investomer	ɪ n v ˈ ɛ s t ə m ɚ
+investure	ɪ n v ˈ ɛ s t͡ʃ ɚ
 invict	ɪ n v ˈ ɪ k t
 invigilate	ɪ n v ˈ ɪ d͡ʒ ɪ l e ɪ t
 invigilator	ɪ n v ˈ ɪ d͡ʒ ɪ l e ɪ t ɚ
@@ -18363,6 +18527,7 @@ involution	ɪ n v ə l ˈ u ʃ ə n
 inwards	ˈ ɪ n w ɚ d z
 inwick	ɪ n w ˈ ɪ k
 inwit	ˈ ɪ n w ɪ t
+inyan	ˈ ɪ n j ə n
 io	ˈ a ɪ o ʊ
 ioannina	j ɔ ˈ ɑ n i n ɑ
 iochroma	ˈ a ɪ o ʊ k ɹ o ʊ m ə
@@ -18397,6 +18562,7 @@ iqaluit	ɪ k ˈ æ l ʊ ɪ t
 iqalungmiut	ɪ k a l ˈ ʊ ŋ m i ʊ t
 iqglic	ˈ ɪ ŋ ɡ l ɪ ʃ
 iraan	a ɪ ɹ ə ˈ æ n
+iranist	ɪ ɹ ˈ æ n ɪ s t
 iranize	ɪ ɹ ˈ ɑ n a ɪ z
 iranun	i ɹ ɑ n ˈ u n
 irascibility	ɪ ɹ æ s ə b ˈ ɪ l ɪ t i
@@ -18415,6 +18581,7 @@ iroquoian	ˈ ɪ ɹ ə k w ɔ ɪ ə n
 irradiance	ɪ ɹ ˈ e ɪ d i ə n s
 irradicate	ɪ ɹ ˈ æ d ɪ k e ɪ t
 irreal	ɪ ɹ ˈ i ə l
+irrealis	ɪ ɹ i ˈ æ l ɪ s
 irrecognizable	ɪ ɹ ˈ ɛ k ə ɡ n a ɪ z ə b ə l
 irredeemable	ɪ ɹ ə d ˈ i m ə b ə l
 irredentist	ɪ ɹ ɪ d ˈ ɛ n t ɪ s t
@@ -18494,6 +18661,7 @@ isopsephy	ˈ a ɪ s ə p s ɛ f i
 isot	i s ˈ o ʊ t
 isotretinoin	a ɪ s o ʊ t ɹ ˈ ɛ t ɪ n o ʊ ɪ n
 isotropic	a ɪ s ə t ɹ ˈ ɑ p ɪ k
+isotropy	ˈ a ɪ s ə t ɹ o ʊ p i
 isozeaxanthin	a ɪ s o ʊ z i ə z ˈ æ n θ ɪ n
 ispaghula	ɪ s p ə ɡ ˈ u l ə
 israhell	ˈ ɪ z ɹ ə h ɛ l
@@ -18549,6 +18717,8 @@ ivanivka	i v ˈ a n i v k ə
 ivankiv	i v ˈ a n k i v
 ivankivtsi	i v ˈ a n k i v t s i
 ivanky	i v ˈ a n k ɪ
+ivanovich	ɪ v ˈ æ n ə v ɪ t͡ʃ
+ivanovna	ɪ v ˈ æ n ə v n ə
 ivanykivka	i v a n ɪ k ˈ i v k ə
 ivanyky	i v ˈ a n ɪ k ɪ
 ivermectin	a ɪ v ɚ m ˈ ɛ k t ɪ n
@@ -18595,6 +18765,7 @@ jacker	d͡ʒ æ k ɚ
 jackers	d͡ʒ æ k ɚ z
 jackfruit	d͡ʒ ˈ æ k f ɹ u t
 jackings	d͡ʒ ˈ æ k ɪ ŋ z
+jacobian	d͡ʒ ə k ˈ o ʊ b i ə n
 jacobinism	d͡ʒ ˈ æ k ə b ɪ n ɪ z ə m
 jaconet	d͡ʒ ˈ æ k ə n ɪ t
 jacqueminot	ʒ ɑ k m ɪ n ˈ o ʊ
@@ -18635,6 +18806,7 @@ jammies	d͡ʒ ˈ æ m i z
 jammy	d͡ʒ ˈ æ m i
 jamo	d͡ʒ ˈ ɑ m o ʊ
 jampan	d͡ʒ ˈ æ m p æ n
+jamul	h ɑ m ˈ u l
 jandal	d͡ʒ ˈ æ n d ə l
 janegirl	d͡ʒ ˈ e ɪ n ɡ ɚ l
 janeite	d͡ʒ ˈ e ɪ n a ɪ t
@@ -18817,11 +18989,13 @@ jiminy	d͡ʒ ˈ ɪ m ə n i
 jimmer	d͡ʒ ˈ ɪ m ɚ
 jimps	d͡ʒ ˈ ɪ m p s
 jin'an	d͡ʒ ɪ n ɑ n
+jinan	d͡ʒ ˈ ɪ
 jinchang	d͡ʒ ɪ n t͡ʃ ˈ æ ŋ
 jincheng	d͡ʒ ɪ n t͡ʃ ˈ ɛ ŋ
 jinchuan	d͡ʒ ɪ n t͡ʃ w ˈ ɑ n
 jinfeng	d͡ʒ ɪ n f ˈ ɛ ŋ
 jing'an	d͡ʒ ɪ ŋ æ n
+jingal	d͡ʒ ˈ ɪ n ɡ ə l
 jingbian	d͡ʒ ˈ ɪ ŋ b i æ n
 jingchuan	d͡ʒ ɪ ŋ t͡ʃ w ˈ ɑ n
 jingdezhen	d͡ʒ ˈ ɪ ŋ d ə d͡ʒ ə n
@@ -18855,7 +19029,7 @@ jinping	d͡ʒ ɪ n p ˈ ɪ ŋ
 jinricksha	d͡ʒ ɪ n ɹ ˈ ɪ k ʃ ə
 jinriksha	d͡ʒ ɪ n ɹ ˈ ɪ k ʃ ə
 jinsha	d͡ʒ ɪ n ʃ ˈ ɑ
-jinshan	d͡ʒ ɪ n ʃ ɑ n
+jinshan	d͡ʒ ˈ i n
 jinshi	d͡ʒ ɪ n ʃ ˈ i
 jinshui	d͡ʒ ɪ n ʃ w ˈ e ɪ
 jint	d͡ʒ ˈ a ɪ n t
@@ -18909,6 +19083,7 @@ jointing	d͡ʒ ˈ ɔ ɪ n t ɪ ŋ
 jointings	d͡ʒ ˈ ɔ ɪ n t ɪ ŋ z
 jointress	d͡ʒ ˈ ɔ ɪ n t ɹ ɪ s
 jointure	d͡ʒ ˈ ɔ ɪ n t͡ʃ ɚ
+joj	d͡ʒ ˈ ʌ ʒ
 jokelang	d͡ʒ ˈ o ʊ k l æ ŋ
 jokul	j ˈ o ʊ k ə l
 joll	d͡ʒ ˈ o ʊ l
@@ -19039,6 +19214,7 @@ jäger	j ˈ e ɪ ɡ ɚ
 jägerbomb	j ˈ e ɪ ɡ ɚ b ɑ m
 jägermeister	j ˈ e ɪ ɡ ɚ m a ɪ s t ɚ
 jèrriais	ʒ ˈ ɛ ɹ i e ɪ
+jõgeva	j ˈ ʊ ɡ ɪ v ə
 jörmungandr	j ˈ ɔ ɹ m u n ɡ ɑ n d ɚ
 k-line	k ˈ e ɪ l a ɪ n
 k-pop	k ˈ e ɪ p ɑ p
@@ -19050,6 +19226,7 @@ kablam	k ə b l ˈ æ m
 kablammo	k ə b l ˈ æ m o ʊ
 kablooie	k ə b l ˈ u i
 kabukicho	k ə b ˈ u k i t͡ʃ o ʊ
+kabuli	k ə b ˈ u l i
 kabuto	k ɑ b u t o ʊ
 kabyle	k ə b ˈ a ɪ l
 kabylia	k ə b ˈ ɪ l i ə
@@ -19076,16 +19253,19 @@ kahlúa	k ə l ˈ u ə
 kaifeng	k a ɪ f ˈ ʌ ŋ
 kaiju	k ˈ a i d͡ʒ u
 kairomone	k ˈ a ɪ ɹ ə m o ʊ n
+kairos	ˈ o ʊ s
 kaisa	k ˈ a ɪ s ə
 kaiserslautern	k a ɪ z ɚ s l ˈ a ʊ t ɚ n
 kaiso	k ˈ a ɪ s o ʊ
 kaisonian	k a ɪ s ˈ o ʊ n i ə n
 kait	k ˈ e ɪ t
+kaixiangong	k a ɪ ʃ j ɛ n ɡ ˈ ʊ ŋ
 kaizen	k ˈ a ɪ z ə n
 kaizhou	k a ɪ d͡ʒ ˈ o ʊ
 kaizo	k ˈ a ɪ z o ʊ
 kajillion	k ə d͡ʒ ˈ ɪ l j ə n
 kakemono	k ɑ k e ɪ m ˈ o ʊ n o ʊ
+kaki	k ˈ æ k i
 kakistocracies	k æ k ɪ s t ˈ ɑ k ɹ ə s i z
 kakistocracy	k æ k ɪ s t ˈ ɑ k ɹ ə s i
 kakuro	k ɑ k ˈ ʊ ɹ o ʊ
@@ -19120,8 +19300,10 @@ kanban	k ˈ a n b a n
 kangalang	k ˈ ɑ ŋ ɡ ə l ɑ ŋ
 kangatarian	k æ ŋ ɡ ə t ˈ ɛ ɹ i ə n
 kangchenjunga	k ʌ ŋ t͡ʃ ə n d͡ʒ ˈ ʌ ŋ ɡ ə
+kangding	k ˈ ɑ ŋ
 kangean	k ˈ a ŋ e a n
 kangeanese	k ˈ a ŋ e ɑ n ˈ i z
+kanghui	k ˈ ɑ ŋ
 kangladesh	k æ ŋ ɡ l ə d ˈ ɛ ʃ
 kangleipak	k æ ŋ ɡ l e ɪ p ˈ æ k
 kangling	k ˈ æ ŋ ɡ ə l ɪ ŋ ɡ
@@ -19139,6 +19321,7 @@ kaomoji	k ˈ a ʊ m o ʊ d͡ʒ i
 kaon	k ˈ e ɪ ɑ n
 kaowool	k ˈ e ɪ ə w ʊ l
 kapenaar	k ˈ æ p ə n ɑ ɹ
+kaph	k ˈ æ f
 kapow	k ə p ˈ a ʊ
 kapparot	k æ p ɚ ˈ o ʊ t
 kaput	k ə p ˈ ʊ t
@@ -19153,6 +19336,7 @@ karakax	k ɑ ɹ ə k ɑ ʃ
 karakoram	k ɑ ɹ ə k ˈ ɔ ɹ ə m
 karambit	k æ ɹ ˈ ɑ m b ɪ t
 kare	k ˈ ɛ ɚ
+karelia	k ɚ ˈ i l j ə
 karezza	k ɑ ɹ ˈ ɛ t s ə
 karlene	k ɑ ɹ l ˈ i n
 karmic	k ˈ ɑ ɹ m ɪ k
@@ -19169,6 +19353,7 @@ kasher	k ˈ ɑ ʃ ɚ
 kashered	k ˈ æ ʃ ɚ d
 kashering	k ˈ æ ʃ ə ɹ ɪ ŋ
 kashers	k ˈ æ ʃ ɚ z
+kashrut	k ˈ ɑ ʃ ɹ ə s
 kasserine	k ˈ æ s ə ɹ ɪ n
 kastom	k ˈ ɑ s t ɑ m
 kasundi	k ə s ˈ ʊ n d i
@@ -19198,6 +19383,7 @@ katzenjammer	k ˈ æ t s ə n d͡ʒ æ m ɚ
 kaunas	k ˈ a ʊ n ə s
 kaunje	k ˈ a ʊ n d͡ʒ i
 kauri	k ˈ a ʊ ɹ i
+kavanah	k ə v ˈ ʌ n ə
 kavika	k ə v ˈ i k ə
 kawaii	k ə w ˈ a ɪ i
 kayaktivism	k a ɪ ˈ æ k t ɪ v ɪ z ə m
@@ -19237,6 +19423,7 @@ keeshond	k ˈ e ɪ s ə n d
 keet	k ˈ i t
 keeve	k ˈ i v
 keffiyeh	k ə f ˈ i j ə
+kefir	k ˈ i f ɚ
 keighley	k ˈ i θ l i
 keighton	k ˈ i t ə n
 keiki	k ˈ e ɪ k i
@@ -19356,10 +19543,13 @@ kharkiv	x ˈ ɑ ɹ k i v
 kharkov	k ˈ ɑ ɹ k ə v
 khasan	k ə s ˈ ɑ n
 khasansky	k ə s ˈ ɑ n s k i
+khata	k ˈ æ t ə
 khatsyetava	x a t s j ˈ ɛ t a v ə
+khayyamian	k a ɪ j ˈ æ m i ə n
 khediva	k ə d ˈ i v ə
 khedive	k ə d ˈ i v
 khedivial	k ə d ˈ ɪ v i ə l
+kheer	k ˈ i ɹ
 khia	k ˈ i ə
 khichdi	k ˈ ɪ t͡ʃ d i
 khider	k ˈ ɪ d ɚ
@@ -19543,12 +19733,13 @@ kleptoparasitism	k l ɛ p t o ʊ p ˈ ɛ ɹ ə s ɪ t ɪ z ə m
 klesha	k l ˈ e ɪ ʃ ə
 klipspringer	k l ˈ ɪ p s p ɹ ɪ ŋ ɚ
 klobasnek	k l o ʊ b ˈ ɑ z n ɛ k
+klobuchar	k l o ʊ b ˈ ʊ t͡ʃ ɚ
 kloof	k l ˈ u f
 kloyz	k l ˈ ɔ ɪ z
 kludge	k l ˈ ʌ d͡ʒ
 kludgeocracy	k l ʌ d͡ʒ ˈ ɑ k ɹ ə s i
 kludgie	k l ˈ ʌ d͡ʒ i
-kludgy	k l ʌ d͡ʒ i
+kludgy	k l ˈ u d͡ʒ i
 kluski	k l ˈ u s k i
 klutzish	k l ˈ ʌ t s ɪ ʃ
 klutzy	k l ˈ ʌ t s i
@@ -19628,6 +19819,7 @@ koi	k ˈ ɔ ɪ
 koi-koi	k ˈ ɔ ɪ k ɔ ɪ
 koilocytosis	k ɔ ɪ l ə s a ɪ t ˈ o ʊ s ɪ s
 koine	k ɔ ɪ n ˈ e ɪ
+koinonia	k ɔ ɪ n o ʊ n ˈ i ə
 koinëisation	k ɔ ɪ n e ɪ a ɪ z ˈ e ɪ ʃ ə n
 koizumi	k ɔ i z ˈ u m i
 kokborok	k ˈ o ʊ k v o ʊ ɹ o ʊ k
@@ -19642,6 +19834,8 @@ kolarian	k o ʊ l ˈ ɛ ɹ i ə n
 kolea	k o ʊ l ˈ e ɪ ə
 kolhosp	k o l h ˈ o s p
 kolkata	k o l k ˈ ɑ t ə
+kolkhoz	k ˈ o l
+kolkhozy	k ˈ o l
 kollel	k o ʊ l ˈ ɛ l
 kollywood	k ˈ ɑ l i w ʊ d
 kolo	k ˈ o ʊ l o ʊ
@@ -19651,6 +19845,7 @@ kolyma	k ə l ɪ m ˈ a
 kombucha	k ɑ m b ˈ u t͡ʃ ə
 kompot	k ˈ o ʊ m p ɑ t
 kongsi	k ˈ ɔ ŋ s i
+konjac	d͡ʒ ˈ æ k
 kontor	k ˈ ɑ n t ɔ ɹ
 konya	k ˈ o ʊ n j ə
 kookaburra	k ˈ ʊ k ə b ʌ ɹ ə
@@ -19691,6 +19886,7 @@ kramatorsk	k ɹ æ m ə t ˈ ɔ ɹ s k
 krampus	k ɹ ˈ ɑ m p ə s
 krang	k ɹ ˈ æ ŋ
 kratom	k ɹ ˈ e ɪ t ə m
+kratsmach	m ə x
 kreminna	k ɹ ɛ m ɪ n ˈ ɑ
 kretek	k ɹ ˈ ɛ t ɛ k
 kriek	k ɹ ˈ i k
@@ -19886,6 +20082,7 @@ lagrangian	l ə ɡ ɹ ˈ ɑ n d͡ʒ i ə n
 lagtime	l ˈ æ ɡ t a ɪ m
 lagune	l ə ɡ ˈ u n
 lagva	l ˈ æ ɡ v ə
+lah	l ˈ ɑ h
 lahar	l ˈ ɑ h ɑ ɹ
 lahpet	l ə p ˈ ɛ t
 laic	l ˈ e ɪ ɪ k
@@ -19970,6 +20167,7 @@ landspout	l ˈ æ n d s p a ʊ t
 landstuhl	l ˈ ɑ n d s t u l
 laner	l ˈ e ɪ n ɚ
 lang-exster	l ˈ æ ŋ ɛ k s s t ˈ ɚ
+langoustine	l ˈ æ ŋ ɡ ə s t i n
 langsat	l ˈ ɑ ŋ s ɑ t
 langth	l ˈ æ ŋ k θ
 langtonian	l æ ŋ t ˈ o ʊ n i ə n
@@ -19991,7 +20189,6 @@ lanthanoid	l ˈ æ n θ ə n ɔ ɪ d
 lanuginose	l ə n ˈ u d͡ʒ ə n o ʊ s
 lanuginous	l ə n ˈ u d͡ʒ ə n ə s
 lanzarote	l ɑ n z ɚ ˈ o ʊ t e ɪ
-laocius	l e ɪ ˈ o ʊ ʃ ɪ ə s
 laodicea	l e ɪ ə d ɪ s ˈ i ə
 laodicean	l e ɪ ə d ɪ s ˈ i ə n
 laoighis	l ˈ i ʃ
@@ -20089,10 +20286,12 @@ latria	l ə t ɹ ˈ a ɪ ə
 latrocinium	l æ t ɹ ə s ˈ ɪ n i ə m
 latrotoxin	l æ t ɹ ə t ˈ ɑ k s ɪ n
 latten	l ˈ æ t ə n
+latter-day	l ˈ æ t ɚ d e ɪ
 latus	l ˈ e ɪ t ə s
 lauan	l ˈ u w ɑ n
 lauburu	l a ʊ b ˈ u ɹ u
 laughless	l ˈ æ f l ə s
+laughy	l ˈ æ f i
 launderette	l ɔ n d ɚ ˈ ɛ t
 lauraceous	l ɔ ɹ ˈ e ɪ ʃ ə s
 laurasia	l ə ɹ e ɪ ʒ ə
@@ -20111,6 +20310,7 @@ laves	l ˈ e ɪ v z
 laviscious	l ə v ˈ ɪ ʃ ə s
 lavishness	l ˈ æ v ɪ ʃ n ɪ s
 lavra	l ˈ æ v ɹ ə
+lawfare	l ˈ ɑ
 lawgiver	l ˈ ɔ ɡ ɪ v ɚ
 lawk	l ˈ ɔ k
 lawks	l ˈ ɔ k s
@@ -20168,7 +20368,6 @@ leatherjacket	l ˈ ɛ ð ɚ d͡ʒ æ k ɪ t
 leatherneck	l ˈ ɛ ð ɚ n ɛ k
 leaved	l ˈ i v d
 lebanism	l ˈ ɛ b ə n ɪ z ə m
-lebenswelt	l ˈ e b ə n z v ɛ l t
 lebesgue	l ə b ˈ ɛ ɡ
 lebia	l ˈ ɛ b i ə
 lecce	l ˈ ɛ t͡ʃ e ɪ
@@ -20722,8 +20921,10 @@ locular	ˈ ɑ k j ə l ɚ
 locution	l o ʊ k j ˈ u ʃ ə n
 lodger	l ˈ ɑ d͡ʒ ɚ
 lodgment	l ˈ ɑ d͡ʒ m ə n t
+lodz	w ˈ u t͡ʃ
 log-book	l ˈ ɑ ɡ b ʊ k
 logarithmancy	l ɑ ɡ ɚ ˈ ɪ ð m ə n s i
+logge	l ˈ o ʊ d͡ʒ e ɪ
 logget	l ˈ ɔ ɡ ɪ t
 loggets	l ˈ ɔ ɡ ɪ t s
 logion	l ˈ o ʊ d͡ʒ i ə n
@@ -20742,6 +20943,7 @@ logy	l ˈ o ʊ ɡ i
 lohoch	l ˈ o ʊ h ɑ k
 loins	l ˈ ɔ ɪ n z
 loir	l ˈ ɔ ɪ ɚ
+lojban	l ˈ o ʊ ʒ b æ n
 loki	l ˈ o ʊ k i
 lokum	l ə k ˈ u m
 lolcat	l ˈ ɑ l k æ t
@@ -20846,6 +21048,7 @@ lowbrow	l ˈ o ʊ b ɹ a ʊ
 lowed	l ˈ o ʊ d
 lower-down	l o ʊ w ɚ d ˈ a ʊ n
 lowercase	l ˈ o ʊ ɚ k e ɪ s
+lowestoft	l ˈ o ʊ s t ə f
 lowkenuinely	l o ʊ k ˈ ɛ n j u ɪ n l i
 lowkirkenuinely	l o ʊ k ɚ k ˈ ɛ n j u ɪ n l i
 lowkirkuinely	l o ʊ k ˈ ɚ k j u ɪ n l i
@@ -20924,6 +21127,7 @@ lummox	l ˈ ʌ m ə k s
 lummy	l ˈ ʌ m i
 lumpen	l ˈ ʌ m p ə n
 lumpenproletarian	l ʊ m p ə n p ɹ o ʊ l ə t ˈ ɛ ɹ i ə n
+lumpenproletariat	l ˈ ʌ m
 lumpia	l ˈ u m p i ə
 lumpily	l ˈ ʌ m p ɪ l i
 lumpish	l ˈ ʌ m p ɪ ʃ
@@ -21069,6 +21273,7 @@ m-spec	ˈ ɛ m s p ɛ k
 maang	m ˈ æ ŋ
 mabian	m ˈ e ɪ b i ə n
 mabinogion	m a b i n ˈ ɔ ɡ j ɔ n
+macaca	m ə k ˈ æ k ə
 macadamization	m ə k æ d ə m ɪ z ˈ e ɪ ʃ ə n
 macajuel	m ɑ k ɑ w ɛ l
 macam	m ˈ a t͡ʃ a m
@@ -21118,6 +21323,7 @@ macrohard	m ˈ æ k ɹ ə h ɑ ɹ d
 macron	m ˈ e ɪ k ɹ ɑ n
 macroned	m ˈ e ɪ k ɹ ɑ n d
 macronian	m ə k ɹ ˈ o ʊ n i ə n
+macrons	m ˈ æ k ɹ ə n z
 macronym	m ˈ æ k ɹ ə n ɪ m
 macrophallus	m æ k ɹ o ʊ f ˈ æ l ə s
 macrophyte	m ˈ æ k ɹ ə f a ɪ t
@@ -21129,6 +21335,7 @@ macroworld	m ˈ æ k ɹ o ʊ w ɚ l d
 macula	m ˈ æ k j ə l ə
 macular	m ˈ æ k j ə l ɚ
 maculate	m ˈ æ k j ʊ l e ɪ t
+maculature	m ˈ æ k j ʊ l ə t͡ʃ ɚ
 madagascarian	m æ d ə ɡ æ k ˈ ɛ ɹ i ə n
 madaklashti	m ɑ d ɑ k l ˈ ɑ ʃ t i
 madarotic	m æ d ɚ ˈ ɑ t ɪ k
@@ -21159,7 +21366,9 @@ maffick	m ˈ æ f ɪ k
 mafic	m ˈ e ɪ f ɪ k
 mafioso	m ɑ f i ˈ o ʊ s o ʊ
 mafting	m ˈ æ f t ɪ ŋ
+maftir	m ə f t ˈ i ɹ
 maftivimab	m æ f t ˈ ɪ v ɪ m æ b
+mafufunyana	m a f u f u n j ˈ a n a
 maga	m ˈ æ ɡ ə
 magadom	m ˈ æ ɡ ə d ə m
 magat	m ˈ æ ɡ ə t
@@ -21170,6 +21379,7 @@ magdeburgian	m æ ɡ d ə b ˈ ɚ ɡ i ə n
 mage	m ˈ e ɪ d͡ʒ
 mageiricophobia	m æ d͡ʒ a ɪ ɹ ɪ k ə f ˈ o ʊ b i ə
 maggoty	m ˈ æ ɡ ə t i
+maghreb	m ˈ ʌ ɡ ɹ ə b
 maghull	m ə ɡ ˈ ʌ l
 magian	m ˈ e ɪ d͡ʒ i ə n
 magilla	m ə ɡ ˈ ɪ l ə
@@ -21190,7 +21400,6 @@ magnanimously	m æ ɡ n ˈ æ n ɪ m ə s l i
 magnesian	m æ ɡ n ˈ i ʒ ə n
 magnetarium	m æ ɡ n ə t ˈ ɛ ɹ i ə m
 magnetize	m ˈ æ ɡ n ɪ t a ɪ z
-magnetohydrodynamical	m æ ɡ n i t ə ʊ h a ɪ d ɹ ə ʊ d a ɪ n ˈ æ m ɪ k ə l
 magnetosphere	m æ ɡ n ˈ i t ə s f ɪ ɹ
 magnificat	m æ ɡ n ˈ ɪ f ɪ k æ t
 magnoperate	m æ ɡ n ˈ ɑ p ə ɹ e ɪ t
@@ -21210,6 +21419,7 @@ mahopac	m ˈ e ɪ ə p æ k
 mahout	m ə h ˈ a ʊ t
 maidenless	m ˈ e ɪ d ə n l ə s
 maidservant	m ˈ e ɪ d s ɚ v ə n t
+maidstone	m ˈ e ɪ d s t ə n
 maidstonian	m e ɪ d s t ˈ o ʊ n i ə n
 maieutic	m e ɪ j ˈ u t ɪ k
 maieutics	m e ɪ j ˈ u t ɪ k s
@@ -21228,6 +21438,8 @@ maisonette	m e ɪ z ə n ˈ ɛ t
 maithili	m ˈ a ɪ t ɪ l i
 maitreya	m ə t ɹ ˈ a ɪ ə
 maizeless	m ˈ e ɪ z l ə s
+majiang	m ɑ t͡ʃ j ɑ ŋ
+majlis	m ˈ æ d͡ʒ l ɪ s
 majorant	m ˈ e ɪ d͡ʒ ə ɹ ə n t
 majorette	m e ɪ d͡ʒ ɚ ˈ ɛ t
 majuro	m ˈ æ d͡ʒ ə ɹ o ʊ
@@ -21257,6 +21469,7 @@ maladaptable	m æ l ə d ˈ æ p t ə b ə l
 maladif	m æ l ə d ˈ i f
 maladministration	m æ l ə d m ɪ n ə s t ɹ ˈ e ɪ ʃ ə n
 malae	m ˈ e ɪ l i
+malafide	m æ l ə f ˈ a ɪ d i
 malagash	m æ l ə ɡ ˈ æ ʃ
 malagueta	m ɑ l ə ɡ w ˈ e ɪ d ə
 malai	m ə l ˈ a ɪ
@@ -21465,7 +21678,7 @@ manometer	m ə n ˈ ɑ m ɪ t ɚ
 manoomin	m ʌ n ˈ u m ɪ n
 manosphere	m ˈ æ n ə s f ɪ ɹ
 manpack	m ˈ æ n p æ k
-manque	m ɑ n k ˈ e
+manque	m ɑ ŋ k ˈ e ɪ
 manqué	m ɑ n k ˈ e ɪ
 manqués	m ɑ n k ˈ e ɪ
 manred	m ˈ æ n ɹ ɪ d
@@ -21499,6 +21712,7 @@ manubial	m ə n ˈ u b i ə l
 manubrium	m ə n ˈ u b ɹ i ə m
 manuductive	m æ n j u d ˈ ʌ k t ɪ v
 manufactory	m a n j ʊ f ˈ a k t ə ɹ i
+manuka	m ə n ˈ u k ə
 manumissive	m æ n j ə m ˈ ɪ s ɪ v
 manumit	m æ n j ə m ˈ ɪ t
 manurial	m ə n ˈ ʌ ɹ i ə l
@@ -21726,6 +21940,8 @@ mazdaism	m ˈ æ z d e ɪ ɪ z ə m
 mazedness	m ˈ e ɪ z ɪ d n ɪ s
 mazuma	m ə z ˈ u m ə
 mazy	m ˈ e ɪ z i
+mañana	m ə n j ˈ æ n ə
+mañanas	m ə n j ˈ æ n ə z
 mbabane	ə m b ɑ b ˈ ɑ n i
 mbio	ɛ m b ˈ a ɪ o ʊ
 mcboatface	m ɪ k b ˈ o ʊ t f e ɪ s
@@ -21819,6 +22035,7 @@ mefloquine	m ˈ ɛ f l ə k w ɪ n
 mega-annum	m ɛ ɡ ə ˈ æ n ə m
 megaannum	m ɛ ɡ ə ˈ æ n ə m
 megadiverse	m ɛ ɡ ə d a ɪ v ˈ ɚ s
+megadose	m ˈ ɛ ɡ ə d o ʊ s
 megaera	m ə d͡ʒ ˈ ə ɪ ɹ ə
 megagametophyte	m ɛ ɡ ə ɡ ə m ˈ i t ə f a ɪ t
 megahex	m ˈ ɛ ɡ ə h ɛ k s
@@ -21852,7 +22069,7 @@ meh	m ˈ ɛ
 mehico	m ˈ ɛ h i k o ʊ
 mehndi	m ˈ ɛ n d i
 meid	m ˈ e ɪ t
-meillet	m ɛ j ɛ
+meillet	m ɛ j ˈ e ɪ
 meitner	m ˈ a ɪ t n ɚ
 mekhi	m ɛ k ˈ a ɪ
 mela	m ˈ e ɪ l ə
@@ -21876,6 +22093,7 @@ melilla	m ə l ˈ i j ə
 melinite	m ˈ ɛ l ɪ n a ɪ t
 melinoe	m ɛ l ɪ n ˈ o ʊ i
 meliorate	m ˈ i l i ə ɹ e ɪ t
+meliorative	m ˈ i l j ə ɹ ə t ɪ v
 melisma	m ə l ˈ ɪ z m ə
 melittin	m ə l ˈ ɪ t ə n
 melkite	m ˈ ɛ l k a ɪ t
@@ -21889,7 +22107,6 @@ mellowness	m ˈ ɛ l o ʊ n ə s
 melodeon	m ə l ˈ o ʊ d i ə n
 melodion	m ə l ˈ o ʊ d i ə n
 melodramata	m ˈ ɛ l ə d ɹ ɑ m ə t ə
-melomaniac	m ɛ l ə ʊ m ˈ e ɪ n ɪ a k
 melomys	m ˈ ɛ l ə m i z
 melonious	m ɛ l ˈ o ʊ n i ə s
 melonous	m ˈ ɛ l ə n ə s
@@ -21920,7 +22137,6 @@ menahel	m ɛ n ə h ˈ ɛ l
 menaquinone	m ɛ n ə k w ˈ ɪ n o ʊ n
 menarche	m ˈ ɛ n ɑ ɹ k i
 menasha	m ə n ˈ æ ʃ ə
-mencius	m ˈ ɛ n ʃ ɪ ə s
 mendaciously	m ɛ n d ˈ e ɪ ʃ ə s l i
 mendeleev	m ɛ n d ə l ˈ e ɪ ə f
 mendelevate	m ɛ n d ə l ˈ i v e ɪ t
@@ -21934,7 +22150,6 @@ mends	m ˈ ɛ n d z
 menelaus	m ɛ n ɪ l ˈ e ɪ ə s
 mengerink	m ˈ ɛ ŋ ɡ ə ɹ ɪ ŋ k
 mengzhou	m ʌ ŋ d͡ʒ ˈ o ʊ
-menhir	m ˈ ɛ n h ɪ ɚ
 meningeal	m ɛ n ə n d͡ʒ ˈ i ə l
 meninges	m ə n ˈ ɪ n d͡ʒ i s
 meninx	m ˈ i n ɪ ŋ k s
@@ -21992,6 +22207,7 @@ merganser	m ɚ ɡ ˈ æ n s ɚ
 merguez	m ɛ ɹ ɡ ˈ ɛ z
 mergui	m ɚ ɡ w ˈ i
 meridianed	m ɚ ˈ ɪ d i ə n d
+meridional	m ə
 meringue	m ɚ ˈ e ɪ ŋ
 merism	m ˈ ɛ ɹ ɪ z ə m
 merismus	m ɚ ˈ ɪ z m ə s
@@ -22044,7 +22260,6 @@ mesne	m ˈ i n
 mesode	m ˈ ɛ s o ʊ d
 mesomorphic	m ɛ z ə m ˈ ɔ ɹ f ɪ k
 mesophication	m ɛ z ɑ f ɪ k ˈ e ɪ ʃ ə n
-mesophyll	m ˈ ɛ s ə ʊ f ɪ l
 mesophyte	m ˈ ɛ z ə f a ɪ t
 mesoplastic	m ˈ ɛ s o ʊ p l æ s t ɪ k
 mesoridazine	m ɛ z o ʊ ɹ ˈ ɪ d ə z i n
@@ -22112,6 +22327,7 @@ metford	m ˈ ɛ t f ɚ d
 metformin	m ɛ t f ˈ ɔ ɹ m ɪ n
 methacholine	m ɛ θ ə k ˈ o ʊ l i n
 methacycline	m ɛ θ ə s ˈ a ɪ k l i n
+methana	m ɛ θ ˈ e ɪ n ə
 methanoyl	m ˈ ɛ θ ə n ɔ ɪ l
 methapyrilene	m ɛ θ ə p ˈ ɪ ɹ ɪ l i n
 metharbital	m ə θ ˈ ɑ ɹ b ə t ɔ l
@@ -22119,7 +22335,6 @@ metheglin	m ɪ θ ˈ ɛ ɡ l ɪ n
 methenamine	m ɪ θ ˈ i n ə m i n
 mether	m ˈ ɛ ð ɚ
 methhead	m ˈ ɛ θ h ɛ d
-methi	m ˈ e t i
 methicilin	m ɛ θ ɪ s ˈ ɪ l ɪ n
 methicillin	m ɛ θ ɪ s ˈ ɪ l ɪ n
 methimazole	m ə θ ˈ ɪ m ə z o ʊ l
@@ -22154,10 +22369,12 @@ metidian	m ɛ t ˈ ɪ d i ə n
 metings	m ˈ i t ɪ ŋ z
 meto	m ˈ ɛ d o ʊ
 metoclopramide	m ɛ t ə k l ˈ o ʊ p ɹ ə m a ɪ d
+metohija	ˈ i ə
 metoidioplasty	m ə t ˈ ɔ ɪ d i o ʊ p l æ s t i
 metonym	m ˈ ɛ t ə n ɪ m
 metonymic	m ɛ t ə n ˈ ɪ m ɪ k
 metonymy	m ɪ t ˈ ɑ n ə m i
+metope	m ˈ ɛ t ə p i
 metopomancy	m ɪ t ˈ ɑ p ə m æ n s i
 metoprolol	m ə t ˈ o ʊ p ɹ ə l ɔ l
 metritis	m i t ɹ ˈ a ɪ t ɪ s
@@ -22176,6 +22393,7 @@ meu	m j ˈ u
 meum	m ˈ i ə m
 meunière	m ə n j ˈ ɛ ɹ
 meute	m j ˈ u t
+mevushal	m ɪ v ˈ ʊ ʃ ə l
 mewing	m j ˈ u ɪ ŋ
 mews	m j ˈ u z
 mexer	m ˈ ɛ k s ɚ
@@ -22213,7 +22431,7 @@ miclic	m ɪ k l ɪ k
 micrite	m ˈ ɪ k ɹ a ɪ t
 microaddress	m a ɪ k ɹ ə ˈ æ d ɹ ɛ s
 microaggression	m a ɪ k ɹ o ʊ ə ɡ ɹ ˈ ɛ ʃ ə n
-microbikini	m a ɪ k ɹ ə ʊ k ˈ i n i
+microbikini	m a ɪ k ɹ o ʊ k ˈ i n i
 microburst	m ˈ a ɪ k ɹ o ʊ b ɚ s t
 microcephaly	m a ɪ k ɹ o ʊ s ˈ ɛ f ə l i
 microcharacter	m ˈ a ɪ k ɹ o ʊ k ɛ ɹ ə k t ɚ
@@ -22239,6 +22457,7 @@ micronesian	m a ɪ k ɹ ə n ˈ i z i ə n
 micronova	m ˈ a ɪ k ɹ o n o ʊ v ə
 micropaedic	m a ɪ k ɹ ə p ˈ i d i k
 micropenis	m ˈ a ɪ k ɹ o ʊ p ˈ i n ɪ s
+microphilia	f ˈ i l i ə
 microphyte	m ˈ a ɪ k ɹ o ʊ f a ɪ t
 microplagiarism	m ˈ a ɪ k ɹ ə p l e ɪ d͡ʒ ə ɹ ɪ z m
 microplastic	m ˈ a ɪ k ɹ o ʊ p l æ s t ɪ k
@@ -22303,6 +22522,7 @@ milaner	m ˈ ɪ l ə n ɚ
 milblog	m ˈ ɪ l b l ɔ ɡ
 milblogger	m ˈ ɪ l b l ɔ ɡ ɚ
 milchig	m ˈ ɪ l x ɪ k
+mildenhall	m ˈ a ɪ n ə l
 mildish	m ˈ a ɪ l d ɪ ʃ
 milecastle	m ˈ a ɪ l k æ s ə l
 mileism	m i l ˈ e ɪ ɪ z ə m
@@ -22362,6 +22582,7 @@ minah	m ˈ a ɪ n ə
 minaic	m ɪ n ˈ e ɪ ɪ k
 minaprine	m ˈ ɪ n ə p ɹ i n
 minarchism	m ˈ ɪ n ɚ k ɪ z ə m
+minarchy	m ˈ ɪ n ɚ k i
 minatory	m ˈ ɪ n ə t o ɹ i
 minaudière	m i n o ʊ d j ˈ ɚ
 mincel	m ˈ ɪ n s ɛ l
@@ -22409,6 +22630,7 @@ minocycline	m ɪ n o ʊ s ˈ a ɪ k l i n
 minoress	m ˈ a ɪ n ə ɹ ə s
 minorityism	m ɪ n ˈ ɔ ɹ ɪ t i ɪ z ə m
 minorly	m ˈ a ɪ n ɚ l i
+minos	m ˈ a ɪ n ə s
 minotaur	m ˈ ɪ n ə t ɑ ɹ
 minstreling	m ˈ ɪ n s t ɹ ə l ɪ ŋ
 minty	m ˈ ɪ n t i
@@ -22533,6 +22755,7 @@ misherd	m ˈ ɪ s h ɚ d
 mishire	m ɪ s h ˈ a ɪ ɚ
 mishit	m ˈ ɪ s h ɪ t
 mishold	m ɪ s h ˈ o ʊ l d
+mishpocha	m ɪ ʃ p ˈ ʊ k ə
 misimplant	m ɪ s ɪ m p l ˈ æ n t
 misimprover	m ɪ s ɪ m p ɹ ˈ u v ɚ
 misinfluence	m ɪ s ˈ ɪ n f l u ə n s
@@ -22666,7 +22889,6 @@ mmo	ɛ m ɛ m ˈ o ʊ
 mneme	n ˈ i m i
 mnemist	n ˈ i m ɪ s t
 mnemotechnic	n i m ə t ˈ ɛ k n ɪ k
-mnemotechnical	n ɛ m ə ʊ t ˈ ɛ k n ɪ k ə l
 mnemotechny	n i m ə t ˈ ɛ k n i
 mnioid	n ˈ a ɪ ɔ ɪ d
 mo'	m ˈ o ʊ
@@ -22695,7 +22917,7 @@ mods	m ˈ ɑ d z
 modulatory	m ˈ ɑ d͡ʒ ə l ə t ɔ ɹ i
 moel	m ˈ ɔ ɪ l
 moeshit	m ˈ o ʊ e ɪ ʃ ɪ t
-moesia	m i ʃ i ə
+moesia	m ˈ i ʒ ə
 mofetil	m ˈ o ʊ f ə t ɪ l
 mofo	m ˈ o ʊ f o ʊ
 mog	m ˈ ɔ ɡ
@@ -22730,7 +22952,6 @@ molotoff	m ˈ ɑ l ə t ɑ f
 moluccas	m ə l ˈ ʌ k ə z
 molybdic	m ə l ˈ ɪ b d ɪ k
 mome	m ˈ o ʊ m
-momentousness	m ə ʊ m ˈ ɛ n t ə s n ə s
 mommiest	m ˈ ɑ m i ɪ s t
 momoa	m ə m ˈ o ʊ ə
 momtini	m ɑ m t ˈ i n i
@@ -22787,7 +23008,7 @@ monothematic	m ɑ n o ʊ θ ə m ˈ æ t ɪ k
 monothetic	m ɑ n ə θ ˈ ɛ d ɪ k
 monotonic	m ɑ n ə t ˈ ɑ n ɪ k
 monotonically	m ɑ n ə t ˈ ɑ n ɪ k l i
-monotropic	m ɑ n o ʊ t ɹ ɑ p ɪ k
+monotropic	m ˈ ɑ n ə t ɹ ɑ p ɪ k
 monoxylous	m ə n ˈ ɑ k s ɪ l ə s
 monstrance	m ˈ ɑ n z t ɹ ə n s
 monstress	m ˈ ɑ n s t ɹ ə s
@@ -22799,6 +23020,7 @@ montane	m ɑ n t ˈ e ɪ n
 montceau-les-mines	m ˈ ɑ n s o ʊ l e ɪ m ˈ i n
 montegonian	m ɑ n t ɪ ɡ ˈ o ʊ n i ə n
 montelukast	m ɑ n t ə l ˈ u k æ s t
+montenegrin	n ˈ e ɪ ɡ ɹ ɪ n
 montferrat	m ɑ n t f ɚ ˈ ɑ t
 monthiversary	m ʌ n θ ɪ v ˈ ɚ s ə ɹ i
 montreux	m ɑ n t ɹ ˈ o ʊ
@@ -22838,6 +23060,7 @@ moravia	m ɔ ɹ ˈ e ɪ v i ə
 moraxella	m ɔ ɹ æ k s ˈ ɛ l ə
 morb	m ˈ ɔ ɹ b
 morbific	m ɔ ɹ b ˈ ɪ f ɪ k
+morbillion	b ɪ l j ə n
 morbus	m ˈ ɔ ɹ b ə s
 mordad	m ɔ ɹ d ˈ ɑ d
 mordent	m ˈ o ɹ d ə n t
@@ -22910,6 +23133,7 @@ mousedeer	m ˈ a ʊ s d ɪ ɹ
 mousedeers	m ˈ a ʊ s d ɪ ɹ z
 mousekin	m ˈ a ʊ s k ɪ n
 mousmé	m ˈ u s m e ɪ
+mousquetaire	k ə
 moussy	m ˈ u s i
 moustached	m ˈ ʌ s t æ ʃ t
 mouthbreeder	m ˈ a ʊ θ b ɹ i d ɚ
@@ -22927,6 +23151,7 @@ moyski	m ˈ ɔ ɪ s k i
 mozarab	m o ʊ z ˈ æ ɹ ə b
 mozarabic	m o ʊ z ˈ æ ɹ ə b ɪ k
 mozartian	m o ʊ t s ˈ ɑ ɹ t i ə n
+mozo	m ˈ o θ o
 mozz	m ˈ ɑ t s
 mozzetta	m o ʊ z ˈ ɛ t ə
 mozzette	m o ʊ z ˈ ɛ t e ɪ
@@ -23018,6 +23243,7 @@ multicursal	m ə l t i k ˈ ɚ s ə l
 multidisciplinary	m ʌ l t i d ˈ ɪ s ə p l ə n ɛ ɹ i
 multifarity	m ʌ l t ɪ f ˈ æ ɹ ɪ t i
 multifold	m ˈ ʌ l t ə f o ʊ l d
+multifur	m ˈ ʌ l t i f ɚ
 multifurcate	m ʌ l t i f ˈ ɚ k ə t
 multigalactic	m ʌ l t i ɡ ə l ˈ æ k t ɪ k
 multijugous	m ʌ l t ɪ d͡ʒ ˈ u ɡ ə s
@@ -23184,7 +23410,6 @@ myland	m ˈ a ɪ l ə n d
 mylohyoid	m a ɪ l o ʊ h ˈ a ɪ ɔ ɪ d
 mylohyoidei	m a ɪ l o ʊ h a ɪ ˈ ɔ ɪ d i a ɪ
 mylohyoideus	m a ɪ l o ʊ h a ɪ ˈ ɔ ɪ d i ə s
-mynheer	m a ɪ n h ˈ ɛ ɚ
 myob	ɛ m w a ɪ o ʊ b ˈ i
 myocardia	m a ɪ ə k ˈ ɑ ɹ d i ə
 myoclonus	m a ɪ o ʊ k l ˈ o ʊ n ə s
@@ -23200,6 +23425,7 @@ myriarchy	m ˈ ɪ ɹ i ɑ ɹ k i
 myricetin	m a ɪ ɹ ɪ s ˈ i t ɪ n
 myristic	m ɪ ɹ ˈ ɪ s t ɪ k
 myristicin	m a ɪ ɹ ˈ ɪ s t ɪ s ɪ n
+myristoylated	m a ɪ ɹ ɪ s t ˈ ɔ ɪ l e ɪ t ɪ d
 myrmecophyte	m ˈ ɚ m ə k ə f a ɪ t
 myrmicine	m ˈ ɚ m ɪ s i n
 myroblyte	m ˈ ɪ ɹ ə b l a ɪ t
@@ -23222,7 +23448,7 @@ mythomane	m ˈ ɪ θ ə m e ɪ n
 mythomaniac	m ɪ θ ə m ˈ e ɪ n i æ k
 mythopoeia	m ɪ θ ə p ˈ i ə
 mythos	m ˈ ɪ θ o ʊ s
-myvyrian	m i v ɪ ɹ i ə n
+myvyrian	m ˈ ɪ v
 myxocyte	m ˈ ɪ k s ə s a ɪ t
 myxoid	m ˈ ɪ k s ɔ ɪ d
 myxomycete	m ɪ k s ə m ˈ a ɪ s i t
@@ -23366,7 +23592,7 @@ nasality	n e ɪ z ˈ æ l ɪ t i
 nasalization	n e ɪ z ə l ə z ˈ e ɪ ʃ ə n
 nasalize	n ˈ e ɪ z ə l a ɪ z
 nasalized	n ˈ e ɪ z ə l a ɪ z d
-nasb	ɛ n e ɪ ɛ s b i
+nasb	n ˈ æ z b i
 nascence	n ˈ e ɪ s ə n s
 naseby	n ˈ e ɪ z b i
 nasheed	n ə ʃ ˈ i d
@@ -23392,6 +23618,7 @@ nastygram	n ˈ æ s t i ɡ ɹ æ m
 nasus	n ˈ e ɪ s ə s
 nasute	n e ɪ s ˈ u t
 natation	n ə t ˈ e ɪ ʃ ə n
+natatorium	n æ t ə
 natatory	n ə t ˈ e ɪ t ə ɹ i
 natch	n ˈ æ t͡ʃ
 natech	n ˈ e ɪ t ɛ k
@@ -23407,6 +23634,7 @@ naujakasite	n a ʊ j ə k ˈ a z a ɪ t
 nauplii	n ˈ ɔ p l i a ɪ
 nauplius	n ˈ ɔ p l i ə s
 nauru	n ˈ a ʊ ɹ u
+nauruan	n a ʊ ɹ ˈ u ə n
 nause	n a u s e
 nautch	n ˈ ɑ t͡ʃ
 navan	n ˈ æ v ə n
@@ -23425,6 +23653,7 @@ naze	n ˈ e ɪ z
 nazgul	n ˈ æ z ɡ u l
 nazianzen	n æ z ɪ ˈ æ n z ə n
 nazianzus	n æ z ɪ ˈ æ n z ə s
+naïf	n a ɪ ˈ i f
 naïveté	n ɑ i v t ˈ e ɪ
 ncaa	ɛ n s i d ˈ ʌ b ə l e ɪ
 ncmec	n ˈ ɪ k m ɛ k
@@ -23445,6 +23674,7 @@ neb	n ˈ ɛ b
 nebbich	n ˈ ɛ b ɪ x
 nebbiolo	n ɛ b i ˈ o ʊ l o ʊ
 nebbish	n ˈ ɛ b ɪ ʃ
+nebenion	n ˈ e ɪ b ə n a ɪ ə n
 nebentan	n ə b ˈ ɛ n t æ n
 nebracetam	n ə b ɹ ˈ æ s ɪ t æ m
 nebuchadnezzar	n ɛ b ə k ə d n ˈ ɛ z ɚ
@@ -23639,6 +23869,7 @@ netorase	n ˈ ɛ t o ʊ ɹ ɑ s e ɪ
 netori	n ˈ ɛ t o ʊ ɹ i
 netroots	n ˈ ɛ t ɹ u t s
 netsuke	n ɛ t s ˈ u k i
+neuchâtel	n j u ʃ ə t ˈ ɛ l
 neufchâtel	n ˈ ʌ f ʃ ɑ t ɛ l
 neuk	n j ˈ u k
 neume	n j ˈ u m
@@ -23660,9 +23891,11 @@ neuroqueer	n j ˈ ʊ ɹ o ʊ k w ˈ ɪ ɹ
 neurose	n j ˈ ʊ ɹ o ʊ s
 neurospicy	n ʊ ɹ o ʊ s p ˈ a ɪ s i
 neurotically	n j ʊ ɹ ˈ ɑ t ɪ k l i
+neurotomy	n ɚ ˈ ɑ t ə m i
 neurotoxin	n j ˈ ʊ ɹ o ʊ t ɑ k s ɪ n
 neurotransmission	n ʊ ɹ o ʊ t ɹ æ n z m ˈ ɪ ʃ ə n
 neurotypical	n ʊ ɹ o ʊ t ˈ ɪ p ɪ k ə l
+neutrois	t ɹ ˈ ɔ ɪ s
 neutronium	n u t ɹ ˈ o ʊ n i ə m
 neutrophile	n ˈ u t ɹ o ʊ f a ɪ l
 neutrosophic	n j u t ɹ ə s ˈ ɑ f ɪ k
@@ -23691,7 +23924,7 @@ nexit	n ˈ ɛ ɡ z ɪ t
 nfl	ɛ n ɛ f ɛ l
 nga	n ˈ ɑ
 nganhwei	ə ŋ ɑ n h w ˈ e ɪ
-ngeh	ə ŋ ɛ
+ngeh	n ˈ ɛ
 ngreedia	ɛ n ɡ ɹ ˈ i d i ə
 ngultrum	ə ŋ ɡ ˈ ʌ l t ɹ ə m
 nguni	ə ŋ ɡ ˈ u n i
@@ -23717,6 +23950,7 @@ nickelback	n ˈ ɪ k ə l b æ k
 nicker	n ˈ ɪ k ɚ
 nicko	n ˈ ɪ k o ʊ
 nicodemus	n ɪ k ə d ˈ i m ə s
+nicomachean	n ˈ ɪ
 nicotinoid	n ˈ ɪ k ə t ɪ n ɔ ɪ d
 nictate	n ɪ k t ˈ e ɪ t
 nictation	n ɪ k t ˈ e ɪ ʃ ə n
@@ -23776,7 +24010,6 @@ nightmarious	n a ɪ t m ˈ ɛ ɹ i ə s
 nightrobe	n ˈ a ɪ t ɹ o ʊ b
 nightscape	n ˈ a ɪ t s k e ɪ p
 nightwards	n ˈ a ɪ t w ɚ d z
-nightwear	n ˈ a ɪ t w ɛ ɚ
 niglet	n ˈ ɪ ɡ l ə t
 nigra	n ˈ ɪ ɡ ɹ ə
 nigrescence	n a ɪ ɡ ɹ ˈ ɛ s ə n s
@@ -23853,8 +24086,10 @@ nipple-dilation	n ˈ ɪ p ə l d a ɪ l ˈ e ɪ ʃ ə n
 nipplegate	n ˈ ɪ p ə l ɡ e ɪ t
 nippleless	n ˈ ɪ p ə l l ə s
 nipply	n ˈ ɪ p l i
+niqab	n ɪ k ˈ æ b
 niridazole	n ɪ ɹ ˈ ɪ d ə z o ʊ l
 nirvanol	n ˈ ɪ ɹ v ə n ɔ l
+nisan	n ˈ ɪ s ə n
 nisenan	n ˈ i s ɪ n ɑ n
 nisibene	n ˈ ɪ s ɪ b i n
 nisibis	n ˈ ɪ s ɪ b ɪ s
@@ -23938,6 +24173,7 @@ noisome	n ˈ ɔ ɪ s ə m
 nokehick	n ˈ o ʊ k h ɪ k
 nokehike	n ˈ o ʊ k h ɪ k
 nolid	n ˈ o ʊ l ɪ d
+nolition	n ə l ˈ ɪ ʃ ə n
 nollette	n ˈ o ʊ l ɛ t
 nollywood	n ˈ ɑ l i w ʊ d
 noma	n ˈ o ʊ m ə
@@ -23950,7 +24186,6 @@ nominalize	n ˈ ɑ m ə n ə l a ɪ z
 nominalizer	n ˈ ɑ m ə n ə l a ɪ z ɚ
 nominatival	n ɑ m ɪ n ə t ˈ i v ə l
 nominative	n ˈ ɑ m ɪ n ə t ɪ v
-nomisma	n ə ʊ m ˈ ɪ z m ə
 nomogram	n ˈ ɑ m ə ɡ ɹ æ m
 non-animate	n ɔ n ˈ æ n ɪ m e ɪ t
 non-binary	n ɔ n b ˈ a ɪ n ɛ ɹ i
@@ -23994,7 +24229,9 @@ nonlandlords	n ɑ n l ˈ æ n d l ɔ ɹ d z
 nonlocational	n ɑ n l o ʊ k ˈ e ɪ ʃ ə n ə l
 nonmalaria	n ɑ n m ə l ˈ ɛ ɹ i ə
 nonmalarial	n ɑ n m ə l ˈ ɛ ɹ i ə l
+nonna	n ˈ o ʊ n ə
 nonneuter	n ɑ n n ˈ u t ɚ
+nonno	n ˈ o ʊ n o ʊ
 nonomino	n o ʊ n ˈ ɑ m ə n o ʊ
 nonpareil	n ɑ n p ɚ ˈ ɛ l
 nonpickable	n ɑ n p ˈ ɪ k ə b ə l
@@ -24006,6 +24243,7 @@ nonsecretarial	n ɑ n s ɛ k ɹ ə t ˈ ɛ ɹ i ə l
 nonsuit	n ˈ ɑ n s u t
 nontent	n ˈ ɑ n t ɛ n t
 nontrinitarian	n ɑ n t ɹ ɪ n ɪ t ˈ ɛ ɹ i ə n
+nontroublesome	n ɑ n t ɹ ˈ ʌ b ə l s ə m
 nontryptic	n ɑ n t ɹ ˈ ɪ p t ɪ k
 nonutilitarian	n ɑ n j u t ɪ l ə t ˈ ɛ ɹ i ə n
 nonvegetarian	n ɑ n v ɛ d͡ʒ ɪ t ˈ ɛ ɹ i ə n
@@ -24186,6 +24424,7 @@ nup	n ˈ ʌ p
 nupedia	n u p ˈ i d i ə
 nupson	n ˈ ʌ p s ə n
 nuqta	n ˈ ʊ k t ə
+nusach	n ˈ ʊ s ə x
 nussy	n ˈ ʊ s i
 nutarian	n ʌ t ˈ ɛ ɹ i ə n
 nutbag	n ˈ ʌ t b æ ɡ
@@ -24195,11 +24434,13 @@ nutgraf	n ˈ ʌ t ɡ ɹ æ f
 nuthatch	n ˈ ʌ t h æ t͡ʃ
 nuthouse	n ˈ ʌ t h a ʊ s
 nutraceutical	n j u t ɹ ə s ˈ u t ɪ k ə l
+nutriture	n j ˈ u t ɹ ɪ t͡ʃ ɚ
 nutsack	n ˈ ʌ t s æ k
 nuttin	n ˈ ʌ t ɪ n
 nuuk	n ˈ u k
 nuyorican	n j u j ɚ ˈ i k ə n
 nwav	ˈ ɛ n w e ɪ v
+nya	n j ˈ æ
 nyah	n j ˈ æ
 nyan-binary	n j ɑ n b ˈ a ɪ n ə ɹ i
 nyas	n ˈ a ɪ ə s
@@ -24294,6 +24535,7 @@ obstipation	ɑ b s t ɪ p ˈ e ɪ ʃ ə n
 obstropulous	ɑ b s t ɹ ˈ ɑ p j ə l ə s
 obstruse	ə b s t ɹ ˈ u s
 obtainment	ə b t ˈ e ɪ n m ə n t
+obtend	ə b t ˈ ɛ n d
 obtund	ə b t ˈ ʌ n d
 obukhovka	ə b ˈ u x ə f k ə
 obukhovskaya	ə b ˈ u x ə f s k ə k ə
@@ -24320,6 +24562,7 @@ occitania	ɑ k s ɪ t ˈ e ɪ n i ə
 occlude	ə k l ˈ u d
 occlupanid	ɑ k l u p ˈ æ n ɪ d
 occlusive	ə k l ˈ u s ɪ v
+occopirmus	ʊ k ə p ˈ ɪ ɹ m ə s
 occularium	ɑ k j ə l ˈ ɛ ɹ i ə m
 occultation	ɑ k ə l t ˈ e ɪ ʃ ə n
 occultist	ə k ˈ ʌ l t ɪ s t
@@ -24383,6 +24626,7 @@ oecist	ˈ i s ɪ s t
 oecta	o ʊ ˈ ɛ k t ə
 oedemerid	ɪ d ˈ ɛ m ə ɹ ɪ d
 oeneus	ˈ i n i ə s
+oenochoe	i n ˈ ɑ k ə w i
 oenology	i n ˈ ɑ l ə d͡ʒ i
 oes	ˈ o ʊ z
 oesophagus	ɪ s ˈ ɑ f ə ɡ ə s
@@ -24406,6 +24650,7 @@ offlet	ˈ ɔ f l ɛ t
 offload	ɑ f l ˈ o ʊ d
 oga	ˈ o ʊ ɡ ə
 ogee	o ʊ d͡ʒ ˈ i
+oggle	ˈ ɑ ɡ ə l
 ogham	ˈ o ʊ ə m
 oghuz	o ʊ ɡ ˈ u z
 ogin	ˈ ɑ ɡ ɪ n
@@ -24469,6 +24714,7 @@ oligomer	ə l ˈ ɪ ɡ ə m ɚ
 olingo	o ʊ l ˈ ɪ ŋ ɡ o ʊ
 olinguito	o ʊ l ɪ ŋ ɡ ˈ i t o ʊ
 olio	ˈ o ʊ l i o ʊ
+olla	ˈ ɔ j ə
 ollendorffian	ɑ l ə n d ˈ ɔ ɹ f i ə n
 olmec	ˈ o ʊ l m ɛ k
 olo	ˈ o ʊ l o ʊ
@@ -24515,6 +24761,7 @@ omohyoid	o ʊ m o ʊ h ˈ a ɪ ɔ ɪ d
 omohyoidei	o ʊ m o ʊ h a ɪ ˈ ɔ ɪ d i a ɪ
 omohyoideus	o ʊ m o ʊ h a ɪ ˈ ɔ ɪ d i ə s
 omphalocele	ɑ m f ˈ æ l ə s i l
+omurice	ˈ o ʊ m u ɹ a ɪ s
 onager	ˈ ɑ n ə d͡ʒ ɚ
 onanism	ˈ o ʊ n ə n ɪ z ə m
 onapristone	o ʊ n ə p ɹ ˈ ɪ s t o ʊ n
@@ -24534,7 +24781,6 @@ one-way	w ʌ n w e ɪ
 oneg	ˈ o ʊ n e ɡ
 oneiric	o ʊ n ˈ a ɪ ɹ ɪ k
 oneirocritic	o ʊ n a ɪ ɹ ə k ɹ ˈ ɪ t ɪ k
-oneiroid	ə ʊ n ˈ ʌ ɪ ɹ ɔ ɪ d
 oneiromancy	o ʊ n ˈ a ɪ ɹ o ʊ m æ n t s i
 oneironaut	o ʊ n ˈ a ɪ ɹ o ʊ n ɔ t
 oneironautics	o ʊ n a ɪ ɹ o ʊ n ˈ ɔ t ɪ k s
@@ -24559,10 +24805,11 @@ onium	ˈ o ʊ n i ə m
 onomatology	ɑ n ə m ə t ˈ ɑ l ə d͡ʒ i
 onomatope	ˈ ɑ n ə m ə t o ʊ p
 onomatopoeia	ɑ n ə m æ t ə p ˈ i ə
-onrush	ˈ ɔ n ɹ ʌ ʃ
+onrush	ˈ ɑ n ɹ ʌ ʃ
 onsweep	ˈ ɑ n s w i p
 ontarian	ɑ n t ˈ ɛ ɹ i ə n
 ontologies	ɑ n t ˈ ɑ l ə d͡ʒ i z
+onychial	o ʊ n ˈ ɪ k i ə l
 onychomycosis	ɑ n ɪ k o ʊ m a ɪ k ˈ o ʊ s ɪ s
 onychophagist	ɑ n ə k ˈ ɑ f ə d͡ʒ ɪ s t
 onymous	ˈ ɑ n ɪ m ə s
@@ -24588,7 +24835,6 @@ ooroo	ˈ u ɹ u
 oose	ˈ u z
 oosh	ˈ ʊ ʃ
 oosik	ˈ u s ɪ k
-oosphere	ˈ o ʊ o ʊ s f ɪ ɚ
 oostegite	o ʊ w ˈ ɑ s t ɪ d͡ʒ a ɪ t
 ooty	ˈ u t i
 oov	ˈ u v
@@ -24607,7 +24853,6 @@ operand	ˈ ɑ p ə ɹ æ n d
 operationalize	ɑ p ɚ ˈ e ɪ ʃ ə n ə l a ɪ z
 operculum	o ʊ p ˈ ɚ k j ə l ə m
 opertaneous	ɑ p ɚ t ˈ e ɪ n i ə s
-ophelian	ə ʊ f ˈ i l i ə n
 ophiacanthid	o ʊ f i ə k ˈ æ n θ ɪ d
 ophicleide	ˈ ɔ f ɪ k l a ɪ d
 ophidian	o ʊ f ˈ ɪ d i ə n
@@ -24715,7 +24960,6 @@ ornithophobia	ɔ ɹ n ɪ θ ə f ˈ o ʊ b i ə
 ornithopter	ˈ ɔ ɹ n ɪ θ ɑ p t ɚ
 oroide	ˈ o ʊ ɹ ə w a ɪ d
 oropharyngeal	ɔ ɹ ə f ɛ ɹ ə n d͡ʒ ˈ i ə l
-orotund	ˈ ɔ ɹ ə ʊ t ʌ n d
 orotundity	ɔ ɹ ə t ˈ ʌ n d ɪ t i
 orphanarium	ɔ ɹ f ə n ˈ ɛ ɹ i ə m
 orpharion	ɔ ɹ f ˈ æ ɹ i ə n
@@ -24729,6 +24973,7 @@ orthogonality	ɔ ɹ θ ɑ ɡ ə n ˈ æ l ə t i
 orthohydrogen	o ɹ θ ə h ˈ a ɪ d ɹ ə d͡ʒ ə n
 orthoped	ˈ ɔ ɹ θ ə p i d
 orthopedics	ɔ ɹ θ ə p ˈ i d ɪ k s
+orthopnoea	ɔ ɹ θ ˈ ɑ p n i ə
 orthopraxy	ˈ o ɹ θ ə p ɹ æ k s i
 orthopyroxene	ɔ ɹ θ o ʊ p a ɪ ɹ ˈ ɑ k s i n
 orthoquartzite	ɔ ɹ θ o ʊ k w ˈ ɔ ɹ t s a ɪ t
@@ -24737,6 +24982,7 @@ orthostat	ˈ o ɹ θ ə s t æ t
 orthotist	ˈ ɔ ɹ θ ə t ɪ s t
 orthotropic	ɔ ɹ θ ə t ɹ ˈ ɑ p ɪ k
 orthotropically	ɔ ɹ θ ə t ɹ ˈ ɑ p ɪ k l i
+orthotropics	ɔ ɹ θ o ʊ
 ortolan	ˈ ɔ ɹ t ə l æ n
 ortonian	ɔ ɹ t ˈ o ʊ n i ə n
 orvietan	ɔ ɹ v i ˈ e ɪ t ə n
@@ -24755,6 +25001,7 @@ osiris	o ʊ s ˈ a ɪ ɹ ɪ s
 osm	ˈ ɔ s ə m
 osmolarity	ɑ z m o ʊ l ˈ ɛ ɹ ə t i
 osophy	ˈ ɑ s ə f i
+osoyoos	s ˈ u j u s
 ossarium	ɑ s ˈ ɛ ɹ i ə m
 ossature	ˈ ɑ s ə t͡ʃ ɚ
 ossetic	ɑ s ˈ ɛ t ɪ k
@@ -24793,6 +25040,8 @@ otrera	o ʊ t ɹ ˈ i ɹ ə
 ottawan	ˈ ɑ t ə w ə n
 ottonian	ɑ t ˈ o ʊ n i ə n
 ottumwa	ə t ˈ ʌ m w ə
+ouabain	ˈ u ə b e ɪ n
+ouahigouya	w ˈ a ɪ ɡ u j ə
 oubliette	u b l i ˈ ɛ t
 ouca	ˈ a ʊ k ə
 ouche	ˈ a ʊ t͡ʃ
@@ -24807,6 +25056,7 @@ oundle	ˈ a ʊ n d ə l
 ouphe	ˈ u f
 ouppy	ˈ u p i
 ouroboric	ɔ ɹ ə b ˈ ɔ ɹ ɪ k
+ouroboros	o ɹ ə b ˈ o ɹ ə s
 ourouparia	u ɹ u p ˈ ɛ ɹ i ə
 ouse	ˈ u z
 ouseburn	ˈ u z b ɚ n
@@ -24845,6 +25095,7 @@ outshow	a ʊ t͡ʃ ˈ o ʊ
 outshown	a ʊ t͡ʃ ˈ o ʊ n
 outsiderness	a ʊ t s ˈ a ɪ d ɚ n ə s
 outslide	a ʊ t s l ˈ a ɪ d
+outsoar	a ʊ t s ˈ o ɚ
 outstrength	a ʊ t s t ɹ ˈ ɛ ŋ k θ
 outswagger	a ʊ t s w ˈ æ ɡ ɚ
 outwardness	ˈ a ʊ t w ɚ d n ɪ s
@@ -24956,6 +25207,7 @@ oximeter	ɑ k s ˈ ɪ m ə t ɚ
 oxish	ˈ ɑ k s ɪ ʃ
 oxishly	ˈ ɑ k s ɪ ʃ l i
 oxonian	ɑ k s ˈ o ʊ n i ə n
+oxyamphetamine	m ˈ i n
 oxybarbiturate	ɑ k s i b ɑ ɹ b ˈ ɪ t͡ʃ ə ɹ ə t
 oxybate	ˈ ɑ k s ə b e ɪ t
 oxybutynin	ɑ k s i b j ˈ u t ə n ɪ n
@@ -24982,7 +25234,6 @@ p'ent'ay	p ˈ ɛ n t e ɪ
 p'rhaps	p ɹ ˈ æ p s
 p-brane	p ˈ i b ɹ e ɪ n
 p-spot	p ˈ i s p ɑ t
-paas	p ˈ æ s
 pablumese	p æ b l ə m ˈ i z
 pabouche	p ə b ˈ u ʃ
 pabulum	p ˈ æ b j ʊ l ə m
@@ -25016,6 +25267,7 @@ paedicatio	p ɛ d ə k ˈ e ɪ ʃ i o ʊ
 paedomorphic	p i d ə m ˈ ɔ ɹ f ɪ k
 paedopsychology	p i d o ʊ s a ɪ k ˈ ɑ l ə d͡ʒ i
 paektu	p æ k t ˈ u
+paella	p a ɪ j ˈ e ɪ j ə
 paeonia	p i ˈ o ʊ n i ə
 paeonian	p i ˈ o ʊ n i ə n
 paestum	p ˈ ɛ s t ə m
@@ -25040,6 +25292,7 @@ paideia	p a ɪ d ˈ e ɪ ə
 paideic	p a ɪ d ˈ i ɪ k
 paidia	p a ɪ d ˈ i ə
 paifang	p a ɪ f æ ŋ
+paillasse	p ˈ æ l j æ s
 paillette	p æ l j ˈ ɛ t
 painal	p ˈ e ɪ n ə l
 paining	p ˈ e ɪ n ɪ ŋ
@@ -25053,6 +25306,7 @@ pajeet	p ə d͡ʒ ˈ i t
 pajock	p ˈ e ɪ d͡ʒ ɑ k
 paki	p ˈ æ k i
 pakihi	p ˈ ɑ k ə h i
+palabra	p ə l ˈ æ b ɹ ə
 palaestra	p ə l ˈ ɛ s t ɹ ə
 palagonite	p ˈ æ l ə ɡ ə n a ɪ t
 palaic	p ə l ˈ e ɪ ɪ k
@@ -25105,6 +25359,7 @@ palletise	p ˈ æ l ɪ t a ɪ z
 palletize	p ˈ æ l ɪ t a ɪ z
 pallette	p ˈ æ l ɪ t
 palliard	p ˈ æ l j ɚ d
+palliasse	p æ l j ˈ æ s
 palliate	p ˈ æ l i e ɪ t
 palliation	p æ l ɪ ˈ e ɪ ʃ ə n
 pallium	p ˈ æ l i ə m
@@ -25142,6 +25397,7 @@ pan-post-soviet	p æ n p o ʊ s t s ˈ o ʊ v i ə t
 pan-soviet	p æ n s ˈ o ʊ v i ə t
 panacean	p æ n ə s ˈ i ə n
 panacherie	p ə n æ ʃ ɚ ˈ i
+panarchism	p ˈ æ n ɚ k ɪ z ə m
 panathenaea	p æ n æ θ ə n ˈ i ə
 panay	p ə n ˈ a ɪ
 pancake-maker	p ˈ æ n k e ɪ k
@@ -25151,6 +25407,7 @@ panch	p ˈ æ n t͡ʃ
 pancit	p ˈ æ n s ɪ t
 pancras	p ˈ æ ŋ k ɹ ə s
 pancratical	p æ ŋ k ɹ ˈ æ t ɪ k ə l
+pancreata	p ˈ æ n
 pancreatin	p ˈ æ n k ɹ i ə t ɪ n
 pancurious	p æ n k j ˈ ʊ ɹ i ə s
 pancuronium	p æ ŋ k j ɚ ˈ o ʊ n i ə m
@@ -25195,7 +25452,8 @@ panipuri	p ɑ n i p ˈ ʊ ɹ i
 panjandrum	p æ n d͡ʒ ˈ æ n d ɹ ə m
 pank	p ˈ e ɪ ŋ k
 panked	p ˈ æ ŋ k t
-panking	p æ ŋ k ɪ ŋ
+panking	p ˈ e ɪ ŋ k ɪ ŋ
+pankration	p æ n k ɹ ˈ e ɪ ʃ ə n
 panks	p ˈ æ ŋ k s
 panne	p ˈ æ n
 panniculitis	p ə n ɪ k j ʊ l ˈ a ɪ t ɪ s
@@ -25207,6 +25465,7 @@ pannonians	p ə n ˈ o ʊ n i ə n z
 pannonic	p ə n ˈ ɑ n ɪ k
 panolepsy	p ˈ æ n ə l ɛ p s i
 panopticon	p ə n ˈ ɑ p t ɪ k ɑ n
+panoramata	p a n ɚ ˈ a m ə t ə
 panphobic	p ˈ æ n f o ʊ b ɪ k
 panpsychism	p æ n s ˈ a ɪ k ɪ z ə m
 panromantic	p æ n ɹ o ʊ m ˈ æ n t ɪ k
@@ -25248,6 +25507,7 @@ paperhanger	p ˈ e ɪ p ɚ h æ ŋ ɚ
 papi	p ˈ æ p i
 papier-mâché	p e ɪ p ɚ m ə ʃ ˈ e ɪ
 papilla	p ə p ˈ ɪ l ə
+papillon	p ə p ˈ ɪ l i ə n
 papish	p ˈ e ɪ p ɪ ʃ
 papoose	p ə p ˈ u s
 pappardelle	p æ p ɑ ɹ d ˈ ɛ l e ɪ
@@ -25310,10 +25570,11 @@ parameterize	p ɚ ˈ æ m ɪ t ə ɹ a ɪ z
 parameterless	p ɚ ˈ æ m ə t ɚ l ə s
 parametricism	p æ ɹ ə m ˈ ɛ t ɹ ɪ s ɪ z ə m
 paramorphic	p ɛ ɹ ə m ˈ ɔ ɹ f ɪ k
-paramour	p ˈ ɛ ɹ ə m ʊ ɚ
+paramour	m ˈ ɔ ɹ
 paranoiacally	p æ ɹ ə n ˈ ɔ ɪ ə k l i
 paranym	p ˈ ɛ ɹ ə n ɪ m
 paranymph	p ˈ æ ɹ ə n ɪ m f
+paraná	p æ ɹ ə n ˈ ɑ
 paraparaumu	p a ɹ ə p ˈ a ɹ ə ˈ u m u
 parapegma	p æ ɹ ə p ˈ ɛ ɡ m ə
 paraph	p ˈ ɛ ɹ ə f
@@ -25348,8 +25609,9 @@ pareidolia	p æ ɹ i d ˈ o ʊ l i ə
 pareidolic	p ɛ ɹ a ɪ d ˈ o ʊ l ɪ k
 parenchyma	p ɚ ˈ ɛ ŋ k ɪ m ə
 parenchymatous	p ɛ ɹ ə n k ˈ a ɪ m ə t ə s
+parentcraft	p ˈ e ə
 parentela	p ɛ ɹ ə n t ˈ i l ə
-parenter	p ˈ ɛ ə ɹ ə n t ɚ
+parenter	p ˈ æ ɹ ə n t ɚ
 parenthese	p ɚ ˈ ɛ n θ ə s i
 parenthetic	p ɛ ɹ ɪ n θ ˈ ɛ t ɪ k
 parenticide	p ɚ ˈ ɛ n t ə s a ɪ d
@@ -25406,8 +25668,10 @@ parsnip	p ˈ ɑ ɹ s n ɪ p
 part-own	p ɑ ɹ t ˈ o ʊ n
 part-owner	p ɑ ɹ t ˈ o ʊ n ɚ
 partage	p ˈ ɑ ɹ t ɪ d͡ʒ
+partaken	p ɑ ɹ t ˈ e ɪ k ə n
 partay	p ɑ ɹ t ˈ e ɪ
 parth	p ˈ ɑ ɹ θ
+partheneia	n ˈ a ɪ ə
 parthenogenesis	p ɑ ɹ θ ɪ n o ʊ d͡ʒ ˈ ɛ n ɪ s ɪ s
 parthia	p ˈ ɑ ɹ θ i ə
 partible	p ˈ ɑ ɹ t ɪ b ə l
@@ -25416,6 +25680,7 @@ particularize	p ɚ t ˈ ɪ k j ə l ə ɹ a ɪ z
 partita	p ɑ ɹ t ˈ i t ə
 partite	p ˈ ɑ ɹ t a ɪ t
 partitive	p ˈ ɑ ɹ t ə t ɪ v
+partook	p ɑ ɹ t ˈ ʊ k
 partyman	p ˈ ɑ ɹ t i m æ n
 paruresis	p ɑ ɹ j ʊ ɹ ˈ i s ɪ s
 parvati	p ˈ ɑ ɹ v ə t i
@@ -25785,6 +26050,7 @@ percolation	p ɚ k ə l ˈ e ɪ ʃ ə n
 percontation	p ɚ k ə n t ˈ e ɪ ʃ ə n
 percuss	p ɚ k ˈ ʌ s
 perdure	p ɚ d ˈ ʊ ɹ
+perduring	p ɚ d ˈ ɚ ɪ ŋ
 peregrinate	p ˈ ɛ ɹ ɪ ɡ ɹ ə n e ɪ t
 peregrination	p ɛ ɹ ə ɡ ɹ ə n ˈ e ɪ ʃ ə n
 perekip	p ɛ ɹ ɛ k ˈ i p
@@ -25837,6 +26103,7 @@ periplasm	p ˈ ɛ ɹ i p l æ z ə m
 periplus	p ˈ ɛ ɹ ɪ p l ʌ s
 periprocedurally	p ɛ ɹ ə p ɹ ə s ˈ i d͡ʒ ə ɹ ə l i
 peristalsis	p ɛ ɹ ɪ s t ˈ æ l s ɪ s
+peristeronic	p ɚ ɪ s t ɚ ˈ ɔ n ɪ k
 perisylvian	p ɛ ɹ ə s ˈ ɪ l v i ə n
 perite	p ɚ ˈ a ɪ t
 peritoneum	p ɛ ɹ ɪ t ə n ˈ i ə m
@@ -25904,6 +26171,7 @@ persophile	p ˈ ɚ s ə f a ɪ l
 persophone	p ˈ ɚ s ə f o ʊ n
 perspicuity	p ɚ s p ə k j ˈ u ə t i
 perspicuous	p ɚ s p ˈ ɪ k j ə w ə s
+perspirable	p ɚ s p ˈ a ɪ ɹ ə b ə l
 persuader	p ɚ s w ˈ e ɪ d ɚ
 perthshire	p ˈ ɚ θ ʃ ɪ ɚ
 pertinacious	p ɚ t ə n ˈ e ɪ ʃ ə s
@@ -25989,6 +26257,8 @@ phaedrus	f ˈ i d ɹ ə s
 phaeism	f ˈ i ɪ z ə m
 phaeton	f ˈ e ɪ ɪ t ə n
 phagnalon	f æ ɡ n ə l ˈ ɑ n
+phagocytosis	f e ɪ ɡ o ʊ s a ɪ t ˈ o ʊ s ɪ s
+phakomatosis	f ˈ æ k
 phalangite	f ˈ æ l ə n d͡ʒ a ɪ t
 phalanstery	f ˈ æ l ə n s t ɚ i
 phalera	f ˈ æ l ə ɹ ə
@@ -26118,6 +26388,7 @@ phoresis	f ɚ ˈ i s i s
 phoresy	f ˈ ɔ ɹ ə s i
 phoretic	f ɚ ˈ ɛ t ɪ k
 phormium	f ˈ ɔ ɹ m i ə m
+phosphatidyl	ˈ a ɪ l
 phospholipid	f ɑ s f o ʊ l ˈ ɪ p ɪ d
 phosphomonoesterase	f ɑ s f o ʊ m ɑ n o ʊ ˈ ɛ s t ə ɹ e ɪ s
 phosphoresce	f ɑ s f ɚ ˈ ɛ s
@@ -26126,6 +26397,7 @@ phosphotungstic	f ɑ s f o ʊ t ˈ ʌ ŋ s t ɪ k
 phot	f ˈ o ʊ t
 photius	f ˈ o ʊ ʃ ə s
 photobiont	f o ʊ t o ʊ b ˈ a ɪ ɑ n t
+photodisintegration	f ˈ o ʊ t ə d ɪ
 photoepilepsy	f o ʊ t o ʊ ˈ ɛ p ɪ l ɛ p s i
 photoepileptic	f o ʊ t o ʊ ɛ p ɪ l ˈ ɛ p t ɪ k
 photoglyphic	f o ʊ t ə ɡ l ˈ ɪ f ɪ k
@@ -26191,6 +26463,7 @@ phyletic	f a ɪ l ˈ ɛ t ɪ k
 phyllida	f ˈ ɪ l ɪ d ə
 phyllite	f ˈ ɪ l a ɪ t
 phyllo	f ˈ i l o ʊ
+phyllon	f ˈ ɪ l ə n
 phyllotaxis	f ɪ l ə t ˈ æ k s ɪ s
 phylogenetic	f a ɪ l o ʊ d͡ʒ ə n ˈ ɛ t ɪ k
 phylogenetics	f a ɪ l ə d͡ʒ ə n ˈ ɛ t ɪ k s
@@ -26272,9 +26545,9 @@ piem	p ˈ a ɪ ə m
 piemontite	p ˈ i m ə n t a ɪ t
 piepowder	p ˈ a ɪ p a ʊ d ɚ
 pierian	p a ɪ ˈ ɪ ə ɹ i ə n
-pierogi	p ɚ ˈ o ɡ i
 pietistic	p a ɪ ɪ t ˈ ɪ s t ɪ k
 piffle	p ˈ ɪ f ə l
+pigache	p ɪ ɡ ˈ æ ʃ
 pigasus	p ˈ ɪ ɡ ə s ə s
 pigeonholes	p ˈ ɪ d͡ʒ ə n h o ʊ l z
 pigfucker	p ˈ ɪ ɡ f ʌ k ɚ
@@ -26286,7 +26559,7 @@ pight	p ˈ a ɪ t
 pignorate	p ˈ ɪ ɡ n ə ɹ ə t
 pignut	p ˈ ɪ ɡ n ʌ t
 pigou	p ˈ i ɡ u
-pigpen	p ɪ ɡ p ɛ n
+pigpen	p ˈ ɪ ɡ p ɛ n
 pigtail	p ˈ ɪ ɡ t e ɪ l
 pihach	p ˈ i h a t͡ʃ
 pijin	p ˈ ɪ d͡ʒ ɪ n
@@ -26338,7 +26611,7 @@ pindolol	p ˈ ɪ n d ə l ɔ l
 pinecone	p ˈ a ɪ n k o ʊ n
 pinewood	p ˈ a ɪ n w ʊ d
 ping'an	p ˈ ɪ ŋ ɑ n
-pingcheng	p ɪ ŋ t͡ʃ ɛ ŋ
+pingcheng	t͡ʃ ˈ ʌ ŋ
 pingding	p ɪ ŋ d ɪ ŋ
 pinger	p ˈ ɪ ŋ ɚ
 pinggu	p ɪ ŋ ɡ u
@@ -26347,7 +26620,8 @@ pinglu	p ɪ ŋ l u
 pingo	p ˈ ɪ ŋ ɡ o ʊ
 pingqiao	p ɪ ŋ t͡ʃ j ˈ a ʊ
 pingshan	p ɪ ŋ ʃ ɑ n
-pingshun	p ɪ ŋ ʃ ʌ n
+pingshun	ʃ ˈ u n
+pingstone	p ˈ ɪ ŋ s t ə n
 pinguid	p ˈ ɪ ŋ ɡ w ɪ d
 pinguin	p ˈ ɪ ŋ ɡ w ɪ n
 pingyao	p ɪ ŋ j a ʊ
@@ -26466,6 +26740,7 @@ pitta-pitta	p ɪ t ə p ɪ t ə
 pitter-patter	p ˈ ɪ t ɚ p ˈ æ t ɚ
 pittsylvania	p ɪ t s ɪ l v ˈ e ɪ n i ə
 pitty	p ˈ ɪ t i
+pitx	p ˈ i t e k s
 pityriasis	p ɪ t ɚ ˈ a ɪ ə s ɪ s
 pivalylbenzhydrazine	p ɪ v ə l ɪ l b ɛ n z h ˈ a ɪ d ɹ ə z i n
 piwi	p ˈ i w i
@@ -26478,6 +26753,7 @@ pizzadilla	p i t s ə d ˈ i j ə
 pizzarito	p i t s ɚ ˈ i t o ʊ
 pizze	p ˈ i t s e ɪ
 pizzle	p ˈ ɪ z ə l
+piñata	p ɪ n j ˈ æ t ə
 piñon	p ˈ ɪ n j ə n
 piła	p ˈ i w ə
 placable	p l ˈ æ k ə b ə l
@@ -26623,6 +26899,7 @@ plerocercoid	p l ɪ ɹ o ʊ s ˈ ɚ k ɔ ɪ d
 pleroma	p l ɚ ˈ o ʊ m ə
 plesiomorphic	p l i z i o ʊ m ˈ ɔ ɹ f ɪ k
 pleterski	p l ə t ˈ ɛ ɹ s k i
+plethon	p l ˈ i θ ə n
 plethorically	p l ə θ ˈ ɔ ɹ ə k ə l i
 plethysmograph	p l ɛ ð ˈ ɪ z m ə ɡ ɹ æ f
 pleura	p l ˈ ʊ ɹ ə
@@ -26677,8 +26954,8 @@ plumularian	p l u m j ə l ˈ ɛ ɹ i ə n
 plungings	p l ˈ ʌ n d͡ʒ ɪ ŋ z
 pluot	p l ˈ u ɑ t
 pluperfect	p l u p ˈ ɚ f ɪ k t
-pluralphobe	p l ˈ ʊ ə ɹ ə l f o ʊ b
-pluralphobia	p l ˈ ʊ ə ɹ ə l f o ʊ b i ə
+pluralphobe	p l ˈ ɚ ə l
+pluralphobia	p l ˈ ɚ ə l
 pluranimity	p l ʊ ɹ ə n ˈ ɪ m ɪ t i
 pluranimous	p l ʊ ɹ ˈ æ n ɪ m ə s
 pluricentral	p l ʊ ɹ ə s ˈ ɛ n t ɹ ə l
@@ -26846,6 +27123,7 @@ polyptoton	p ɑ l ə p t ˈ o ʊ t ɑ n
 polypus	p ˈ ɑ l ɪ p ə s
 polyromantic	p ɑ l i ɹ o ʊ m ˈ æ n t ɪ k
 polysaturated	p ɑ l i s ˈ æ t͡ʃ ə ɹ e ɪ t ə d
+polysemous	p ə l ˈ ɪ s ə m ə s
 polysexual	p ɑ l i s ˈ ɛ k ʃ u ə l
 polyspike	p ˈ ɑ l i s p a ɪ k
 polytetrafluoroethylene	p ɑ l i t ɛ t ɹ ə f l ɔ ɹ o ʊ ˈ ɛ θ ɪ l i n
@@ -26959,6 +27237,7 @@ port-au-prince	p ɔ ɹ t o ʊ p ɹ ˈ ɪ n s
 portably	p ˈ o ɹ t ə b l i
 portagee	p ˈ ɔ ɹ t ə ɡ i
 portcullis	p ɔ ɹ t k ˈ ʌ l ɪ s
+portentuous	t͡ʃ ə w ə s
 porterage	p ˈ ɔ ɹ t ə ɹ ə d͡ʒ
 portière	p o ɹ t j ˈ ɛ ɹ
 portièred	p o ɹ t j ˈ ɛ ɹ d
@@ -27046,7 +27325,7 @@ poulterer	p ˈ o ʊ l t ə ɹ ɚ
 poulton-le-fylde	p ˈ o ʊ l t ə n l i f a ɪ l d
 pouncings	p ˈ a ʊ n s ɪ ŋ z
 poundings	p ˈ a ʊ n d ɪ ŋ z
-pourpoint	p ˈ ʊ ɚ p ɔ ɪ n t
+pourpoint	p ˈ u ɹ
 pous	p ˈ u s
 pousse-café	p u s k æ f ˈ e ɪ
 poussette	p u s ˈ ɛ t
@@ -27062,6 +27341,7 @@ powertrains	p ˈ a ʊ ɚ t ɹ e ɪ n z
 powhatan	p a ʊ ə t ˈ æ n
 powk	p ˈ a ʊ k
 powldoody	p a ʊ l d ˈ u d i
+powys	p ˈ a ʊ ɪ s
 poz	p ˈ ɑ z
 pozole	p ə s ˈ o ʊ l e ɪ
 pozzolana	p ɑ t s w ə l ˈ ɑ n ə
@@ -27085,6 +27365,7 @@ praia	p ɹ ˈ a ɪ ə
 prairial	p ɹ ɛ ɹ j ˈ ɑ l
 praiser	p ɹ ˈ e ɪ z ɚ
 praisings	p ɹ ˈ e ɪ z ɪ ŋ z
+prajna	p ɹ ˈ ʌ d͡ʒ n ə
 prakritism	p ɹ ˈ ɑ k ɹ ɪ t ɪ z ə m
 pralaya	p ɹ ˈ ə l ə j ə
 pralidoxime	p ɹ æ l ə d ˈ ɑ k s i m
@@ -27362,6 +27643,7 @@ probiotic	p ɹ o ʊ b a ɪ ˈ ɑ t ɪ k
 probit	p ɹ ˈ ɑ b ɪ t
 problema	p ɹ ə b l ˈ ɛ m ə
 problematize	p ɹ ˈ ɑ b l ə m ə t a ɪ z
+problemo	p ɹ o ʊ b l ˈ e ɪ m o ʊ
 probly	p ɹ ˈ ɑ b l i
 proc	p ɹ ˈ ɑ k
 procacious	p ɹ ə k ˈ e ɪ ʃ ə s
@@ -27408,7 +27690,6 @@ profundify	p ɹ ə f ˈ ʌ n d ɪ f a ɪ
 profundity	p ɹ ə f ˈ ʌ n d ɪ t i
 profuseness	p ɹ o ʊ f j ˈ u s n ə s
 prog	p ɹ ˈ ɑ ɡ
-progeria	p ɹ o ʊ d͡ʒ ˈ ɪ ə ɹ i ə
 progestogen	p ɹ o ʊ d͡ʒ ˈ ɛ s t ə d͡ʒ ə n
 prognathous	p ɹ ˈ ɑ ɡ n ə θ ə s
 prognostic	p ɹ ɑ ɡ n ˈ ɑ s t ɪ k
@@ -27580,7 +27861,7 @@ prytanes	p ɹ a ɪ t ˈ e ɪ n i z
 prytaneum	p ɹ ɪ t ə n ˈ i ə m
 przemyśl	p ə ʃ ˈ ɛ m ɪ ʃ ə l
 précis	p ɹ ˈ e ɪ s i
-psac	p i ɛ s e ɪ s i
+psac	p ˈ i s æ k
 psalmody	s ˈ ɑ m ə d i
 psalterion	s ɔ l t ˈ ɪ ɹ i ɑ n
 psalterium	s ɔ l t ˈ ɪ ɹ i ə m
@@ -27644,7 +27925,6 @@ psychoid	s ˈ a ɪ k ɔ ɪ d
 psycholing	s ˈ a ɪ k o ʊ l ɪ ŋ
 psychologic	s a ɪ k ə l ˈ ɑ d͡ʒ ɪ k
 psychologies	s a ɪ k ˈ ɑ l ə d͡ʒ i z
-psychomachia	s a ɪ k ə ʊ m ˈ æ k i ə
 psychomancy	s ˈ a ɪ k o ʊ m æ n s i
 psychomanteum	s a ɪ k o ʊ m ˈ æ n t i ə m
 psychometric	s a ɪ k ə m ˈ ɛ t ɹ ɪ k
@@ -27683,6 +27963,7 @@ ptr	p ˈ i t ɚ
 ptyalism	t ˈ a ɪ ə l ɪ z ə m
 ptygmatic	t ɪ ɡ m ˈ æ t ɪ k
 ptyxis	t ˈ ɪ k s ɪ s
+pu'er	p ˈ u ɚ
 pubbed	p ˈ ʌ b d
 pubbing	p ˈ ʌ b ɪ ŋ
 pubby	p ˈ ʌ b i
@@ -27717,6 +27998,7 @@ pudge	p ˈ ʌ d͡ʒ
 pudibund	p j ˈ u d ɪ b ʌ n d
 pudic	p j ˈ u d ɪ k
 pudina	p ʊ d ˈ i n ə
+pudor	p j ˈ u d ɚ
 pudsy	p ˈ ʌ d z i
 puducherry	p ʊ d ʊ t͡ʃ ˈ ɛ ɹ i
 pue	p j ˈ u
@@ -27806,6 +28088,7 @@ pune	p ˈ u n ə
 punese	p j ˈ u n i z
 punge	p ˈ ʌ n d͡ʒ
 pungency	p ˈ ʌ n d͡ʒ ə n s i
+punggol	p ˈ ʊ ŋ
 pungle	p ˈ ʌ ŋ ɡ ə l
 pungy	p ˈ ʌ ŋ i
 punim	p ˈ ʊ n ɪ m
@@ -27863,6 +28146,7 @@ purpositive	p ˈ ɚ p ə s ə d ɪ v
 purpositively	p ˈ ɚ p ə s ə d ɪ v l ɪ
 purposive	p ˈ ɚ p ə s ɪ v
 purprise	p ɚ p ɹ ˈ a ɪ z
+purpure	p ɚ p j ˈ ʊ ɹ
 purpureal	p ɚ p j ˈ ʊ ɹ i ə l
 purpurite	p ˈ ɚ p j ə ɹ a ɪ t
 purred	p ˈ ɚ d
@@ -27918,6 +28202,7 @@ pwn	p ˈ o ʊ n
 pwned	p ˈ o ʊ n d
 pyatigorsk	p j æ t ɪ ɡ ˈ ɔ ɹ s k
 pyeong	p j ˈ ɔ ŋ
+pyeongchang	p j ʌ ŋ t͡ʃ ˈ æ ŋ
 pyet	p ˈ a ɪ ə t
 pygian	p ˈ ɪ d͡ʒ i ə n
 pygophile	p ˈ a ɪ ɡ ə f a ɪ l
@@ -27984,6 +28269,7 @@ pyxides	p ˈ ɪ k s ɪ d i z
 pâté	p ˈ æ t e ɪ
 pædomorphic	p i d ə m ˈ ɔ ɹ f ɪ k
 pécs	p ˈ e ɪ t͡ʃ
+pétanque	p ə t ˈ ɑ ŋ k
 pūkeko	p ˈ u k ɛ k o ʊ
 q'eqchi'	k ɛ k t͡ʃ ˈ i
 qalandar	k ˈ æ l ə n d ɚ
@@ -28012,7 +28298,7 @@ qin'an	t͡ʃ ˈ ɪ n ˈ ɑ n
 qinghai	t͡ʃ ˈ ɪ ŋ h ˈ a ɪ
 qinghaosu	t͡ʃ ɪ ŋ h a ʊ s ˈ u
 qingpu	t͡ʃ ɪ ŋ p u
-qingtuan	t͡ʃ ɪ ŋ t w ɑ n
+qingtuan	t ˈ u ɑ n
 qinpu	t͡ʃ ɪ n p ˈ u
 qiné	k i n e
 qipao	t͡ʃ ˈ i p a ʊ
@@ -28065,6 +28351,7 @@ quailings	k w ˈ e ɪ l ɪ ŋ z
 quaintrelle	k w e ɪ n t ɹ ˈ ɛ l
 quakebuttock	k w ˈ e ɪ k b ʌ t ə k
 quaky	k w ˈ e ɪ k i
+qualia	k w ˈ e ɪ
 qualityslop	k w ˈ ɑ l ɪ t i s l ɑ p
 qualm	k w ˈ ɑ l m
 qualtagh	k w ˈ ɑ l t ə k
@@ -28076,6 +28363,7 @@ quantivalence	k w ɑ n t ˈ ɪ v ə l ə n s
 quantivalency	k w ɑ n t ˈ ɪ v ə l ə n s i
 quao	k w ˈ ɑ o ʊ
 quaranteam	k w ˈ ɔ ɹ ə n t i m
+quarentine	k w ˈ ɔ ɹ ə n t i n
 quarpel	k w ˈ ɔ ɹ p ə l
 quarreler	k w ˈ ɔ ɹ ə l ɚ
 quarryman	k w ˈ ɔ ɹ i m ə n
@@ -28248,6 +28536,7 @@ quodlibetarian	k w ɑ d l ɪ b ə t ˈ ɛ ɹ i ə n
 quoigenic	k w ɑ d͡ʒ ˈ ɛ n ɪ k
 quoit	k ˈ ɔ ɪ t
 quoits	k ˈ ɔ ɪ t s
+quoll	k w ˈ o ʊ l
 quoran	k w ˈ ɔ ɹ ə n
 quorn	k w ˈ ɔ ɹ n
 quotationally	k w o ʊ t ˈ e ɪ ʃ ə n ə l i
@@ -28285,6 +28574,8 @@ racemo	ɹ ə s ˈ i m o ʊ
 racemule	ɹ ə s ˈ i m j u l
 raceplay	ɹ ˈ e ɪ s p l e ɪ
 rachacha	ɹ ˈ ɑ t͡ʃ ɑ t͡ʃ ɑ
+rachiocampsis	ɹ æ k i o ʊ k ˈ æ m p s ɪ s
+rachioplegia	ɹ æ k i o ʊ p l ˈ i d͡ʒ ə
 rachioscoliosis	ɹ e ɪ k i ə s k o ʊ l i ˈ o ʊ s ɪ s
 rachis	ɹ ˈ e ɪ k ɪ s
 rachitic	ɹ ə k ˈ ɪ t ɪ k
@@ -28372,6 +28663,8 @@ ramea	ɹ ˈ æ m i ə
 ramekin	ɹ ˈ æ m ɪ k ɪ n
 ramen	ɹ ˈ ɑ m ə n
 ramie	ɹ ˈ æ m i
+ramier	ɹ ˈ æ m ɪ e ɪ
+ramiers	ɹ ˈ æ m ɪ e ɪ z
 ramism	ɹ ˈ e ɪ m ɪ z ə m
 ramist	ɹ ˈ e ɪ m ɪ s t
 rampire	ɹ ˈ æ m p a ɪ ɚ
@@ -28419,6 +28712,7 @@ rapporteur	ɹ æ p ɔ ɹ t ˈ ɚ
 rapscallion	ɹ æ p s k ˈ æ l j ə n
 raptivist	ɹ ˈ æ p t ɪ v ɪ s t
 rarepair	ɹ ˈ ɛ ɹ p ɛ ɹ
+rarissima	ɹ æ ɹ ˈ ɪ s ɪ m ə
 rasagiline	ɹ ə s ˈ æ d͡ʒ ɪ l i n
 rasante	ɹ ə z ˈ ɑ n t
 rasgueado	ɹ ɑ s ɡ e ɪ ˈ ɑ d o ʊ
@@ -28509,7 +28803,6 @@ reanimate	ɹ i ˈ æ n ɪ m ə t
 reanswer	ɹ i ˈ æ n s ɚ
 reapprehension	ɹ i æ p ɹ ɪ h ˈ ɛ n ʃ ə n
 reappropriate	ɹ i ə p ɹ ˈ o ʊ p ɹ i e ɪ t
-reard	ɹ ˈ ɪ ɚ d
 rearward	ɹ ˈ i ɹ w ɚ d
 reattain	ɹ i ə t ˈ e ɪ n
 rebab	ɹ ɪ b ˈ æ b
@@ -28608,6 +28901,7 @@ redemptory	ɹ ɪ d ˈ ɛ m p t ə ɹ i
 redesmouth	ɹ ˈ i d z m ə θ
 redex	ɹ ˈ i d ɛ k s
 redface	ɹ ˈ ɛ d f e ɪ s
+redha	ɹ ˈ i d ə
 redhill	ɹ ˈ ɛ d h ɪ l
 redie	ɹ i d ˈ a ɪ
 redig	ɹ i d ˈ ɪ ɡ
@@ -28682,6 +28976,7 @@ reginan	ɹ ɪ d͡ʒ ˈ a ɪ n ə n
 reginicide	ɹ ə d͡ʒ ˈ i n ə s a ɪ d
 regionarius	ɹ i d͡ʒ ə n ˈ ɛ ɹ i ə s
 regious	ɹ ˈ i d͡ʒ ə s
+registan	ɹ ˈ ɛ ɡ ɪ s t æ n
 regius	ɹ ˈ i d͡ʒ i ə s
 regle	ɹ ˈ ɛ ɡ ə l
 reglet	ɹ ˈ ɛ ɡ l ɪ t
@@ -28715,6 +29010,7 @@ rejectaneous	ɹ i d͡ʒ ɛ k t ˈ e ɪ n i ə s
 rejig	ɹ i d͡ʒ ˈ ɪ ɡ
 rejigging	ɹ i d͡ʒ ˈ ɪ ɡ ɪ ŋ
 rejoiceful	ɹ ɪ d͡ʒ ˈ ɔ ɪ s f ə l
+rejoindure	ɹ ɪ d͡ʒ ˈ ɔ ɪ n d j ɚ
 rejolt	ɹ ɪ d͡ʒ ˈ o ʊ l t
 rejuvenesce	ɹ ɪ d͡ʒ u v ə n ˈ ɛ s
 rekey	ɹ i k ˈ i
@@ -28765,6 +29061,7 @@ remissive	ɹ ə m ˈ ɪ s ɪ v
 remissness	ɹ ɪ m ˈ ɪ s n ɪ s
 remitter	ɹ ɪ m ˈ ɪ t ɚ
 remix	ɹ ˈ i m ɪ k s
+remixture	ɹ i m ˈ ɪ k s t͡ʃ ɚ
 remobilization	ɹ i m o ʊ b ɪ l ɪ z ˈ e ɪ ʃ ə n
 remogliflozin	ɹ ɛ m o ʊ ɡ l ɪ f l ˈ o ʊ z ɪ n
 remonstrate	ɹ ˈ ɛ m ə n s t ɹ e ɪ t
@@ -28788,6 +29085,7 @@ reneg	ɹ ɪ n ˈ ɛ ɡ
 renette	ɹ ɪ n ˈ ɛ t
 renewalism	ɹ ɪ n ˈ u ə l ɪ z ə m
 renews-cappahayden	ɹ ˈ ɛ n j u z k æ p ə h ˈ e ɪ d ə n
+renfrewshire	ɹ ˈ ɛ n f ɹ u ʃ ɚ
 rengeite	ɹ ˈ ɛ n ɡ e ɪ a ɪ t
 reniform	ɹ ˈ ɛ n ə f ɔ ɹ m
 renitent	ɹ ˈ ɛ n ɪ t ə n t
@@ -29035,7 +29333,6 @@ rhinelander	ɹ ˈ a ɪ n l æ n d ɚ
 rhingyll	ɹ ˈ ɪ ŋ ɡ ɪ l
 rhinitis	ɹ a ɪ n ˈ a ɪ t ɪ s
 rhinolalia	ɹ a ɪ n o ʊ l ˈ e ɪ l i ə
-rhinolith	ɹ ˈ a ɪ n ə ʊ l ɪ θ
 rhipsalis	ɹ ˈ ɪ p s ə l ɪ s
 rhizal	ɹ ˈ a ɪ z ə l
 rhizomatic	ɹ a ɪ z ə m ˈ æ t ɪ k
@@ -29078,7 +29375,6 @@ ribibe	ɹ ɪ b ˈ a ɪ b
 ribible	ɹ ɪ b ˈ a ɪ b ə l
 riboflavin	ɹ a ɪ b o ʊ f l ˈ e ɪ v ɪ n
 ribosome	ɹ ˈ a ɪ b ə s o ʊ m
-ribozyme	ɹ ˈ a ɪ b ə ʊ z a ɪ m
 ribspare	ɹ ˈ ɪ b s p ɛ ɚ
 ricasso	ɹ ɪ k ˈ æ s o ʊ
 ricey	ɹ ˈ a ɪ s i
@@ -29151,6 +29447,7 @@ rippleless	ɹ ˈ ɪ p ə l l ə s
 ripply	ɹ ˈ ɪ p l i
 riptide	ɹ ˈ ɪ p t a ɪ d
 ripuarian	ɹ ɪ p j u ˈ ɛ ɹ i ə n
+riq'a	ɹ ˈ i k ə
 risd	ɹ ˈ ɪ z d i
 risdiplam	ɹ ˈ ɪ s d ɪ p l æ m
 risedronate	ɹ ɪ s ˈ ɛ d ɹ ə n e ɪ t
@@ -29250,7 +29547,9 @@ rokytne	ɹ o ʊ k ˈ ɪ t n ɛ
 rolag	ɹ ˈ o ʊ l ə ɡ
 roleless	ɹ o ʊ l l ə s
 roleplay	ɹ ˈ o ʊ l p l e ɪ
+rolipram	ɹ ˈ o ʊ l ɪ p ɹ æ m
 rollick	ɹ ˈ ɑ l ɪ k
+rollicksome	ɹ ˈ ɑ l ɪ k s ə m
 rolloff	ɹ ˈ o l ɔ f
 rollup	ɹ ˈ o ʊ l ʌ p
 roly-poly	ɹ ˈ o ʊ l i p ˈ o ʊ l i
@@ -29258,6 +29557,7 @@ romagna	ɹ o ʊ m ˈ ɑ n j ə
 romagnol	ɹ o ʊ m ə n j ˈ o ʊ l
 romajikai	ɹ o ʊ m ə d͡ʒ i k ˈ a ɪ
 romanesco	ɹ o ʊ m ə n ˈ ɛ s k o ʊ
+romanic	ɹ o ʊ m ˈ æ n ɪ k
 romanichal	ɹ ˈ ɑ m ɪ n i t͡ʃ æ l
 romanize	ɹ ˈ o ʊ m ə n a ɪ z
 romansch	ɹ o ʊ m ˈ æ n ʃ
@@ -29310,7 +29610,6 @@ roselle	ɹ o ʊ z ˈ ɛ l
 rosemaled	ɹ ˈ o ʊ z ə m ɑ l d
 rosemaler	ɹ ˈ o ʊ z ə m ɑ l ɚ
 rosemaling	ɹ ˈ o ʊ z ə m ɑ l ɪ ŋ
-roseola	ɹ ə ʊ z ˈ i ə l ə
 rosepetal	ɹ o ʊ z p ɛ t ə l
 roshambo	ɹ o ʊ ʃ æ m b ˈ o ʊ
 rosicrucian	ɹ o ʊ z ɪ k ɹ ˈ u ʃ ə n
@@ -29364,6 +29663,7 @@ rowlock	ɹ ˈ o ʊ l ɑ k
 rown	ɹ ˈ o ʊ n
 rownee	ɹ ˈ a ʊ n i
 rowstore	ɹ ˈ o ʊ s t ɔ ɹ
+rowwise	ɹ ˈ o ʊ w a ɪ z
 roxithromycin	ɹ ɑ k s ɪ θ ɹ ə m ˈ a ɪ s ɪ n
 royalet	ɹ ɔ ɪ ə l ˈ ɛ t
 roygbiv	ɹ ɔ ɪ d͡ʒ i b ɪ v
@@ -29519,6 +29819,7 @@ sabadilla	s æ b ə d ˈ ɪ l ə
 sabaean	s ə b ˈ i ə n
 sabaic	s ə b ˈ e ɪ ɪ k
 sabal	s ˈ e ɪ b æ l
+sabaoth	s ə b ˈ e ɪ o ʊ θ
 sabatierite	s ə b ˈ æ t ɪ ɹ a ɪ t
 sabaton	s ˈ æ b ə t ɑ n
 sabayon	s ɑ b a ɪ ˈ o ʊ n
@@ -29573,6 +29874,7 @@ saddlery	s ˈ æ d l ə ɹ i
 sade	s ˈ e ɪ d
 sadge	s ˈ æ d͡ʒ
 sadhbh	s ˈ a ɪ v
+sadhu	s ˈ æ d u
 saditty	s ə d ˈ ɪ t i
 saeter	s ˈ e ɪ t ɚ
 safecracker	s ˈ e ɪ f k ɹ æ k ɚ
@@ -29606,6 +29908,7 @@ sainfoin	s ˈ æ n f ɔ ɪ n
 saint-domingue	s ɛ n d ɔ m ɪ ŋ
 saint-estèphe	s æ n t ɛ s t ˈ ɛ f
 saint-john	s ˈ ɪ n d͡ʒ ə n
+saint-pierre	s e ɪ n t p i ˈ ɛ ɚ
 saint-simonian	s e ɪ n t s a ɪ m ˈ o ʊ n i ə n
 saint-simonianism	s æ n s ɪ m ˈ o ʊ n i ə n ɪ z ə m
 saint-tropez	s æ n t ɹ o ʊ p ˈ e ɪ
@@ -29757,6 +30060,7 @@ sanjakbeg	s ˈ æ n d͡ʒ æ k b ɛ ɡ
 sanjakbey	s æ n d͡ʒ æ k b e ɪ
 sanjeet	s ə n d͡ʒ ˈ i t
 sankha	s ˈ æ ŋ k ə
+sankyu	s ˈ æ ŋ k j u
 sannakji	s ˈ ɑ n n ɑ k d͡ʒ i
 sansad	s ə n s ə d
 sanskritization	s æ n s k ɹ ɪ t ɪ z ˈ e ɪ ʃ ə n
@@ -29827,6 +30131,7 @@ sarpanch	s ˈ ʌ ɹ p ʌ n t͡ʃ
 sarpy	s ˈ ɑ ɹ p i
 sarsaparilla	s æ s p ɚ ˈ ɪ l ə
 sartan	s ˈ ɑ ɹ t æ n
+sashana	s ə ʃ ˈ æ n ə
 sashay	s ˈ æ ʃ e ɪ
 sashimi	s ə ʃ ˈ i m i
 sasin	s ˈ æ s ɪ n
@@ -29968,6 +30273,7 @@ scaredeer	s k ˈ ɛ ɚ d ɪ ɹ
 scaresome	s k ˈ e ɹ s ə m
 scarification	s k ɛ ɹ ɪ f ɪ k ˈ e ɪ ʃ ə n
 scarifier	s k ˈ æ ɹ ɪ f a ɪ ɚ
+scariness	s k ˈ ɛ ɹ i n ə s
 scarious	s k ˈ ɛ ɹ i ə s
 scarpariello	s k ɑ ɹ p ɑ ɹ i ˈ ɛ l o ʊ
 scarper	s k ˈ ɑ ɹ p ɚ
@@ -29977,6 +30283,7 @@ scathe	s k ˈ e ɪ ð
 scatt	s k ˈ æ t
 scatterbrained	s k ˈ æ t ɚ b ɹ e ɪ n d
 scav	s k ˈ æ v
+scazon	s k ˈ e ɪ z ə n
 sceat	ʃ ˈ æ t
 scedastic	s ɪ d ˈ æ s t ɪ k
 scelerat	s ˈ ɛ l ə ɹ ə t
@@ -30048,6 +30355,7 @@ schoolmarm	s k ˈ u l m ɑ ɹ m
 schopenhauerian	ʃ o ʊ p ə n h a ʊ ˈ ɪ ɹ i ə n
 schottische	ʃ ˈ ɑ d ɪ ʃ
 schrute	ʃ ɹ ˈ u t
+schröderization	ɹ ə
 schrödinger	ʃ ɹ ˈ o ʊ d ɪ ŋ ɚ
 schtup	ʃ t ˈ ʌ p
 schurz	ʃ ˈ ʊ ɹ t s
@@ -30112,9 +30420,11 @@ scoliosis	s k o ʊ l i ˈ o ʊ s ɪ s
 sconcing	s k ˈ ɑ n s ɪ ŋ
 scooby-doo	s k u b i d ˈ u
 scooch	s k ˈ u t͡ʃ
+scop	ʃ ˈ o ʊ p
 scopal	s k ˈ o ʊ p ə l
 scoparius	s k o ʊ p ˈ ɛ ɹ i ə s
 scoped	s k ˈ o ʊ p t
+scopings	s k ˈ o ʊ p i ŋ s
 scopophilia	s k ɑ p o ʊ f ˈ ɪ l i ə
 scopophilism	s k ɑ p o ʊ f ˈ ɪ l ɪ z ə m
 scoria	s k ˈ o ɹ i ə
@@ -30463,6 +30773,7 @@ seminate	s ˈ ɛ m ɪ n e ɪ t
 semined	s ˈ ɛ m ɪ n d
 seming	s ˈ i m ɪ ŋ
 seminific	s ɛ m ɪ n ˈ ɪ f ɪ k
+semipermeable	s ɛ m a ɪ
 semiquaver	s ˈ ɛ m i k w e ɪ v ɚ
 semiquincentennial	s ɛ m i k w ɪ n s ɛ n t ˈ ɛ n i ə l
 semistatic	s ɛ m i s t ˈ æ t ɪ k
@@ -30489,7 +30800,6 @@ semy	s ˈ ɛ m i
 semé	s ə m ˈ e ɪ
 senarius	s ɪ n ˈ ɛ ɹ i ə s
 senary	s ˈ i n ə ɹ i
-senatobia	s ɪ n ə t ˈ o b i ə
 sencha	s ˈ ɛ n t͡ʃ ə
 send-up	s ˈ ɛ n d ʌ p
 senedd	s ˈ ɛ n ɛ ð
@@ -30523,6 +30833,7 @@ sentient	s ˈ ɛ n ʃ i ə n t
 sentinelese	s ɛ n t ɪ n ə l ˈ i z
 senvy	s ˈ ɛ n v i
 senćoŧen	s ə n t͡ʃ ɑ s ə n
+seotda	s ˈ ɔ t d ə
 sepal	s ˈ ɛ p ə l
 separability	s ɛ p ɹ ə b ˈ ɪ l ə t i
 separative	s ˈ ɛ p ə ɹ ə t ɪ v
@@ -30549,7 +30860,7 @@ septet	s ɛ p t ˈ ɛ t
 septicaemic	s ɛ p t ɪ s ˈ i m ɪ k
 septillion	s ɛ p t ˈ ɪ l j ə n
 septimation	s ˈ ɛ p t ə m e ɪ ʃ ə n
-septuagenary	s ɛ p t͡ʃ ə d͡ʒ ɛ n ə ɹ i
+septuagenary	s ɛ p t͡ʃ ə w ə d͡ʒ ˈ ɛ n ə ɹ i
 septuagesimal	s ɛ p t j u ə d͡ʒ ˈ ɛ s ɪ m ə l
 septuagint	s ɛ p t ˈ u ə d͡ʒ ə n t
 septuagintal	s ɛ p t ə w ə d͡ʒ ˈ ɪ n l
@@ -30697,6 +31008,7 @@ seyed	s e ɪ j ˈ ɛ d
 seym	s ˈ e ɪ m
 sez	s ˈ ɛ z
 señor	s e ɪ n j ˈ ɔ ɹ
+señora	s e ɪ n j ˈ o ʊ ɹ ə
 seṭ	s ˈ e ɪ t
 sfax	s ə f ˈ æ k s
 sfenj	s f ˈ ɛ n d͡ʒ
@@ -30724,6 +31036,7 @@ shaila	ʃ ˈ e ɪ l ə
 shailene	ʃ ˈ e ɪ l i n
 shakespeareana	ʃ e ɪ k s p ɪ ɹ i ˈ æ n ə
 shako	ʃ ˈ e ɪ k o ʊ
+shakra	ʃ æ k ɹ ə
 shakshuka	ʃ æ k ʃ ˈ u k ə
 shakuhachi	ʃ ɑ k u h ˈ ɑ t͡ʃ i
 shaliah	ʃ ə l ˈ i ɑ x
@@ -30792,6 +31105,7 @@ she'd've	ʃ ˈ i d ə v
 she-goat	ʃ ˈ i ɡ o ʊ t
 she-he	ʃ i h i
 sheading	ʃ ˈ i d ɪ ŋ
+sheanderthal	ʃ i ˈ æ n d ɚ θ ə l
 sheather	ʃ ˈ i θ ɚ
 sheaths	ʃ ˈ i ð z
 sheathy	ʃ ˈ i θ i
@@ -30812,6 +31126,8 @@ sheepshank	ʃ ˈ i p ʃ æ ŋ k
 sheers	ʃ ˈ ɪ ɹ z
 sheety	ʃ ˈ i t i
 shegetz	ʃ ˈ e ɪ ɡ ə t s
+shehecheyanu	ʃ ə
+shehitah	ʃ x ˈ i t ə
 sheit	ʃ ˈ i ɪ t
 sheitel	ʃ ˈ a ɪ t ə l
 shekinah	ʃ ə k ˈ a j n ə
@@ -30847,6 +31163,7 @@ sheugh	ʃ ˈ u
 shi'a	ʃ ˈ i ə
 shi'i	ʃ ˈ i i
 shi'ism	ʃ ˈ i ɪ z ə m
+shiatsu	ʃ i ˈ æ t s u
 shibari	ʃ ɪ b ˈ ɑ ɹ i
 shibasaki	ʃ i b ə s ˈ ɑ k i
 shibe	ʃ ˈ i b
@@ -30889,6 +31206,7 @@ shio	ʃ ˈ i ɔ
 shipgirl	ʃ ˈ ɪ p ɡ ɚ l
 shipibo	ʃ ɪ p ˈ i b o ʊ
 shiplap	ʃ ˈ ɪ p l æ p
+shipova	ʃ ɪ p ˈ o w v a
 shipworm	ʃ ˈ ɪ p w ɚ m
 shipwrecky	ʃ ˈ ɪ p ɹ ɛ k i
 shirred	ʃ ˈ ɚ d
@@ -31072,6 +31390,7 @@ siblingship	s ˈ ɪ b l ɪ ŋ ʃ ɪ p
 sibness	s ˈ ɪ b n ə s
 sibred	s ˈ ɪ b ɹ ə d
 sibsey	s ˈ ɪ b z i
+sicario	s ə
 sicarius	s ɪ k ˈ ɛ ɹ i ə s
 sice	s ˈ a ɪ s
 sicel	s ˈ ɪ s ə l
@@ -31092,6 +31411,7 @@ sidegrade	s ˈ a ɪ d ɡ ɹ e ɪ d
 sidelong	s ˈ a ɪ d l ɑ ŋ
 sidequest	s ˈ a ɪ d k w ɛ s t
 sidereal	s a ɪ d ˈ ɪ ɚ i ə l
+siderian	s ˈ ɪ
 siderotil	s ɪ d ɚ ə t ˈ ɪ l
 siderurgy	s ˈ a ɪ d ə ɹ ɚ d͡ʒ i
 sidescreen	s ˈ a ɪ d s k ɹ i n
@@ -31211,7 +31531,6 @@ simulant	s ˈ ɪ m j ʊ l ə n t
 simular	s ˈ ɪ m j ʊ l ɚ
 simulfix	s ˈ ɪ m ə l f ɪ k s
 simultaneity	s a ɪ m ə l t ə n ˈ i ɪ t i
-simurgh	s i m ˈ ʊ ɚ ɡ
 simvastatin	s ˈ ɪ m v ə s t æ t ə n
 sin-free	s ˈ ɪ n f ɹ i
 sinaic	s a ɪ n ˈ a ɪ ɪ k
@@ -31350,6 +31669,7 @@ sizecode	s ˈ a ɪ z k o ʊ d
 sizz	s ˈ ɪ z
 skagerrak	s k ˈ æ ɡ ə ɹ æ k
 skagit	s k ˈ æ d͡ʒ ɪ t
+skald	s k ˈ æ l d
 skamania	s k ə m ˈ e ɪ n i ə
 skank	s k ˈ e ɪ ŋ k
 skanked	s k ˈ æ ŋ k t
@@ -31613,6 +31933,7 @@ smeary	s m ˈ ɪ ɚ i
 smeech	s m ˈ i t͡ʃ
 smeg	s m ˈ ɛ ɡ
 smegma	s m ˈ ɛ ɡ m ə
+smegmata	s m ˈ ɛ ɡ m ə t ə
 smell-feast	s m ˈ ɛ l f i s t
 smell-o-vision	s m ˈ ɛ l ə v ɪ ʒ ə n
 smellable	s m ˈ ɛ l ə b ə l
@@ -31835,6 +32156,7 @@ soger	s ˈ o ʊ d͡ʒ ɚ
 sogs	s ˈ ɑ ɡ z
 soh	s ˈ o ʊ
 sohcahtoa	s o ʊ k ɑ t ˈ o ʊ ʌ
+soi-disant	s w a d i z ˈ ɑ n
 soigneur	s w ʌ n j ˈ ɚ
 soigné	s w ɑ n j ˈ e ɪ
 soilage	s ˈ ɔ ɪ l ɪ d͡ʒ
@@ -31843,7 +32165,6 @@ soily	s ɔ ɪ l i
 soju	s ˈ o ʊ d͡ʒ u
 soke	s ˈ o ʊ k
 sokółka	s ə k ˈ u k ə
-solanum	s ə ʊ l ˈ e ɪ n ə m
 solarian	s ə l ˈ ɛ ɹ i ə n
 solarization	s o ʊ l ə ɹ a ɪ z ˈ e ɪ ʃ ə n
 solarpunk	s ˈ o ʊ l ɚ p ʌ n k
@@ -31854,6 +32175,7 @@ soleal	s ˈ o ʊ l i ə l
 solecism	s ˈ ɑ l ə s ɪ z ə m
 soleless	s ˈ o ʊ l l ə s
 solenodon	s o ʊ l ˈ i n ə d ɑ n
+solenoid	s ˈ o ʊ l ɪ n ɔ ɪ d
 soleus	s ˈ o ʊ l i ə s
 solicitate	s ə l ˈ ɪ s ɪ t ə t
 soliciter	s ə l ˈ ɪ s ɪ t ɚ
@@ -32110,6 +32432,7 @@ sperage	s p ˈ ɛ ɹ ɪ d͡ʒ
 sperg	s p ˈ ɚ ɡ
 spergy	s p ɚ d͡ʒ i
 spermaceti	s p ɚ m ə s ˈ i t i
+spermageddon	ɡ ˈ ɛ d ə n
 spermatic	s p ɚ m ˈ æ t ɪ k
 spermatorrhoea	s p ɚ m æ t ɚ ˈ i ə
 spermatozoic	s p ɚ m æ t ə z ˈ o ʊ ɪ k
@@ -32335,7 +32658,7 @@ sput	s p ˈ ʌ t
 sputation	s p j u t ˈ e ɪ ʃ ə n
 sputcheon	s p ˈ ʌ t͡ʃ ə n
 spyship	s p ˈ a ɪ ʃ ɪ p
-sql	ɛ s k j u ɛ l
+sql	s ˈ i k w ə l
 sqrk	s k w ˈ ɚ k
 sqround	s k ɹ ˈ a ʊ n d
 squab	s k w ˈ ɑ b
@@ -32419,10 +32742,8 @@ stache	s t ˈ æ ʃ
 stacket	s t ˈ æ k ɪ t
 staddle	s t ˈ æ d ə l
 stadholder	s t ˈ æ d h o ʊ l d ɚ
-stadholderian	s t æ d h o ʊ l d ˈ ɪ ə ɹ i ə n
 stadhouder	s t ˈ æ d h a ʊ d ɚ
 stadtholder	s t ˈ æ t h o ʊ l d ɚ
-stadtholderian	s t æ t h o ʊ l d ˈ ɪ ə ɹ i ə n
 staffie	s t ˈ æ f i
 staffless	s t ˈ æ f l ə s
 stafforth	s t ˈ æ f ɚ ð
@@ -32475,6 +32796,7 @@ stardate	s t ˈ ɑ ɹ d e ɪ t
 starey	s t ˈ ɛ ɚ i
 stargaze	s t ˈ ɑ ɹ ɡ e ɪ z
 starkish	s t ˈ ɑ ɹ k ɪ ʃ
+starolaspa	s t ə ɹ ə l ˈ a s p ə
 staroselye	s t ə ɹ ə s ˈ ɛ l j e ɪ
 staroye	s t ˈ a ɹ ə j ə
 starven	s t ˈ ɑ ɹ v ə n
@@ -32515,6 +32837,7 @@ steaven	s t ˈ ɛ v ə n
 steek	s t ˈ i k
 steelie	s t ˈ i l i
 steely-eyed	s t ˈ i l i a ɪ d
+steelyard	s t ˈ i l j ɚ d
 steens	s t ˈ i n z
 steepen	s t ˈ i p ə n
 steepy	s t ˈ i p i
@@ -32543,13 +32866,13 @@ steminist	s t ˈ ɛ m ə n ɪ s t
 stemmatics	s t ə m ˈ æ t ɪ k s
 stemware	s t ˈ ɛ m w ɛ ɚ
 stenandrium	s t ɛ n ˈ æ n d ɹ i ə m
+stendhalian	s t ɛ n d ˈ ɑ l i ə n
 stendo	s t ˈ ɛ n d o ʊ
 stengah	s t ˈ ɛ ŋ ɡ ə
 stenograph	s t ˈ ɛ n ə ɡ ɹ æ f
 stenography	s t ə n ˈ ɑ ɡ ɹ ə f i
 stenopaeic	s t ɛ n ə p ˈ i ɪ k
 stenoscript	s t ˈ ɛ n ə s k ɹ ɪ p t
-stenotype	s t ˈ ɛ n ə ʊ t a ɪ p
 stents	s t ˈ ɛ n t s
 stephanonian	s t ɛ f ə n ˈ o ʊ n i ə n
 stepmeal	s t ˈ ɛ p m i l
@@ -32906,6 +33229,7 @@ subnascent	s ʌ b n ˈ æ s ə n t
 subnect	s ʌ b n ˈ ɛ k t
 subnival	s ʌ b n ˈ a ɪ v ə l
 suboptimal	s ʌ b ˈ ɑ p t ɪ m ə l
+suborn	s ə b ˈ o ɹ n
 subpoenable	s ə p ˈ i n ə b ə l
 subpoenae	s ə p ˈ i n i
 subprime	s ˈ ʌ b p ɹ a ɪ m
@@ -33060,6 +33384,7 @@ summated	s ˈ ʌ m e ɪ t ɪ d
 summative	s ˈ ʌ m ə t ɪ v
 summerside	s ˈ ʌ m ɚ s a ɪ d
 summery	s ˈ ʌ m ə ɹ i
+sumpah	s ˈ u m
 sumption	s ˈ ʌ m p ʃ ə n
 sumptuaries	s ˈ ʌ m p t͡ʃ u ɛ ɹ i z
 sumptuary	s ˈ ʌ m p t͡ʃ u ɛ ɹ i
@@ -33127,6 +33452,7 @@ superflux	s ˈ u p ɚ f l ʌ k s
 superfood	s ˈ u p ɚ f u d
 supergargantuan	s u p ɚ ɡ ˈ ɑ ɹ ɡ ˈ æ n t͡ʃ u ə n
 supergrand	s u p ɚ ɡ ɹ ˈ æ n d
+supergrandmaster	s u p ɚ ɡ ɹ æ n d m ˈ æ s t ɚ
 supergun	s ˈ u p ɚ ɡ ʌ n
 superhabitable	s u p ɚ h ˈ æ b ɪ t ə b ə l
 superhead	s ˈ u p ɚ h ɛ d
@@ -33148,7 +33474,7 @@ supernumerary	s u p ɚ n j ˈ u m ə ɹ ɛ ɹ i
 superocean	s ˈ u p ɚ o ʊ ʃ ə n
 superoverwhelming	s u p ə ɹ o ʊ v ɚ h w ˈ ɛ l m ɪ ŋ
 superphenomenal	s u p ɚ f ə n ˈ ɑ m ə n ɑ n ə l
-superplural	s u p ɚ p l ˈ ʊ ə ɹ ə l
+superplural	p l ˈ ɚ
 superpose	s ˈ u p ɚ p o ʊ z
 superposition	s u p ɚ p ə z ˈ ɪ ʃ ə n
 superpresidential	s u p ɚ p ɹ ɛ z ɪ d ˈ ɛ n ʃ ə l
@@ -33156,7 +33482,7 @@ superprowess	s j u p ɚ p ɹ ˈ a ʊ ə s
 superquintessence	s u p ɚ k w ˈ ɪ n t ˈ ɛ s ə n s
 superquintessential	s u p ɚ k w ɪ n t ə s ˈ ɛ n ʃ ə l
 supersecretive	s u p ɚ s ˈ i k ɹ ɪ t ɪ v
-superself	s j u p ɚ s ɛ l f
+superself	s j u p ɚ s ˈ ɛ l f
 superseminate	s u p ɚ s ˈ ɛ m ɪ n e ɪ t
 supersenior	s ˈ u p ɚ s i n j ɚ
 supersensitivity	s u p ɚ s ɛ n s ə t ˈ ɪ v ə t i
@@ -33220,6 +33546,7 @@ surfatron	s ˈ ɚ f ə t ɹ ɑ n
 surfeiter	s ˈ ɚ f ɪ t ɚ
 surficial	s ɚ f ˈ ɪ ʃ ə l
 surgeoncy	s ˈ ɚ d͡ʒ ə n s i
+suri	s u ɹ i
 surinen	s ʊ ɹ ɪ n ˈ ɛ n
 surjective	s ɚ d͡ʒ ˈ ɛ k t ɪ v
 surmullet	s ɚ m ˈ ə l ə t
@@ -33283,6 +33610,7 @@ swannee	s w ˈ ɑ n i
 swaplet	s w ˈ ɑ p l ə t
 swarded	s w ˈ ɔ ɹ d ɪ d
 swarf	s w ˈ ɔ ɹ f
+swarga	s w ˈ ʌ ɹ ɡ ə
 swartzite	s w ˈ ɔ ɹ t s a ɪ t
 swarve	s w ˈ ɔ ɹ v
 swash	s w ˈ ɑ ʃ
@@ -33377,6 +33705,7 @@ sylvanshine	s ˈ ɪ l v ə n ʃ e ɪ n
 sylvian	s ˈ ɪ l v i ə n
 symaean	s a ɪ m ˈ i ə n
 symbiont	s ɪ m b ˈ a ɪ ɑ n t
+symbiote	s ˈ ɪ m b i ɔ ʊ t
 symblepharon	s ɪ m b l ˈ ɛ f ə ɹ ɑ n
 symbology	s ɪ m b ˈ ɑ l ə d͡ʒ i
 symboloid	s ˈ ɪ m b ə l ɔ ɪ d
@@ -33388,12 +33717,12 @@ sympathomimetic	s ɪ m p ə θ o ʊ m ɪ m ˈ ɛ t ɪ k
 symphysis	s ˈ ɪ m f ɪ s ɪ s
 symplectic	s ɪ m p l ˈ ɛ k t ɪ k
 symploce	s ˈ ɪ m p l o ʊ s i
+synaeresis	s ɪ n ˈ ɛ ɹ ɪ s ɪ s
 synaeretic	s ɪ n ɚ ˈ ɛ t ɪ k
 synaesthesia	s ɪ n ə s θ ˈ i ʒ ə
 synangium	s ɪ n ˈ æ n d͡ʒ i ə m
 synanthropic	s ɪ n ə n θ ɹ ˈ ɑ p ɪ k
 synapsis	s ɪ n ˈ æ p s ɪ s
-synaptonemal	s ɪ n æ p t ə ʊ n ˈ i m ə l
 synarchy	s ˈ ɪ n ɚ k i
 synastry	s ˈ ɪ n ə s t ɹ i
 synau	s ɪ n ˈ a ʊ
@@ -33496,9 +33825,11 @@ szi	s ˈ i
 szis	s ˈ i z
 szlachta	ʃ l ˈ æ x t a
 szollosi	s ə l ˈ ɑ s i
+szydłowiec	v j ˈ ɛ t s
 székely	s ˈ e ɪ k e ɪ
 sèvres	s ˈ ɛ v ɹ ə
 séance	s ˈ e ɪ ɑ n s
+södertälje	s ʌ d ɚ t ˈ ɛ l j ə
 słupsk	s w ˈ u p s k
 t'othersider	t ʌ ð ɚ s ˈ a ɪ d ɚ
 t'ward	t ˈ ɔ ɹ d
@@ -33507,6 +33838,7 @@ t-girl	t ˈ i ɡ ɚ l
 t-ray	t ˈ i ɹ e ɪ
 t-shirt	t ˈ i ʃ ɚ t
 ta'en	t ˈ e ɪ n
+tabard	t ˈ æ b ɚ d
 tabbies	t ˈ æ b i z
 tabes	t ˈ e ɪ b i z
 tabetic	t ə b ˈ ɛ t ɪ k
@@ -33567,6 +33899,7 @@ tagmata	t ˈ æ ɡ m ə t ə
 taguig	t æ ɡ ˈ ɪ ɡ
 tagus	t ˈ e ɪ ɡ ə s
 tahdig	t ˈ ɑ d i ɡ
+tahina	t ə
 tahitian	t ə h ˈ i ʃ ə n
 tahlequah	t ˈ æ l ə k w ɑ
 tai'an	t ˈ a ɪ ɑ n
@@ -33606,6 +33939,8 @@ takesies-backsies	t ˈ e ɪ k s i z b ˈ æ k s i z
 takhi	t ˈ æ k i
 takhtrawan	t ˈ ɑ k t ɹ ə w ɑ n
 takin'	t ˈ e ɪ k ɪ n
+takkanah	t ʌ k ˈ ɔ n ə
+talaria	t ə l ˈ ɛ ɹ i ə
 talarozole	t ə l ˈ æ ɹ ə z o ʊ l
 talas	t ɑ l ˈ ɑ s
 taler	t ˈ ɑ l ɚ
@@ -33623,6 +33958,7 @@ tallageable	t ˈ æ l ɪ d͡ʒ ə b ə l
 tallaght	t ˈ æ l ə
 talliable	t ˈ æ l i ə b ə l
 talliate	t ˈ æ l i e ɪ t
+tallinn	t ˈ æ l ɪ n
 tallit	t ɑ l ˈ i t
 tallywhacker	t ˈ æ l i h w æ k ɚ
 talmbout	t ˈ ɑ m b a ʊ t
@@ -33661,6 +33997,7 @@ tangambalanga	t æ ŋ ə m b ə l æ ŋ ə
 tanganyika	t æ ŋ ɡ ə n j ˈ i k ə
 tanged	t ˈ æ ŋ d
 tanghulu	t ɑ ŋ h ˈ u l u
+tangier	t ˈ æ ŋ i ɚ
 tanglish	t ˈ æ ŋ ɡ l ɪ ʃ
 tangram	t ˈ æ n ɡ ɹ æ m
 tangshan	t æ ŋ ʃ ˈ æ n
@@ -33718,10 +34055,11 @@ tarasivka	t ɚ ˈ a s i v k ə
 tarboard	t ˈ ɑ ɹ b ɚ d
 tarboosh	t ɑ ɹ b ˈ u ʃ
 tardigrade	t ˈ ɑ ɹ d ɪ ɡ ɹ e ɪ d
+tardily	t ɑ ɹ d ə l i
 tardis	t ˈ ɑ ɹ d ɪ s
 tards	t ˈ ɑ ɹ d z
 tardyon	t ˈ ɑ ɹ d i ɑ n
-tare	t ˈ ɛ ɚ
+tare	t ˈ i ə
 tarentine	t ˈ æ ɹ ə n t a ɪ n
 targe	t ˈ ɑ ɹ d͡ʒ
 targum	t ɑ ɹ ɡ ˈ u m
@@ -33732,9 +34070,10 @@ tarlac	t ˈ ɑ ɹ l æ k
 tarltonian	t ɑ ɹ l t ˈ o ʊ n i ə n
 tarn	t ˈ ɑ ɹ n
 tarnation	t ɑ ɹ n ˈ e ɪ ʃ ə n
-taroko	t ə ɹ o ʊ k o ʊ
+taroko	t ˈ ɑ
 tarotist	t ˈ æ ɹ ə t ɪ s t
 tarpan	t ˈ ɑ ɹ p ə n
+tarpaulin	t ɑ ɹ p ˈ ɔ l ɪ n
 tarradiddle	t ˈ æ ɹ ə d ɪ d ə l
 tarragon	t ˈ æ ɹ ə ɡ ɑ n
 tarrasque	t ɚ ˈ æ s k
@@ -33900,6 +34239,7 @@ teinture	t ˈ e ɪ n t͡ʃ ɚ
 tej	t ˈ ɛ d͡ʒ
 tejolote	t e ɪ h ə l ˈ o ʊ t e ɪ
 tejus	t ˈ i d͡ʒ ə s
+tekiah	t ˈ ɪ
 tela	t ˈ i l ə
 telangiectasia	t ɛ l æ n d͡ʒ i ɛ k t ˈ e ɪ ʒ ə
 telangiectatic	t ɛ l æ n d͡ʒ i ɛ k t ˈ æ t ɪ k
@@ -34070,7 +34410,6 @@ teriparatide	t ɛ ɹ ɪ p ˈ ɛ ɹ ə t a ɪ d
 termagant	t ˈ ɚ m ə ɡ ə n t
 terminative	t ˈ ɚ m ɪ n ə t ɪ v
 terminologist	t ɚ m ə n ˈ ɑ l ə d͡ʒ ɪ s t
-termitarium	t ɚ m ɪ t ˈ ɛ ə ɹ i ə m
 termless	t ˈ ɚ m l ɪ s
 ternary	t ˈ ɚ n ə ɹ i
 terne	t ˈ ɚ n
@@ -34080,9 +34419,11 @@ terp	t ˈ ɚ p
 terpenoid	t ˈ ɚ p ə n ɔ ɪ d
 terpsichore	t ɚ p s ˈ ɪ k ə ɹ i
 terpsichorean	t ɚ p s ɪ k ɚ ˈ i ə n
+terr	t ˈ ɛ ɹ
 terrapin	t ˈ ɛ ɹ ə p ɪ n
 terraqueous	t ɚ ˈ e ɪ k w i ə s
 terrarium	t ɚ ˈ ɛ ɹ i ə m
+terrazzo	t ˈ ɛ
 terrenal	t ɛ ɹ ˈ i n ə l
 terrenceville	t ˈ ɛ ɹ ə n s v ɪ l
 terrene	t ɚ ˈ i n
@@ -34186,7 +34527,7 @@ textspeak	t ˈ ɛ k s t s p i k
 tfmr	t i ɛ f ɛ m ɑ ɹ
 tfmrs	t i ɛ f ɛ m ɑ ɹ z
 tgv	t i d͡ʒ i v i
-th'	ð
+th'	ð ə
 tha	ð ˈ a
 thaad	θ ˈ æ d
 thaana	t ˈ ɑ n ə
@@ -34297,6 +34638,7 @@ theosophic	θ i ə s ˈ ɑ f ɪ k
 theosophical	θ i ə s ˈ ɑ f ɪ k ə l
 theosophist	θ i ˈ ɑ s ə f ɪ s t
 theosophy	θ i ˈ ɑ s ə f i
+theotokos	θ e ɪ o ʊ t ˈ o ʊ k o ʊ s
 therapeutical	θ ɛ ɹ ə p j ˈ u t ɪ k ə l
 therapism	θ ˈ ɛ ɹ ə p ɪ z ə m
 therapize	θ ˈ ɛ ɹ ə p a ɪ z
@@ -34369,7 +34711,6 @@ thioperamide	θ a ɪ ə p ˈ ɛ ɹ ə m a ɪ d
 thiophenic	θ i o ʊ f ˈ ɛ n ɪ k
 thioridazine	θ a ɪ ɚ ˈ ɪ d ə z i n
 thiosulfate	θ a ɪ o ʊ s ˈ ʌ l f e ɪ t
-thiosulphate	θ a ɪ ə ʊ s ˈ ʌ l f e ɪ t
 thiourea	θ a ɪ o ʊ j ʊ ɹ ˈ i ə
 thira	θ ˈ ɪ ɹ ə
 thiram	θ ˈ a ɪ ɹ æ m
@@ -34535,12 +34876,14 @@ thyrohyoid	θ a ɪ ɹ o ʊ h ˈ a ɪ ɔ ɪ d
 thyrohyoidei	θ a ɪ ɹ o ʊ h a ɪ ˈ ɔ ɪ d i a ɪ
 thyrohyoideus	θ a ɪ ɹ o ʊ h a ɪ ˈ ɔ ɪ d i ə s
 thyroidal	θ a ɪ ɹ ˈ ɔ ɪ d ə l
+thyroxine	s ˈ ɪ n
 thyrsus	θ ˈ ɚ s ə s
 thyselves	ð a ɪ s ˈ ɛ l v z
 thysen	ð ɪ s ˈ ɛ n
 thô	ð ˈ o ʊ
 tiantongyuan	t j ɛ n t ʊ ŋ j u ˈ ɛ n
 tib	t ˈ ɪ b
+tiberius	t ɪ b ˈ ɛ ɹ i ʊ s
 tibetanization	t ɪ b ɛ t ə n a ɪ z ˈ e ɪ ʃ ə n
 tibetanize	t ɪ b ˈ ɛ t ə n a ɪ z
 tibetic	t ɪ b ˈ ɛ t ɪ k
@@ -34548,6 +34891,7 @@ tibial	t ˈ ɪ b i ə l
 tibiale	t ɪ b i ˈ e ɪ l i
 tibialia	t ɪ b i ˈ e ɪ l i ə
 tibicos	t ɪ b i k ˈ o ʊ s
+tical	t ˈ i k ə l
 ticarcillin	t a ɪ k ɑ ɹ s ˈ ɪ l ɪ n
 tich	t ˈ ɪ t͡ʃ
 tick-tock	t ˈ ɪ k t ɔ k
@@ -34716,6 +35060,7 @@ toadpole	t ˈ o ʊ d p o ʊ l
 toadstool	t ˈ o ʊ d s t u ə l
 toady	t ˈ o ʊ d i
 toadyism	t ˈ o ʊ d i ɪ z ə m
+toaq	t ˈ o a ŋ
 toastcrumb	t ˈ o ʊ s t k ɹ ʌ m
 toastcrumbs	t ˈ o ʊ s t k ɹ ʌ m z
 toasty	t ˈ o ʊ s t i
@@ -34754,6 +35099,7 @@ tokelauan	t o ʊ k ə l ˈ a ʊ ə n
 tokenize	t ˈ o ʊ k ə n a ɪ z
 tokenmaxx	t ˈ o ʊ k ə n m æ k s
 tokharian	t o ʊ k ˈ ɛ ɹ i ə n
+toki	t ˈ o ʊ k i
 tokiponido	t o ʊ k i p o ʊ n ˈ i d o ʊ
 tokiponist	t o ʊ k i p ˈ o ʊ n ɪ s t
 tokkaebi	t o ʊ k ˈ e ɪ b i
@@ -34811,6 +35157,7 @@ toothache	t ˈ u θ e ɪ k
 toothcomb	t ˈ u θ k o ʊ m
 toothsome	t ˈ u θ s ə m
 toper	t ˈ o ʊ p ɚ
+topgallant	t ə ɡ ˈ æ l ə n t
 toph	t ˈ o ʊ f
 tophet	t ˈ o ʊ f ɪ t
 topiarian	t o ʊ p i ˈ ɛ ɹ i ə n
@@ -34858,7 +35205,9 @@ tortosa	t ɔ ɹ t ˈ o ʊ s ə
 torturesome	t ˈ ɔ ɹ t͡ʃ ɚ s ə m
 tortury	t ˈ o ɹ t͡ʃ ə ɹ i
 toruffle	t ɚ ˈ ʌ f ə l
-torus	t o ʊ ɹ ə s
+torus	t ˈ ɔ ɹ ə s
+toruń	t ˈ o ʊ ɹ u n
+tos	t ˈ ɔ s
 tose	t ˈ o ʊ z
 tosec	t ˈ o ʊ s ɛ k
 totchos	t ˈ ɑ t͡ʃ o ʊ z
@@ -34956,6 +35305,7 @@ tralucent	t ɹ ə l ˈ u s ə n t
 trama	t ɹ ˈ e ɪ m ə
 tramadol	t ɹ ˈ æ m ə d ɔ l
 tramline	t ɹ ˈ æ m l a ɪ n
+tramontane	t ɹ ˈ æ m ə n t e ɪ n
 tramper	t ɹ ˈ æ m p ɚ
 trampish	t ɹ ˈ æ m p ɪ ʃ
 trampoose	t ɹ æ m p ˈ u z
@@ -35012,6 +35362,7 @@ translatable	t ɹ æ n z l ˈ e ɪ t ə b ə l
 translational	t ɹ æ n z l ˈ e ɪ ʃ ə n ə l
 translationally	t ɹ æ n z l ˈ e ɪ ʃ ə n ə l i
 translative	t ɹ æ n z l ˈ e ɪ t ɪ v
+translatrices	t ɹ æ n s l ˈ e ɪ t ɹ ɪ s i z
 translingual	t ɹ æ n z l ˈ ɪ ŋ ɡ w ə l
 transliterate	t ɹ æ n z l ˈ ɪ t ə ɹ e ɪ t
 transliterating	t ɹ æ n z l ˈ ɪ t ə ɹ e ɪ t ɪ ŋ
@@ -35031,6 +35382,7 @@ transnistria	t ɹ æ n z n ˈ ɪ s t ɹ i ə
 transparify	t ɹ ˈ æ n t s p ˈ æ ɹ ɪ f a ɪ
 transparisteel	t ɹ æ n s p ˈ ɛ ɹ ɪ s t i l
 transpeciate	t ɹ æ n s p ˈ i ʃ i e ɪ t
+transphonologization	ɹ ə
 transpond	t ɹ æ n s p ˈ ɑ n d
 transput	t ɹ ˈ æ n z p ʊ t
 transrhenane	t ɹ æ n z ɹ ˈ ɛ n e ɪ n
@@ -35125,6 +35477,7 @@ trepassey	t ɹ ə p ˈ æ s i
 trephine	t ɹ ɪ f ˈ a ɪ n
 trepid	t ɹ ˈ ɛ p ɪ d
 tressed	t ɹ ˈ ɛ s t
+tressure	t ɹ ˈ ɛ ʃ ɚ
 tressured	t ɹ ˈ ɛ ʃ ɚ d
 tressy	t ɹ ˈ ɛ s i
 trestolone	t ɹ ˈ ɛ s t ə l o ʊ n
@@ -35189,6 +35542,7 @@ trigeminus	t ɹ a ɪ d͡ʒ ˈ ɛ m ə n ə s
 triggerfish	t ɹ ˈ ɪ ɡ ɚ f ɪ ʃ
 triglyph	t ɹ ˈ a ɪ ɡ l ɪ f
 triglyphic	t ɹ a ɪ ɡ l ˈ ɪ f ɪ k
+trigon	t ɹ ˈ a ɪ ɡ ə n
 trigonometric	t ɹ ɪ ɡ ə n ə m ˈ ɛ t ɹ ɪ k
 trigraph	t ɹ ˈ a ɪ ɡ ɹ æ f
 trihexyphenidyl	t ɹ a ɪ h ɛ k s ɪ f ˈ ɛ n ɪ d ɪ l
@@ -35223,8 +35577,7 @@ trink	t ɹ ˈ ɪ ŋ k
 trinketry	t ɹ ˈ ɪ ŋ k ɪ t ɹ i
 trinnick	t ɹ ˈ ɪ n ɪ k
 triode	t ɹ ˈ a ɪ o ʊ d
-trioecious	t ɹ a ɪ ˈ i ʃ ɪ ə s
-triolet	t ɹ ˈ i ə ʊ l ɛ t
+triolet	t ɹ ˈ ʌ ɪ ə l ɛ t
 triomino	t ɹ a ɪ ˈ ɑ m ə n o ʊ
 trione	t ɹ ˈ a ɪ o ʊ n
 triose	t ɹ ˈ a ɪ o ʊ s
@@ -35273,6 +35626,7 @@ tritrophic	t ɹ a ɪ t ɹ ˈ o ʊ f ɪ k
 trittyes	t ɹ ˈ ɪ t i i z
 trittys	t ɹ ˈ ɪ t ɪ s
 triturated	t ɹ ˈ ɪ t j ʊ ɹ e ɪ t ɪ d
+triture	t ɹ ˈ ɪ t͡ʃ ɚ
 triumvir	t ɹ a ɪ ˈ ʌ m v ɚ
 triune	t ɹ ˈ a ɪ j u n
 trivalent	t ɹ a ɪ v ˈ e ɪ l ə n t
@@ -35509,6 +35863,7 @@ turbellaria	t ɚ b ə l ˈ ɛ ɹ i ə
 turbellarian	t ɚ b ə l ˈ ɛ ɹ i ə n
 turbofish	t ˈ ɚ b o ʊ f ɪ ʃ
 turd	t ˈ ɚ d
+turdetani	t ˈ ɚ
 turducken	t ɚ d ˈ ʌ k ə n
 tureen	t ɚ ˈ i n
 turfy	t ˈ ɚ f i
@@ -35516,6 +35871,7 @@ turgesce	t ɚ d͡ʒ ˈ ɛ s
 turia	t ˈ ʊ ɹ i ə
 turken	t ˈ ɚ k ɪ n
 turkestan	t ɚ k ɪ s t ˈ æ n
+turkiye	t ˈ u ɹ k i j ə
 turkle	t ˈ ɚ k ə l
 turkman	t ˈ ɚ k m ə n
 turkology	t ɚ k ˈ ɑ l ə d͡ʒ i
@@ -35699,6 +36055,7 @@ tyrones	t a ɪ ɹ ˈ o ʊ n z
 tyrosyl	t ˈ a ɪ ɹ ə s ɪ l
 tyrwhitt	t ˈ ɪ ɹ ɪ t
 tzakonian	t s ə k ˈ o ʊ n i ə n
+tzaraath	s
 tzatziki	t s ɑ t s ˈ i k i
 tzniut	t s n i j ˈ u t
 tzvi	t s v ˈ i
@@ -35890,6 +36247,7 @@ unassailability	ʌ n ə s e ɪ l ə b ˈ ɪ l ɪ t i
 unassailably	ʌ n ə s ˈ e ɪ l ə b l i
 unassignable	ʌ n ə s ˈ a ɪ n ə b ə l
 unassuageable	ʌ n ə s w ˈ e ɪ d͡ʒ ə b ə l
+unau	u n ˈ a ʊ
 unawareness	ʌ n ə w ˈ ɛ ɚ n ə s
 unbased	ʌ n b ˈ e ɪ s t
 unbeing	ʌ n b ˈ i ɪ ŋ
@@ -35947,8 +36305,10 @@ uncling	ˈ ʌ ŋ k ə l ɪ ŋ
 unclomb	ʌ n k l ˈ o ʊ m
 unclubbable	ə n k l ˈ ə b ə b ə l
 unclutch	ʌ n k l ˈ ʌ t͡ʃ
+uncoif	ʌ n k ˈ ɔ ɪ f
 uncome	ʌ n k ˈ ʌ m
 uncomplimentary	ʌ n k ɑ m p l ɪ m ˈ ɛ n t ə ɹ i
+unconscionability	ə t i
 unconstructive	ʌ n k ə n s t ɹ ˈ ʌ k t ɪ v
 uncontained	ʌ n k ə n t ˈ e ɪ n d
 unconventionality	ʌ n k ə n v ɛ n t͡ʃ ə n ˈ a l ə t i
@@ -36345,16 +36705,19 @@ urbex	ˈ ɚ b e k s
 urbicide	ˈ ɚ b ɪ s a ɪ d
 urbs	ˈ ɚ b z
 urdoxa	ˈ ʊ ɹ d ɑ k s ə
+urease	j ʊ ɹ ˈ i e ɪ z
 uresis	j ʊ ɹ ˈ i s ɪ s
 ureteroproctostomy	j ʊ ɹ i t ə ɹ o ʊ p ɹ ɑ k t ə s t ˈ ɑ m i
 urethral	j ʊ ɹ ˈ i θ ɹ ə l
 urethritis	j ʊ ɹ ə θ ɹ ˈ a ɪ t ɪ s
 uretic	j ʊ ɹ ˈ ɛ t ɪ k
 urgonian	ɚ ɡ ˈ o ʊ n i ə n
+urheimat	m ˈ æ t
 uricemia	j ʊ ɹ ɪ s ˈ i m i ə
 uriconian	j ʊ ɹ ɪ k ˈ o ʊ n i ə n
 urinal	j ˈ ʊ ɹ ɪ n ə l
 urinarium	j ʊ ɹ ɪ n ˈ ɛ ɹ i ə m
+urinator	t ˈ ɚ
 urolagnia	j ʊ ɹ o ʊ l ˈ æ ɡ n i ə
 urophilia	j ʊ ɹ ɑ f ˈ ɪ l i ə
 ursid	ˈ ɚ s ɪ d
@@ -36418,6 +36781,7 @@ ustyluh	ˈ u s t ɪ l u h
 usucapion	j u z j ʊ k ˈ e ɪ p i ə n
 usufruct	j ˈ u z ə f ɹ ə k t
 usufruction	j u z ə f ɹ ˈ ʌ k ʃ ə n
+usufructuary	t j ˈ ʊ
 usun	ˈ ʌ s ə n
 usurarious	j u ʒ ɚ ˈ ɛ ɹ i ə s
 usurer	j ˈ u ʒ ə ɹ ɚ
@@ -36457,6 +36821,7 @@ uwuification	ˈ u w u ɪ f ɪ k ˈ e ɪ ʃ ə n
 uxorial	ʌ k s ˈ ɔ ɹ i ə l
 uxorious	ʌ k s ˈ ɔ ɹ i ə s
 uyghur	w ˈ i ɡ ʊ ɹ
+uyghuristan	ˈ u ɪ
 uzh	ˈ u ʒ
 uzhe	j ˈ u ʒ
 va-jay-jay	v ə d͡ʒ ˈ e ɪ d͡ʒ e ɪ
@@ -36473,6 +36838,7 @@ vaccary	v ˈ æ k ə ɹ i
 vacher	v æ ʃ ˈ e ɪ
 vachery	v ˈ æ ʃ ə ɹ i
 vacillant	v ˈ æ s ɪ l ə n t
+vacist	v ˈ æ k ɪ s t
 vacs	v ˈ æ k s
 vacua	v ˈ æ k j u ə
 vacuousness	v ˈ æ k j u ə s n ə s
@@ -36598,8 +36964,6 @@ vasculitis	v æ s k j ʊ l ˈ a ɪ t ɪ s
 vasectomize	v ə s ˈ ɛ k t ə m a ɪ z
 vasiukivka	v ə s j ˈ u k ɪ v k ə
 vasmer	v ˈ æ z m ɚ
-vasodilation	v æ s ə ʊ d a ɪ l ˈ e ɪ ʃ ə n
-vasoplegia	v e ɪ z ə ʊ p l ˈ i d͡ʒ i ə
 vasopressin	v e ɪ z o ʊ p ɹ ˈ ɛ s ɪ n
 vasotonic	v e ɪ z o ʊ t ˈ ɑ n ɪ k
 vassalage	v ˈ æ s ə l ɪ d͡ʒ
@@ -36702,9 +37066,12 @@ verbarium	v ɚ b ˈ ɛ ɹ i ə m
 verbenarius	v ɚ b ə n ˈ ɛ ɹ i ə s
 verbose	v ɚ b ˈ o ʊ s
 verbosity	v ɚ b ˈ ɑ s ə t i
+verdanagate	d ˈ æ
 verdigris	v ˈ ɚ d ə ɡ ɹ i s
 verdure	v ˈ ɚ d͡ʒ ɚ
 verenchanka	v ɛ ɹ ɛ n t͡ʃ ˈ a n k ə
+verfremdungseffekt	f ɛ ɹ f ɹ ˈ ɛ m d ʊ ŋ s ɛ f ɛ k t
+verfremdungseffekte	f ɛ ɹ f ɹ ˈ ɛ m d ʊ ŋ s ɛ f ɛ k t ə
 verger	v ˈ ɚ d͡ʒ ɚ
 vergescu	v ˈ ɚ d͡ʒ ɛ s k j u
 veridical	v ɚ ˈ ɪ d ɪ k ə l
@@ -37024,6 +37391,7 @@ volitionally	v ə l ˈ ɪ ʃ ə n ə l i
 volitive	v ˈ ɑ l ə t ɪ v
 volkhv	v ˈ o ʊ l x ə v
 volodymyr	v ə l ə d ˈ i m i ɚ
+volsci	s ˈ i
 voltaic	v ɑ l t ˈ e ɪ ɪ k
 voltairean	v ɑ l t ˈ ɛ ɹ i ə n
 voltmeter	v ˈ o ʊ l t m i t ɚ
@@ -37097,7 +37465,7 @@ vègre	v ˈ ɛ ɡ ɹ
 völva	v ˈ ɑ l v ə
 vṛddhi	v ɹ ˈ ɪ d i
 vṛddhied	v ɹ ˈ ɪ d i d
-waa	w ˈ æ
+wa'n't	w ə n t
 waaihoek	v ˈ a ɪ h ʊ k
 wabana	w ə b ˈ æ n ə
 wabbit	w ˈ æ b ɪ t
@@ -37152,9 +37520,11 @@ waling	w ˈ e ɪ l ɪ ŋ
 walk-up	w ˈ ɔ k ʌ p
 walkie-talkie	w ɔ k i t ˈ ɔ k i
 wallago	w ˈ ɑ l ə ɡ o ʊ
+wallah	w ə l l ə
 wallaroo	w ɑ l ɚ ˈ u
 wallonia	w ɑ l ˈ o ʊ n i ə
 wallonian	w ɑ l ˈ o ʊ n i ə n
+walm	w ˈ ɑ m
 waltair	w ˈ ɔ l t ɛ ɚ
 waltonian	w ɔ l t ˈ o ʊ n i ə n
 waly	w ˈ e ɪ l i
@@ -37174,6 +37544,7 @@ wanderwort	w ˈ ɑ n d ɚ w ɚ t
 wanderwörter	w ˈ ɑ n d ɚ w ɚ t ɚ
 wandle	w ˈ æ n d ə l
 wangan	w ˈ ɑ ŋ ˈ æ n
+wangchuck	w ˈ æ ŋ t͡ʃ ʌ k
 wanghee	w ˈ e ɪ ŋ h i
 wangst	w ˈ æ ŋ k s t
 wangus	w ˈ æ ŋ ɡ ə s
@@ -37206,6 +37577,7 @@ warly	w ˈ ɔ ɹ l i
 warpy	w ˈ o ɹ p i
 warrah	w ɑ ɹ ˈ ɑ
 warrantee	w ɔ ɹ ə n t ˈ i
+warray	w ɚ ˈ e ɪ
 warrener	w ˈ ɔ ɹ ə n ɚ
 warringtonian	w ɔ ɹ ɪ ŋ t ˈ o ʊ n i ə n
 warsie	w ˈ ɔ ɹ z i
@@ -37249,6 +37621,7 @@ wattpadder	w ˈ ɑ t p æ d ɚ
 wav	w ˈ æ v
 wavefunction	w ˈ e ɪ v f ʌ ŋ k ʃ ə n
 wavicle	w ˈ e ɪ v ɪ k ə l
+waw	w ˈ a ʊ
 wawa	w ˈ a w a
 waxahachie	w ɑ k s ə h ˈ æ t͡ʃ i
 waxbill	w ˈ æ k s b ɪ l
@@ -37364,6 +37737,7 @@ welly	w ˈ ɛ l i
 welshman	w ˈ ɛ l ʃ m ə n
 welshmen	w ˈ ɛ l ʃ m ɛ n
 welshpool	w ɛ l ʃ p ˈ u l
+weltanschauung	ˈ æ n
 weltschmerz	v ˈ ɛ l t͡ʃ m ɚ t s
 welwick	w ˈ ɛ l ɪ k
 welwood	w ˈ ɛ l w ʊ d
@@ -37391,6 +37765,7 @@ weself	w i s ˈ ɛ l f
 weskit	w ˈ ɛ s k ə t
 west-southwest	w ɛ s t s a ʊ θ w ˈ ɛ s t
 westaboo	w ˈ ɛ s t ə b u
+westbourne	w ˈ e s t b o ʊ ɹ n
 westmount	w ˈ ɛ s t m a ʊ n t
 westoid	w ˈ ɛ s t ɔ ɪ d
 westphalian	w ɛ s t f ˈ e ɪ l j ə n
@@ -37420,6 +37795,7 @@ whacked-out	w æ k t ˈ a ʊ t
 whackjob	h w ˈ æ k d͡ʒ ɑ b
 whadda	w ˈ ʌ d ə
 whaddaya	w ˈ ʌ d ə j ə
+whakapapa	f a k a p ˈ a p a
 whaleless	w ˈ e ɪ l l ə s
 whallah	w ɑ l ˈ ɑ
 whammo	w ˈ æ m o ʊ
@@ -37429,6 +37805,7 @@ wharfinger	w ˈ ɔ ɹ f ɪ n d͡ʒ ɚ
 whartonian	w ɔ ɹ t ˈ o ʊ n i ə n
 wharve	w ˈ o ɹ v
 whasian	h w ˈ e ɪ ʒ ə n
+whataboutery	w ˈ ʌ t
 whataboutism	w ə t ə b ˈ a ʊ t ɪ z ə m
 whatcha	w ˈ ʌ t͡ʃ ə
 whatchamacallher	w ˈ ʌ t͡ʃ ə m ə k ɔ l ɚ
@@ -37437,6 +37814,7 @@ whatchamacallit	w ˈ ʌ t͡ʃ ə m ə k ɔ l ɪ t
 whatev	w ʌ t ˈ ɛ v
 whateversexual	w ʌ t ɛ v ɚ s ˈ ɛ k ʃ u ə l
 whatevs	w ˈ ʌ t ɛ v z
+whatten	w ɑ t ə n
 whatth	w ˈ ʌ t θ
 wheal	w ˈ i l
 wheatlage	h w ˈ i t l ɪ d͡ʒ
@@ -37801,6 +38179,7 @@ wonderfool	w ˈ ʌ n d ɚ f ʊ l
 wondersome	w ˈ ʌ n d ɚ s ə m
 wone	w ˈ o ʊ n
 wonky	w ˈ ɑ ŋ k i
+wonsan	w ʌ n s ˈ ɑ n
 wonted	w ˈ ɔ n t ɪ d
 wonton	w ˈ ɑ n t ɑ n
 wonts	w ˈ ʌ n t s
@@ -37857,7 +38236,6 @@ workwear	w ˈ ɚ k w ɛ ɹ
 worky	w ˈ ɚ k i
 workyard	w ˈ ɚ k j ɑ ɹ d
 world-famous	w ɚ l d f ˈ e ɪ m ə s
-world-weary	w ˈ ɚ l d w ɪ ə ɹ i
 worldward	w ˈ ɚ l d w ɚ d
 worldwards	w ˈ ɚ l d w ɚ d z
 worli	w ˈ ɚ l i
@@ -37962,6 +38340,7 @@ wumao	w ˈ u m a ʊ
 wumpus	w ˈ ʌ m p ə s
 wunch	w ˈ ʌ n t͡ʃ
 wunderkammer	v ˈ ʊ n d ɚ k ɑ m ɚ
+wunderkinder	w ˈ ʌ n d ɚ k ɪ n d ɚ
 wung	w ˈ ʌ ŋ
 wunkus	w ˈ ʌ ŋ k ə s
 wurley	w ˈ ɚ l i
@@ -37994,6 +38373,7 @@ wyndford	w ˈ a ɪ n d f ə d
 wyngz	w ˈ ɪ ŋ z
 wyomissing	w a ɪ ə m ˈ ɪ s ɪ ŋ
 wypipo	w ˈ a ɪ p i p o ʊ
+wyrd	w ˈ ɚ d
 wyrilda	w ɪ ɹ ˈ ɪ l d ə
 wyrmling	w ˈ ɚ m l ɪ ŋ
 wysiwyg	w ˈ ɪ z i w ɪ ɡ
@@ -38040,6 +38420,7 @@ xenarthran	z ə n ˈ ɑ ɹ θ ɹ ə n
 xenarthrous	z ə n ˈ ɑ ɹ θ ɹ ə s
 xenelasia	z ɛ n i l ə s ˈ i ə
 xenelasy	z ɛ n ˈ i l ə s i
+xenial	z ˈ i n j ə l
 xenic	z ˈ ɛ n ɪ k
 xeniid	z ˈ i n i ɪ d
 xennial	z ˈ ɛ n i ə l
@@ -38050,6 +38431,7 @@ xenocytology	z ɛ n ə s a ɪ t ˈ ɑ l ə d͡ʒ i
 xenodochial	z ɛ n ə d ˈ o ʊ k i ə l
 xenodochium	z ɛ n o ʊ d ˈ o ʊ k i ə m
 xenoencyclopedia	z ɛ n ə ɪ n s a ɪ k l ə p ˈ i d i ə
+xenoengineering	z ɛ n ə
 xenoethics	z ɛ n ə ˈ ɛ θ ɪ k s
 xenofiction	z ɛ n ə f ɪ k ʃ ə n
 xenogender	z i n o ʊ d͡ʒ ˈ ɛ n d ɚ
@@ -38134,7 +38516,7 @@ xuixo	ʃ ˈ u ʃ o ʊ
 xul	z ˈ u l
 xun	ʃ ˈ u n
 xvideo	ɛ k s v ˈ ɪ d i o ʊ
-xxx	ɛ k s ɛ k s ɛ k s
+xxx	t ɹ ˈ ɪ p ə l ˈ ɛ k s
 xxxx	ɛ k s ɛ k s ɛ k s ˈ ɛ k s
 xyla	z ˈ a ɪ l ə
 xylarium	z a ɪ l ˈ ɛ ɹ i ə m
@@ -38166,6 +38548,7 @@ y'all're	j ɔ l ɚ
 y'all's	j ˈ ɔ l z
 y'all've	j ˈ ɔ l v
 y'ave	j ˈ æ v
+y'ere	j ɚ
 y'hear	j ə h ˈ ɪ ɹ
 y'knew	j ə n ˈ u
 y'see	j ə s ˈ i
@@ -38190,6 +38573,7 @@ yakitori	j æ k ɪ t ˈ ɔ ə ɹ i
 yakky	j ˈ æ k i
 yaks	j ˈ æ k s
 yakut	j ə k ˈ u t
+yakutia	j ə k ˈ u ʃ i ə
 yakuza	j ˈ æ k u z ə
 yaller	j ˈ æ l ɚ
 yamboo	j æ m b ˈ u
@@ -38247,6 +38631,7 @@ yary	j ˈ ɛ ɚ i
 yashmak	j ˈ æ ʃ m æ k
 yasht	j ˈ æ ʃ t
 yasmeen	j ˈ æ z m i n
+yassify	j ˈ æ s
 yataghan	j ˈ æ t ə ɡ æ n
 yate	j ˈ e ɪ t
 yateley	j ˈ e ɪ t l i
@@ -38254,6 +38639,7 @@ yatt	j ˈ æ t
 yatta	j ɑ t ˈ ɑ
 yavoriv	j ˈ a v ɔ ɹ i v
 yawa	j ˈ ɑ w ə
+yawk	j ˈ ɔ k
 yawl	j ˈ ɔ l
 yawp	j ˈ ɔ p
 yayo	j ˈ e ɪ o ʊ
@@ -38266,7 +38652,7 @@ ye'll	j ə l
 yea-sayer	j ˈ e ɪ s e ɪ ɚ
 yeading	j ˈ ɛ d ɪ ŋ
 yean	j ˈ i n
-year-old	j i ɹ o ʊ l d
+year-old	j ˈ ɚ o ʊ l d
 yearningly	j ˈ ɚ n ɪ ŋ l i
 yeasty	j ˈ i s t i
 yech	j ˈ ɛ x
@@ -38409,6 +38795,7 @@ ypresian	i p ɹ ˈ ɛ z i ə n
 yreka	w a ɪ ɹ ˈ i k ə
 yrneh	ˈ ɚ n i
 ys	w ˈ a ɪ z
+yser	ˈ a ɪ z ɚ
 yslain	ɪ s l ˈ e ɪ n
 yt	w ˈ a ɪ t
 ythede	ɪ θ ˈ i d
@@ -38438,6 +38825,7 @@ yurtlike	j ˈ ɚ t l a ɪ k
 yus	j ˈ ʊ s
 yutz	j ˈ ʌ t s
 yuulngu	j ˈ u l ŋ ʊ
+yuzhong	j u d͡ʒ ˈ ʊ ŋ
 yuzu	j ˈ u z u
 ywam	w ˈ a ɪ w æ m
 ywriten	ɪ ɹ ˈ ɪ t ə n
@@ -38447,6 +38835,7 @@ za	z ˈ i
 zaatar	z ˈ ɑ t ɑ ɹ
 zabaglione	z ɑ b ə l j ˈ o ʊ n i
 zabra	z ˈ ɑ b ɹ ə
+zabuton	z ˈ ɑ b ʊ t ɑ n
 zac	z ˈ æ k
 zaddick	z æ d ɪ k
 zaddy	z ˈ æ d i
@@ -38492,6 +38881,7 @@ zampone	z æ m p ˈ o ʊ n i
 zamrock	z ˈ æ m ɹ ɑ k
 zamzawed	z ˈ æ m z ɔ d
 zamzummim	z ˈ a m z ʌ m m ɪ m
+zanda	z ˈ ɑ n d ə
 zang-fu	z ˈ æ ŋ f ˈ u
 zangguy	z ˈ ɑ ŋ ɡ u i
 zangi	z ˈ æ ŋ ɡ i
@@ -38511,6 +38901,8 @@ zanzhi	z æ n d͡ʒ ˈ i
 zaozhuang	z a ʊ ʒ w ˈ a ŋ
 zapateado	s ɑ p ə t e ɪ ˈ ɑ d o ʊ
 zapateo	z ɑ p ə t ˈ e ɪ o ʊ
+zaporizhia	z æ p ɚ ˈ i ʒ ə
+zaporizhzhia	ɹ ˈ i ʒ ə
 zapote	z ə p ˈ o ʊ t e ɪ
 zapotilla	z æ p ə t ˈ ɪ l ə
 zappily	z ˈ æ p ɪ l i
@@ -38532,7 +38924,9 @@ zatsudan	z ˈ æ t s u d æ n
 zavijava	z æ v ɪ d͡ʒ ˈ æ v ə
 zax	z ˈ æ k s
 zayat	z ˈ a ɪ ə t
+zayin	z ˈ a ɪ ɪ n
 zayn	z ˈ a ɪ n
+zayum	z ˈ e ə j ə m
 zaza	z ˈ ɑ z ɑ
 zazzy	z ˈ æ z i
 zdf	z i d i ɛ f
@@ -38641,6 +39035,7 @@ zhongyang	d͡ʒ ɔ ŋ j ˈ æ ŋ
 zhongyuan	t͡ʃ ˈ ɔ ŋ j æ n
 zhoug	z ˈ u ɡ
 zhuang	t͡ʃ w ˈ ɑ ŋ
+zhuangyuan	ˈ ɛ n
 zhuangzian	d͡ʒ w ˈ ɑ ŋ d z i ɪ n
 zhuxi	d͡ʒ u ʃ ˈ i
 zhuyin	t͡ʃ u ˈ ɪ n
@@ -38655,6 +39050,7 @@ zidonian	z a ɪ d ˈ o ʊ n i ə n
 zidovudine	z ɪ d ˈ o ʊ v j ə d i n
 zigeuner	z ɪ ɡ ɔ ɪ n ɚ
 ziggy	z ˈ ɪ ɡ i
+zigong	d z ɪ ɡ ˈ ʊ ŋ
 zigui	d z ɪ ɡ w ˈ e ɪ
 ziguinchor	z ˈ i ɡ ɛ n ʃ o ɹ
 zikr	z ˈ i k ɹ
@@ -38695,6 +39091,7 @@ zittern	z ˈ ɪ t ɚ n
 zitting	z ˈ ɪ t ɪ ŋ
 ziz	z ˈ ɪ z
 zizania	z ɪ z ˈ e ɪ n i ə
+zizhong	d z ɪ d͡ʒ ˈ ʊ ŋ
 zizhou	d z ɪ d͡ʒ ˈ o ʊ
 zizz	z ˈ ɪ z
 zmiivka	z m i j ˈ i v k ə
@@ -38755,10 +39152,14 @@ zoomies	z ˈ u m i z
 zoomorphic	z o ʊ ə m ˈ ɔ ɹ f ɪ k
 zoomy	z ˈ u m i
 zoonoses	z o ʊ ə n ˈ o ʊ s i z
+zoonosis	z o ʊ ə n ˈ o ʊ s ɪ s
 zoonotic	z o ʊ ə n ˈ ɑ t ɪ k
 zoonym	z ˈ o ʊ ə n ɪ m
 zoop	z ˈ u p
+zoophagic	z u ə f ˈ e ɪ d͡ʒ ɪ k
+zoophile	z ˈ u ə f a ɪ l
 zoophilia	z ˈ o ʊ ə f i l i ə
+zoophilic	z u ə f ˈ ɪ l ɪ k
 zooplankton	z o ʊ ə p l ˈ æ ŋ k t ə n
 zooplasty	z ˈ o ʊ ə p l æ s t i
 zoosperm	z ˈ o ʊ ə s p ɚ m
@@ -38768,6 +39169,7 @@ zootomy	z o ʊ ˈ ɑ t ə m i
 zoozoo	z ˈ u z u
 zoozve	z ˈ u z v i
 zoque	s ˈ o ʊ k e ɪ
+zori	z ˈ o ə ɹ i
 zoroastrian	z o ʊ ɹ o ʊ ˈ æ s t ɹ i ə n
 zoroastrianism	z o ʊ ɹ o ʊ ˈ æ s t ɹ i ə n ɪ z ə m
 zoroastric	z ɔ ɹ o ʊ ˈ æ s t ə ɹ ɪ k
@@ -38827,10 +39229,8 @@ zygomaticofacial	z a ɪ ɡ ə m æ t ɪ k o ʊ f ˈ e ɪ ʃ ə l
 zygomaticotemporal	z a ɪ ɡ ə m æ t ɪ k o ʊ t ˈ ɛ m p ə ɹ ə l
 zygomaticus	z a ɪ ɡ ə m ˈ æ t ə k ə s
 zygon	z ˈ a ɪ ɡ ɑ n
-zygophyte	z ˈ a ɪ ɡ ə ʊ f a ɪ t
 zyme	z ˈ a ɪ m
 zymology	z a ɪ m ˈ ɑ l ə d͡ʒ i
-zymophyte	z ˈ a ɪ m ə ʊ f a ɪ t
 zymurgy	z ˈ a ɪ m ɚ d͡ʒ i
 zyn	z ˈ ɪ n
 zythology	z a ɪ θ ˈ ɑ l ə d͡ʒ i
@@ -38851,6 +39251,7 @@ zzzs	z ˈ i z
 éclair	ɪ k l ˈ ɛ ɹ
 éclairs	ɪ k l ˈ ɛ ɹ z
 écorché	e ɪ k o ɹ ʃ ˈ e ɪ
+élan	e ɪ l ˈ æ n
 émigré	ˈ ɛ m ɪ ɡ ɹ e ɪ
 étape	e ɪ t ˈ æ p
 étatisme	ɛ t ˈ ɑ t ɪ z m
@@ -38870,6 +39271,7 @@ zzzs	z ˈ i z
 łęczyca	w ɛ n t͡ʃ ˈ ɪ t s ə
 œ	ˈ i
 řeřišný	ɹ ˈ ɛ ɹ ɪ ʃ n i
+świętochłowice	ʃ f j ˈ ɛ n
 šiauliai	ʃ a ʊ l ˈ e ɪ
 ǀxam	k ˈ ɑ m
 ǁxegwi	k ɛ ɡ w i

@@ -544,7 +544,7 @@
     "python3 scripts/merge_sources.py eng-UK --staging staging"
    ],
    "reproduced": true,
-   "words": 79340
+   "words": 79749
   },
   "eng-US": {
    "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",
@@ -553,7 +553,7 @@
     "python3 scripts/merge_sources.py eng-US --staging staging"
    ],
    "reproduced": true,
-   "words": 163266
+   "words": 163668
   },
   "eng-ZA": {
    "how": "scripts/build_english_accents.py from kaikki's English dump (runs-onboard/dumps/English.jsonl, sha256 in the script), which writes kaikki.tsv and any *.in-kaikki.tsv, then the merge",

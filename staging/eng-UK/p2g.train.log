@@ -1,16 +1,16 @@
-lexicon: 79340 entries
-split: 75373 train / 3967 holdout
-inventories: 1312 grapheme segments, 1470 phone segments
-em iter 1: 2416 distinct pairs
-em iter 2: 1347 distinct pairs
-em iter 3: 1020 distinct pairs
-em iter 4: 929 distinct pairs
-em iter 5: 883 distinct pairs
-em iter 6: 851 distinct pairs
-em iter 7: 839 distinct pairs
-em iter 8: 825 distinct pairs
-joint tokens: 827
-ngram entries: 960103
-states: 699881, arcs: 960103 (+699880 backoff)
-wrote /home/willwade/GitHub/AACTools/voicegarden-lexicons/staging/eng-UK/wf-p2g.fst (34965334 bytes) in 21.8s
-eval (p2g): exact 5.8%, CER 61.0%, coverage 99.9%
+lexicon: 79749 entries
+split: 75762 train / 3987 holdout
+inventories: 1306 grapheme segments, 1478 phone segments
+em iter 1: 2454 distinct pairs
+em iter 2: 1386 distinct pairs
+em iter 3: 1059 distinct pairs
+em iter 4: 962 distinct pairs
+em iter 5: 917 distinct pairs
+em iter 6: 883 distinct pairs
+em iter 7: 871 distinct pairs
+em iter 8: 854 distinct pairs
+joint tokens: 856
+ngram entries: 965627
+states: 704113, arcs: 965627 (+704112 backoff)
+wrote /home/willwade/GitHub/AACTools/voicegarden-lexicons/staging/eng-UK/wf-p2g.fst (35172700 bytes) in 18.1s
+eval (p2g): exact 6.3%, CER 61.3%, coverage 100.0%

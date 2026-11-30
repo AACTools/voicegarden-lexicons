@@ -14,8 +14,8 @@ labels for that accent, in one notation, with stress.
 
 | tag | accent | words | with a stress mark | symbols | where the rows come from |
 |---|---|---|---|---|---|
-| `eng-US` | General American | 163,266 | 99.5% | 41 | gruut 124,384; Wiktionary's US-labelled IPA 17,221; unlabelled American 20,948; 713 without a mark |
-| `eng-UK` | British (RP) | 79,340 | 98.8% | 45 | UK-labelled IPA 37,018; unlabelled British 41,149; stress carried over from the American row 256; old WikiPron rows 851; 868 without a mark |
+| `eng-US` | General American | 163,668 | 99.5% | 41 | gruut 124,384; Wiktionary's US-labelled IPA 17,275; unlabelled American 21,311; 698 without a mark |
+| `eng-UK` | British (RP) | 79,749 | 98.9% | 44 | UK-labelled IPA 37,164; unlabelled British 41,518; stress carried over from the American row 214; old WikiPron rows 720; 819 without a mark |
 | `eng-AU` | Australian | 5,507 | 98.6% | 71 | Wiktionary's Australia-labelled IPA |
 | `eng-NZ` | New Zealand | 3,776 | 97.6% | 71 | New Zealand-labelled IPA |
 | `eng-CA` | Canadian | 4,791 | 98.8% | 60 | Canada-labelled IPA |
@@ -68,7 +68,7 @@ holdout (Phonetisaurus, the same trainer as every other language):
 | gruut's rows alone, new notation | 63.9% | 10.0% |
 | gruut's rows alone, old notation | 63.2% | 9.0% |
 | Wiktionary's American rows alone (57,053) | 40.5% | 6.2% |
-| the whole US lexicon, gruut first | 55.0% | 5.9% |
+| the whole US lexicon, gruut first | 56.6% | 7.5% |
 | the whole US lexicon, Wiktionary first | 53.4% | 5.5% |
 | the old `eng` (gruut + the corrupt fill) | 50.2% | 5.9% |
 
@@ -99,7 +99,11 @@ A form noted as strong or stressed comes first, so that a function word
 keeps its citation form (*you* is *j ˈ u*, not *j ə*); an article keeps
 its weak one (*the* is *ð ə*). The name of a letter and a range of
 pronunciations (*[bæθ~bɛəθ]*) are never taken. Combining forms
-(*-ism*, *ecto-*) are not words.
+(*-ism*, *ecto-*) are not words. Every form of an entry is tried until one
+reads cleanly: *sale* is first given as /seːl/, which is no English
+phoneme, and then as /seɪl/. Wiktionary labels a British pronunciation
+*England* or *Southern-England* in some entries (*card*, *become*); those
+count as British.
 
 ## Notation decides an unlabelled pronunciation
 
@@ -113,11 +117,14 @@ notation:
   none after it.
 - a form with signs of both is left out; with none it belongs to both.
 
-On the labelled entries the test contradicts the label in 1.4% of the
-US-labelled (782 of 56,415) and 0.3% of the UK-labelled (168 of
-57,391): editors' slips, a US form written with *ɒ*. A labelled form
+On the labelled entries the test contradicts the label in 2.1% of the
+US-labelled (1,186 of 56,415) and 0.2% of the UK-labelled (109 of
+57,462): editors' slips, a US form written with *ɒ*. A labelled form
 written in the other accent's vowels is passed over for the same reason,
-and the word takes its next source.
+and the word takes its next source. An *r* after a vowel is not held
+against a labelled form, since RP is written with a linking *r* and now
+and then with a rhotic one (*spɜːɹsən*); an optional *schwa* after an *r*
+(*bæɹ(ə)l*) and an optional *r* (*kɑː(ɹ)*) are no sign at all.
 
 ## One notation
 
@@ -166,16 +173,16 @@ and the word takes its next source.
 
 ## What it costs
 
-- **7,793 words left the US lexicon, 3,794 the British one; 2,426 and
-  3,794 came in.** Nearly all of those that left had only a pronunciation
-  in the other accent's notation (6,045 of the US losses, 3,605 of the
+- **7,421 words left the US lexicon, 3,491 the British one; 2,456 and
+  3,900 came in.** Nearly all of those that left had only a pronunciation
+  in the other accent's notation (6,217 of the US losses, 3,305 of the
   British), so the old lexicons had been carrying another accent's rows.
   Some are ordinary words: Wiktionary has no RP form for *abortion* or
   *aborted*, and none at all for *colour* or *theatre* (their entries hold
   an audio recording and nothing else). The British ones are listed with
   the reason in `staging/eng-UK/without-a-row.txt`: a to-do list for
   Wiktionary, and the way to find more words for the British lexicon.
-- **713 American and 868 British rows have several syllables and no stress
+- **698 American and 819 British rows have several syllables and no stress
   mark.** Wiktionary gives them none and there is no American row to carry
   one from.
 - **The accents are small and their guessers weak.** The holdout guesser
@@ -193,6 +200,40 @@ and the word takes its next source.
 - **No model has been trained on these lexicons yet.** The ByT5 run that
   does is the next one, and English is to be reported by accent and by
   source, on the words of the fixed test split.
+
+## The frequent words, and three faults fixed the same day
+
+Measured against English word frequencies (wordfreq), the American lexicon
+covers nearly all ordinary vocabulary; the British one does not:
+
+| most frequent words | American | British |
+|---|---|---|
+| 2,000 | 99.8% | 98.7% |
+| 5,000 | 99.5% | 95.0% |
+| 10,000 | 98.7% | 88.5% |
+| 20,000 | 97.4% | 78.2% |
+| 50,000 | 90.8% | 58.5% |
+
+Of the 4,266 of the 20,000 most frequent words that the British lexicon
+lacks, 2,952 are inflections (*levels*, *announced*, *families*), for which
+Wiktionary gives an audio clip and no IPA; 3,785 have only an American
+pronunciation recorded, many of them the same in both accents (*account*,
+*shuttle*); 456 are abbreviations (*http*, *ceo*) that CMUdict has.
+
+Three faults in the first build made this worse, and were fixed the same
+day: the rules gave up on a word after its first form failed, a British
+form was passed over when an optional *schwa* followed its *r*, and the
+labels *England* and *Southern-England* were not taken. That brought 413
+British words in (409 net) and 402 American.
+
+What remains is the models' to fill until they are measured on it. For the
+lookup bundles it can be backfilled where two independent methods agree:
+espeak-ng's RP voice and the accent conversion of the American
+pronunciation are each right in about half of the attested words, but
+where they agree with each other they are right in 93.4% (96.4% in
+consonants and full vowels), on 29,628 words attested in both accents.
+espeak-ng is GPLv3; there it is a checker only, and no pronunciation of
+its own is kept or published.
 
 ## Files
 
@@ -216,8 +257,8 @@ For the training corpus these lexicons bring one change of their own: a
 kept-out test word must stay out of every English accent's training rows,
 since *car* under `eng-AU` tells a model how `car` is spelled as surely as
 `eng-US` does. `build_corpus.py` in floravox-training does that. The corpus
-built from this staging has 264 languages and 5,621,040 rows (v5, cancelled:
-258 and 5,732,969). None of v4's 3,891 English test words (1,651 under `eng`,
+built from this staging has 264 languages and 5,621,851 rows (v5, cancelled:
+258 and 5,732,969). None of v4's 3,884 English test words (1,651 under `eng`,
 1,431 under `eng-US`, 809 under `eng-UK`) is in its training or validation
-rows; 3,706 of them are in its test split under `eng-US`, 1,773 under
+rows; 3,714 of them are in its test split under `eng-US`, 1,779 under
 `eng-UK`, and the rest wherever an accent holds them.

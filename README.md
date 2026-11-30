@@ -22,10 +22,10 @@ Each bundle is a `<lang>.tar.gz` with five files:
 | es | 595,857 | | lt | 25,748 |
 | ru | 545,315 | | ka | 24,647 |
 | de | 277,912 | | sr | 23,169 |
-| en | 163,266 | | sv | 22,766 |
+| en | 163,668 | | sv | 22,766 |
 | zh | 274,813 | | mt | 15,789 |
 | en-cmudict | 135,166 | | cy | 14,579 |
-| en-GB | 79,340 | | eu | 11,977 |
+| en-GB | 79,749 | | eu | 11,977 |
 | yue | 239,706 | | ga | 9,546 |
 | it | 91,133 | | ml | 9,477 |
 | fr | 90,114 | | ca | 8,633 |
@@ -47,7 +47,7 @@ Plus the gruut-sourced ca, cs, fa, it, nl, sw (sv builds from the folded staging
 
 Two bundles grew the same day with readings from Unihan and CC-CEDICT, converted into the lexicons' own notation by `scripts/build_chinese_readings.py` (docs/chinese-readings.md): `zh` from 147,316 to 274,813 entries (24,245 single characters, 103,253 words in both spellings) and `yue` from 106,238 to 239,706 (13,682 single characters, 119,786 words in both spellings). CC-Canto is CC BY-SA 3.0. The `vi` bundle now reads the merged file, which carries the corrected level tone (28,662 entries). These too reach the ByT5 models with the next corpus rebuild and retrain.
 
-English was rebuilt by accent on 2026-11-30 (`scripts/build_english_accents.py`, docs/english-accents.md). The old lexicons were the cause of English's scores: a quarter of the American rows were corrupt, more than half of both rested on pronunciations Wiktionary never labelled for any accent, and the British lexicon had no stress mark in it. `en` is now General American (163,266 entries: gruut's lexicon with Wiktionary's US-labelled IPA behind it) and `en-GB` British only (79,340: it had carried 93,155 American rows). Eight more accents follow, each from the pronunciations Wiktionary labels for it and too small to guess from: `en-AU` 5,507, `en-CA` 4,791, `en-NZ` 3,776, `en-Scotland` 2,543, `en-IN` 623, `en-IE` 356, `en-SG` 221, `en-ZA` 108.
+English was rebuilt by accent on 2026-11-30 (`scripts/build_english_accents.py`, docs/english-accents.md). The old lexicons were the cause of English's scores: a quarter of the American rows were corrupt, more than half of both rested on pronunciations Wiktionary never labelled for any accent, and the British lexicon had no stress mark in it. `en` is now General American (163,668 entries: gruut's lexicon with Wiktionary's US-labelled IPA behind it) and `en-GB` British only (79,749: it had carried 93,155 American rows). Eight more accents follow, each from the pronunciations Wiktionary labels for it and too small to guess from: `en-AU` 5,507, `en-CA` 4,791, `en-NZ` 3,776, `en-Scotland` 2,543, `en-IN` 623, `en-IE` 356, `en-SG` 221, `en-ZA` 108.
 
 ## Expanded bundles: filling in the missing words
 

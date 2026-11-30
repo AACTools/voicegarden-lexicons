@@ -119,8 +119,27 @@ class NotationDecidesAnUnlabelledForm(unittest.TestCase):
 
     def test_a_form_in_the_other_notation_is_passed_over(self):
         e = entry(1, "noun", (["US"], "/pɒˈliː/", None), ([], "/ˈwɜːθ/", None))
-        self.assertEqual(b.usable(e, US), (None, None))                  # British vowels under a US label
-        self.assertEqual(b.usable(e, UK), (None, "/ˈwɜːθ/"))
+        self.assertEqual(b.usable(e, US), ([], []))                      # British vowels under a US label
+        self.assertEqual(b.usable(e, UK), ([], ["/ˈwɜːθ/"]))
+
+    def test_an_optional_schwa_after_an_r_and_an_optional_r(self):
+        # barrel: the r has a vowel after it, so it is no American sign
+        self.assertEqual(b.side(b.toks("/ˈbæɹ(ə)l/")), "none")
+        # car: an optional r is no sign either; the vowel says British
+        self.assertEqual(b.side(b.toks("/kɑː(ɹ)/")), "British")
+
+    def test_a_labelled_form_is_not_doubted_for_its_r(self):
+        # Wiktionary labels this RP, with an r after a long vowel: the label is taken
+        self.assertEqual(b.usable(entry(1, "noun", (["Received-Pronunciation"], "/ˈspəʊkspɜːɹsən/", None)), UK)[0], ["/ˈspəʊkspɜːɹsən/"])
+        # the same pronunciation unlabelled shows an r after a vowel, and is not British by notation
+        self.assertEqual(b.usable(entry(1, "noun", ([], "/ˈspəʊkspɜːɹsən/", None)), UK), ([], []))
+        # and a British vowel under a US label is still passed over
+        self.assertEqual(b.usable(entry(1, "noun", (["US"], "/pɒˈliː/", None)), US), ([], []))
+
+    def test_england_and_southern_england_are_british(self):
+        self.assertEqual(b.labelled(entry(1, "noun", (["England"], "/kɑːd/", None)), UK["labels"]), "/kɑːd/")
+        self.assertEqual(b.labelled(entry(1, "verb", (["Southern-England"], "/bɪˈkʌm/", None)), UK["labels"]), "/bɪˈkʌm/")
+        self.assertIsNone(b.labelled(entry(1, "verb", (["Northern-England"], "/bɪˈkʊm/", None)), UK["labels"]))
 
 
 class ChoosingAmongForms(unittest.TestCase):
@@ -201,6 +220,12 @@ class Rows(unittest.TestCase):
         self.assertEqual(lex["windiness"], ("w ˈ ɪ n d ɪ n ə s", "unlabelled"))
         self.assertNotIn("aborted", lex)                                   # only an American pronunciation is recorded
         self.assertEqual(lex["chihuahua"], ("t͡ʃ ɪ w ˈ a ʊ w ə", "labelled, stress carried over"))
+
+    def test_every_form_is_tried_until_one_reads_cleanly(self):
+        # sale: Wiktionary's unlabelled forms are /seːl/ (no English phoneme) and then /seɪl/
+        sale = {"sale": [entry(1, "noun", ([], "/seːl/", None), ([], "/seɪl/", None))]}
+        self.assertEqual(b.build(sale, {}, {})["eng-UK"]["sale"], ("s ˈ e ɪ l", "unlabelled"))
+        self.assertEqual(b.build(sale, {}, {})["eng-US"]["sale"], ("s ˈ e ɪ l", "unlabelled"))
 
     def test_the_entry_decides_before_the_form(self):
         # a: Wiktionary's entry for the article has no labelled form, the

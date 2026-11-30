@@ -106,7 +106,7 @@ EXTRAS: dict[str, dict] = {
         "source": "kaikki:English (English Wiktionary extraction, US-labelled IPA) + gruut 2.0.0 en-us",
         "note": "Wiktionary's US-labelled IPA in one notation, primary stress before the vowel; gruut's en-US "
            "lexicon in front of it for every word it has, one dictionary and one convention. Holdout "
-           "guesser: g2p 55% exact, 12.9% PER; p2g 5.9% exact."},
+           "guesser: g2p 57% exact, 12.7% PER; p2g 7.5% exact."},
     "en-GB": {
         "kind": "staging",
         "bcp47": "en-GB",
@@ -116,7 +116,7 @@ EXTRAS: dict[str, dict] = {
         "source": "kaikki:English (English Wiktionary extraction, UK-labelled IPA) + WikiPron en_UK rows",
         "note": "Wiktionary's UK-labelled IPA, unlabelled pronunciations whose notation is British, and for the "
            "rest the stress of the American row by syllable position (counted apart in "
-           "staging/eng-UK/english-accents.json). Holdout guesser: g2p 44% exact, 15.7% PER; p2g 5.8% exact."},
+           "staging/eng-UK/english-accents.json). Holdout guesser: g2p 45% exact, 15.9% PER; p2g 6.3% exact."},
     "en-AU": {"kind": "staging", "bcp47": "en-AU", "name": "English (Australia)",
               "path": "staging/eng-AU/merged.tsv", "kaikki": True,
               "source": "kaikki:English (Australian-labelled IPA)", "note": "Only the words Wiktionary labels for this accent, in the accent's own notation: a dictionary for "
