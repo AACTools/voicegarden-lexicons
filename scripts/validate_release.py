@@ -102,6 +102,12 @@ def check_bundles(manifest: dict, dist: Path) -> tuple[list[str], int]:
                 # ship without — manifest entry carries phonetisaurus: null)
                 if e.get("phonetisaurus") is not None and "phonetisaurus.fst" not in names:
                     errs.append(f"{e['lang']}: bundle lacks phonetisaurus.fst")
+                # the convention pair tables the manifest promises (the American
+                # bundle for sherpa-onnx 2.x espeak-orphaned voices): v0.5.0 and
+                # v0.6.0 shipped without them (#7)
+                for table in e.get("p2p_pairs", ()):
+                    if table not in names:
+                        errs.append(f"{e['lang']}: bundle lacks {table}")
                 lex = tar.extractfile("lexicon.txt")
                 if lex is None:
                     errs.append(f"{e['lang']}: lexicon.txt unreadable")

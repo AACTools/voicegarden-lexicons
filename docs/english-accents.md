@@ -284,3 +284,35 @@ built from this staging has 264 languages and 5,621,851 rows (v5, cancelled:
 1,431 under `eng-US`, 809 under `eng-UK`) is in its training or validation
 rows; 3,714 of them are in its test split under `eng-US`, 1,779 under
 `eng-UK`, and the rest wherever an accent holds them.
+
+## The pair tables (2026-12-02)
+
+The American bundle carries two convention pair tables for sherpa-onnx
+2.x voices left without a phonemizer (`p2p-espeak.tsv`,
+`p2p-misaki.tsv`; rust-tts-wrapper turns this lexicon into a lexicon in
+the voice's own convention through them). A table is keyed on the
+lexicon's pronunciation as written, and the rebuild changed the notation
+of nearly every row: of the 126,556 words the old and the new lexicon
+share, 18 are written the same way, and the old tables matched none of
+the new rows. Shipping them beside the rebuilt lexicon would have broken
+the path issue #7 was about, silently.
+
+So they were made again for the new notation. The espeak table is what
+`scripts/build_p2p_pairs.py espeak` builds from the bundle's lexicon and
+CMUdict: 106,324 keys, covering 76% of the lexicon's rows (the old table
+covered 46% of the old rows). As a check, the old table was re-keyed
+word by word (each old key replaced by the same word's new pronunciation,
+its target untouched): the two agree on 99.99% of their 106,167 shared
+keys, and where they differ the fresh build is the better one (the
+re-keyed table keeps a stale first-word-wins choice from the old
+lexicon: *ode* mapped to another word's pronunciation). The misaki table
+could not be built again, since the kokoro bundled lexicon it aligns
+with is no longer where the script fetched it from: it ships re-keyed
+(48,744 keys), covering the words the old table covered.
+
+`build.py` now puts the tables in the bundle and names them in the
+manifest entry (`p2p_pairs`), and `validate_release.py` refuses a bundle
+that lacks a table its entry promises. v0.5.0 and v0.6.0 shipped
+without them because the release was built by a script that did not know
+about them. **When the American notation changes again, the tables must
+be rebuilt before the release**, or they match nothing.

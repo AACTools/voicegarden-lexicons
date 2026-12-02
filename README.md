@@ -157,7 +157,7 @@ lib.vg_phonemize_token(p, b"guten", buf, len(buf))
 print(buf.value.decode())     # g uː t ə n
 ```
 
-3. As plain files: download a bundle from [releases](https://github.com/AACTools/voicegarden-lexicons/releases). If you use sherpa-onnx, point its lexicon setting at `lexicon.txt` inside.
+3. As plain files: download a bundle from [releases](https://github.com/AACTools/voicegarden-lexicons/releases), or from the [floravox-lexicons dataset on the Hub](https://huggingface.co/datasets/willwade/floravox-lexicons) (the same files). The American bundle also carries two convention pair tables for sherpa-onnx 2.x voices left without a phonemizer (`p2p-espeak.tsv`, `p2p-misaki.tsv`; docs/english-accents.md). If you use sherpa-onnx, point its lexicon setting at `lexicon.txt` inside.
 
 ## Language codes
 

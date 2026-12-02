@@ -27,6 +27,23 @@ from pathlib import Path
 
 FLORAVOX_TAG = os.environ.get("FLORAVOX_TAG", "v0.8.5")
 
+PAIRS_NOTICE = """P2P convention pairs (sherpa-onnx 2.x espeak-orphaned models)
+p2p-espeak.tsv: the pronunciations of this lexicon aligned with CMUDict
+  (BSD-2-Clause-like) converted ARPABET->IPA in the piper/espeak
+  convention: decomposed diphthongs, the rhotic split, function words
+  destressed. Built by scripts/build_p2p_pairs.py espeak.
+p2p-misaki.tsv: the pronunciations of this lexicon aligned with the
+  kokoro multi-lang bundled lexicon-us-en.txt (Apache-2.0), misaki
+  convention. Built by scripts/build_p2p_pairs.py misaki, and re-keyed
+  to this lexicon's notation when the notation changed (v0.7.0).
+Format: the lexicon's pronunciation with | between its tokens, a TAB,
+  then the pronunciation in the target convention. Duplicate source
+  sequences keep the first occurrence. Rows of this lexicon that are
+  not in the table have no conversion.
+Consumed by rust-tts-wrapper's sherpa engine (auto lexicon generation
+  for espeak-orphaned models, AACTools/rust-tts-wrapper#66).
+"""
+
 # Language table: code -> (source kind, pypi package or None for core
 # gruut, bcp47-ish, license string, source url for provenance).
 ROOT = Path(__file__).parent
@@ -106,6 +123,10 @@ EXTRAS: dict[str, dict] = {
         # for lookup only, never in merged.tsv: the British rows of words the
         # lexicon lacks, converted, kept where espeak-ng agrees (scripts/backfill_english.py)
         "extra_paths": ["staging/eng-US/backfill.tsv"],
+        # convention pair tables for sherpa-onnx 2.x espeak-orphaned English voices,
+        # keyed on this lexicon's own pronunciation strings (scripts/build_p2p_pairs.py;
+        # rebuilt for the v0.7.0 notation, see docs/english-accents.md)
+        "p2p_pairs": ["staging/eng-US/p2p-espeak.tsv", "staging/eng-US/p2p-misaki.tsv"],
         "source": "kaikki:English (English Wiktionary extraction, US-labelled IPA) + gruut 2.0.0 en-us",
         "note": "Wiktionary's US-labelled IPA in one notation, primary stress before the vowel; gruut's en-US "
            "lexicon in front of it for every word it has, one dictionary and one convention. Holdout "
@@ -1108,9 +1129,15 @@ def build_lang(
 
         # package tar.gz
         tar_path = dist / f"{lang}.tar.gz"
+        pairs = []
         with tarfile.open(tar_path, "w:gz") as tar:
             for f in bundle_files:
                 tar.add(f, arcname=f.name)
+            for rel in extra.get("p2p_pairs", ()):
+                pf = ROOT / rel
+                if pf.exists():
+                    tar.add(pf, arcname=pf.name)
+                    pairs.append(pf.name)
             notice = f"voicegarden-lexicons {lang}\nsource: {source}\nlicense: {license_}\n"
             dl = (meta or EXTRAS[lang]).get("data_license", "")
             if extra.get("kaikki"):
@@ -1163,6 +1190,8 @@ def build_lang(
                 notice += line + "\n"
             if ph_license:
                 notice += f"phonetisaurus.fst: {PHONETISAURUS_EN['url']} ({ph_license})\n"
+            if pairs:
+                notice += PAIRS_NOTICE
             info = tarfile.TarInfo("NOTICE")
             info.size = len(notice.encode())
             tar.addfile(info, io.BytesIO(notice.encode()))
@@ -1181,6 +1210,8 @@ def build_lang(
             "format": "floravox-fst-lexicon/1",
             "floravox_tag": FLORAVOX_TAG,
             "version": version,
+            # the convention pair tables shipped beside lexicon.txt, if any
+            **({"p2p_pairs": pairs} if pairs else {}),
         }
 
 
