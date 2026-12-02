@@ -55,3 +55,10 @@ homoglyphs, and unsupported diacritics).
 per model (`model.language[].lang_code`), so voice→lexicon routing is a
 manifest join today. The planned end state merges both registries into
 one published list; until then they stay sibling repos.
+
+## Cutting a release
+
+`build.py` builds the base tier. A release has a second tier, written by
+`scripts/make_expanded_manifest.py`, and is built and gated locally: the
+whole procedure, and why CI has no job on a tag, is in
+[releasing.md](releasing.md).

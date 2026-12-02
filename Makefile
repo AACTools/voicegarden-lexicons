@@ -22,8 +22,11 @@ fetcher-test:
 # crate tests, lints, manifest/bundle/resolution validation with the
 # expand-only baseline check, per-voice phone audits, and the consumer
 # smoke over the locally built dist/ tree. BASELINE pins the last
-# published release manifest: bundles may only be added or grow.
-BASELINE ?= https://github.com/AACTools/voicegarden-lexicons/releases/download/v0.5.1/lexicons.json
+# published release manifest: bundles may only be added or grow. The
+# expanded tier is checked too when dist/expanded.json exists (a flat
+# release) or dist/expanded-v2/ does. The whole procedure, with the
+# steps that build both tiers: docs/releasing.md.
+BASELINE ?= https://github.com/AACTools/voicegarden-lexicons/releases/download/v0.7.0/lexicons.json
 
 check-release:
 	cargo test --quiet

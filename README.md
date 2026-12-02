@@ -15,80 +15,55 @@ Each bundle is a `<lang>.tar.gz` with five files:
 | `lexicon.txt` | the same dictionary as plain text (`word<TAB>phonemes`), in the format sherpa-onnx reads, so Python, C, C++, and Node programs can use it directly |
 | `NOTICE` | where the data came from and its license |
 
-`lexicons.json` lists every bundle with its download URL, SHA-256, size, entry count, and license. The manifest carries 150 bundles; the largest:
+`lexicons.json` lists every bundle with its download URL, SHA-256, size, entry count, and license. The manifest carries 167 bundles, 4,190,723 entries in all; the largest:
 
 | Bundle | Entries | | Bundle | Entries |
 |---|---|---|---|---|
-| es | 595,857 | | lt | 25,748 |
-| ru | 545,315 | | ka | 24,647 |
-| de | 277,912 | | sr | 23,169 |
-| en | 167,058 | | sv | 22,766 |
-| zh | 274,813 | | mt | 15,789 |
-| en-cmudict | 135,166 | | cy | 14,579 |
-| en-GB | 122,738 | | eu | 11,977 |
-| yue | 239,706 | | ga | 9,546 |
-| it | 91,133 | | ml | 9,477 |
-| fr | 90,114 | | ca | 8,633 |
-| sw | 81,219 | | sq | 4,866 |
-| nl | 70,493 | | gu | 4,086 |
-| hu | 67,835 | | lb | 3,797 |
-| pt | 64,757 | | et | 2,747 |
-| uk | 55,209 | | no | 10,707 |
-| fa | 47,143 | | ku | 2,559 * |
-| cs | 43,987 | | kk | 2,259 * |
-| lv | 42,919 | | ne | 2,135 * |
-| ko | 35,159 | | af | 2,303 * |
-| vi | 28,662 | | tn | 1,974 * |
-| hr | 26,346 | | | |
+| es | 595,857 | | bg | 49,115 |
+| ru | 545,315 | | fa | 47,143 |
+| de | 277,912 | | cs | 43,987 |
+| zh | 274,813 | | lv | 42,882 |
+| yue | 239,706 | | ko | 35,159 |
+| fin | 174,010 | | hin | 30,379 |
+| en | 167,058 | | vi | 28,662 |
+| pol | 146,081 | | hr | 26,346 |
+| en-cmudict | 135,166 | | lt | 25,748 |
+| en-GB | 122,738 | | ka | 24,647 |
+| it | 91,133 | | sr | 23,169 |
+| fr | 90,114 | | sv | 22,766 |
+| sw | 81,219 | | ell | 19,008 |
+| la | 72,783 | | ind | 17,810 |
+| nl | 70,493 | | isl | 15,807 |
+| hu | 67,835 | | mt | 15,789 |
+| pt | 64,757 | | slk | 15,602 |
+| mk | 63,424 | | cy | 14,579 |
+| ja | 59,525 | | ara | 14,272 |
+| uk | 55,209 | | eu | 11,977 |
 Plus the gruut-sourced ca, cs, fa, it, nl, sw (sv builds from the folded staging union). The `af`–`yue` bundles are WikiPron scrapes of Wiktionary (CC BY-SA 4.0), keyed to the locale codes of the piper voices that need them; `hu`, `ka`, and `ko` come from the fuller kaikki.org Wiktionary extraction (with per-language convention folds for Georgian and Korean); `ku` adds a kaikki Kurmanji fill; `tn` is alignment-harvested from VoxCommunis' CC0 alignments of Common Voice (words attested at least twice in validated audio); and `lv`'s 41k-entry fill is our own alignment campaign — MFA forced alignment of the full 199,630-clip CV 27.0 corpus, with pronunciations from a Phonetisaurus G2P trained on the bundle's kaikki seed so they inherit its conventions (100% agreement on shared words). `zh` folds Chao tone contours — including their sandhi realizations — to the tone digits the Mandarin voices expect. `zh` and `yue` ship dictionary-only (Han WFSTs are huge and weak; out-of-vocabulary words fall back char-wise to the dictionary, where every Han character carries an entry). [docs/sherpa-coverage.md](docs/sherpa-coverage.md) maps every sherpa piper voice locale to a bundle or a documented verdict (grapheme-model voices need no lexicon; the `blocked:no-data` set is now empty), and [docs/data-sources.md](docs/data-sources.md) tracks which untapped sources unlock what. *af, ku, kk, ne, tn are thin scrapes; most words fall through to the guesser.
 
 101 Wiktionary-sourced bundles (CC BY-SA 4.0) were added on 2026-11-29 and 2026-11-30 by `scripts/onboard_batch.py`, in three harvests: the living languages' dictionaries of at least 5,000 entries, then of at least 500, then the historical, extinct and constructed ones: la 72,783, mk 63,424, ja 59,525, bg 49,115, be 10,140, rsk 8,218, az 6,121, ady 5,107, aii 5,095, syc 2,542, ba 2,495, egl 2,433, nci 2,330, lo 2,317, taa 2,137, or 2,026, mch 1,965, rif 1,788, gho 1,612, mak 1,587, mnc 1,562, ks 1,343, uby 1,332, tft 1,264, kw 1,214; and 76 more with 500 to 1,214 words each. They are in Wiktionary's own notation with stress kept, and are not in the ByT5 models until the next corpus rebuild and retrain. docs/coverage-ledger.md has every one with its score and what each harvest found.
 
 
+Seventeen languages that until v0.6.1 reached a release only through the expanded tier, as a dictionary with distilled rows beside it, have plain bundles since v0.7.0, built from Wiktionary alone with a trained guesser: ara 14,272, ben-Rarh 6,137, dan 4,313, ell 19,008, fin 174,010, heb 2,872, hin 30,379, ind 17,810, isl 15,807, nob 10,468, pol 146,081, ron 8,936, slk 15,602, slv 5,088, tam 10,095, tur 11,436, urd 6,296. The eight English accents of the rebuild travel with them: en-AU 5,507, en-CA 4,791, en-NZ 3,776, en-Scotland 2,543, en-IN 623, en-IE 356, en-SG 221, en-ZA 108.
+
 Two bundles grew the same day with readings from Unihan and CC-CEDICT, converted into the lexicons' own notation by `scripts/build_chinese_readings.py` (docs/chinese-readings.md): `zh` from 147,316 to 274,813 entries (24,245 single characters, 103,253 words in both spellings) and `yue` from 106,238 to 239,706 (13,682 single characters, 119,786 words in both spellings). CC-Canto is CC BY-SA 3.0. The `vi` bundle now reads the merged file, which carries the corrected level tone (28,662 entries). These too reach the ByT5 models with the next corpus rebuild and retrain.
 
 English was rebuilt by accent on 2026-11-30 (`scripts/build_english_accents.py`, docs/english-accents.md). The old lexicons were the cause of English's scores: a quarter of the American rows were corrupt, more than half of both rested on pronunciations Wiktionary never labelled for any accent, and the British lexicon had no stress mark in it. `en` is now General American (163,668 words: gruut's lexicon with Wiktionary's US-labelled IPA behind it) and `en-GB` British only (79,749: it had carried 93,155 American rows). Behind each, for looking words up and never for training, come 3,390 and 42,989 backfilled words: the other accent's attested pronunciation converted by rule, kept only where espeak-ng agrees with it (measured right in 90% of attested words; docs/english-accents.md), so the bundles hold 167,058 and 122,738 entries. Eight more accents follow, each from the pronunciations Wiktionary labels for it and too small to guess from: `en-AU` 5,507, `en-CA` 4,791, `en-NZ` 3,776, `en-Scotland` 2,543, `en-IN` 623, `en-IE` 356, `en-SG` 221, `en-ZA` 108.
 
-## Expanded bundles: filling in the missing words
+## The expanded tier: 28 tags, no distilled rows
 
-Every dictionary has gaps. The words it lacks are often ordinary ones, and each missing word means the speech engine has to guess the pronunciation at runtime, which is slower and more error-prone than a lookup.
+The Rust crate has a second archive, `LexiconArchive::default_expanded()`, which reads `expanded.json` from the latest release. It answers 28 tags that users fetch by: `ara`, `dan`, `deu`, `ell`, `eng-US`, `fin`, `fra`, `hin`, `isl`, `nob`, `pol`, `por-BR`, `por-PT`, `spa-ES`, `spa-LatAm`, `swe`, `tur`, and eleven more.
 
-For 28 languages we filled those gaps ahead of time. The process had three steps:
+Until v0.6.1 each of those bundles was a dictionary plus rows distilled by the ByT5 models of August: pronunciations that a small and a tiny model agreed on, for common words no dictionary had. **v0.7.0 ships none of those rows: every row in a release now comes from a dictionary.** Their audit ([docs/distill-audit.md](docs/distill-audit.md), 200 held-out words per language) found the agreed pronunciations right for most of the languages it measured, 81% to 100% for seven of the eleven, and Turkish 52% as a string match but 93% once convention differences are folded. Three were weak: American English 62%, Hebrew 27%, Norwegian 0%, the last two on small samples. They came from models older than the ones published until today, and the current models fill a missing word at run time better than any of them: on the same held-out words, the published small model spells to sound at 66.3% and the current one at 86.7%. The same agreement rule, measured again in November on other languages' missing words, was right 33% to 73% of the time, at or below the bundle's own guesser ([docs/data-sources.md](docs/data-sources.md)).
 
-1. We took frequency lists of the most common words in each language and picked out the ones missing from the dictionary.
-2. We asked two neural networks (the [ByT5 G2P models](https://huggingface.co/willwade/byt5-g2p-multilingual), a [small](https://huggingface.co/willwade/byt5-g2p-multilingual) and a [tiny](https://huggingface.co/willwade/byt5-g2p-multilingual-tiny) version, trained independently) to pronounce each missing word. We kept a word only when both networks produced the same pronunciation. The G2P models and their [P2G inverses](https://huggingface.co/willwade/byt5-p2g-multilingual) were retrained in August 2026 on a harmonized 4.12M-pair corpus with per-language IPA conventions unified via a learned EM aligner ([training details](docs/byt5-training-evaluation.md)).
-3. We tested the kept pronunciations against dictionary words the networks had never seen, to measure how often an agreed answer is actually right.
+What each tag is since v0.7.0:
 
-Here is what that produced. (¹ The Greek sources disagree on
-transcription conventions — trill vs tap *r*, nasal retention before
-voiced stops (*nd/mb* vs *d/b*), unstressed iota in hiatus — far more
-than they disagree on pronunciations. Folding those conventions
-(`distill_audit.py --greek-folds`) measures agreed-answer precision at
-96.7%; audit 2026-09.) "Added entries" is how many new words each dictionary gained. "Measured accuracy" is the share of added pronunciations that were exactly right in that test. "Text coverage" is the share of the 50,000 most common words the dictionary can now look up, before and after.
+- **Seventeen are base bundles of the same tag** (`ara`, `dan`, `fin`, `pol`, `tur`, ...): new in `lexicons.json`, built from Wiktionary alone.
+- **Eleven keep a bundle of their own under the old tag**, built from the same staging lexicon as before: `deu`, `fas` and `fra`, gruut with Wiktionary's rows for the words it lacks, which makes them larger than the gruut-only `de`, `fa` and `fr` of the base tier (306,939 against 277,912 entries for German); `ita`, `nld`, `swe`, `por-PT` and `spa-ES`, the base `it`, `nl`, `sv`, `pt` and `es` under another tag; `por-BR` and `spa-LatAm`, Wiktionary's Brazilian and Latin American pronunciations; and `eng-US`, the base `en`'s rows under that tag, pair tables included. v0.6.1's `expanded.json` licensed ten of these as MIT; their rows are Wiktionary's, CC BY-SA 4.0, and the manifest says so now.
 
-| Bundle | Added entries | Measured accuracy | Text coverage |
-|---|---|---|---|
-| spa-ES | 31,964 | 100% | 75% to 98% |
-| por-PT | 43,491 | 98% (estimate below) | 80% to 99% |
-| deu | 37,062 | 97% | 67% to 94% |
-| pol | 57,954 | 96% | 48% to 98% |
-| ita | 47,365 | 96% | 49% to 88% |
-| fra | 43,943 | 93% | 68% to 95% |
-| tur | 46,503 | 93% | 12% to 87% |
-| spa-LatAm | 51,528 | 92% (estimate below) | 55% to 97% |
-| ell | 30,266 | 86% exact / 96.7% convention-folded¹ | 10% to 75% |
-| swe | 22,900 | 82% | 25% to 48% |
-| eng-US | 9,253 | 98% (see note) | 86% to 90% |
+Whether to rebuild the tier with the current models, admitting rows only on a rule measured on held-out words, or to retire it and let the models fill gaps at run time, is [#14](https://github.com/AACTools/voicegarden-lexicons/issues/14). The method and the per-language results of the distilled rows are kept in [docs/distill-audit.md](docs/distill-audit.md).
 
-Three of these need an explanation:
-
-- English scored only 62% at step 3, so we kept just the words where the Phonetisaurus guesser also agreed with the networks. That brought the measured accuracy of what ships to 98%, at the cost of keeping fewer words.
-- Greek and Swedish use the same double-check.
-- For por-PT and spa-LatAm we had no held-out test data, so the number shown is the agreement rate from step 2 instead of a measured accuracy. Treat those two as good but not verified.
-
-The bundles live in `dist/expanded/` and use the same file layout as the base bundles. `expanded.json` records, for every language, how many entries came from a dictionary and how many were generated.
-
-One honest caveat: we picked the candidate words from frequency lists, so the coverage gains partly measure our own selection. The full method, per-language test results, and the ten languages we threw away (the networks were not trained on them) are in [docs/distill-audit.md](docs/distill-audit.md).
+Releases are built and cut locally, both tiers, and pass `make check-release` before their tag is pushed: [docs/releasing.md](docs/releasing.md). The same files are on the Hub as the dataset [willwade/floravox-lexicons](https://huggingface.co/datasets/willwade/floravox-lexicons).
 
 ## Quality and speed, honestly
 
@@ -181,7 +156,8 @@ You need python3, curl, and `cargo install --locked floravox-g2p --bin floravox-
 | [docs/sherpa-coverage.md](docs/sherpa-coverage.md) | sherpa piper voice ↔ bundle coverage map; what's blocked and why |
 | [docs/data-sources.md](docs/data-sources.md) | pronunciation-data sources: what we tapped, what unlocks what, licensing gates |
 | [docs/espeak-data-verification.md](docs/espeak-data-verification.md) | what espeak-ng-data in voice archives contains, and how it can verify (never source) bundles |
-| [docs/distill-audit.md](docs/distill-audit.md) | how the expanded bundles were tested: per-language accuracy, the double-check filter, and the ten languages we rejected |
+| [docs/distill-audit.md](docs/distill-audit.md) | how the distilled rows of the old expanded tier were tested (August 2026): per-language accuracy, the double-check filter, and the ten languages we rejected; no release has shipped them since v0.7.0 |
+| [docs/releasing.md](docs/releasing.md) | how a release is built and cut, both tiers, and gated before its tag is pushed |
 | [docs/byt5-training-evaluation.md](docs/byt5-training-evaluation.md) | how the ByT5 models were trained and how well it worked (v1 + v2 harmonized retrain) |
 | [docs/coverage-ledger.md](docs/coverage-ledger.md) | which languages exist for this project and where each stands: in the corpus, absent, thin; `audit/coverage-ledger.json` |
 | [docs/measuring-pronunciations.md](docs/measuring-pronunciations.md) | how to tell a pronunciation is right: exact string match measures notation; a scorer by articulatory features; what a fair comparison needs |

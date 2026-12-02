@@ -907,6 +907,333 @@ EXTRAS: dict[str, dict] = {
            "source": "kaikki:Interlingua (English Wiktionary extraction)",
            "small": "thin extraction (542 words) — the dictionary carries these words",
            "note": "Wiktionary's own notation, stress kept; no fold (no audited voice). Holdout guesser: g2p 33% exact, 19.4% PER; p2g 11% exact. A constructed language in Wiktionary's classification."},
+    "ara": {
+        "kind": "staging", "bcp47": "ar", "name": "Arabic",
+        "path": "staging/ara/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/ara/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "ben-Rarh": {
+        "kind": "staging", "bcp47": "bn", "name": "Bengali (Rarh)",
+        "path": "staging/ben-Rarh/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/ben-Rarh/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "dan": {
+        "kind": "staging", "bcp47": "da", "name": "Danish",
+        "path": "staging/dan/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/dan/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "ell": {
+        "kind": "staging", "bcp47": "el", "name": "Greek",
+        "path": "staging/ell/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/ell/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "fin": {
+        "kind": "staging", "bcp47": "fi", "name": "Finnish",
+        "path": "staging/fin/merged.tsv",
+        "wikipron": True, "kaikki": True,
+        "source": "WikiPron scrape of Wiktionary with kaikki.org fills of Wiktionary, via staging/fin/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron and kaikki) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "heb": {
+        "kind": "staging", "bcp47": "he", "name": "Hebrew",
+        "path": "staging/heb/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/heb/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "hin": {
+        "kind": "staging", "bcp47": "hi", "name": "Hindi",
+        "path": "staging/hin/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/hin/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "ind": {
+        "kind": "staging", "bcp47": "id", "name": "Indonesian",
+        "path": "staging/ind/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/ind/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "isl": {
+        "kind": "staging", "bcp47": "is", "name": "Icelandic",
+        "path": "staging/isl/merged.tsv",
+        "wikipron": True, "kaikki": True,
+        "source": "WikiPron scrape of Wiktionary with kaikki.org fills of Wiktionary, via staging/isl/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron and kaikki) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "nob": {
+        "kind": "staging", "bcp47": "nb", "name": "Norwegian Bokmal",
+        "path": "staging/nob/merged.tsv",
+        "wikipron": True, "kaikki": True,
+        "source": "WikiPron scrape of Wiktionary with kaikki.org fills of Wiktionary, via staging/nob/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron and kaikki) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "pol": {
+        "kind": "staging", "bcp47": "pl", "name": "Polish",
+        "path": "staging/pol/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/pol/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "ron": {
+        "kind": "staging", "bcp47": "ro", "name": "Romanian",
+        "path": "staging/ron/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/ron/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "slk": {
+        "kind": "staging", "bcp47": "sk", "name": "Slovak",
+        "path": "staging/slk/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/slk/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "slv": {
+        "kind": "staging", "bcp47": "sl", "name": "Slovenian",
+        "path": "staging/slv/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/slv/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "tam": {
+        "kind": "staging", "bcp47": "ta", "name": "Tamil",
+        "path": "staging/tam/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/tam/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "tur": {
+        "kind": "staging", "bcp47": "tr", "name": "Turkish",
+        "path": "staging/tur/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/tur/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    "urd": {
+        "kind": "staging", "bcp47": "ur", "name": "Urdu",
+        "path": "staging/urd/merged.tsv",
+        "wikipron": True,
+        "source": "WikiPron scrape of Wiktionary, via staging/urd/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+        # Until v0.7.0 these seventeen languages (the 639-2/3 half of the old
+        # expanded tier) had no base bundle: they reached a release only
+        # through build_expanded_v2.py, as their staging lexicon plus rows
+        # distilled by the v2 models. They are built from the staging lexicon
+        # alone now, like every other bundle.
+    },
+    # ---- The expanded tier (the Rust crate's `default_expanded()`) ----
+    # Eleven tags that are not a base bundle's name. Until v0.6.1 each was
+    # the staging lexicon plus rows distilled by the v2 models
+    # (build_expanded_v2.py); since v0.7.0 it is the staging lexicon alone,
+    # built like any other bundle. `tier` keeps them out of the base
+    # manifest, where they would sit beside a bundle of the same language
+    # (`deu` next to `de`) and answer for the same voices. Built on request:
+    #   python3 build.py --langs deu,eng-US,... --out dist/expanded-build
+    # then scripts/make_expanded_manifest.py writes expanded.json. The
+    # crate opens `<tag>.fst` inside a bundle, so a tag cannot point at
+    # another tag's bundle.
+    "deu": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "de", "name": "German",
+        "path": "staging/deu/merged.tsv",
+        "source": "gruut-lang-de (PyPI) + WikiPron fills via staging",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "fas": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "fa", "name": "Persian",
+        "path": "staging/fas/merged.tsv",
+        "source": "gruut-lang-fa (PyPI) + WikiPron fills via staging",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived, confirmed by inspection 2026-11)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "fra": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "fr", "name": "French",
+        "path": "staging/fra/merged.tsv",
+        "source": "gruut-lang-fr (PyPI) + WikiPron fills via staging",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "ita": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "it", "name": "Italian",
+        "path": "staging/ita/merged.tsv",
+        "source": "gruut-lang-it 2.0.1 (PyPI) + WikiPron fills via staging",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "nld": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "nl", "name": "Dutch",
+        "path": "staging/nld/merged.tsv",
+        "source": "gruut-lang-nl 2.0.2 (PyPI) + WikiPron fills via staging",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived, confirmed by inspection 2026-11)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "por-BR": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "pt-BR", "name": "Portuguese (Brazil)",
+        "path": "staging/por-BR/merged.tsv",
+        "source": "WikiPron scrape of Wiktionary, Brazilian pronunciations, via staging/por-BR/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+    },
+    "por-PT": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "pt-PT", "name": "Portuguese (Portugal)",
+        "path": "staging/por-PT/merged.tsv",
+        "source": "gruut-lang-pt (PyPI), the base `pt` bundle's lexicon, via staging/por-PT/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "spa-ES": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "es-ES", "name": "Spanish (Castilian)",
+        "path": "staging/spa-ES/merged.tsv",
+        "source": "gruut-lang-es (PyPI), the base `es` bundle's lexicon, via staging/spa-ES/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "spa-LatAm": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "es-419", "name": "Spanish (Latin America)",
+        "path": "staging/spa-LatAm/merged.tsv",
+        "source": "WikiPron scrape of Wiktionary, Latin American pronunciations, via staging/spa-LatAm/merged.tsv",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling)",
+    },
+    "swe": {
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "sv", "name": "Swedish",
+        "path": "staging/swe/merged.tsv",
+        "source": "gruut-lang-sv 2.0.1 (PyPI) + WikiPron fills via staging",
+        "data_license": "CC-BY-SA-4.0 (Wiktionary-derived, confirmed by inspection 2026-11)",
+        "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+    },
+    "eng-US": {
+        # the base `en` bundle under its older tag, built from the same
+        # rows, with the same pair tables and lookup-only backfill rows
+        "kind": "staging", "tier": "expanded",
+        "bcp47": "en-US", "name": "English (US)",
+        "note": "the base `en` bundle under its older tag, from the same rows: Wiktionary's US-labelled IPA "
+                "in one notation with gruut's en-US lexicon in front of it, rebuilt 2026-11-30 "
+                "(docs/english-accents.md); the same pair tables and lookup-only backfill rows",
+        "path": "staging/eng-US/merged.tsv",
+        "kaikki": True,
+        "extra_paths": ['staging/eng-US/backfill.tsv'],
+        "p2p_pairs": ['staging/eng-US/p2p-espeak.tsv', 'staging/eng-US/p2p-misaki.tsv'],
+        "source": 'kaikki:English (English Wiktionary extraction, US-labelled IPA) + gruut 2.0.0 en-us',
+        "license": 'CC-BY-SA-4.0 (data: Wiktionary, kaikki and WikiPron) + MIT (gruut rows)',
+    },
 }
 
 # NOTE: per-language Phonetisaurus WFSTs are a planned addition, to be
@@ -1234,8 +1561,9 @@ def main() -> int:
     # LANGUAGES for documentation — without deduping they'd build twice
     # and emit duplicated manifest entries (gzip timestamps make the
     # second build's sha differ from the first)
-    langs = args.langs.split(",") if args.langs else \
-        list(dict.fromkeys(list(LANGUAGES) + list(EXTRAS)))
+    langs = args.langs.split(",") if args.langs else [
+        l for l in dict.fromkeys(list(LANGUAGES) + list(EXTRAS))
+        if (EXTRAS.get(l) or {}).get("tier") != "expanded"]
 
     # subset builds merge into the existing manifest instead of clobbering
     prior_path = dist / "lexicons.json"

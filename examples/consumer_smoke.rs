@@ -6,7 +6,8 @@
 //! (sha-verified), dictionary-tier phonemization through `phonemizer()`,
 //! and WFST-tier fallback for an OOV word.
 //!
-//! Run after `build.py` (base) and `build_expanded_v2.py` (expanded):
+//! Run after the release is built under `dist/` (both tiers: `build.py`,
+//! then `scripts/make_expanded_manifest.py`, see docs/releasing.md):
 //!   cargo run --release --example `consumer_smoke`
 //!
 //! Exits non-zero on any failure. This replaces the bundle-build and
@@ -67,7 +68,7 @@ const CASES: &[(&str, &str, &str, &str)] = &[
     ("fi_FI", "fin", "terve", "kiitos"),
     ("sv_SE", "swe", "hej", "konstruktivismen"),
     ("nb_NO", "nob", "hei", "konstruktivisme"),
-    // expanded tier (dictionary + distilled)
+    // expanded tier (the staging dictionaries; no distilled rows since v0.7.0)
     ("is_IS", "isl", "þrjátíu", "þrjátíuátta"),
     ("pl_PL", "pol", "dzień", "konstruktiwizmem"),
 ];
@@ -75,7 +76,14 @@ const CASES: &[(&str, &str, &str, &str)] = &[
 fn main() -> anyhow::Result<()> {
     let root = std::env::var("CARGO_MANIFEST_DIR").unwrap_or_else(|_| ".".into());
     let base = format!("{root}/dist");
-    let expanded = format!("{root}/dist/expanded-v2");
+    // The expanded tier sits beside the base files in a release, and in
+    // `dist/` when scripts/make_expanded_manifest.py writes it there; a
+    // subdirectory holding it is accepted too.
+    let expanded = if std::path::Path::new(&base).join("expanded-v2/expanded.json").exists() {
+        format!("{base}/expanded-v2")
+    } else {
+        base.clone()
+    };
     let cache = std::env::temp_dir().join("vg-consumer-smoke");
     let _ = std::fs::remove_dir_all(&cache);
 

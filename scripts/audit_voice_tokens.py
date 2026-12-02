@@ -99,8 +99,10 @@ AUDITS = {
 }
 
 # expanded-tier artifacts (the tarball lexicons consumers actually
-# fetch — merged + distilled rows): guard the shipped file, not just
-# staging, so a contaminated distill can never publish again
+# fetch — the staging rows, and until v0.6.1 the distilled rows beside
+# them): guard the shipped file, not just staging, so a contaminated
+# distill can never publish again. Found in dist/expanded-v2/ or, in a
+# flat release, beside lexicons.json in dist/.
 EXPANDED_AUDITS = {
     "dist/expanded-v2/fin.tar.gz": ("piper-fi_FI-harri-medium", 0.05),
     "dist/expanded-v2/swe.tar.gz": ("piper-sv_SE-alma-medium", 1.0),
@@ -195,6 +197,11 @@ def main() -> int:
     import tarfile
     for tgz, (voice, threshold) in sorted(EXPANDED_AUDITS.items()):
         path = REPO / tgz
+        if not path.exists() and tgz.startswith("dist/expanded-v2/"):
+            # a release is flat: the expanded bundles beside lexicons.json
+            flat = REPO / "dist" / Path(tgz).name
+            if flat.exists():
+                path = flat
         if not path.exists():
             # never pass vacuously: a listed artifact that is missing
             # (typo, unbuilt tier) is a gate failure, not a skip

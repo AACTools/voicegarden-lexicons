@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Package the v2 expanded (distilled) lexicon bundles.
+"""SUPERSEDED in v0.7.0: no release ships distilled rows, and the expanded
+tier is written by scripts/make_expanded_manifest.py (docs/releasing.md).
+Kept as the record of how expanded-v2 was made (docs/distill-audit.md) and
+for rebuilding the tier with the current models, should issue #14 decide to.
+
+Package the v2 expanded (distilled) lexicon bundles.
 
 Sources (v2, all local):
   staging/<tag>/merged.tsv          base dictionary

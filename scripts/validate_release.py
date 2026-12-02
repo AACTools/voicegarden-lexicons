@@ -184,6 +184,9 @@ def check_resolution(base: dict, expanded: dict | None) -> list[str]:
 SHRUNK_ON_PURPOSE: dict[str, tuple[int, str]] = {
     "en-GB": (79_000, "rebuilt 2026-11-30 from British sources only (docs/english-accents.md); the old bundle "
                      "carried 93,155 American fallback rows under a British name"),
+    "vi": (28_000, "rebuilt from kaikki's lowercased extraction of Wiktionary (was a mixed-case WikiPron scrape): "
+                   "353 capitalised spellings became 266 lowercase rows, the other 87 merged into lowercase rows "
+                   "already there; no pronunciation lost (v0.7.0)"),
 }
 
 
@@ -212,19 +215,31 @@ def check_no_regression(candidate: dict, baseline: dict) -> list[str]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--dist", default="dist")
-    ap.add_argument("--expanded", default="dist/expanded-v2")
+    ap.add_argument("--expanded",
+                    help="directory holding expanded.json and its bundles "
+                    "(default: dist/expanded-v2 if it has one, else dist "
+                    "itself, where a release keeps them)")
     ap.add_argument("--skip-expanded", action="store_true",
-                    help="skip the expanded-tier checks (CI release job "
-                    "builds the base tier only)")
+                    help="skip the expanded-tier checks; says so")
     ap.add_argument("--baseline", help="published lexicons.json (path or URL) "
                     "to assert expand-only changes")
     args = ap.parse_args()
     dist = REPO / args.dist
-    exp_dir = REPO / args.expanded
+    # the expanded tier sits in a subdirectory of a dev tree, or beside
+    # lexicons.json in a release (GitHub and Hub assets are flat)
+    exp_dir = REPO / args.expanded if args.expanded else None
+    if exp_dir is None:
+        for cand in (dist / "expanded-v2", dist):
+            if (cand / "expanded.json").exists():
+                exp_dir = cand
+                break
 
     failures: list[str] = []
     base = json.loads((dist / "lexicons.json").read_text())
-    has_expanded = not args.skip_expanded and (exp_dir / "expanded.json").exists()
+    has_expanded = not args.skip_expanded and exp_dir is not None
+    if not has_expanded:
+        why = "--skip-expanded" if args.skip_expanded else "no expanded.json in dist/expanded-v2 or dist"
+        print(f"!! expanded tier NOT CHECKED ({why}); a release must carry it (docs/releasing.md)")
     expanded = json.loads((exp_dir / "expanded.json").read_text()) if has_expanded else None
 
     failures += check_manifest_schema(base)
