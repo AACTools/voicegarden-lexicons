@@ -68,8 +68,12 @@ of the same name, eleven are their own.
    `gh release create vX.Y.Z dist/* --title vX.Y.Z --notes-file notes.md`,
    which tags the commit the gate ran on.
 
-8. **Hub.** Upload the same files to the dataset `willwade/floravox-lexicons`
-   and tag the commit `vX.Y.Z`.
+8. **Hub.** `python3 scripts/hub_upload.py dist vX.Y.Z` uploads the same
+   files to the dataset `willwade/floravox-lexicons`, tags the commit
+   `vX.Y.Z`, then downloads the tag again and compares every file with
+   `dist/` (`--verify-only` for a release that is already up). The folder
+   must hold exactly the release: the card, the two manifests and their
+   bundles.
 
 9. **After.** The Makefile's `BASELINE` names this release's manifest, set
    in the release commit itself, so the next release is gated against it.
