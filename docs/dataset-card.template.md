@@ -19,6 +19,9 @@ tags:
   - pronunciation
 size_categories:
   - 1M<n<10M
+# bundles and manifests, not a table: left on, the Hub's viewer tries to
+# read the JSON as rows and shows an error panel
+viewer: false
 source_datasets:
   - original
 ---
