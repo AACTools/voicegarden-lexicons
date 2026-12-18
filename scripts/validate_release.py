@@ -12,6 +12,9 @@ pushing and cutting a release (`make check-release`). Checks:
      phones) and its line count matches the manifest entry
   5. voice-locale resolution table: every sherpa piper voice locale
      resolves to the intended bundle; the blocked set stays blocked
+  6. model-tag resolution: every bundle tag resolves to a ByT5 corpus
+     tag (langs.json + floravox-g2p's handwritten fallback), or is a
+     documented pass-through
 
 Usage: python3 scripts/validate_release.py [--dist dist] [--expanded dist/expanded-v2]
 Exit code 1 on any failure.
@@ -179,6 +182,109 @@ def check_resolution(base: dict, expanded: dict | None) -> list[str]:
     return errs
 
 
+# Bundle tags that pass through floravox-g2p's model-tag resolution
+# unchanged, deliberately. A bundle tag normally resolves (via
+# langs.json, or the handwritten fallback mirrored below) to the
+# corpus tag the ByT5 models expect; on a lookup miss the input
+# passes through and the models see an untrained tag. Documented
+# exceptions only — anything else failing here shipped unregistered
+# (the ku gap, #17).
+MODEL_TAG_PASSTHROUGH: dict[str, str] = {
+    "hr": "corpus tag is hbs (#15)",
+    "sr": "corpus tag is hbs (#15)",
+    "en-cmudict": "CMUdict dictionary bundle; no ByT5 corpus tag by design",
+}
+
+# Handwritten fallback tables mirrored from floravox-g2p
+# crates/floravox-g2p/src/lang.rs (LangMap::handwritten: VARIETY +
+# ISO3); keep in sync with it. floravox-g2p overlays langs.json on
+# top of these, exactly as model_tag_index below does.
+_MODEL_VARIETY = [
+    ("eng-US", "en-US", ["en_US", "eng-us", "en"]),
+    ("eng-UK", "en-GB", ["en_GB", "eng-uk", "en-RP"]),
+    ("por-BR", "pt-BR", ["pt_BR", "por-br"]),
+    ("por-PT", "pt-PT", ["pt_PT", "por-pt", "pt"]),
+    ("spa-ES", "es-ES", ["es_ES", "spa-es", "es"]),
+    ("spa-LatAm", "es-419", ["es_LatAm", "spa-latam", "es-MX", "es-AR"]),
+]
+_MODEL_ISO3 = {
+    "deu": "de", "fra": "fr", "ita": "it", "nld": "nl", "rus": "ru",
+    "pol": "pl", "fin": "fi", "swe": "sv", "dan": "da", "nob": "nb",
+    "isl": "is", "cat": "ca", "ces": "cs", "slk": "sk", "slv": "sl",
+    "hun": "hu", "ron": "ro", "bul": "bg", "ukr": "uk", "ell": "el",
+    "tur": "tr", "ara": "ar", "heb": "he", "fas": "fa", "hin": "hi",
+    "ben": "bn", "tam": "ta", "tel": "te", "kan": "kn", "mal": "ml",
+    "guj": "gu", "pan": "pa", "urd": "ur", "vie": "vi", "tha": "th",
+    "ind": "id", "zsm": "ms", "tgl": "tl", "jpn": "ja", "kor": "ko",
+    "afr": "af", "amh": "am", "hau": "ha", "yor": "yo", "ibo": "ig",
+    "zul": "zu", "xho": "xh", "swh": "sw", "mlt": "mt", "eus": "eu",
+    "glg": "gl", "lat": "la", "lit": "lt", "lav": "lv", "est": "et",
+    "sqi": "sq", "mkd": "mk", "hye": "hy", "kat": "ka", "aze": "az",
+    "kaz": "kk", "uzb": "uz", "mon": "mn", "cmn": "zh", "yue": "yue",
+    "nan": "nan", "wuu": "wuh", "hsn": "hsn", "hak": "hak", "gan": "gan",
+    "epo": "eo", "gle": "ga", "cym": "cy", "gla": "gd", "bre": "br",
+    "grc": "grc", "ang": "ang",
+}
+
+
+def model_tag_index() -> tuple[dict[str, str], set[str]]:
+    """(lookup, known corpus tags), mirroring floravox-g2p
+    LangMap::from_json (handwritten fallback, then langs.json).
+    The known set is every corpus tag the tables name (langs.json
+    keys, variety tags, ISO3 codes) — registration, as opposed to a
+    hyphenated tag (ben-Rarh, eng-US) whose underscore-normalised
+    lookup misses and which passes through as itself, correctly."""
+    by: dict[str, str] = {}
+    known: set[str] = set()
+    for tag, bcp47, aliases in _MODEL_VARIETY:
+        by[tag] = tag
+        known.add(tag)
+        by[bcp47.replace("-", "_")] = tag
+        for a in aliases:
+            by[a] = tag
+    for iso3, bcp47 in _MODEL_ISO3.items():
+        by[iso3] = iso3
+        known.add(iso3)
+        by[bcp47] = iso3
+    langs = json.loads((REPO / "langs.json").read_text())["languages"]
+    for tag, entry in langs.items():
+        by[tag] = tag
+        known.add(tag)
+        if bcp47 := entry.get("bcp47"):
+            by[bcp47.replace("-", "_")] = tag
+        for a in entry.get("aliases", []):
+            by[a] = tag
+    return by, known
+
+
+def _passes_through(by: dict[str, str], known: set[str], want: str) -> bool:
+    """True when LangMap::resolve(want) returns want unchanged via a
+    lookup miss (exact, then case-insensitive) and want is not a
+    known corpus tag — unregistered, not merely self-mapping."""
+    norm = want.strip().replace("-", "_")
+    return norm not in by and norm.lower() not in by and want.strip() not in known
+
+
+def check_model_tags(manifests: list[tuple[str, dict]]) -> list[str]:
+    errs: list[str] = []
+    by, known = model_tag_index()
+    for label, manifest in manifests:
+        for e in manifest["languages"]:
+            tag = e["lang"]
+            if _passes_through(by, known, tag) and tag not in MODEL_TAG_PASSTHROUGH:
+                errs.append(
+                    f"{label}: bundle {tag!r} passes through model-tag resolution "
+                    "unregistered; add it to langs.json or document an exception"
+                )
+    for tag, why in MODEL_TAG_PASSTHROUGH.items():
+        if not _passes_through(by, known, tag):
+            errs.append(
+                f"stale MODEL_TAG_PASSTHROUGH entry {tag!r} ({why}): "
+                "it now resolves; remove the exception"
+            )
+    return errs
+
+
 # A bundle that was rebuilt smaller on purpose: the floor it may not fall
 # below, and why. Anything else that shrinks fails the gate.
 SHRUNK_ON_PURPOSE: dict[str, tuple[int, str]] = {
@@ -255,6 +361,11 @@ def main() -> int:
     failures += check_resolution(base, expanded)
     print(f"resolution table: {len(RESOLUTION)} base + "
           f"{len(EXPANDED_RESOLUTION)} expanded voices, {len(BLOCKED)} blocked")
+    manifests = [("base", base)] + ([("expanded", expanded)] if has_expanded else [])
+    failures += check_model_tags(manifests)
+    print(f"model-tag resolution: "
+          f"{sum(len(m['languages']) for _, m in manifests)} bundle tags, "
+          f"{len(MODEL_TAG_PASSTHROUGH)} documented pass-throughs")
 
     if args.baseline:
         bl = args.baseline

@@ -240,7 +240,7 @@ EXTRAS: dict[str, dict] = {
     "ku": {"kind": "staging", "bcp47": "ku", "name": "Kurdish (Kurmanji, Latin script)",
            "path": "staging/kur/merged.tsv", "wikipron": True,
            "source": "wikipron:kmr_latn_broad.tsv + kaikki fill",
-           "small": "thin extraction (2,559 words) — WFST carries most words",
+           "small": "thin extraction (2,507 words) — WFST carries most words",
            "note": "raw scrape needed no convention fold — 0.000% drop vs "
                    "piper-ku_TR-berfin_renas-medium (one pron-side fix: a "
                    "stray í phone in one word, see merge-strategy.txt). "
