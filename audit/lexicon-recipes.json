@@ -750,12 +750,12 @@
    "words": 522
   },
   "guj": {
-   "how": "merge_sources.py alone",
+   "how": "merge_sources.py alone (kaikki.tsv from harvest_kaikki.py --fit staging/guj/wikipron.tsv)",
    "recipe": [
     "python3 scripts/merge_sources.py guj --staging staging"
    ],
    "reproduced": true,
-   "words": 4086
+   "words": 4202
   },
   "guw": {
    "how": "merge_sources.py alone",

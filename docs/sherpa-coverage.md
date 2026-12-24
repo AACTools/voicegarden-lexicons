@@ -48,7 +48,7 @@ All WikiPron-scraped (CC BY-SA 4.0), packaged as base bundles in
 | et | et | coqui-et-cv (1) | est_latn_broad | 2,747 |
 | eu | eu | piper-eu_ES (2) | eus_latn_broad | 11,977 |
 | ga | ga | coqui-ga-cv (1) | gle_latn_broad | 9,546 |
-| gu | gu | mimic3-gu_IN (1) | guj_gujr_broad + lookup-only rows (38 numbers, 3,326 running-text words) | 7,450 |
+| gu | gu | mimic3-gu_IN (1) | guj_gujr_broad + kaikki fill + lookup-only rows (38 numbers, 3,319 running-text words) | 7,559 |
 | hr | hr | none — coqui-hr-cv is a grapheme model (see below) | hbs_latn_broad_filtered | 26,346 |
 | sr | sr | piper-sr_RS (1×3) | hbs_cyrl_broad_filtered | 23,169 |
 | kk | kk | piper-kk_KZ (3×3) | kaz_cyrl_broad | 669 ⚠ thin |

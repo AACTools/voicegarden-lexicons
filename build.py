@@ -218,7 +218,7 @@ EXTRAS: dict[str, dict] = {
            "source": "wikipron:gle_latn_broad.tsv"},
     "gu": {"kind": "staging", "bcp47": "gu", "name": "Gujarati",
            "path": "staging/guj/merged.tsv", "wikipron": True,
-           "source": "wikipron:guj_gujr_broad.tsv",
+           "source": "wikipron:guj_gujr_broad.tsv + kaikki fill",
            # for lookup only, never in merged.tsv: the number words and the
            # common words of running text Wiktionary lacks, kept where two
            # independent readers agree (scripts/backfill_gujarati.py)
@@ -226,15 +226,19 @@ EXTRAS: dict[str, dict] = {
            "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling) + "
                       "Apache-2.0 (lookup-only rows: phonemizer of YashDayani/gujarati-tts)",
            "more_sources": [
-               "lookup-only rows: 38 of Gujarati's numbers 0-99 and 3,326 words of running text "
+               "also in this lexicon: 116 words from kaikki.org's extraction of the English "
+               "Wiktionary (https://kaikki.org/dictionary/, CC BY-SA 4.0, (c) Wiktionary "
+               "contributors) — the fill behind guj_gujr_broad.tsv, scripts/harvest_kaikki.py "
+               "--fit; 98.3% identical to WikiPron's rows on the words both hold",
+               "lookup-only rows: 38 of Gujarati's numbers 0-99 and 3,319 words of running text "
                "that Wiktionary lacks, read by the phonemizer of YashDayani/gujarati-tts "
                "(Apache-2.0, https://github.com/YashDayani/gujarati-tts) and kept where espeak-ng "
                "reads the word the same; made by scripts/backfill_gujarati.py."],
            "note": "Behind the lexicon, for lookup only, 38 number words (0-99 as CLDR spells them) "
-                   "and 3,326 words of running text (the most frequent the lexicon lacks in the "
+                   "and 3,319 words of running text (the most frequent the lexicon lacks in the "
                    "whole Gujarati Wikipedia): read alike by two rule-based readers, right in 86% "
                    "of the attested number words and 92% of the attested inflected words on which "
-                   "they agree. The dictionary covers 24% of that text; these rows cover 38% more "
+                   "they agree. The dictionary covers 24.5% of that text; these rows cover 38% more "
                    "(scripts/backfill_gujarati.py)."},
     "hr": {"kind": "staging", "bcp47": "hr", "name": "Croatian (Latin script)",
            "path": "staging/hbs/lexicon-hr.tsv", "wikipron": True,

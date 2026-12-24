@@ -1,0 +1,12 @@
+kaikki.tsv: the kaikki fill behind guj_gujr_broad.tsv.
+Source data: kaikki.org extraction of the English Wiktionary, CC BY-SA 4.0
+  (https://kaikki.org/dictionary/Gujarati/kaikki.org-dictionary-Gujarati.jsonl,
+  sha256 8811fd6d77cf380066a01c0b5df4d784651101b923f9e4cf62401f2d0fda8405):
+  4,274 words with IPA.
+Made by scripts/harvest_kaikki.py --lang Gujarati --iso guj --fit staging/guj/wikipron.tsv,
+which keeps a row only if the word is one token written in the letters wikipron.tsv uses and
+every phone is one it uses: 3,681 rows kept, 593 left out (phrases, which carry the liaison mark
+the lexicon has no symbol for; words in another script; rows in a narrower transcription).
+116 of the kept are words wikipron.tsv lacks, the fill merge_sources.py unions in; the rest
+stand behind WikiPron's own rows, which are identical to them on 3,506 of the 3,565 words both
+hold (98.3%).

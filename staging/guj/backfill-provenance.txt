@@ -1,4 +1,4 @@
-backfill.tsv: 38 number words and 3,326 words of running text, for
+backfill.tsv: 38 number words and 3,319 words of running text, for
 lookup, not for training.
 The numbers are Gujarati's 0-99 that Wiktionary lacks, spelled as CLDR's
 spellout-cardinal spells them (the words rust-tts-wrapper's number normalizer
@@ -12,11 +12,11 @@ words the two read differently are settled by hand, on number words Wiktionary
 attests, and two conventions of the attested number words are applied to them:
 ડ is ɽ and ચો- is ɔ.
 Measured on this run, on every attested row: the two readers agree on
-2,791 of 4,047 words, and 2,542 of those equal Wiktionary's row
+2,874 of 4,150 words, and 2,618 of those equal Wiktionary's row
 (91.1%; the guesser's holdout rate is 72.1%). On the
 66 attested number words they agree on 51 and are
 right on 44 (86.3%). On the attested words with
 a case or participle ending, what most of the running-text rows are, they agree
-on 436 and are right on 400
+on 448 and are right on 411
 (91.7%). Never merged into merged.tsv.
 Made by scripts/backfill_gujarati.py with eSpeak NG text-to-speech: 1.52.0.
