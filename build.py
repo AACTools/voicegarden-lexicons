@@ -300,7 +300,10 @@ EXTRAS: dict[str, dict] = {
                    "acoustic model trained on a 15k-clip slice, folded per "
                    "scripts/fold_latvian_cvfill.py; 0.015% drop vs "
                    "lv_LV-aivars on the fill, 0.023% merged; g2p exact "
-                   "38.6% -> 83.3%"},
+                   "38.6% -> 83.3%. The fill's rows are machine-generated: "
+                   "the G2P wrote the pronunciations, the audio only timed "
+                   "them (docs/data-sources.md, Mozilla Data Collective "
+                   "downloads)"},
     "lt": {"kind": "staging", "bcp47": "lt", "name": "Lithuanian",
            "path": "staging/lit/merged.tsv", "wikipron": True,
            "source": "wikipron:lit_latn_broad.tsv + kaikki fill",

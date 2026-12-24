@@ -45,7 +45,7 @@ What that means for this repository:
 - **A superseded download is deleted.** When a newer release of a locale is published the older archive and its extracted copy are removed, and the rows derived from it are made again from the newer release or dropped.
 - **Derived rows say what they are.** A row from an alignment campaign is machine-generated, and its bundle's NOTICE says so beside the licence.
 
-The Latvian campaign's download (CV 27.0, 2026-11-20) came from MDC as well. Its archive, hash and conditions were not recorded at the time.
+The Latvian campaign's download (CV 27.0, 2026-11-20) came from MDC as well. Its archive, hash and conditions were not recorded at the time. Its 41k derived rows are labelled machine-generated in the `lv` bundle's NOTICE.
 
 ## Next, highest leverage first
 
@@ -183,7 +183,7 @@ The Latvian campaign's download (CV 27.0, 2026-11-20) came from MDC as well. Its
      (min 2 attestations; plausibility guard) →
      `scripts/fold_latvian_cvfill.py` → **`lv` 1,704 → 42,919 entries**
      (fill 0.015% voice-drop, 100% agreement on 881 shared words,
-     guesser exact 38.6% → **83.3%**). Epitran lav-Latn measured and
+     guesser exact 38.6% → **83.3%**). The fill's rows are machine-generated and the bundle's NOTICE says so. Epitran lav-Latn measured and
      rejected for the alignment dictionary (3% seed agreement, voicing
      errors); MFA's Phonetisaurus trained on the seed is the dictionary
      source, so OOV rows inherit seed conventions by construction.
