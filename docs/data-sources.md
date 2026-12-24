@@ -18,6 +18,33 @@ non-commercial.
 | **per-language convention folds** (ours) | n/a (transforms) | ka, zh, ko, uk, vi, ne, lv, sr/hr, sv, fin, af, cy, ml, no | validated against each target voice's real `tokens.txt` (recomputable: `scripts/audit_voice_tokens.py`): all ≤0.4% per-word drop (hr via the sr voice — coqui-hr-cv turned out to be a grapheme model, see [sherpa-coverage](sherpa-coverage.md)). This is the template for any future locale |
 | **SIGMORPHON 2020 G2P data** | asserted Wiktionary CC BY-SA in the task paper, **no explicit LICENSE in the repo** | fold reference for geo/hun/kor/lit/vie/ice | used as convention validation only (hun 94% exact vs kaikki). **Not ingested** pending an explicit grant; kaikki reaches the same words unambiguously |
 
+## Datasets acquired from Mozilla Data Collective: what was accepted for them
+
+A download from Mozilla Data Collective is more than a licence. Each dataset carries the conditions the account accepted for it, and the platform's Data Consumer Terms of Use (last updated 2026-10-28) apply to every use of it. This is the record of what this repository is bound by, so that anything derived from such a download can say what it owes.
+
+| dataset | MDC id | licence | accepted | archive (as the browser saved it) | bytes | sha256 |
+|---|---|---|---|---|---|---|
+| Common Voice Scripted Speech 28.0 – Estonian (`et`) | `cmxnvs2ba00c706mnvmwp7rj7` | CC0-1.0 | 2026-12-24 | `1797016675129-cv-corpus-28.0-2026-12-04-et.tar.gz` | 1,661,455,658 | `898b72aa22cca8fcbb6e86b16ec8e9f8bcf5a894f12fd534cd82f74c724cb4f8` |
+| Common Voice Scripted Speech 28.0 – Irish (`ga-IE`) | `cmxnv4rh8009307o0vbzhv2pq` | CC0-1.0 | 2026-12-24 | `1797016899832-cv-corpus-28.0-2026-12-04-ga-IE.tar.gz` | 382,131,671 | `66f6ea42e86f2c885d4ec03c411862b89a40fbba5a95a96b6fab99dbc02b146c` |
+
+Both unpack to `cv-corpus-28.0-2026-12-04/{et,ga-IE}/` and hold 28,359 and 13,266 validated clips.
+
+The conditions accepted for both, as the agreement displayed them on 2026-12-24:
+
+- **Additional conditions.** "Common Voice datasets are updated quarterly. Each new release removes data from contributors who have asked to be deleted. By downloading, you agree to replace older versions with the latest release once it is published."
+- **Restrictions / special constraints.** "Do not use this dataset to clone or imitate any speaker's voice."
+- **Forbidden usage.** "It is forbidden to attempt to determine the identity of speakers in the Common Voice datasets. It is forbidden to re-host or re-share this dataset."
+
+The platform terms add that a dataset may not be mirrored or hosted anywhere but the platform, except as its licence permits (2(b)(ix)); that a data consumer may not try to re-identify a contributor (2(b)(viii)); that a dataset may be used only for the purposes its licence sets out (Appendix 1, 5); and that "any synthetic data, derivative datasets, or model outputs generated using the Dataset … are clearly disclosed to downstream users as machine-generated" (Appendix 1, 10). The Estonian dataset page describes the intended use as "training and evaluating automatic speech recognition (ASR) models", and "applications relating to computer-aided language learning (CALL) or language or heritage revitalisation".
+
+What that means for this repository:
+
+- **No audio is hosted or shipped.** A download sits in the account's Downloads folder, with an extracted copy under `runs-cv-scope/` (gitignored). What a bundle may carry from it is derived rows, a word and its pronunciation: no clip, sentence or speaker identifier.
+- **A superseded download is deleted.** When a newer release of a locale is published the older archive and its extracted copy are removed, and the rows derived from it are made again from the newer release or dropped.
+- **Derived rows say what they are.** A row from an alignment campaign is machine-generated, and its bundle's NOTICE says so beside the licence.
+
+The Latvian campaign's download (CV 27.0, 2026-11-20) came from MDC as well. Its archive, hash and conditions were not recorded at the time.
+
 ## Next, highest leverage first
 
 0. **ByT5 v3 retraining prep (DONE — corpus built)**: `langs.json`
