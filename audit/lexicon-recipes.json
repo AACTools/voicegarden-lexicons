@@ -581,12 +581,12 @@
    "words": 41086
   },
   "est": {
-   "how": "merge_sources.py alone",
+   "how": "merge_sources.py alone (cv-fill.tsv from scripts/align_cv_locale.sh)",
    "recipe": [
     "python3 scripts/merge_sources.py est --staging staging"
    ],
    "reproduced": true,
-   "words": 2747
+   "words": 35546
   },
   "eus": {
    "how": "merge_sources.py alone",

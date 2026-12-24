@@ -1,0 +1,16 @@
+cv-fill.tsv: 32,799 rows, made by the align-it-ourselves campaign (the lv recipe).
+Source data: Common Voice Scripted Speech 28.0 - Estonian (locale et), Mozilla Data Collective
+  dataset cmxnvs2ba00c706mnvmwp7rj7, archive cv-corpus-28.0-2026-12-04-et.tar.gz
+  (sha256 898b72aa22cca8fcbb6e86b16ec8e9f8bcf5a894f12fd534cd82f74c724cb4f8, 1,661,455,658 bytes),
+  accepted 2026-12-24. The conditions accepted for it are in docs/data-sources.md.
+Made by scripts/align_cv_locale.sh est <archive>/et: a G2P and an acoustic model trained on the
+  first 15,000 validated clips (MFA 3.4.4; training took 9 h 12 min), the whole validated corpus
+  of 28,359 clips aligned (36 min), then scripts/harvest_voxcommunis.py --min-votes 2. A row is
+  a word whose aligned pronunciation won at least two clips and 60% of that word's alignments.
+  The 1,055 words the seed also has come out identical to the seed's rows. For every other word
+  the pronunciation is the reading of the Phonetisaurus G2P trained on the 2,747-row seed.
+  The audio set the timing, not the sounds: these rows are machine-generated, and the bundle's
+  NOTICE says so.
+Checked: every row uses only phones the seed uses. A sample of 8,000 rows agrees with espeak-ng's
+  Estonian rules as often as Wiktionary's own rows do: 52.0% identical after normalising notation,
+  against 55.7% for the seed (on words of eight letters and more, 49.0% against 47.8%).

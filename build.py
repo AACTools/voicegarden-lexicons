@@ -209,7 +209,20 @@ EXTRAS: dict[str, dict] = {
                    "-> plain; 0.014% drop vs cy_GB-bu_tts"},
     "et": {"kind": "staging", "bcp47": "et", "name": "Estonian",
            "path": "staging/est/merged.tsv", "wikipron": True,
-           "source": "wikipron:est_latn_broad.tsv"},
+           "source": "wikipron:est_latn_broad.tsv + CV28 alignment fill (CC0)",
+           "note": "wikipron primary (Q1/Q2/Q3 quantity marks kept) + "
+                   "cv-fill: 32,799 words attested >=2x across the 28,359 "
+                   "validated clips of Common Voice Scripted Speech 28.0, "
+                   "pronounced by MFA's Phonetisaurus G2P trained on the "
+                   "seed itself (the 1,055 shared words 100% identical), "
+                   "aligned with an acoustic model trained on a 15k-clip "
+                   "slice (scripts/align_cv_locale.sh); the dictionary "
+                   "answers 15.7% of that corpus's words and 85.3% with the "
+                   "fill; g2p exact 85.4% -> 92.0% on held-out rows. The "
+                   "fill's rows are machine-generated: the G2P wrote the "
+                   "pronunciations, the audio only timed them "
+                   "(docs/data-sources.md, Mozilla Data Collective "
+                   "downloads)"},
     "eu": {"kind": "staging", "bcp47": "eu", "name": "Basque",
            "path": "staging/eus/merged.tsv", "wikipron": True,
            "source": "wikipron:eus_latn_broad.tsv"},

@@ -29,7 +29,7 @@ Two numbers matter: how many words a bundle holds, and how much running text tho
 
 ### How large
 
-The current build has 167 bundles with 4,289,781 words in all. Half of the bundles hold fewer than 1,400 words; eleven hold 100,000 or more. The thirty largest:
+The current build has 167 bundles with 4,322,580 words in all. Half of the bundles hold fewer than 1,300 words; eleven hold 100,000 or more. The thirty largest:
 
 | Bundle | Entries | Bundle | Entries |
 |---|---|---|---|
@@ -42,12 +42,12 @@ The current build has 167 bundles with 4,289,781 words in all. Half of the bundl
 | en | 167,058 | bg | 49,115 |
 | fr | 148,851 | cs | 43,987 |
 | pol | 146,081 | lv | 42,882 |
-| en-cmudict | 135,166 | ko | 35,159 |
-| en-GB | 122,738 | hin | 30,379 |
-| it | 91,133 | vi | 28,662 |
-| sw | 81,219 | hr | 26,346 |
-| la | 72,783 | lt | 25,748 |
-| nl | 70,493 | ka | 24,647 |
+| en-cmudict | 135,166 | et | 35,546 |
+| en-GB | 122,738 | ko | 35,159 |
+| it | 91,133 | hin | 30,379 |
+| sw | 81,219 | vi | 28,662 |
+| la | 72,783 | hr | 26,346 |
+| nl | 70,493 | lt | 25,748 |
 
 ### How much running text a dictionary answers
 
@@ -59,6 +59,7 @@ A dictionary helps only for the words it contains. `scripts/scope_vocabulary.py`
 | lv | 71.5% | 83.3% |
 | ga | 65.5% | 35.4% |
 | tn | 65.4% | 92.9% |
+| et | 63.8% | 92.0% |
 | hu | 59.6% | 96.0% |
 | af | 50.4% | 75.4% |
 | ka | 43.4% | 99.0% |
@@ -66,13 +67,12 @@ A dictionary helps only for the words it contains. `scripts/scope_vocabulary.py`
 | lb | 40.3% | 50.5% |
 | ne | 34.4% | 71.0% |
 | sq | 24.8% | 75.7% |
-| et | 18.4% | 85.4% |
 | kk | 13.9% | 30.6% |
 | ku | 11.3% | 91.1% |
 
 These are the languages that have been measured ([audit/vocabulary-scoping.json](audit/vocabulary-scoping.json)), not all 167. The large languages with long Wiktionaries (English, Spanish, Russian) have not been measured this way, and no figure is claimed for them.
 
-Across all bundles the guesser's rate runs from 0% to 99.9%, with a median of 56%. The small dictionaries are the plain case: the bundle holds what Wiktionary had, and the guesser fills the rest.
+Across all bundles the guesser's rate runs from 0% to 99.9%, with a median of about 56%. The small dictionaries are the plain case: the bundle holds what Wiktionary had, and the guesser fills the rest.
 
 Gujarati is the one bundle with lookup rows and a measurement. Its dictionary answers 24.5% of Gujarati Wikipedia words; with its 3,357 lookup rows that becomes 62.8%.
 
@@ -120,6 +120,7 @@ Releases are built and cut locally, both tiers, and pass `make check-release` be
 - **English was rebuilt by accent** on 2026-11-30. `en` is General American and `en-GB` British only; eight more accents follow. [docs/english-accents.md](docs/english-accents.md)
 - **`zh` and `yue` grew** with readings from Unihan and CC-CEDICT. [docs/chinese-readings.md](docs/chinese-readings.md)
 - **`gu` gained a 116-word kaikki fill**, and 3,357 lookup rows behind its dictionary.
+- **`et` gained a 32,799-word alignment fill** from Common Voice, made the way `lv`'s was but by a script now (`scripts/align_cv_locale.sh`). Its dictionary goes from 2,747 to 35,546 words and answers 63.8% of Estonian Wikipedia words instead of 18.4%.
 - **v0.7.0** gave plain bundles to seventeen languages that had only an expanded one.
 
 101 Wiktionary-sourced bundles (CC BY-SA 4.0) were added on 2026-11-29 and 2026-11-30 by `scripts/onboard_batch.py`, in three harvests: the living languages' dictionaries of at least 5,000 entries, then of at least 500, then the historical, extinct and constructed ones: la 72,783, mk 63,424, ja 59,525, bg 49,115, be 10,140, rsk 8,218, az 6,121, ady 5,107, aii 5,095, syc 2,542, ba 2,495, egl 2,433, nci 2,330, lo 2,317, taa 2,137, or 2,026, mch 1,965, rif 1,788, gho 1,612, mak 1,587, mnc 1,562, ks 1,343, uby 1,332, tft 1,264, kw 1,214; and 76 more with 500 to 1,214 words each. They are in Wiktionary's own notation with stress kept, and are not in the ByT5 models until the next corpus rebuild and retrain. docs/coverage-ledger.md has every one with its score and what each harvest found.

@@ -176,19 +176,24 @@ The Latvian campaign's download (CV 27.0, 2026-11-20) came from MDC as well. Its
    now **two-track**:
    - *VoxCommunis track (done where covered)*: ~80 locales already
      aligned (CC0) — see the source table above. No lv grids exist.
-   - *align-it-ourselves track (lv — **DONE at full scale 2026-11-20**)*:
+   - *align-it-ourselves track (lv done 2026-11-20, et done 2026-12-24)*:
      CV 27.0 lv acquired from MDC (CC0, 6.34 GB, 199,667 validated
      clips); **full corpus** → `mfa align` (acoustic model trained on a
      15k-clip slice, G2P on the seed) → `scripts/harvest_voxcommunis.py`
      (min 2 attestations; plausibility guard) →
      `scripts/fold_latvian_cvfill.py` → **`lv` 1,704 → 42,919 entries**
      (fill 0.015% voice-drop, 100% agreement on 881 shared words,
-     guesser exact 38.6% → **83.3%**). The fill's rows are machine-generated and the bundle's NOTICE says so. Epitran lav-Latn measured and
+     guesser exact 38.6% → **83.3%**). The fill's rows are machine-generated and
+     the bundle's NOTICE says so. Epitran lav-Latn measured and
      rejected for the alignment dictionary (3% seed agreement, voicing
      errors); MFA's Phonetisaurus trained on the seed is the dictionary
      source, so OOV rows inherit seed conventions by construction.
-     `et` and `ga` are queued on this same recipe (et explicitly: the
-     VoxCommunis park left it as the only route). (MFA note: the PyPI
+     `et` ran on this recipe on 2026-12-24 (Common Voice Scripted Speech
+     28.0 et, by `scripts/align_cv_locale.sh`): **`et` 2,747 → 35,546
+     entries**, the dictionary's hit rate on Wikipedia text 18.4% → 63.8%,
+     guesser exact 85.4% → 92.0% on held-out rows, which are mostly the
+     fill's own, so that is self-consistency, not accuracy. `ga` follows
+     on the same recipe. (MFA note: the PyPI
      wheel is unusable without conda-forge's `kalpy` —
      `conda create -n mfa -c conda-forge montreal-forced-aligner`.)
 4. **MFA model-repo dictionaries — checked 2026-11-27; no arbiter for the
@@ -276,7 +281,9 @@ numerals, and a handful of function words); `ku` shipped at 2,559
 (+ kaikki fill; est_eff 92% — the dictionary tier doubled but the
 guesser's holdout now includes kaikki's harder inflected forms);
 `tn` shipped at 1,974 (alignment-harvested; est_eff 97% on first
-measurement). kk remains the weakest locale (VoxCommunis parked; thin
+measurement). `et` 2,747 → 35,546 entries (CV 28.0 alignment fill,
+2026-12-24) — **tok_cov 18% → 64%, est_eff 88% → 97%**. kk remains
+the weakest locale (VoxCommunis parked; thin
 audio). **kaikki fill (2026-11-26):** `no` 2,714 → 10,707 entries
 (guesser 54.4% → 76.1%) and `af` 2,073 → 2,303 (71.2% → 76.4%) —
 kaikki rows folded through each language's existing fold plus a

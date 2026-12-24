@@ -45,7 +45,7 @@ All WikiPron-scraped (CC BY-SA 4.0), packaged as base bundles in
 |---|---|---|---|---|
 | af | af | mimic3-af_ZA (1) | afr_latn_broad_filtered + kaikki fill | 2,303 |
 | cy | cy | piper-cy_GB (2) | cym_latn_broad | 14,579 |
-| et | et | coqui-et-cv (1) | est_latn_broad | 2,747 |
+| et | et | coqui-et-cv (1) | est_latn_broad + CV28 alignment fill | 35,546 |
 | eu | eu | piper-eu_ES (2) | eus_latn_broad | 11,977 |
 | ga | ga | coqui-ga-cv (1) | gle_latn_broad | 9,546 |
 | gu | gu | mimic3-gu_IN (1) | guj_gujr_broad + kaikki fill + lookup-only rows (38 numbers, 3,319 running-text words) | 7,559 |
