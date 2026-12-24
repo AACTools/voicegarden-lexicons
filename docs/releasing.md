@@ -89,3 +89,11 @@ of the same name, eleven are their own.
   with its floor and the reason.
 - **No distilled rows.** Since v0.7.0 no release ships pronunciations a
   model guessed (`docs/distill-audit.md`; issue #14).
+- **Lookup-only rows.** Two bundles carry rows that no dictionary
+  attests, for looking a word up: the English backfill
+  (`docs/english-accents.md`) and 38 Gujarati number words
+  (`scripts/backfill_gujarati.py`), each kept where two independent
+  readers agree. They sit behind the lexicon (`extra_paths` in
+  build.py) and never in `merged.tsv`, so they do not train the ByT5
+  models. `python3 scripts/backfill_english.py --check` and
+  `python3 scripts/backfill_gujarati.py --check` before step 2.

@@ -1,0 +1,15 @@
+backfill.tsv: 38 words for lookup, not for training: Gujarati's numbers
+that Wiktionary lacks, spelled as CLDR's spellout-cardinal spells them (the
+words rust-tts-wrapper's number normalizer emits).
+Each row is the reading of the phonemizer of YashDayani/gujarati-tts (Apache-2.0,
+github.com/YashDayani/gujarati-tts at 9d191b27f5), kept where espeak-ng's Gujarati
+voice reads the word the same, in the notation of the lexicon. 3 words
+the two read differently are settled by hand, on number words Wiktionary
+attests. Two conventions of the attested number words are applied: ડ is ɽ and
+ચો- is ɔ.
+Measured on this run, on every attested row: the two readers agree on
+2,791 of 4,047 words, and 2,542 of those equal Wiktionary's row
+(91.1%; the guesser's holdout rate is 72.1%). On the
+66 attested number words they agree on 51 and are
+right on 44 (86.3%). Never merged into merged.tsv.
+Made by scripts/backfill_gujarati.py with eSpeak NG text-to-speech: 1.52.0.

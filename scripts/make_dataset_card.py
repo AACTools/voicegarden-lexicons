@@ -22,7 +22,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dist", required=True); ap.add_argument("--previous"); ap.add_argument("--release-url", required=True)
     ap.add_argument("--out", required=True)
-    ap.add_argument("--backfill", default="eng-US=0,eng-UK=0", help="lookup-only rows behind each English lexicon, as tag=count,...")
+    ap.add_argument("--backfill", default="eng-US=0,eng-UK=0,gu=0", help="lookup-only rows behind a lexicon, as tag=count,...")
     ap.add_argument("--extra", default="", help="a dict of further placeholder=value pairs, as JSON")
     a = ap.parse_args()
     m = json.loads((Path(a.dist) / "lexicons.json").read_text(encoding="utf-8"))
@@ -36,7 +36,7 @@ def main():
     for k, v in (json.loads(a.extra) if a.extra else {}).items(): fill[k] = v
     for pair in a.backfill.split(","):
         if "=" in pair:
-            tag, n = pair.split("="); fill["BACKFILL_" + tag.split("-")[1].upper()] = f"{int(n):,}"
+            tag, n = pair.split("="); fill["BACKFILL_" + tag.split("-")[-1].upper()] = f"{int(n):,}"
     if a.previous:
         old = json.loads(Path(a.previous).read_text(encoding="utf-8"))
         old_tags = {e["lang"] for e in old["languages"]}
