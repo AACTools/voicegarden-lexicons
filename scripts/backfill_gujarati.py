@@ -1,36 +1,51 @@
 #!/usr/bin/env python3
-"""Backfill Gujarati's number words for lookup where two independent readers
-agree.
+"""Backfill Gujarati's lookup tier where two independent readers agree.
 
   python3 scripts/backfill_gujarati.py             # write the files
   python3 scripts/backfill_gujarati.py --check     # do the committed files still come out the same?
   python3 scripts/backfill_gujarati.py --report    # measure, write nothing
+  python3 scripts/backfill_gujarati.py --scope     # rank the lexicon's misses in running text again
 
 Why
-  A number is the commonest word a lexicon lacks. rust-tts-wrapper spells
-  0-99 in the 100 words of CLDR's Gujarati spellout-cardinal, then સો,
-  હજાર, લાખ and કરોડ. Wiktionary gives IPA for 62 of the 100 and for the
-  four scale words. The other 38 have no entry there at all, so no scrape
-  can fetch them (issue #18).
+  The Gujarati lexicon is Wiktionary's 4,086 rows. In running text they
+  cover a quarter of the tokens. What they lack is inflected forms, case
+  endings and the numbers, and Wiktionary has no entry for most of them,
+  so no scrape can fetch them (issue #18). A number is the commonest word
+  a lexicon lacks: rust-tts-wrapper spells 0-99 in the 100 words of
+  CLDR's Gujarati spellout-cardinal, then સો, હજાર, લાખ and કરોડ, and
+  Wiktionary gives IPA for 62 of the 100 and for the four scale words.
 
 How
   Two readers that work from the spelling alone read each word: espeak-ng's
   Gujarati voice and the phonemizer of YashDayani/gujarati-tts (Apache-2.0).
   Each is written into the lexicon's notation by a fixed table (ESPEAK and
-  VOCA below). A row is kept where the two agree exactly. Where they read a
-  word differently it is settled by hand (SETTLED), each on number words
-  Wiktionary does attest; where they agree on such a word, their reading
-  has to equal the settled row. Two conventions of the attested number
-  words are applied last, since neither reader makes them, and the script
-  checks that the attested rows still bear them out before it uses them:
-  ડ is written ɽ (અડસઠ, સડસઠ, સાડત્રીસ, આડત્રીસ) and ચો- is ɔ (ચોવીસ,
-  ચોત્રીસ, ચોપન, ચોસઠ). બોતેર is ɔ where the three other -ોતેર words are
-  o; the new rows follow the three.
+  VOCA below). A row is kept where the two agree exactly.
+
+  The numbers come first. Where the two read a number differently it is
+  settled by hand (SETTLED), each on number words Wiktionary does attest;
+  where they agree on such a word, their reading has to equal the settled
+  row. Two conventions of the attested number words are applied to them
+  last, since neither reader makes them, and the script checks that the
+  attested rows still bear them out before it uses them: ડ is written ɽ
+  (અડસઠ, સડસઠ, સાડત્રીસ, આડત્રીસ) and ચો- is ɔ (ચોવીસ, ચોત્રીસ,
+  ચોપન, ચોસઠ). બોતેર is ɔ where the three other -ોતેર words are o; the
+  new rows follow the three.
+
+  Then come the words of running text. --scope reads the whole Gujarati
+  Wikipedia from its public dump, keeps the prose of its articles and ranks
+  the lexicon's misses by how often they came in it; the ranking is kept in
+  staging/guj/lookup-candidates.json. The dump changes, so it is read once
+  and every later run reads the list. A candidate is kept only if it came
+  at least MIN_COUNT times, and no more than MAX_CANDIDATES are, the most
+  frequent first.
 
   Each run measures the readers again, on the attested rows: of the words
   on which they agree, how many equal Wiktionary's row. It refuses to write
-  unless that precision stands MIN_MARGIN above the guesser's holdout rate,
-  the gate set for generated rows in issue #13.
+  unless that precision stands MIN_MARGIN above the guesser's holdout rate
+  on at least MIN_AGREED agreed rows, the gate set for generated rows in
+  issue #13. The rows of running text are mostly inflected forms, so the
+  same measurement is made separately on the attested words that carry a
+  case or participle ending, and on the attested number words.
 
 Licence
   espeak-ng is GPLv3. Here it is a checker: a kept row is the Apache-2.0
@@ -41,27 +56,40 @@ Licence
 
 Where they go
   staging/guj/backfill.tsv, behind the lexicon in the `gu` bundle
-  (build.py: extra_paths). It is never merged into merged.tsv, which the
+  (build.py: extra_paths): the numbers, then the words of running text in
+  the order of their ranking. It is never merged into merged.tsv, which the
   training corpus is built from: generated rows do not train the models.
 """
 from __future__ import annotations
 
 import argparse
+import bz2
 import hashlib
 import importlib
 import json
+import re
 import shutil
 import subprocess
 import sys
+import time
 import unicodedata
 import urllib.request
+import xml.etree.ElementTree as ET
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
 STAGING = REPO / "staging" / "guj"
 WORK = REPO / "runs-gujarati"                    # gitignored (runs*/)
-MIN_MARGIN = 0.10
+CANDIDATES = STAGING / "lookup-candidates.json"
+DUMP = "https://dumps.wikimedia.org/guwiki/latest/guwiki-latest-pages-articles.xml.bz2"
+MIN_MARGIN = 0.10                                 # the agreed rows' precision over the guesser's holdout rate
+MIN_AGREED = 100                                  # and on at least this many agreed rows
+MIN_COUNT = 30                                    # a candidate came at least this many times in the whole Wikipedia
+MAX_CANDIDATES = 5_000                            # and no more than this many are read, the most frequent first
+sys.path.insert(0, str(REPO / "scripts"))
+import scope_vocabulary as sv  # noqa: E402  (its tokenizer: NFC, casefolded, no digits)
 
 # 0-99 as CLDR's spellout-cardinal spells them (common/rbnf/gu.xml), which is
 # what rust-tts-wrapper's GujaratiNormalizer emits.
@@ -320,13 +348,98 @@ def check_conventions(lexicon: dict[str, str]) -> list[str]:
     return bad
 
 
-def build(lexicon: dict[str, str]) -> dict[str, object]:
+# ---------- running text ----------
+
+def gujarati(token: str) -> bool:
+    """a token wholly in the Gujarati block"""
+    return all("\u0A80" <= c <= "\u0AFF" for c in token)
+
+
+def strip_wikitext(text: str) -> str:
+    """the prose of a page, roughly what a reader sees: no markup, no
+    template names and no parameter names; the values a template is given
+    stay, since names are given to them"""
+    gone = r"<(ref|gallery|math|source|syntaxhighlight|pre|timeline|score|imagemap|mapframe)\b[^>]*>.*?</\1\s*>"
+    text = re.sub(gone, " ", text, flags=re.S | re.I)
+    text = re.sub(r"<ref\b[^>]*>", " ", text)
+    text = re.sub(r"<!--.*?-->", " ", text, flags=re.S)
+    text = re.sub(r"\[\[[^\[\]|:]*:[^\[\]|]*(?:\|[^\[\]]*)?\]\]", " ", text)     # a category, a file, another wiki's page
+    text = re.sub(r"\[\[[^\[\]|]*\|([^\[\]]*)\]\]", r"\1", text)                   # [[target|label]]: the label
+    text = re.sub(r"\[\[([^\[\]|]*)\]\]", r"\1", text)                             # [[target]]
+    text = re.sub(r"\[https?://\S+\s+([^\]]*)\]", r"\1", text)                      # [url label]
+    text = re.sub(r"https?://\S+", " ", text)
+    text = re.sub(r"\{\{\s*[^{}|=]*", " ", text)                                    # a template's name
+    text = re.sub(r"\|\s*[^{}|=]*=", " ", text)                                     # a parameter's name
+    text = re.sub(r"[{}|]|<[^>]*>", " ", text)
+    text = re.sub(r"'{2,}|~{3,}|={2,}", " ", text)
+    return re.sub(r"\s*\n\s*", "\n", re.sub(r"[ \t\r\u00a0]+", " ", text)).strip()
+
+
+def wikipedia(refresh: bool) -> str:
+    """the prose of every article of the Gujarati Wikipedia, from its public
+    dump. About 36 MB compressed: downloaded once and kept as text, one
+    paragraph of newlines between two articles."""
+    dump, text = WORK / "guwiki.xml.bz2", WORK / "guwiki.txt"
+    if not text.exists() or refresh:
+        if not dump.exists() or refresh:
+            WORK.mkdir(parents=True, exist_ok=True)
+            agent = "voicegarden-lexicons/1.0 (https://github.com/AACTools/voicegarden-lexicons; scripts/backfill_gujarati.py --scope)"
+            with urllib.request.urlopen(urllib.request.Request(DUMP, headers={"User-Agent": agent}), timeout=120) as r, dump.open("wb") as out:
+                shutil.copyfileobj(r, out, 1 << 20)
+        n = 0
+        with bz2.open(dump, "rb") as f, text.open("w", encoding="utf-8") as out:
+            for _, elem in ET.iterparse(f, events=("end",)):
+                if elem.tag.endswith("}page"):
+                    body = elem.findtext("./{*}revision/{*}text") or ""
+                    if (elem.findtext("{*}ns") or "") == "0" and not body.lstrip().startswith("#"):
+                        out.write(strip_wikitext(body) + "\n\n")
+                        n += 1
+                    elem.clear()
+        print(f"   {dump.name}: {n:,} articles, {text.stat().st_size / 1e6:.0f} MB of prose", flush=True)
+    return text.read_text(encoding="utf-8")
+
+
+def scope(refresh: bool) -> dict[str, object]:
+    """the lexicon's misses in the running text of the Wikipedia, most
+    frequent first"""
+    lexicon = load_tsv(STAGING / "merged.tsv")
+    prose = wikipedia(refresh)
+    counts: Counter[str] = Counter()
+    for line in prose.split("\n"):
+        counts.update(sv.tokenize(line))
+    native = {t: n for t, n in counts.items() if gujarati(t)}
+    missed = sorted(((t, n) for t, n in native.items() if t not in lexicon), key=lambda x: (-x[1], x[0]))
+    kept = [(t, n) for t, n in missed if n >= MIN_COUNT][:MAX_CANDIDATES]
+    return {"date": time.strftime("%Y-%m-%d"),
+            "source": "the prose of every article of the Gujarati Wikipedia (dumps.wikimedia.org, guwiki-latest-pages-articles)",
+            "articles": prose.count("\n\n"), "tokens": sum(native.values()), "types": len(native),
+            "missed_tokens": sum(n for _, n in missed), "min_count": MIN_COUNT, "max_candidates": MAX_CANDIDATES,
+            "candidates": kept}
+
+
+def print_scope(info: dict[str, object]) -> None:
+    tot, missed = info["tokens"], info["missed_tokens"]
+    cand = info["candidates"]                                              # type: ignore[index]
+    run, marks = 0, (100, 500, 1000, 2000, len(cand))
+    print(f"scope: {info['articles']:,} articles, {tot:,} Gujarati tokens, {info['types']:,} types; the lexicon covers "
+          f"{1 - missed / tot:.1%} of the tokens | {len(cand):,} candidates (seen at least {info['min_count']} times), "
+          f"{sum(n for _, n in cand):,} tokens = {sum(n for _, n in cand) / tot:.1%} of all")
+    for i, (t, n) in enumerate(cand, 1):
+        run += n
+        if i in marks:
+            print(f"   the first {i:,} candidates: {run:,} tokens = {run / tot:.1%} of all")
+
+
+# ---------- the whole file ----------
+
+def number_rows(lexicon: dict[str, str]) -> dict[str, tuple[str, str]]:
+    """word -> (row, how it was come by) for the numbers the lexicon lacks"""
     problems = check_conventions(lexicon)
     if problems:
         raise SystemExit("the lexicon no longer bears out the backfill:\n  " + "\n  ".join(problems))
     missing = [w for w in NUMBERS + SCALE if w not in lexicon]
     e, v = espeak(missing), voca(missing)
-    rows: dict[str, tuple[str, str]] = {}                          # word -> (row, how)
+    rows: dict[str, tuple[str, str]] = {}
     for w in missing:
         if e[w] is not None and e[w] == v[w]:
             if w in SETTLED and " ".join(e[w]) != SETTLED[w][0]:
@@ -336,14 +449,26 @@ def build(lexicon: dict[str, str]) -> dict[str, object]:
             rows[w] = (SETTLED[w][0], "settled")
         else:
             raise SystemExit(f"no reading for {w}: espeak {e[w]}, phonemizer {v[w]}")
-    # measure: on every attested row, and on the attested number words
+    return rows
+
+
+def build(lexicon: dict[str, str], candidates: list[list]) -> dict[str, object]:
+    rows = number_rows(lexicon)
+    todo = [w for w, _ in candidates if w not in lexicon and w not in rows]
+    e, v = espeak(todo), voca(todo)
+    lookup = {w: " ".join(e[w]) for w in todo if e[w] is not None and e[w] == v[w]}
+    # measure: on every attested row, on the attested words that carry a case
+    # or participle ending (what most of the running-text rows are), and on
+    # the attested number words
     attested = sorted(lexicon)
     e, v = espeak(attested), voca(attested)
-    m: dict[str, object] = {"tried": 0, "agreed": 0, "right": 0}
+    m: dict[str, object] = {"tried": 0, "agreed": 0, "right": 0, "ended": 0}
     for w in attested:
         if e[w] is None or v[w] is None:
             continue
         m["tried"] += 1
+        if inflected(w):
+            m["ended"] += 1
         if e[w] == v[w]:
             m["agreed"] += 1
             m["right"] += e[w] == lexicon[w].split()
@@ -351,11 +476,17 @@ def build(lexicon: dict[str, str]) -> dict[str, object]:
     m["numbers_attested"] = len(na)
     m["numbers_agreed"] = sum(1 for w in na if e[w] is not None and e[w] == v[w])
     m["numbers_right"] = sum(1 for w in na if e[w] is not None and e[w] == v[w] == lexicon[w].split())
+    ended = [w for w in attested if inflected(w) and e[w] is not None and e[w] == v[w]]
+    m["inflected_agreed"] = len(ended)
+    m["inflected_right"] = sum(e[w] == lexicon[w].split() for w in ended)
     m["precision"] = (m["right"] / m["agreed"]) if m["agreed"] else 0.0
     m["precision_numbers"] = (m["numbers_right"] / m["numbers_agreed"]) if m["numbers_agreed"] else 0.0
+    m["precision_inflected"] = (m["inflected_right"] / m["inflected_agreed"]) if m["inflected_agreed"] else 0.0
     m["guesser"] = guesser_rate()
-    m["missing"] = len(missing)
+    m["missing"] = len(rows)
     m["settled"] = sum(1 for r in rows.values() if r[1] == "settled")
+    m["candidates"] = len(candidates)
+    m["lookup"] = lookup
     m["rows"] = rows
     return m
 
@@ -363,6 +494,21 @@ def build(lexicon: dict[str, str]) -> dict[str, object]:
 def guesser_rate() -> float:
     """the guesser's holdout exact rate, from the log of its last training"""
     return json.loads((STAGING / "g2p.train.log.json").read_text())["exact"] / 100
+
+
+# the case and participle endings of the words of running text that the
+# lexicon lacks: -માં, -ના, -વાળા, -એલો and the like
+CASE_ENDINGS = sorted([
+    "માંથી", "વાળા", "વાળી", "વાળું", "વાળો", "એલા", "એલી", "એલું", "એલો", "વામાં", "માં", "થી",
+    "ના", "ની", "નો", "નું", "ને", "એ", "તા", "તી", "તો", "તું", "લા", "લી", "લો", "લું",
+    "વા", "વી", "વું", "વો", "આવન", "આવી", "ઓ", "ઇ", "ે", "ો", "ઈ",
+], key=len, reverse=True)
+
+
+def inflected(word: str) -> bool:
+    """the word ends in one of the case or participle endings, with a stem
+    before it"""
+    return any(word.endswith(e) and len(word) > len(e) + 1 for e in CASE_ENDINGS)
 
 
 def load_tsv(path: Path) -> dict[str, str]:
@@ -378,19 +524,34 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--check", action="store_true", help="compare with the committed files; exit 1 if they differ")
     ap.add_argument("--report", action="store_true", help="measure, write nothing")
+    ap.add_argument("--scope", action="store_true", help="rank the lexicon's misses in the prose of the whole Gujarati Wikipedia and write lookup-candidates.json")
+    ap.add_argument("--refresh", action="store_true", help="with --scope: download the Wikipedia dump again")
     args = ap.parse_args()
+    lexicon = load_tsv(STAGING / "merged.tsv")
+    if args.scope:
+        info = scope(args.refresh)
+        print_scope(info)
+        if not args.report:
+            CANDIDATES.write_text(json.dumps(info, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(f"   wrote {CANDIDATES.relative_to(REPO)}")
+    if not CANDIDATES.exists():
+        raise SystemExit(f"no {CANDIDATES.relative_to(REPO)}: run with --scope first")
+    candidates = json.loads(CANDIDATES.read_text(encoding="utf-8"))["candidates"]
     version = subprocess.run(["espeak-ng", "--version"], capture_output=True, text=True).stdout.strip().split("\n")[0].split("Data at")[0].strip()
-    m = build(load_tsv(STAGING / "merged.tsv"))
+    m = build(lexicon, candidates)
     print(f"gu: {m['missing']} number words the lexicon lacks | on every attested row: the two readers agree on "
           f"{m['agreed']:,} of {m['tried']:,} words and are right on {m['right']:,} of them ({m['precision']:.1%}; "
           f"the guesser's holdout rate is {m['guesser']:.1%}) | on the {m['numbers_attested']} attested number words: "
           f"agree on {m['numbers_agreed']}, right on {m['numbers_right']} ({m['precision_numbers']:.1%}) | "
-          f"kept {len(m['rows'])} ({m['settled']} settled by hand)")
-    if m["precision"] - m["guesser"] < MIN_MARGIN:
-        print(f"   !! not {MIN_MARGIN:.0%} above the guesser: not writing")
+          f"on the attested words with a case or participle ending: agree on {m['inflected_agreed']}, "
+          f"right on {m['inflected_right']} ({m['precision_inflected']:.1%}) | "
+          f"kept {m['missing']} ({m['settled']} settled by hand) and {len(m['lookup']):,} of {m['candidates']:,} running-text candidates")
+    if m["agreed"] < MIN_AGREED or m["precision"] - m["guesser"] < MIN_MARGIN:
+        print(f"   !! not {MIN_MARGIN:.0%} above the guesser on {MIN_AGREED} agreed rows: not writing")
         return 1
     order = {w: n for n, w in enumerate(NUMBERS + SCALE)}
     text = "".join(f"{w}\t{m['rows'][w][0]}\n" for w in sorted(m["rows"], key=order.get))
+    text += "".join(f"{w}\t{row}\n" for w, row in m["lookup"].items())
     tsv = STAGING / "backfill.tsv"
     if args.check:
         if not tsv.exists() or tsv.read_text(encoding="utf-8") != text:
@@ -399,25 +560,34 @@ def main() -> int:
         print(f"   {tsv.relative_to(REPO)} reproduces byte for byte")
     elif not args.report:
         tsv.write_text(text, encoding="utf-8")
-        (STAGING / "backfill-provenance.txt").write_text(PROVENANCE.format(version=version, commit=VOCA_COMMIT[:10], **{k: v for k, v in m.items() if k != "rows"}), encoding="utf-8")
+        (STAGING / "backfill-provenance.txt").write_text(
+            PROVENANCE.format(version=version, commit=VOCA_COMMIT[:10], lookup=len(m["lookup"]),
+                              **{k: v for k, v in m.items() if k not in ("lookup", "rows")}), encoding="utf-8")
         print(f"   wrote {tsv.relative_to(REPO)} and backfill-provenance.txt")
     return 0
 
 
-PROVENANCE = """backfill.tsv: {missing} words for lookup, not for training: Gujarati's numbers
-that Wiktionary lacks, spelled as CLDR's spellout-cardinal spells them (the
-words rust-tts-wrapper's number normalizer emits).
+PROVENANCE = """backfill.tsv: {missing} number words and {lookup:,} words of running text, for
+lookup, not for training.
+The numbers are Gujarati's 0-99 that Wiktionary lacks, spelled as CLDR's
+spellout-cardinal spells them (the words rust-tts-wrapper's number normalizer
+emits). Then come the words of running text that the lexicon lacks, the most
+frequent in the prose of the whole Gujarati Wikipedia, in the order of how
+often they came in it (staging/guj/lookup-candidates.json).
 Each row is the reading of the phonemizer of YashDayani/gujarati-tts (Apache-2.0,
 github.com/YashDayani/gujarati-tts at {commit}), kept where espeak-ng's Gujarati
-voice reads the word the same, in the notation of the lexicon. {settled} words
-the two read differently are settled by hand, on number words Wiktionary
-attests. Two conventions of the attested number words are applied: ડ is ɽ and
-ચો- is ɔ.
+voice reads the word the same, in the notation of the lexicon. {settled} number
+words the two read differently are settled by hand, on number words Wiktionary
+attests, and two conventions of the attested number words are applied to them:
+ડ is ɽ and ચો- is ɔ.
 Measured on this run, on every attested row: the two readers agree on
 {agreed:,} of {tried:,} words, and {right:,} of those equal Wiktionary's row
 ({precision:.1%}; the guesser's holdout rate is {guesser:.1%}). On the
 {numbers_attested} attested number words they agree on {numbers_agreed} and are
-right on {numbers_right} ({precision_numbers:.1%}). Never merged into merged.tsv.
+right on {numbers_right} ({precision_numbers:.1%}). On the attested words with
+a case or participle ending, what most of the running-text rows are, they agree
+on {inflected_agreed} and are right on {inflected_right}
+({precision_inflected:.1%}). Never merged into merged.tsv.
 Made by scripts/backfill_gujarati.py with {version}.
 """
 

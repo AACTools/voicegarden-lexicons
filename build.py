@@ -226,19 +226,23 @@ EXTRAS: dict[str, dict] = {
     "gu": {"kind": "staging", "bcp47": "gu", "name": "Gujarati",
            "path": "staging/guj/merged.tsv", "wikipron": True,
            "source": "wikipron:guj_gujr_broad.tsv",
-           # for lookup only, never in merged.tsv: the number words Wiktionary
-           # lacks, kept where two independent readers agree (scripts/backfill_gujarati.py)
+           # for lookup only, never in merged.tsv: the number words and the
+           # common words of running text Wiktionary lacks, kept where two
+           # independent readers agree (scripts/backfill_gujarati.py)
            "extra_paths": ["staging/guj/backfill.tsv"],
            "license": "CC-BY-SA-4.0 (data: Wiktionary via WikiPron) + MIT (tooling) + "
-                      "Apache-2.0 (lookup-only number rows: phonemizer of YashDayani/gujarati-tts)",
+                      "Apache-2.0 (lookup-only rows: phonemizer of YashDayani/gujarati-tts)",
            "more_sources": [
-               "lookup-only number rows: 38 of Gujarati's numbers 0-99 that Wiktionary lacks, "
-               "read by the phonemizer of YashDayani/gujarati-tts (Apache-2.0, "
-               "https://github.com/YashDayani/gujarati-tts) and kept where espeak-ng reads the "
-               "word the same; made by scripts/backfill_gujarati.py."],
-           "note": "Behind the lexicon, for lookup only, 38 number words (0-99 as CLDR spells them): "
-                   "read alike by two rule-based readers, right in 86% of the attested number "
-                   "words on which they agree (scripts/backfill_gujarati.py)."},
+               "lookup-only rows: 38 of Gujarati's numbers 0-99 and 3,326 words of running text "
+               "that Wiktionary lacks, read by the phonemizer of YashDayani/gujarati-tts "
+               "(Apache-2.0, https://github.com/YashDayani/gujarati-tts) and kept where espeak-ng "
+               "reads the word the same; made by scripts/backfill_gujarati.py."],
+           "note": "Behind the lexicon, for lookup only, 38 number words (0-99 as CLDR spells them) "
+                   "and 3,326 words of running text (the most frequent the lexicon lacks in the "
+                   "whole Gujarati Wikipedia): read alike by two rule-based readers, right in 86% "
+                   "of the attested number words and 92% of the attested inflected words on which "
+                   "they agree. The dictionary covers 24% of that text; these rows cover 38% more "
+                   "(scripts/backfill_gujarati.py)."},
     "hr": {"kind": "staging", "bcp47": "hr", "name": "Croatian (Latin script)",
            "path": "staging/hbs/lexicon-hr.tsv", "wikipron": True,
            "source": "wikipron:hbs_latn_broad_filtered.tsv",

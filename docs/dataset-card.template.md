@@ -61,7 +61,7 @@ Each bundle is a `<lang>.tar.gz` with:
 - **{ADDED_BUNDLES} bundles added** to `lexicons.json`, most of them Wiktionary's living languages of at least 5,000 entries harvested through kaikki.org; {N_SHARED} languages that previously had only an "expanded" bundle now have a plain one built from Wiktionary alone, with a trained guesser.
 - **Mandarin and Cantonese grew** with readings from Unihan and CC-CEDICT.
 - **Behind the two great English lexicons, for lookup only**, come rows for words the lexicon lacks: {BACKFILL_US} American and {BACKFILL_UK} British, each the other accent's attested pronunciation converted by rule and kept only where espeak-ng's voice agreed with the conversion (measured right in about 90% of attested words). They are never used to train the models.
-- **{BACKFILL_GU} Gujarati number words, for lookup only**: numbers 0-99 that Wiktionary has no entry for, spelled as CLDR spells them and read alike by two rule-based readers (measured right in about 86% of the attested number words on which they agree). They too are never used to train the models.
+- **{BACKFILL_GU} Gujarati rows, for lookup only**: the numbers 0-99 as CLDR spells them, and the words of running text Wiktionary has no entry for, read alike by two rule-based readers (measured right in about 90% of the attested words on which they agree). They too are never used to train the models.
 - **No distilled rows.** Earlier releases' "expanded" bundles added pronunciations distilled by neural models of August. Those rows are gone: the models they came from score far below the current ones, and every row in this version comes from a dictionary.
 
 ## Licences

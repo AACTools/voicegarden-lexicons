@@ -91,9 +91,13 @@ of the same name, eleven are their own.
   model guessed (`docs/distill-audit.md`; issue #14).
 - **Lookup-only rows.** Two bundles carry rows that no dictionary
   attests, for looking a word up: the English backfill
-  (`docs/english-accents.md`) and 38 Gujarati number words
-  (`scripts/backfill_gujarati.py`), each kept where two independent
-  readers agree. They sit behind the lexicon (`extra_paths` in
-  build.py) and never in `merged.tsv`, so they do not train the ByT5
+  (`docs/english-accents.md`) and Gujarati's lookup tier, 38 number
+  words and the most frequent words of running text that the lexicon
+  lacks (`scripts/backfill_gujarati.py`), each kept where two
+  independent readers agree. They sit behind the lexicon (`extra_paths`
+  in build.py) and never in `merged.tsv`, so they do not train the ByT5
   models. `python3 scripts/backfill_english.py --check` and
-  `python3 scripts/backfill_gujarati.py --check` before step 2.
+  `python3 scripts/backfill_gujarati.py --check` before step 2. The
+  Gujarati tier is ranked on the prose of the whole Gujarati Wikipedia
+  (`--scope`, kept in `staging/guj/lookup-candidates.json`), which is a
+  36 MB download done once: re-rank only with a reason.

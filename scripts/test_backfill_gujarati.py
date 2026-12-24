@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""The readers' tables and the conventions of scripts/backfill_gujarati.py,
+"""The readers' tables and the committed files of scripts/backfill_gujarati.py,
 on fixed cases.
 
   python3 scripts/test_backfill_gujarati.py
 """
 from __future__ import annotations
 
+import json
 import sys
 import unittest
 from pathlib import Path
@@ -80,26 +81,66 @@ class NumberList(unittest.TestCase):
         self.assertTrue(set(f.SETTLED) <= set(f.NUMBERS))
 
 
+class RunningText(unittest.TestCase):
+    def test_a_token_wholly_in_gujarati(self):
+        self.assertTrue(f.gujarati("ગામમાં"))
+        self.assertFalse(f.gujarati("gujarat"))
+        self.assertFalse(f.gujarati("ગામમાં1"))
+        self.assertFalse(f.gujarati("tvગામ"))
+
+    def test_markup_goes_and_what_a_reader_sees_stays(self):
+        self.assertEqual(f.strip_wikitext("'''ગુજરાત''' એક [[ભારત|દેશ]] છે."), "ગુજરાત એક દેશ છે.")
+        self.assertEqual(f.strip_wikitext("વસ્તી<ref>ગણતરી ૨૦૧૧</ref> છે.<ref name=ગણતરી/>"), "વસ્તી છે.")
+        self.assertEqual(f.strip_wikitext("[[શ્રેણી:ગામો]] અને [https://x.org ભારત] છે."), "અને ભારત છે.")
+        self.assertEqual(f.strip_wikitext("== ઇતિહાસ ==\nગુજરાતનો ઇતિહાસ જૂનો છે."), "ઇતિહાસ\nગુજરાતનો ઇતિહાસ જૂનો છે.")
+
+    def test_a_templates_values_stay_and_its_name_goes(self):
+        self.assertEqual(f.strip_wikitext("{{ગામ|નામ=બીલીયા|તાલુકો=સિદ્ધપુર}} એક ગામ છે."), "બીલીયા સિદ્ધપુર એક ગામ છે.")
+
+
 class CommittedFiles(unittest.TestCase):
-    """staging/guj/merged.tsv and the backfill behind it"""
+    """staging/guj/merged.tsv, the ranked candidates and the backfill behind it"""
 
     @classmethod
     def setUpClass(cls):
         cls.lexicon = f.load_tsv(f.STAGING / "merged.tsv")
         cls.backfill = f.load_tsv(f.STAGING / "backfill.tsv")
+        cls.info = json.loads((f.STAGING / "lookup-candidates.json").read_text(encoding="utf-8"))
+        cls.candidates = [w for w, _ in cls.info["candidates"]]
+        cls.numbers = {w: row for w, row in cls.backfill.items() if w in f.NUMBERS or w in f.SCALE}
+        cls.running = {w: row for w, row in cls.backfill.items() if w not in cls.numbers}
+        cls.attested_phones = {p for row in cls.lexicon.values() for p in row.split()}
 
-    def test_the_rows_stand_on_the_attested_lexicon(self):
+    def test_the_number_rows_stand_on_the_attested_lexicon(self):
         self.assertEqual(f.check_conventions(self.lexicon), [])
-        self.assertTrue(set(self.backfill) <= set(f.NUMBERS))
-        self.assertFalse(set(self.backfill) & set(self.lexicon))
-        self.assertEqual(len(self.backfill), 38)
-        phones = {p for row in self.backfill.values() for p in row.split()}
-        attested = {p for row in self.lexicon.values() for p in row.split()}
-        self.assertFalse(phones - attested)                       # no symbol the lexicon does not have
-
-    def test_the_settled_rows_are_in_the_file_as_written(self):
+        self.assertEqual(len(self.numbers), 38)
+        self.assertFalse(set(self.numbers) & set(self.lexicon))
         for word, (row, _) in f.SETTLED.items():
-            self.assertEqual(self.backfill.get(word), row)
+            self.assertEqual(self.numbers.get(word), row)
+
+    def test_the_running_text_rows_are_among_the_candidates(self):
+        self.assertTrue(self.running)
+        self.assertTrue(set(self.running) <= set(self.candidates))
+        self.assertFalse((set(self.running) | set(self.candidates)) & set(self.lexicon))
+        for w in self.candidates:
+            self.assertTrue(f.gujarati(w), w)
+
+    def test_no_row_has_a_symbol_the_lexicon_does_not_have(self):
+        for w, row in self.backfill.items():
+            self.assertFalse(set(row.split()) - self.attested_phones, w)
+
+    def test_the_candidates_are_the_most_frequent_misses(self):
+        counts = [n for _, n in self.info["candidates"]]
+        self.assertEqual(counts, sorted(counts, reverse=True))
+        self.assertGreaterEqual(min(counts), self.info["min_count"])
+        self.assertLessEqual(len(counts), self.info["max_candidates"])
+        self.assertGreater(self.info["tokens"], 100_000)
+
+    def test_the_numbers_come_first_then_the_candidates_in_order(self):
+        order = {w: n for n, w in enumerate(f.NUMBERS + f.SCALE)}
+        rank = {w: i for i, w in enumerate(self.candidates)}
+        want = sorted(self.numbers, key=order.get) + sorted(self.running, key=rank.get)
+        self.assertEqual(list(self.backfill), want)
 
 
 if __name__ == "__main__":
