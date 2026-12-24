@@ -70,10 +70,9 @@ LANGUAGES: dict[str, dict] = {
            "data_license": "CC-BY-SA-4.0 (Wiktionary-derived, confirmed by inspection 2026-11)",
            "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
            "name": "Czech"},
-    "de": {"pkg": "gruut-lang-de", "bcp47": "de-DE",
-           "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
-           "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
-           "name": "German"},
+    "de": None,  # moved to EXTRAS: built from the staging union (gruut's rows
+                 # with WikiPron's for the words it lacks), which the expanded
+                 # `deu` was already built from
     "en": None,  # moved to EXTRAS: rebuilt by scripts/build_english_accents.py from
                  # Wiktionary's US-labelled IPA with gruut's en-US lexicon behind
                  # it (see EXTRAS["en"] and docs/english-accents.md)
@@ -81,14 +80,8 @@ LANGUAGES: dict[str, dict] = {
            "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
            "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
            "name": "Spanish"},
-    "fa": {"pkg": "gruut-lang-fa", "bcp47": "fa",
-           "data_license": "CC-BY-SA-4.0 (Wiktionary-derived, confirmed by inspection 2026-11)",
-           "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
-           "name": "Persian"},
-    "fr": {"pkg": "gruut-lang-fr", "bcp47": "fr-FR",
-           "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
-           "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
-           "name": "French"},
+    "fa": None,  # moved to EXTRAS: the staging union, as `de` and `fr`
+    "fr": None,  # moved to EXTRAS: the staging union, as `de` and `fa`
     "it": None,  # moved to EXTRAS: built from the staging union (gruut +
                 # WikiPron fills) — audits 0.004% vs it_IT-dii-high
     "nl": None,  # moved to EXTRAS: built from the staging union — audits
@@ -382,6 +375,35 @@ EXTRAS: dict[str, dict] = {
            "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
            "note": "staging union (70,493 rows) — 0.000% drop vs "
                    "nl_NL-alex-medium"},
+    "de": {"kind": "staging", "bcp47": "de-DE",
+           "name": "German",
+           "path": "staging/deu/merged.tsv",
+           "source": "gruut-lang-de (PyPI) + WikiPron fills via staging",
+           "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+           "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+           "note": "staging union (306,939 rows: gruut's rows with WikiPron "
+                   "fills for the words it lacks, row for row the lexicon "
+                   "the expanded `deu` bundle carries) — the gruut-only "
+                   "build was 277,912 rows, which left the words Wiktionary "
+                   "has and gruut lacks out of the base bundle (#14)"},
+    "fa": {"kind": "staging", "bcp47": "fa",
+           "name": "Persian",
+           "path": "staging/fas/merged.tsv",
+           "source": "gruut-lang-fa (PyPI) + WikiPron fills via staging",
+           "data_license": "CC-BY-SA-4.0 (Wiktionary-derived, confirmed by inspection 2026-11)",
+           "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+           "note": "staging union (54,964 rows), the lexicon the expanded "
+                   "`fas` bundle carries — the gruut-only build was 47,143 "
+                   "rows (#14)"},
+    "fr": {"kind": "staging", "bcp47": "fr-FR",
+           "name": "French",
+           "path": "staging/fra/merged.tsv",
+           "source": "gruut-lang-fr (PyPI) + WikiPron fills via staging",
+           "data_license": "CC-BY-SA-4.0 (Wiktionary-derived)",
+           "license": "CC-BY-SA-4.0 (data: Wiktionary) + MIT (package)",
+           "note": "staging union (148,851 rows), the lexicon the expanded "
+                   "`fra` bundle carries — the gruut-only build was 90,114 "
+                   "rows (#14)"},
     "yue": {"kind": "staging", "bcp47": "yue", "name": "Cantonese (Han script)",
             "path": "staging/yue/merged.tsv", "wikipron": True,
             "source": "wikipron:yue_hani_standard_broad.tsv + unihan.tsv + cccanto.tsv",

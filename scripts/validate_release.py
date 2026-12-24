@@ -15,6 +15,8 @@ pushing and cutting a release (`make check-release`). Checks:
   6. model-tag resolution: every bundle tag resolves to a ByT5 corpus
      tag (langs.json + floravox-g2p's handwritten fallback), or is a
      documented pass-through
+  7. the common words of a bundle's closed class (the numbers a
+     consumer's normalizer spells out) are all in its lexicon
 
 Usage: python3 scripts/validate_release.py [--dist dist] [--expanded dist/expanded-v2]
 Exit code 1 on any failure.
@@ -31,6 +33,18 @@ import tarfile
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(REPO / "scripts"))
+import backfill_gujarati  # noqa: E402  (the Gujarati number words, the list itself)
+
+# bundle tag -> (what the words are, the words). A consumer spells these out
+# and looks them up like any other word; a bundle that lacks one drops it
+# (#18: 38 of Gujarati's numbers were in no row of the bundle). The lists
+# live with the code that makes the rows.
+COMMON_WORDS: dict[str, tuple[str, list[str]]] = {
+    "gu": ("numbers 0-99 as CLDR's spellout-cardinal spells them, then સો, હજાર, લાખ, કરોડ; "
+           "rust-tts-wrapper's GujaratiNormalizer",
+           [*backfill_gujarati.NUMBERS, *backfill_gujarati.SCALE]),
+}
 
 # voice locale -> expected bundle in the BASE manifest; must mirror
 # examples/consumer_smoke.rs (the smoke covers the expanded tier below)
@@ -135,6 +149,35 @@ def check_bundles(manifest: dict, dist: Path) -> tuple[list[str], int]:
         except tarfile.TarError as ex:
             errs.append(f"{e['lang']}: cannot open bundle: {ex}")
     return errs, bundles
+
+
+def check_common_words(manifest: dict, dist: Path) -> tuple[list[str], int, int]:
+    """every word of a bundle's closed class is in its lexicon.
+    Returns (failures, words checked, bundles checked)."""
+    errs: list[str] = []
+    words_checked = bundles = 0
+    for e in manifest["languages"]:
+        if e["lang"] not in COMMON_WORDS:
+            continue
+        why, words = COMMON_WORDS[e["lang"]]
+        path = dist / e["file"]
+        if not path.exists():
+            continue                      # check_bundles reports the missing bundle
+        try:
+            with tarfile.open(path) as tar:
+                lex = tar.extractfile("lexicon.txt")
+                have = {line.split("\t", 1)[0] for line in io.TextIOWrapper(lex, encoding="utf-8")}
+        except tarfile.TarError as ex:
+            errs.append(f"{e['lang']}: cannot open bundle: {ex}")
+            continue
+        bundles += 1
+        words_checked += len(words)
+        missing = [w for w in words if w not in have]
+        if missing:
+            shown = " ".join(missing[:12]) + (" …" if len(missing) > 12 else "")
+            errs.append(f"{e['lang']}: {len(missing)} of {len(words)} words every text has are not in the bundle "
+                        f"({why}): {shown}")
+    return errs, words_checked, bundles
 
 
 def resolve(manifest: dict, want: str) -> str | None:
@@ -366,6 +409,14 @@ def main() -> int:
     print(f"model-tag resolution: "
           f"{sum(len(m['languages']) for _, m in manifests)} bundle tags, "
           f"{len(MODEL_TAG_PASSTHROUGH)} documented pass-throughs")
+    common_words = bundles_common = 0
+    for label, m in manifests:
+        errs, n_words, n_bundles = check_common_words(m, dist if label == "base" else exp_dir)
+        failures += errs
+        common_words += n_words
+        bundles_common += n_bundles
+    print(f"common words: {common_words} words in {bundles_common} "
+          f"bundle{'s' if bundles_common != 1 else ''} checked")
 
     if args.baseline:
         bl = args.baseline

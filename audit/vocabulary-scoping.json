@@ -327,11 +327,11 @@
   "lang": "de",
   "sample_tokens": 10459,
   "wiki_types": 4203,
-  "tok_cov": 0.758,
-  "typ_cov": 0.5686,
-  "est_eff_cov": 0.9845,
-  "miss_types": 1813,
-  "miss_native": 1796,
+  "tok_cov": 0.798,
+  "typ_cov": 0.6291,
+  "est_eff_cov": 0.9721,
+  "miss_types": 1559,
+  "miss_native": 1542,
   "dom_script": "LATIN",
   "script_purity": 0.996,
   "top_miss": [
@@ -344,8 +344,8 @@
    "new",
    "saretschje"
   ],
-  "dict_entries": 277912,
-  "g2p_exact": 0.9361,
+  "dict_entries": 306939,
+  "g2p_exact": 0.862,
   "cv_recorded_hours": 1503,
   "cv_validated_hours": 1399,
   "cv_sentences": 2033486
