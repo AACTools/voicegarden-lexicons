@@ -329,7 +329,7 @@ fn arpabet_to_ipa(input: &str) -> String {
     let mut out = String::new();
     for tok in input.split_whitespace() {
         let (sym, stress) = match tok.as_bytes().last() {
-            Some(b'0' | b'1' | b'2') if tok.len() > 1 => {
+            Some(b'0'..=b'2') if tok.len() > 1 => {
                 (&tok[..tok.len() - 1], &tok[tok.len() - 1..])
             }
             _ => (tok, ""),
