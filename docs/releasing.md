@@ -61,7 +61,8 @@ of the same name, eleven are their own.
 
 6. **Notes and numbers.**
    `scripts/manifest_diff.py <last release's lexicons.json> dist/lexicons.json`
-   for what was added, grown and shrunk; the README's bundle table; the Hub
+   for what was added, grown and shrunk; `python3 scripts/readme_bundles.py dist/lexicons.json`
+   for the README's size line and bundle list (their links carry no version); the Hub
    card from `docs/dataset-card.template.md` with
    `scripts/make_dataset_card.py`.
 
