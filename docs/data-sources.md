@@ -37,6 +37,8 @@ The conditions accepted for both, as the agreement displayed them on 2026-12-24:
 
 The platform terms add that a dataset may not be mirrored or hosted anywhere but the platform, except as its licence permits (2(b)(ix)); that a data consumer may not try to re-identify a contributor (2(b)(viii)); that a dataset may be used only for the purposes its licence sets out (Appendix 1, 5); and that "any synthetic data, derivative datasets, or model outputs generated using the Dataset … are clearly disclosed to downstream users as machine-generated" (Appendix 1, 10). The Estonian dataset page describes the intended use as "training and evaluating automatic speech recognition (ASR) models", and "applications relating to computer-aided language learning (CALL) or language or heritage revitalisation".
 
+The account holder's reading, recorded 2026-12-24: a pronunciation lexicon for native speakers who cannot speak is language revitalisation, one of the uses the page lists, so the alignment campaigns are taken to fall within the licence's purposes. It is a reading of the licence, not a legal opinion.
+
 What that means for this repository:
 
 - **No audio is hosted or shipped.** A download sits in the account's Downloads folder, with an extracted copy under `runs-cv-scope/` (gitignored). What a bundle may carry from it is derived rows, a word and its pronunciation: no clip, sentence or speaker identifier.
