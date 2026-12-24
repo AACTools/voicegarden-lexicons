@@ -27,7 +27,7 @@ Sources, in the order they win a word
   eng-US  gruut's en-US lexicon, 2.0.0 from PyPI: one dictionary, one
           convention. On the guesser's holdout its rows alone score 63.9%
           exact where Wiktionary's American rows alone score 40.5%, and
-          gruut first beats Wiktionary first on the whole lexicon (55.0%
+          gruut first beats Wiktionary first on the whole lexicon (56.6%
           against 53.4%). It is also the rule for every other gruut language.
           Then Wiktionary's US-labelled IPA (General-American, US)
           Then Wiktionary's unlabelled IPA, when its notation is American or
