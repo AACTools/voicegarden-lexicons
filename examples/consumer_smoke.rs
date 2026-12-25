@@ -59,7 +59,8 @@ const CASES: &[(&str, &str, &str, &str)] = &[
     ("zh_CN", "zh", "你好", "建设"),
     ("ko_KO", "ko", "안녕", "건설"),
     ("uk_UA", "uk", "привіт", "конструктивізму"),
-    ("vi_VN", "vi", "xin chào", "kiến thiết vậy"),
+    // one word each: a lexicon has no key with a space in it since 2026-12-25
+    ("vi_VN", "vi", "chào", "khóa"),
     ("ne_NP", "ne", "नमस्ते", "निर्माण"),
     ("lv_LV", "lv", "sveiki", "konstruktīvisms"),
     // 2026-11 wave 4 (issue #12): kmr scrape, fold-free + VoxCommunis tn

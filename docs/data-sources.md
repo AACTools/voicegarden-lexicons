@@ -302,6 +302,21 @@ reached. 29,940 rows in 12 dictionaries: `vi` 28,662 -> 6,627, `ka`
 everywhere: a whitespace token never matched those rows. The `dict`
 column above is the 2026-11-19 snapshot.
 
+**`ga` campaign run, nothing taken (2026-12-25).** The same recipe on
+the 13,266 validated clips of Common Voice Scripted Speech 28.0 ga-IE
+(acoustic training 6 h 31 min, alignment 12 min) hears 2,873 words at
+least twice, 1,266 of them new to the dictionary: with them the
+dictionary would answer 98.0% of that corpus's words instead of
+79.3%, and 71.6% of the Wikipedia sample instead of 65.5%. The rows
+are not shipped. On dictionary rows it never saw, the same G2P is
+exactly right 39.2% of the time against the bundle's guesser at 34.5%
+on the same rows, 14.2% of its readings drop a phone (`chadhain` read
+as `x nʲ`), and espeak-ng's Irish is no check (1.3% agreement with the
+dictionary's own rows). What is missing is a G2P that reads unmutated
+Irish spellings; the harvest is `runs-cv-scope/gle-new.tsv`
+(untracked). With the rows in training the guesser scores 37.6% on
+those held-out rows.
+
 **What it settles.** Baselines validate the tiered architecture —
 de/hu/ka sit at 98–99% effective despite 40–72% dictionary coverage,
 because their guessers are strong; **across-the-board CV+MFA would buy

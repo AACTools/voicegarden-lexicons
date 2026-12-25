@@ -76,6 +76,8 @@ def unchanged(measured):
 def own_note(measured, note):
     """What an own bundle holds, measured against the previous release's."""
     if unchanged(measured):
+        if measured["gone"] == 0:
+            return f"the same {measured['new']:,} dictionary rows as the previous release's bundle"
         return (f"the same {measured['new']:,} dictionary rows as the previous release's bundle, without its "
                 f"{measured['gone']:,} rows distilled by the v2 models of expanded-v2")
     head = ""
@@ -149,7 +151,8 @@ def main():
         print(f"  {tag:<10} the base bundle of this tag, {n:,} entries")
     for tag, n, measured, sib in own:
         if unchanged(measured):
-            what = f"the rows of the previous bundle minus its {measured['gone']:,} distilled rows"
+            what = (f"the same {measured['new']:,} rows as the previous release's bundle" if measured["gone"] == 0
+                    else f"the rows of the previous bundle minus its {measured['gone']:,} distilled rows")
         elif measured:
             what = (f"rebuilt: {measured['same']:,} kept, {measured['changed']:,} changed, "
                     f"{measured['gone']:,} gone, {measured['added']:,} added")

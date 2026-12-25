@@ -26,7 +26,7 @@ fetcher-test:
 # expanded tier is checked too when dist/expanded.json exists (a flat
 # release) or dist/expanded-v2/ does. The whole procedure, with the
 # steps that build both tiers: docs/releasing.md.
-BASELINE ?= https://github.com/AACTools/voicegarden-lexicons/releases/download/v0.7.0/lexicons.json
+BASELINE ?= https://github.com/AACTools/voicegarden-lexicons/releases/download/v0.8.0/lexicons.json
 
 check-release:
 	cargo test --quiet

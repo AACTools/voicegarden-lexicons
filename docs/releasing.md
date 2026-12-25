@@ -43,11 +43,17 @@ of the same name, eleven are their own.
 
 4. **`expanded.json`.**
    `python3 scripts/make_expanded_manifest.py --base dist/lexicons.json
-   --previous <last release's expanded.json> --built dist/expanded-build/lexicons.json
-   --out dist`, then remove `dist/expanded-build`. The script copies the
-   eleven bundles beside the manifest and lists every tag the last release
-   answered; it fails if one has neither a base bundle, a built bundle, nor
-   a previous bundle to keep (`--keep`).
+   --previous <last release's expanded.json> --previous-bundles <the last
+   release's eleven own bundles, downloaded beside its expanded.json>
+   --built dist/expanded-build/lexicons.json --out dist`, then remove
+   `dist/expanded-build`. The script copies the eleven bundles beside the
+   manifest and lists every tag the last release answered; it fails if one
+   has neither a base bundle, a built bundle, nor a previous bundle to keep
+   (`--keep`). With `--previous-bundles` each own bundle is compared row by
+   row with its predecessor: one that is not the same rows needs a `note` in
+   `build.py` saying why, or the script stops. Without that flag it stops on
+   the first own bundle that has no note, so do not leave it out, and remove
+   `dist/expanded-build` only once `expanded.json` is written.
 
 5. **The gate.**
    `make check-release BASELINE=<last release's lexicons.json>`: crate tests,

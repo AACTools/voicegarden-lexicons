@@ -40,18 +40,18 @@ A dictionary helps only for the words it contains. `scripts/scope_vocabulary.py`
 | Bundle | Dictionary answers | Guesser right on held-out words |
 |---|---|---|
 | de | 79.8% | 86.2% |
-| lv | 71.5% | 82.4% |
-| ga | 65.5% | 35.4% |
+| lv | 71.5% | 82.3% |
+| ga | 65.5% | 35.9% |
 | tn | 65.4% | 92.9% |
 | et | 63.8% | 92.0% |
-| hu | 59.6% | 97.1% |
-| af | 50.4% | 75.4% |
+| hu | 59.6% | 97.0% |
+| af | 50.4% | 64.5% |
 | ka | 43.4% | 99.8% |
-| no | 42.3% | 76.1% |
-| lb | 40.3% | 50.5% |
-| ne | 34.4% | 73.3% |
+| no | 42.3% | 75.0% |
+| lb | 40.3% | 50.0% |
+| ne | 34.4% | 72.4% |
 | sq | 24.8% | 75.7% |
-| kk | 13.9% | 40.9% |
+| kk | 13.9% | 40.0% |
 | ku | 11.3% | 87.6% |
 
 These are the languages that have been measured ([audit/vocabulary-scoping.json](audit/vocabulary-scoping.json)), not all 167. The large languages with long Wiktionaries (English, Spanish, Russian) have not been measured this way, and no figure is claimed for them.
@@ -75,6 +75,7 @@ gruut is the phonemizer piper's non-English voices were trained with, so its sym
 Some bundles also carry rows that a program wrote, not a dictionary:
 
 - **`lv`** has 41k rows from our own forced alignment of Common Voice. The audio only timed the words; a model trained on the dictionary wrote the pronunciations.
+- **`et`** has 33k rows from our own forced alignment of Common Voice, made the way `lv`'s was.
 - **`tn`** has rows from VoxCommunis' alignment of Common Voice, read the same way.
 - **`en`, `en-GB` and `gu`** have lookup rows behind them, for words their dictionaries lack. For English it is the other accent's pronunciation converted by rule; for Gujarati it is the number words and the commonest words of running text.
 
@@ -105,6 +106,7 @@ Releases are built and cut locally, both tiers, and pass `make check-release` be
 - **`zh` and `yue` grew** with readings from Unihan and CC-CEDICT. [docs/chinese-readings.md](docs/chinese-readings.md)
 - **`gu` gained a 116-word kaikki fill**, and 3,357 lookup rows behind its dictionary.
 - **`et` gained a 32,799-word alignment fill** from Common Voice, made the way `lv`'s was but by a script now (`scripts/align_cv_locale.sh`). Its dictionary goes from 2,747 to 35,546 words and answers 63.8% of Estonian Wikipedia words instead of 18.4%.
+- **Keys with a space in them are gone** from twelve dictionaries (29,940 rows in all), because no per-token lookup reaches them. `vi` changes most, from 28,662 to 6,627 words. [docs/data-sources.md](docs/data-sources.md) lists the twelve.
 - **v0.7.0** gave plain bundles to seventeen languages that had only an expanded one.
 
 101 Wiktionary-sourced bundles (CC BY-SA 4.0) were added on 2026-11-29 and 2026-11-30 by `scripts/onboard_batch.py`, in three harvests: the living languages' dictionaries of at least 5,000 entries, then of at least 500, then the historical, extinct and constructed ones: la 72,783, mk 63,424, ja 59,525, bg 49,115, be 10,140, rsk 8,218, az 6,121, ady 5,107, aii 5,095, syc 2,542, ba 2,495, egl 2,433, nci 2,330, lo 2,317, taa 2,137, or 2,026, mch 1,965, rif 1,788, gho 1,612, mak 1,587, mnc 1,562, ks 1,343, uby 1,332, tft 1,264, kw 1,214; and 76 more with 500 to 1,214 words each. They are in Wiktionary's own notation with stress kept, and are not in the ByT5 models until the next corpus rebuild and retrain. docs/coverage-ledger.md has every one with its score and what each harvest found.
