@@ -61,6 +61,11 @@ Rules:
   converted into that lexicon's own notation and measured against it).
   --without-fills leaves them all out.
 - Both files normalised to NFC; word keys casefolded for Latin scripts.
+- A key with whitespace in it is dropped from every source, manual and
+  fills included. Consumers look words up one token at a time, so a
+  multi-word key can never be reached (2026-12-25: 29,940 such rows in
+  12 lexicons, 22,035 of them Vietnamese). The count is written to
+  merge-strategy.txt.
 """
 
 from __future__ import annotations
@@ -76,6 +81,10 @@ FILLS = ("kaikki", "unihan", "cedict", "cccanto")
 WIKTIONARY_FILLS = ("cv-fill",)
 
 
+# multi-word keys load() dropped, by source file: str(path) -> rows
+_PHRASE_KEYS: dict[str, int] = {}
+
+
 def load(path: Path) -> dict[str, str]:
     rows: dict[str, str] = {}
     if not path.exists():
@@ -85,6 +94,9 @@ def load(path: Path) -> dict[str, str]:
         word = word.strip()
         pron = unicodedata.normalize("NFC", pron.strip())
         if not word or not pron:
+            continue
+        if any(ch.isspace() for ch in word):
+            _PHRASE_KEYS[str(path)] = _PHRASE_KEYS.get(str(path), 0) + 1
             continue
         w = word.lower() if word.isascii() else unicodedata.normalize("NFC", word)
         rows.setdefault(w, pron)
@@ -145,7 +157,9 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
     """The merged lexicon of staging folder d, and what went into it:
     strategy, note, counts, and `variants` (word, pronunciation, kind)
     for the variants strategy. Nothing is written."""
+    _PHRASE_KEYS.clear()
     src, wiki_folded = load_sources(d)
+    phrases = sum(_PHRASE_KEYS.values())
     manual, gruut, wiki, kaikki = src["manual"], src["gruut"], src["wiki"], src["kaikki"]
 
     if strategy == "auto":
@@ -237,6 +251,9 @@ def assemble(d: Path, strategy: str = "auto", fills: Sequence[str] = FILLS) -> t
         if merged.pop(w, None) is not None:
             counts["dropped"] = counts.get("dropped", 0) + 1
 
+    if phrases:
+        counts["phrase_keys"] = phrases
+        note += f"; phrase keys dropped: {phrases:,}"
     if wiki_folded:
         note += " + mandarin fold (scripts/fold_mandarin.py)"
     systematic = [f"{name} {counts[name]}" for name in (*fills, *WIKTIONARY_FILLS, "in-gruut", "in-kaikki", "kept")
@@ -285,6 +302,8 @@ def main() -> int:
         print(f"  manual.tsv: {counts['manual']} entries applied (overrides + fills)")
     if counts.get("dropped"):
         print(f"  manual.tsv: {counts['dropped']} words dropped")
+    if counts.get("phrase_keys"):
+        print(f"  multi-word keys dropped: {counts['phrase_keys']} rows (no per-token lookup reaches them)")
     for name in FILLS:
         if counts.get(name):
             print(f"  {name}.tsv: {counts[name]} words filled in")

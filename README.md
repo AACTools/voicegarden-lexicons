@@ -30,7 +30,7 @@ Two numbers matter: how many words a bundle holds, and how much running text tho
 ### How large
 
 <!-- sizes:start -->
-The current build has 167 bundles with 4,322,580 words in all. Half of the bundles hold fewer than 1,300 words; 11 hold 100,000 or more. [Every bundle is listed below](#all-bundles), with its language name; each code there links to that bundle in the latest release.
+The current build has 167 bundles with 4,292,640 words in all. Half of the bundles hold fewer than 1,300 words; 11 hold 100,000 or more. [Every bundle is listed below](#all-bundles), with its language name; each code there links to that bundle in the latest release.
 <!-- sizes:end -->
 
 ### How much running text a dictionary answers
@@ -40,19 +40,19 @@ A dictionary helps only for the words it contains. `scripts/scope_vocabulary.py`
 | Bundle | Dictionary answers | Guesser right on held-out words |
 |---|---|---|
 | de | 79.8% | 86.2% |
-| lv | 71.5% | 83.3% |
+| lv | 71.5% | 82.4% |
 | ga | 65.5% | 35.4% |
 | tn | 65.4% | 92.9% |
 | et | 63.8% | 92.0% |
-| hu | 59.6% | 96.0% |
+| hu | 59.6% | 97.1% |
 | af | 50.4% | 75.4% |
-| ka | 43.4% | 99.0% |
+| ka | 43.4% | 99.8% |
 | no | 42.3% | 76.1% |
 | lb | 40.3% | 50.5% |
-| ne | 34.4% | 71.0% |
+| ne | 34.4% | 73.3% |
 | sq | 24.8% | 75.7% |
-| kk | 13.9% | 30.6% |
-| ku | 11.3% | 91.1% |
+| kk | 13.9% | 40.9% |
+| ku | 11.3% | 87.6% |
 
 These are the languages that have been measured ([audit/vocabulary-scoping.json](audit/vocabulary-scoping.json)), not all 167. The large languages with long Wiktionaries (English, Spanish, Russian) have not been measured this way, and no figure is claimed for them.
 
@@ -256,7 +256,7 @@ README was last updated for. Each bundle's source and licence are in the NOTICE 
 | [`eu`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/eu.tar.gz) | Basque | `eu` | 11,977 |
 | [`fa`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/fa.tar.gz) | Persian | `fa` | 54,964 |
 | [`fax`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/fax.tar.gz) | Fala | `fax` | 672 |
-| [`fin`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/fin.tar.gz) | Finnish | `fi` | 174,010 |
+| [`fin`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/fin.tar.gz) | Finnish | `fi` | 173,498 |
 | [`fr`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/fr.tar.gz) | French | `fr-FR` | 148,851 |
 | [`frr`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/frr.tar.gz) | North Frisian | `frr` | 527 |
 | [`ga`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ga.tar.gz) | Irish | `ga` | 9,546 |
@@ -269,39 +269,39 @@ README was last updated for. Each bundle's source and licence are in the NOTICE 
 | [`heb`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/heb.tar.gz) | Hebrew | `he` | 2,872 |
 | [`hin`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/hin.tar.gz) | Hindi | `hi` | 30,379 |
 | [`hr`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/hr.tar.gz) | Croatian (Latin script) | `hr` | 26,346 |
-| [`hu`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/hu.tar.gz) | Hungarian | `hu` | 67,835 |
+| [`hu`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/hu.tar.gz) | Hungarian | `hu` | 66,254 |
 | [`huu`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/huu.tar.gz) | Murui Huitoto | `huu` | 548 |
 | [`ia`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ia.tar.gz) | Interlingua | `ia` | 542 |
 | [`iba`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/iba.tar.gz) | Iban | `iba` | 747 |
 | [`ind`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ind.tar.gz) | Indonesian | `id` | 17,810 |
-| [`isl`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/isl.tar.gz) | Icelandic | `is` | 15,807 |
+| [`isl`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/isl.tar.gz) | Icelandic | `is` | 15,592 |
 | [`it`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/it.tar.gz) | Italian | `it-IT` | 91,133 |
 | [`ja`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ja.tar.gz) | Japanese | `ja` | 59,525 |
 | [`jje`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/jje.tar.gz) | Jeju | `jje` | 1,187 |
-| [`ka`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ka.tar.gz) | Georgian | `ka` | 24,647 |
+| [`ka`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ka.tar.gz) | Georgian | `ka` | 22,010 |
 | [`kaw`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kaw.tar.gz) | Old Javanese | `kaw` | 1,022 |
 | [`kbd`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kbd.tar.gz) | East Circassian | `kbd` | 908 |
 | [`ket`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ket.tar.gz) | Ket | `ket` | 721 |
 | [`khb`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/khb.tar.gz) | Lü | `khb` | 529 |
-| [`kk`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kk.tar.gz) | Kazakh | `kk` | 2,259 |
+| [`kk`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kk.tar.gz) | Kazakh | `kk` | 2,196 |
 | [`kld`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kld.tar.gz) | Gamilaraay | `kld` | 531 |
 | [`klj`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/klj.tar.gz) | Khalaj | `klj` | 954 |
 | [`kne`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kne.tar.gz) | Kankanaey | `kne` | 827 |
-| [`ko`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ko.tar.gz) | Korean | `ko` | 35,159 |
+| [`ko`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ko.tar.gz) | Korean | `ko` | 34,098 |
 | [`kok`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kok.tar.gz) | Konkani | `kok` | 834 |
 | [`kpv`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kpv.tar.gz) | Komi-Zyrian | `kpv` | 953 |
 | [`krl`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/krl.tar.gz) | Karelian | `krl` | 721 |
 | [`ks`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ks.tar.gz) | Kashmiri | `ks` | 1,343 |
-| [`ku`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ku.tar.gz) | Kurdish (Kurmanji, Latin script) | `ku` | 2,507 |
+| [`ku`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ku.tar.gz) | Kurdish (Kurmanji, Latin script) | `ku` | 2,291 |
 | [`kw`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/kw.tar.gz) | Cornish | `kw` | 1,214 |
 | [`ky`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ky.tar.gz) | Kyrgyz | `ky` | 1,049 |
 | [`la`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/la.tar.gz) | Latin | `la` | 72,783 |
 | [`lb`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lb.tar.gz) | Luxembourgish | `lb` | 3,797 |
 | [`lij`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lij.tar.gz) | Ligurian | `lij` | 886 |
 | [`lo`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lo.tar.gz) | Lao | `lo` | 2,317 |
-| [`lt`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lt.tar.gz) | Lithuanian | `lt` | 25,748 |
+| [`lt`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lt.tar.gz) | Lithuanian | `lt` | 25,432 |
 | [`ltg`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ltg.tar.gz) | Latgalian | `ltg` | 521 |
-| [`lv`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lv.tar.gz) | Latvian | `lv` | 42,882 |
+| [`lv`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/lv.tar.gz) | Latvian | `lv` | 42,854 |
 | [`mak`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/mak.tar.gz) | Makasar | `mak` | 1,587 |
 | [`mch`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/mch.tar.gz) | Ye'kwana | `mch` | 1,965 |
 | [`mh`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/mh.tar.gz) | Marshallese | `mh` | 1,057 |
@@ -313,7 +313,7 @@ README was last updated for. Each bundle's source and licence are in the NOTICE 
 | [`mt`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/mt.tar.gz) | Maltese | `mt` | 15,789 |
 | [`nap`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/nap.tar.gz) | Neapolitan | `nap` | 530 |
 | [`nci`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/nci.tar.gz) | Classical Nahuatl | `nci` | 2,330 |
-| [`ne`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ne.tar.gz) | Nepali | `ne` | 2,135 |
+| [`ne`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/ne.tar.gz) | Nepali | `ne` | 2,097 |
 | [`niv`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/niv.tar.gz) | Nivkh | `niv` | 644 |
 | [`nl`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/nl.tar.gz) | Dutch | `nl-NL` | 70,493 |
 | [`no`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/no.tar.gz) | Norwegian (Bokmål) | `no` | 10,468 |
@@ -364,11 +364,11 @@ README was last updated for. Each bundle's source and licence are in the NOTICE 
 | [`tzm`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/tzm.tar.gz) | Central Atlas Tamazight | `tzm` | 615 |
 | [`uby`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/uby.tar.gz) | Ubykh | `uby` | 1,332 |
 | [`udm`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/udm.tar.gz) | Udmurt | `udm` | 1,214 |
-| [`uk`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/uk.tar.gz) | Ukrainian | `uk` | 55,209 |
+| [`uk`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/uk.tar.gz) | Ukrainian | `uk` | 53,971 |
 | [`urd`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/urd.tar.gz) | Urdu | `ur` | 6,296 |
 | [`urk`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/urk.tar.gz) | Urak Lawoi' | `urk` | 670 |
 | [`uz`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/uz.tar.gz) | Uzbek | `uz` | 521 |
-| [`vi`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/vi.tar.gz) | Vietnamese (Hanoi) | `vi` | 28,662 |
+| [`vi`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/vi.tar.gz) | Vietnamese (Hanoi) | `vi` | 6,627 |
 | [`vo`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/vo.tar.gz) | Volapük | `vo` | 1,008 |
 | [`wlm`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/wlm.tar.gz) | Middle Welsh | `wlm` | 836 |
 | [`xh`](https://github.com/AACTools/voicegarden-lexicons/releases/latest/download/xh.tar.gz) | Xhosa | `xh` | 933 |

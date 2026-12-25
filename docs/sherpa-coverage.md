@@ -72,12 +72,12 @@ IPA-poor there — 5.6k); Finnish (4.4 GB dump) not yet pulled.
 
 | bundle | bcp47 | voices | source | entries | phone audit vs real voice |
 |---|---|---|---|---|---|
-| hu | hu | piper-hu_HU (2×3+4) | kaikki Hungarian | 67,835 | **0.000% drop** vs anna-medium; g2p 96.0%/PER 1.0% |
-| ka | ka | piper-ka_GE (1×3) | kaikki Georgian, folded | 24,647 | **0.004%** vs natia-medium; g2p 99.0%/PER 0.2% |
-| ko | ko | mimic3-ko_KO (1) | kaikki Korean, folded | 35,159 | **0.13%** vs kss tokens; laryngeal contrasts merged (see fold note) |
-| uk | uk | piper-uk_UA-lada + coqui (lada only — ukrainian_tts is grapheme-based) | kaikki Ukrainian, folded | 55,209 | **0.004%** vs lada; glide breves → j/w; g2p 80.2% |
-| vi | vi | piper-vi_VN (3×3) | kaikki Vietnamese (Hanoi), folded | 28,662 | **0.010%** vs vais1000; Chao tone letters → espeak tone digits (ngang=1 huyền=2 sắc=3 hỏi=4 ngã=5 nặng=6, per espeak's ph_vietnam definitions — tone 7 is espeak's clause-final ngang variant, not a lexical tone) |
-| ne | ne | piper-ne_NP (3) + mimic3 (1) | kaikki Nepali, folded | 2,135 ⚠ | **0.047%** vs ne-google; aspiration as ʰ tokens, nasal vowels as vowel+̃ (both verified in the model inventory) |
+| hu | hu | piper-hu_HU (2×3+4) | kaikki Hungarian | 66,254 | **0.000% drop** vs anna-medium; g2p 96.0%/PER 1.0% |
+| ka | ka | piper-ka_GE (1×3) | kaikki Georgian, folded | 22,010 | **0.004%** vs natia-medium; g2p 99.0%/PER 0.2% |
+| ko | ko | mimic3-ko_KO (1) | kaikki Korean, folded | 34,098 | **0.13%** vs kss tokens; laryngeal contrasts merged (see fold note) |
+| uk | uk | piper-uk_UA-lada + coqui (lada only — ukrainian_tts is grapheme-based) | kaikki Ukrainian, folded | 53,971 | **0.004%** vs lada; glide breves → j/w; g2p 80.2% |
+| vi | vi | piper-vi_VN (3×3) | kaikki Vietnamese (Hanoi), folded, without its multi-word keys | 6,627 | **0.010%** vs vais1000; Chao tone letters → espeak tone digits (ngang=1 huyền=2 sắc=3 hỏi=4 ngã=5 nặng=6, per espeak's ph_vietnam definitions — tone 7 is espeak's clause-final ngang variant, not a lexical tone) |
+| ne | ne | piper-ne_NP (3) + mimic3 (1) | kaikki Nepali, folded | 2,097 ⚠ | **0.047%** vs ne-google; aspiration as ʰ tokens, nasal vowels as vowel+̃ (both verified in the model inventory) |
 | lv | lv | piper-lv_LV (1×3) | kaikki Latvian folded + **CV27 full-corpus alignment fill** | 42,919 | **0.023%** vs aivars (fill itself 0.015%); the scoping pilot scaled up — words attested ≥2× across all 199,630 CV-27 clips (1.28m instances; 100% agreement on 881 shared words), MFA G2P trained on the seed, folded; guesser exact 38.6% → **83.3%**. The fill is machine-generated and says so in the bundle's NOTICE |
 | zh | zh-CN | piper-zh_CN (2×3+6) | WikiPron cmn, folded + Unihan and CC-CEDICT fill | 274,813 | **0.0004%** vs huayan-medium (digit words excluded, the wrapper-audit method); dictionary-only (Han WFSTs are huge and weak — OOV falls back char-wise to the dictionary) |
 
@@ -92,7 +92,7 @@ and rebuilt:
 |---|---|---|---|
 | sr | 98.7% | pitch accents → plain (`fold_serbian.py`) | 0.000% |
 | hr | 97.9% | same (both scripts) | 0.000% vs the sr voice; vs its own coqui voice **79.5% — a grapheme model** (see below) |
-| fin (expanded, published) | 15.50% | juncture ˣ stripped (`fold_finnish.py`) | 0.005% |
+| fin (expanded, published) | 15.51% | juncture ˣ stripped (`fold_finnish.py`) | 0.005% |
 | af | 43.8% | χ→x, ɦ→h, ʋ→v, glide breves (`fold_afrikaans.py`) | 0.386% (0.434% after the kaikki fill) |
 | cy | 4.7% | voiceless sonorants → plain (`fold_welsh.py`) | 0.014% |
 | ml | 6.6% | ä→aː, ʱ→ʰ, dentals (`fold_malayalam.py`) | 0.021% |
@@ -149,7 +149,7 @@ rules validated against the target voice's `tokens.txt`):
 - **fin** (`scripts/fold_finnish.py`): the Wiktionary juncture mark ˣ
   (attached in WikiPron rows, standalone in kaikki) is not in the fi
   voices' inventory — the published expanded `fin` bundle measured
-  **15.50% drop** vs harri (26,967 of 174,010 words). Stripped;
+  **15.51% drop** vs harri (26,910 of 173,498 words). Stripped;
   0.005%. The bundle was rebuilt with kaikki inflected fills included.
 - **SIGMORPHON 2020 G2P data** (15 languages incl. geo/hun/kor/lit/vie/
   ice, Wiktionary-derived) inspected as a fold reference: conventions

@@ -291,6 +291,17 @@ narrow-diacritic cleanup (`scripts/fold_kaikki_fill.py`): 88.9% /
 97.1% agreement with the seed on shared words, 0.009% / 0.434%
 voice-drop.
 
+**Multi-word keys dropped (2026-12-25).** `scripts/merge_sources.py`
+now drops every key with whitespace in it, from every source: a
+consumer looks words up one token at a time, so such a key is never
+reached. 29,940 rows in 12 dictionaries: `vi` 28,662 -> 6,627, `ka`
+24,647 -> 22,010, `hu` 67,835 -> 66,254, `uk` 55,209 -> 53,971, `ko`
+35,159 -> 34,098, `fin` 174,010 -> 173,498, `lt` 25,748 -> 25,432,
+`lv` 42,882 -> 42,854, `isl` 15,807 -> 15,592, `kk` 2,259 -> 2,196,
+`ku` 2,507 -> 2,291, `ne` 2,135 -> 2,097. `tok_cov` is unchanged
+everywhere: a whitespace token never matched those rows. The `dict`
+column above is the 2026-11-19 snapshot.
+
 **What it settles.** Baselines validate the tiered architecture —
 de/hu/ka sit at 98–99% effective despite 40–72% dictionary coverage,
 because their guessers are strong; **across-the-board CV+MFA would buy

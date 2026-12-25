@@ -60,6 +60,13 @@ RECIPES: dict[str, tuple[list[str], str]] = {
     "ita": ([merge("ita", "--strategy", "gruut-only")], "merge with gruut primary and wikipron.in-gruut.tsv behind it"),
     "nld": ([merge("nld", "--strategy", "gruut-only")], "merge with gruut.folded.tsv primary and wikipron.in-gruut.tsv behind it"),
 }
+# lang: what else the merge alone reads, said in the record's `how`. A fill
+# made by a script that leaves no recipe of its own would otherwise be
+# recorded as bare merge_sources.py.
+HOW_NOTE: dict[str, str] = {
+    "est": " (cv-fill.tsv from scripts/align_cv_locale.sh)",
+    "guj": " (kaikki.tsv from harvest_kaikki.py --fit staging/guj/wikipron.tsv)",
+}
 # English by accent: scripts/build_english_accents.py reads kaikki's English
 # dump (kept outside the repository) and gruut's lexicon from staging/en (the
 # American rows, and the stress they lend the British ones); merge_sources.py
@@ -145,7 +152,7 @@ def main() -> int:
             commands, how = RECIPES[lang]
             extra = [REPO / f for f in RECIPE_EXTRA.get(lang, ())]
         else:
-            commands, how, extra = [merge(lang)], "merge_sources.py alone", []
+            commands, how, extra = [merge(lang)], "merge_sources.py alone" + HOW_NOTE.get(lang, ""), []
         if not sources_of(folder) and lang not in STAGED:
             record[lang] = {"reproduced": False, "recipe": [], "how": "finished file, no sources",
                             "why": NOT_REPRODUCED.get(lang, "no sources beside the lexicon"),

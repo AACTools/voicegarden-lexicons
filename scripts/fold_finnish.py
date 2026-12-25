@@ -5,8 +5,8 @@ Wiktionary Finnish IPA marks syllable-boundary/hiatus juncture with
 the modifier letter ˣ (U+02E3), attached to the preceding vowel
 (ɑːˣ) in WikiPron rows and as a separate token in kaikki rows. The
 piper fi voices' espeak-derived inventory (piper-fi_FI-harri-medium)
-does not carry ˣ at all — measured 15.50% per-word corpus drop from
-this single symbol before the fold (26,967 of 174,010 words).
+does not carry ˣ at all — measured 15.51% per-word corpus drop from
+this single symbol before the fold (26,910 of 173,498 words).
 
 Fold: ˣ removed wherever it occurs (attached or standalone). No
 segmental information is lost — it is a juncture notation, not a

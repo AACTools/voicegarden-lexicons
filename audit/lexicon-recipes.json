@@ -627,7 +627,7 @@
     "python3 scripts/fold_finnish.py"
    ],
    "reproduced": true,
-   "words": 174010
+   "words": 173498
   },
   "fra": {
    "how": "merge_sources.py alone",
@@ -851,7 +851,7 @@
     "python3 scripts/merge_sources.py hun --staging staging"
    ],
    "reproduced": true,
-   "words": 67835
+   "words": 66254
   },
   "huu": {
    "how": "merge_sources.py alone",
@@ -931,7 +931,7 @@
     "python3 scripts/merge_sources.py isl --staging staging"
    ],
    "reproduced": true,
-   "words": 15807
+   "words": 15592
   },
   "ita": {
    "how": "merge with gruut primary and wikipron.in-gruut.tsv behind it",
@@ -1003,7 +1003,7 @@
     "python3 scripts/merge_sources.py kat --staging staging"
    ],
    "reproduced": true,
-   "words": 24647
+   "words": 22010
   },
   "kaw": {
    "how": "merge_sources.py alone",
@@ -1019,7 +1019,7 @@
     "python3 scripts/merge_sources.py kaz --staging staging"
    ],
    "reproduced": true,
-   "words": 2259
+   "words": 2196
   },
   "kbd": {
    "how": "merge_sources.py alone",
@@ -1123,7 +1123,7 @@
     "python3 scripts/merge_sources.py kor --staging staging"
    ],
    "reproduced": true,
-   "words": 35159
+   "words": 34098
   },
   "kpv": {
    "how": "merge_sources.py alone",
@@ -1147,7 +1147,7 @@
     "python3 scripts/merge_sources.py kur --staging staging"
    ],
    "reproduced": true,
-   "words": 2507
+   "words": 2291
   },
   "lao": {
    "how": "merge_sources.py alone",
@@ -1171,7 +1171,7 @@
     "python3 scripts/merge_sources.py lav --staging staging"
    ],
    "reproduced": true,
-   "words": 42882
+   "words": 42854
   },
   "lij": {
    "how": "merge_sources.py alone",
@@ -1195,7 +1195,7 @@
     "python3 scripts/merge_sources.py lit --staging staging"
    ],
    "reproduced": true,
-   "words": 25748
+   "words": 25432
   },
   "liv": {
    "how": "merge_sources.py alone",
@@ -1404,7 +1404,7 @@
     "python3 scripts/merge_sources.py nep --staging staging"
    ],
    "reproduced": true,
-   "words": 2135
+   "words": 2097
   },
   "niv": {
    "how": "merge_sources.py alone",
@@ -1997,7 +1997,7 @@
     "python3 scripts/merge_sources.py ukr --staging staging"
    ],
    "reproduced": true,
-   "words": 55209
+   "words": 53971
   },
   "urd": {
    "how": "merge_sources.py alone",
@@ -2029,7 +2029,7 @@
     "python3 scripts/merge_sources.py vie --staging staging"
    ],
    "reproduced": true,
-   "words": 28662
+   "words": 6627
   },
   "vol": {
    "how": "merge_sources.py alone",

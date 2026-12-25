@@ -1,1 +1,1 @@
-kaikki-only; fills: cv-fill 41202
+kaikki-only; phrase keys dropped: 32; fills: cv-fill 41202

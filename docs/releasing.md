@@ -54,7 +54,8 @@ of the same name, eleven are their own.
    clippy, `validate_release.py` (schema, every hash, the pair tables a
    manifest entry promises, the voice-resolution table, that every
    bundle tag resolves to a model tag, the common words a consumer's
-   number normalizer looks up, and that no bundle of the baseline has
+   number normalizer looks up, that no lexicon key contains whitespace
+   (a multi-word key is never looked up), and that no bundle of the baseline has
    gone or shrunk unless it is written down in `SHRINK_ON_PURPOSE`),
    `audit_voice_tokens.py`, and the consumer smoke
    test through the real fetcher against `dist/`.

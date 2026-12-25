@@ -267,7 +267,7 @@ EXTRAS: dict[str, dict] = {
     "ku": {"kind": "staging", "bcp47": "ku", "name": "Kurdish (Kurmanji, Latin script)",
            "path": "staging/kur/merged.tsv", "wikipron": True,
            "source": "wikipron:kmr_latn_broad.tsv + kaikki fill",
-           "small": "thin extraction (2,507 words) — WFST carries most words",
+           "small": "thin extraction (2,291 words) — WFST carries most words",
            "note": "raw scrape needed no convention fold — 0.000% drop vs "
                    "piper-ku_TR-berfin_renas-medium (one pron-side fix: a "
                    "stray í phone in one word, see merge-strategy.txt). "
@@ -285,7 +285,7 @@ EXTRAS: dict[str, dict] = {
     "kk": {"kind": "staging", "bcp47": "kk", "name": "Kazakh",
            "path": "staging/kaz/merged.tsv", "wikipron": True,
            "source": "wikipron:kaz_cyrl_broad.tsv + kaikki fill",
-           "note": "kaikki fill grew the scrape 669 -> 2,259 words; "
+           "note": "kaikki fill grew the scrape 669 -> 2,196 words; "
                    "conventions folded (scripts/fold_kazakh.py): glide "
                    "breves, tongue-position marks, aspiration stripped — "
                    "the kk voices' inventories carry none"},
@@ -320,7 +320,7 @@ EXTRAS: dict[str, dict] = {
     "lt": {"kind": "staging", "bcp47": "lt", "name": "Lithuanian",
            "path": "staging/lit/merged.tsv", "wikipron": True,
            "source": "wikipron:lit_latn_broad.tsv + kaikki fill",
-           "note": "kaikki fill grew the scrape 437 -> 25,748 words "
+           "note": "kaikki fill grew the scrape 437 -> 25,432 words "
                    "(scripts/fold_lithuanian.py aligns conventions); the "
                    "only lt voice is a coqui grapheme model — bundle "
                    "serves G2P/P2G lookup, not TTS provisioning"},
@@ -347,7 +347,9 @@ EXTRAS: dict[str, dict] = {
            "note": "folded to the voices' broad conventions "
                    "(scripts/fold_georgian.py): vowels ɑ ɛ ɔ, plain stop "
                    "series (ejectives/labialization merged — the piper ka "
-                   "voices' token inventories do not distinguish them)"},
+                   "voices' token inventories do not distinguish them); "
+                   "2,637 multi-word keys dropped 2026-12-25, which no "
+                   "per-token lookup reaches"},
     "hu": {"kind": "staging", "bcp47": "hu", "name": "Hungarian",
            "path": "staging/hun/merged.tsv", "kaikki": True,
            "source": "kaikki:Hungarian (English Wiktionary extraction)"},
@@ -357,7 +359,7 @@ EXTRAS: dict[str, dict] = {
     "ne": {"kind": "staging", "bcp47": "ne", "name": "Nepali",
            "path": "staging/nep/merged.tsv", "kaikki": True,
            "source": "kaikki:Nepali (English Wiktionary extraction)",
-           "small": "thin extraction (2,135 words) — WFST carries most words",
+           "small": "thin extraction (2,097 words) — WFST carries most words",
            "note": "folded (scripts/fold_nepali.py): aspiration as ʰ "
                    "tokens, nasal vowels as vowel+̃ — both verified in the "
                    "ne voices' phoneme inventories; 0.05% drop vs "
@@ -376,7 +378,10 @@ EXTRAS: dict[str, dict] = {
                    "(scripts/fold_vietnamese.py; ngang=1 huyền=2 sắc=3 "
                    "hỏi=4 ngã=5 nặng=6, per espeak's ph_vietnam phoneme "
                    "definitions — tone 7 is the clause-final ngang "
-                   "variant, not lexical); 0.010% drop vs vi_VN-vais1000"},
+                   "variant, not lexical); 0.010% drop vs vi_VN-vais1000. "
+                   "22,035 multi-word keys dropped 2026-12-25 "
+                   "(28,662 -> 6,627 rows): no per-token lookup reaches "
+                   "a key with a space"},
     "it": {"kind": "staging", "bcp47": "it-IT",
            "name": "Italian",
            "path": "staging/ita/merged.tsv",

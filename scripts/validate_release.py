@@ -17,6 +17,8 @@ pushing and cutting a release (`make check-release`). Checks:
      documented pass-through
   7. the common words of a bundle's closed class (the numbers a
      consumer's normalizer spells out) are all in its lexicon
+  8. no lexicon key contains whitespace: a multi-word key can never
+     be looked up one token at a time
 
 Usage: python3 scripts/validate_release.py [--dist dist] [--expanded dist/expanded-v2]
 Exit code 1 on any failure.
@@ -130,12 +132,18 @@ def check_bundles(manifest: dict, dist: Path) -> tuple[list[str], int]:
                     errs.append(f"{e['lang']}: lexicon.txt unreadable")
                     continue
                 n = 0
+                phrase_key = None
                 for i, line in enumerate(io.TextIOWrapper(lex, encoding="utf-8")):
                     word, sep, phones = line.partition("\t")
                     if not sep or not word.strip() or not phones.strip():
                         errs.append(f"{e['lang']}: malformed lexicon line {i + 1}")
                         break
+                    if phrase_key is None and any(c.isspace() for c in word):
+                        phrase_key = (i + 1, word)
                     n += 1
+                if phrase_key is not None:
+                    errs.append(f"{e['lang']}: lexicon line {phrase_key[0]} has a multi-word key "
+                                f"({phrase_key[1]!r}), which no per-token lookup reaches")
                 if n != e["entries"]:
                     errs.append(
                         f"{e['lang']}: lexicon has {n} lines, manifest says {e['entries']}"
@@ -333,9 +341,22 @@ def check_model_tags(manifests: list[tuple[str, dict]]) -> list[str]:
 SHRUNK_ON_PURPOSE: dict[str, tuple[int, str]] = {
     "en-GB": (79_000, "rebuilt 2026-11-30 from British sources only (docs/english-accents.md); the old bundle "
                      "carried 93,155 American fallback rows under a British name"),
-    "vi": (28_000, "rebuilt from kaikki's lowercased extraction of Wiktionary (was a mixed-case WikiPron scrape): "
-                   "353 capitalised spellings became 266 lowercase rows, the other 87 merged into lowercase rows "
-                   "already there; no pronunciation lost (v0.7.0)"),
+    "vi": (6_627, "rebuilt from kaikki's lowercased extraction of Wiktionary (was a mixed-case WikiPron scrape; "
+                  "v0.7.0), then its 22,035 multi-word keys were dropped 2026-12-25 (28,662 -> 6,627): a key with "
+                  "a space is never looked up one token at a time"),
+    # 2026-12-25: the multi-word keys went from the staged lexicons (scripts/merge_sources.py); the rows each
+    # bundle lost are named in its reason.
+    "ka": (22_010, "2,637 multi-word keys dropped 2026-12-25 (24,647 -> 22,010)"),
+    "hu": (66_254, "1,581 multi-word keys dropped 2026-12-25 (67,835 -> 66,254)"),
+    "uk": (53_971, "1,238 multi-word keys dropped 2026-12-25 (55,209 -> 53,971)"),
+    "ko": (34_098, "1,061 multi-word keys dropped 2026-12-25 (35,159 -> 34,098)"),
+    "fin": (173_498, "512 multi-word keys dropped 2026-12-25 (174,010 -> 173,498)"),
+    "lt": (25_432, "316 multi-word keys dropped 2026-12-25 (25,748 -> 25,432)"),
+    "lv": (42_854, "28 multi-word keys dropped 2026-12-25 (42,882 -> 42,854)"),
+    "isl": (15_592, "215 multi-word keys dropped 2026-12-25 (15,807 -> 15,592)"),
+    "kk": (2_196, "63 multi-word keys dropped 2026-12-25 (2,259 -> 2,196)"),
+    "ku": (2_291, "216 multi-word keys dropped 2026-12-25 (2,507 -> 2,291)"),
+    "ne": (2_097, "38 multi-word keys dropped 2026-12-25 (2,135 -> 2,097)"),
 }
 
 

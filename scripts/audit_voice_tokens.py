@@ -63,11 +63,11 @@ AUDITS = {
     "staging/afr/merged.tsv": ("mimic3-af_ZA-google-nwu_low", 0.409, 2.0),
     "staging/afr/kaikki.folded.tsv": ("mimic3-af_ZA-google-nwu_low", 0.273, 2.0),
     "staging/cym/merged.tsv": ("piper-cy_GB-bu_tts-medium", 0.014, 0.5),
-    "staging/est/merged.tsv": ("coqui-et-cv", 92.137, None),  # grapheme voice
+    "staging/est/merged.tsv": ("coqui-et-cv", 92.061, None),  # grapheme voice; with the CV28 fill
     "staging/eus/merged.tsv": ("piper-eu_ES-antton-medium", 0.017, 0.5),
     "staging/gle/merged.tsv": ("coqui-ga-cv", 99.497, None),  # grapheme voice
     "staging/guj/merged.tsv": ("mimic3-gu_IN-cmu-indic_low", 75.795, None),  # transliteration
-    "staging/kaz/merged.tsv": ("piper-kk_KZ-iseke-x_low", 1.018, 4.0),
+    "staging/kaz/merged.tsv": ("piper-kk_KZ-iseke-x_low", 0.956, 4.0),  # after the multi-word keys went
     "staging/ltz/merged.tsv": ("piper-lb_LU-marylux-medium", 0.369, 1.0),
     "staging/lit/merged.tsv": ("coqui-lt-cv", 99.977, None),  # grapheme voice
     "staging/mal/merged.tsv": ("piper-ml_IN-arjun-medium", 0.021, 0.5),

@@ -198,10 +198,12 @@ def merge(iso: str, name: str) -> dict:
     if r.returncode or not merged.exists():
         return {"error": (r.stdout + r.stderr)[-300:]}
     rows = sum(1 for _ in merged.open(encoding="utf-8"))
+    dropped = re.search(r"multi-word keys dropped: (\d+) rows", r.stdout)
+    phrased = f" Multi-word keys dropped: {int(dropped.group(1)):,}." if dropped else ""
     (REPO / "staging" / iso / "merge-strategy.txt").write_text(
         f"kaikki-only: Wiktionary's own notation, stress kept. Harvested {dt.date.today().isoformat()} "
         f"by scripts/onboard_language.py from kaikki.org-dictionary-{name}.jsonl. "
-        "No fold: no audited target voice for this language.\n", encoding="utf-8")
+        f"No fold: no audited target voice for this language.{phrased}\n", encoding="utf-8")
     return {"rows": rows, "log": r.stdout.strip()[-200:]}
 
 

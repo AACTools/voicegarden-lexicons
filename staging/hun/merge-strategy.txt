@@ -1,1 +1,1 @@
-kaikki-only
+kaikki-only; phrase keys dropped: 1,581
