@@ -62,6 +62,19 @@ def against_previous(old_tgz, new_tgz):
             "gone": len(set(o) - kept), "added": len(set(n) - kept)}
 
 
+def phones(tgz):
+    """Every distinct token of a bundle's lexicon.txt, sorted: the manifest's `phones`
+    (voicegarden-lexicons#19), for a bundle kept from a release built before the field."""
+    with tarfile.open(tgz) as t:
+        text = t.extractfile("lexicon.txt").read().decode("utf-8")
+    found = set()
+    for line in text.splitlines():
+        parts = line.split("\t")
+        if len(parts) == 2:
+            found.update(parts[1].split())
+    return sorted(found)
+
+
 def notice_note(tgz):
     """The `note:` lines of a bundle's NOTICE, where build.py records why a bundle is as it is."""
     with tarfile.open(tgz) as t:
@@ -131,7 +144,9 @@ def main():
             entries.append(e); own.append((tag, e["entries"], measured, sibling[:1]))
         elif args.keep and (Path(args.keep) / old["file"]).exists():
             copies.append((Path(args.keep) / old["file"], out / old["file"]))
-            e = dict(old); e["note"] = ("unchanged expanded-v2 bundle: nothing newer in this release, so the previous "
+            e = dict(old)
+            e.setdefault("phones", phones(Path(args.keep) / old["file"]))
+            e["note"] = ("unchanged expanded-v2 bundle: nothing newer in this release, so the previous "
                                        "one (its staging lexicon and rows distilled by the v2 models, "
                                        "docs/distill-audit.md) is kept so that it keeps resolving")
             entries.append(e); kept.append((tag, old["entries"]))

@@ -1475,6 +1475,15 @@ def build_lang(
                     subprocess.run([str(conv)], stdin=src, stdout=lf, check=True)
         else:
             shutil.copyfile(tsv, lexicon_txt)
+        # every distinct token of the pronunciation column, for a consumer
+        # that has to map this lexicon's phones onto another alphabet without
+        # opening the bundle (voicegarden-lexicons#19): phones, and where a
+        # language writes them as tokens of their own, stress marks and
+        # tone digits
+        phones: set[str] = set()
+        with lexicon_txt.open(encoding="utf-8") as lf:
+            for line in lf:
+                phones.update(line.rstrip("\n").partition("\t")[2].split())
         bundle_files = [
             stem.with_suffix(".fst"),
             stem.with_suffix(".pho"),
@@ -1601,6 +1610,11 @@ def build_lang(
             "format": "floravox-fst-lexicon/1",
             "floravox_tag": FLORAVOX_TAG,
             "version": version,
+            "phones": sorted(phones),
+            # the build's per-language note, the text the NOTICE carries as its
+            # note: line: how this lexicon's notation is written and where it
+            # came from (null where the build records none)
+            "conventions": extra.get("note"),
             # the convention pair tables shipped beside lexicon.txt, if any
             **({"p2p_pairs": pairs} if pairs else {}),
         }

@@ -21,7 +21,7 @@ Each bundle is a `<lang>.tar.gz` with:
 | `lexicon.txt` | the dictionary as plain text (`word<TAB>phonemes`), in the format sherpa-onnx reads, so Python, C, C++ and Node programs can use it directly |
 | `NOTICE` | where the data came from and its licence |
 
-`lexicons.json` lists every bundle with its download URL, SHA-256, size, entry count and licence.
+`lexicons.json` lists every bundle with its download URL, SHA-256, size, entry count and licence. Two more fields spare a consumer from opening the bundle: `phones` is every distinct token of the lexicon, sorted, and `conventions` is the build's note on how that language's notation is written and where it came from (null where there is none).
 
 ## Coverage
 

@@ -41,7 +41,7 @@ Each bundle is a `<lang>.tar.gz` with:
 | `lexicon.txt` | the same dictionary as plain text (`word<TAB>phonemes`), in the format sherpa-onnx reads |
 | `NOTICE` | where the data came from and its licence |
 
-`lexicons.json` lists every bundle with its file name, SHA-256, size, entry count, licence and source, and the holdout exact match of its guesser. The largest:
+`lexicons.json` lists every bundle with its file name, SHA-256, size, entry count, licence and source, the holdout exact match of its guesser, and the distinct tokens of its lexicon (`phones`) with the build's note on its notation (`conventions`). The largest:
 
 {LARGEST_TABLE}
 

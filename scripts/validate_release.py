@@ -19,6 +19,8 @@ pushing and cutting a release (`make check-release`). Checks:
      consumer's normalizer spells out) are all in its lexicon
   8. no lexicon key contains whitespace: a multi-word key can never
      be looked up one token at a time
+  9. every entry's `phones` is the set of tokens in its lexicon: all of
+     them, and nothing else
 
 Usage: python3 scripts/validate_release.py [--dist dist] [--expanded dist/expanded-v2]
 Exit code 1 on any failure.
@@ -133,13 +135,17 @@ def check_bundles(manifest: dict, dist: Path) -> tuple[list[str], int]:
                     continue
                 n = 0
                 phrase_key = None
+                tokens: set[str] = set()
+                whole = True
                 for i, line in enumerate(io.TextIOWrapper(lex, encoding="utf-8")):
                     word, sep, phones = line.partition("\t")
                     if not sep or not word.strip() or not phones.strip():
                         errs.append(f"{e['lang']}: malformed lexicon line {i + 1}")
+                        whole = False
                         break
                     if phrase_key is None and any(c.isspace() for c in word):
                         phrase_key = (i + 1, word)
+                    tokens.update(phones.split())
                     n += 1
                 if phrase_key is not None:
                     errs.append(f"{e['lang']}: lexicon line {phrase_key[0]} has a multi-word key "
@@ -148,6 +154,17 @@ def check_bundles(manifest: dict, dist: Path) -> tuple[list[str], int]:
                     errs.append(
                         f"{e['lang']}: lexicon has {n} lines, manifest says {e['entries']}"
                     )
+                # `phones` is what a consumer maps onto another alphabet without
+                # opening the bundle (voicegarden-lexicons#19), so it has to be
+                # the lexicon's own tokens: all of them, and nothing else
+                if whole:
+                    if "phones" not in e:
+                        errs.append(f"{e['lang']}: manifest entry carries no phones")
+                    elif e["phones"] != sorted(tokens):
+                        missing = sorted(tokens - set(e["phones"]))
+                        stray = sorted(set(e["phones"]) - tokens)
+                        errs.append(f"{e['lang']}: phones is not the lexicon's tokens: "
+                                    f"{len(missing)} of the lexicon's are missing, {len(stray)} are not in it")
                 notice = tar.extractfile("NOTICE")
                 if notice is not None:
                     text = notice.read().decode()

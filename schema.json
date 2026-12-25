@@ -47,7 +47,17 @@
           "size_bytes": {"type": "integer"},
           "format": {"const": "floravox-fst-lexicon/1"},
           "floravox_tag": {"type": "string"},
-          "version": {"type": "string"}
+          "version": {"type": "string"},
+          "phones": {
+            "type": "array",
+            "items": {"type": "string"},
+            "uniqueItems": true,
+            "description": "every distinct token of the bundle's lexicon.txt pronunciation column, sorted by code point: phones, and where a language writes them as tokens of their own, stress marks and tone digits. A consumer maps the lexicon onto another alphabet from this, without opening the bundle (issue #19)."
+          },
+          "conventions": {
+            "type": ["string", "null"],
+            "description": "the build's per-language note on how this lexicon's notation is written and where it came from: the text the bundle's NOTICE carries as its note: line. Null where the build records none (issue #19)."
+          }
         }
       }
     }
