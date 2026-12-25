@@ -41,11 +41,11 @@ A dictionary helps only for the words it contains. `scripts/scope_vocabulary.py`
 |---|---|---|
 | de | 79.8% | 86.2% |
 | lv | 71.5% | 82.3% |
-| ga | 65.5% | 35.9% |
+| ga | 65.5% | 35.2% |
 | tn | 65.4% | 92.9% |
 | et | 63.8% | 92.0% |
-| hu | 59.6% | 97.0% |
-| af | 50.4% | 64.5% |
+| hu | 59.6% | 97.1% |
+| af | 50.4% | 65.5% |
 | ka | 43.4% | 99.8% |
 | no | 42.3% | 75.0% |
 | lb | 40.3% | 50.0% |
@@ -53,6 +53,7 @@ A dictionary helps only for the words it contains. `scripts/scope_vocabulary.py`
 | sq | 24.8% | 75.7% |
 | kk | 13.9% | 40.0% |
 | ku | 11.3% | 87.6% |
+
 
 These are the languages that have been measured ([audit/vocabulary-scoping.json](audit/vocabulary-scoping.json)), not all 167. The large languages with long Wiktionaries (English, Spanish, Russian) have not been measured this way, and no figure is claimed for them.
 

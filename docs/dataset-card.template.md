@@ -57,13 +57,9 @@ Each bundle is a `<lang>.tar.gz` with:
 
 ## What changed in {VERSION}
 
-- **Estonian gained 32,799 rows from forced alignment.** They are the words heard at least twice in Common Voice Scripted Speech 28.0. A model trained on the dictionary itself wrote their pronunciations and the audio only timed them, so the dictionary goes from 2,747 to 35,546 entries. The rows are machine-generated, and the bundle's NOTICE says so.
-- **German, Persian and French carry the Wiktionary rows they lacked.** Until now they were the gruut packages alone: `de` 277,912 -> 306,939 entries, `fa` 47,143 -> 54,964, `fr` 90,114 -> 148,851.
-- **{BACKFILL_GU} Gujarati rows, for lookup only**, behind a dictionary that also gained 116 words: the numbers 0-99 as CLDR spells them, and the words of running text Wiktionary has no entry for, read alike by two rule-based readers (measured right in about 90% of the attested words on which they agree). They are never used to train the models.
-- **Keys with a space in them are gone** from twelve dictionaries, 29,940 rows in all. No lookup of one token at a time reaches such a key, so those rows only inflated the counts. `vi` goes from 28,662 to 6,627 entries; the next largest changes are `ka` (24,647 to 22,010) and `ku` (2,507 to 2,291), and the other nine dictionaries lost about 3% or fewer.
-- **{ADDED_BUNDLES} bundles added**: the set of languages and tags is the same as in v0.7.0.
-- **English is still built by accent**, each in one notation: `en` General American ({EN_ENTRIES} entries), `en-GB` British ({ENGB_ENTRIES}), with {BACKFILL_US} American and {BACKFILL_UK} British rows behind them for lookup only, the other accent's attested pronunciation converted by rule and kept where espeak-ng's voice agreed.
-- **No distilled rows**, as in v0.7.0: every row comes from a dictionary, a forced alignment or a rule-based reader.
+- **Two fields were added to every entry of `lexicons.json` and `expanded.json`.** `phones` is every distinct token of the bundle's lexicon, sorted. `conventions` is the build's note on how that language's notation is written and where it came from, or null where the build records none. A consumer can now map a lexicon onto another alphabet without opening the bundle.
+- **The dictionaries are those of v0.8.0, row for row.** Every bundle was built again from the same sources, and its `lexicon.txt` is identical to the previous release's. The guessers were trained again: on 47 of the 167 bundles the holdout score moves, by at most 3.9 points, in a bundle whose holdout is 26 words.
+- **As in v0.8.0:** Estonian carries its alignment fill (35,546 entries); German, Persian and French carry the Wiktionary rows they lacked; {BACKFILL_GU} Gujarati rows sit behind their dictionary for lookup only; no key has a space in it; English is built by accent (`en` {EN_ENTRIES} entries, `en-GB` {ENGB_ENTRIES}), with {BACKFILL_US} American and {BACKFILL_UK} British rows behind them for lookup only; and no row was distilled by a model.
 
 ## Licences
 

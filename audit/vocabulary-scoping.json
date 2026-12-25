@@ -59,7 +59,7 @@
   "wiki_types": 3987,
   "tok_cov": 0.6547,
   "typ_cov": 0.3078,
-  "est_eff_cov": 0.7785,
+  "est_eff_cov": 0.7763,
   "miss_types": 2760,
   "miss_native": 2747,
   "dom_script": "LATIN",
@@ -75,7 +75,7 @@
    "dtí"
   ],
   "dict_entries": 9546,
-  "g2p_exact": 0.3585,
+  "g2p_exact": 0.3522,
   "cv_recorded_hours": 19,
   "cv_validated_hours": 15,
   "cv_sentences": 4730
@@ -140,7 +140,7 @@
   "wiki_types": 2886,
   "tok_cov": 0.5036,
   "typ_cov": 0.1258,
-  "est_eff_cov": 0.824,
+  "est_eff_cov": 0.8285,
   "miss_types": 2523,
   "miss_native": 2517,
   "dom_script": "LATIN",
@@ -156,7 +156,7 @@
    "secunda"
   ],
   "dict_entries": 2202,
-  "g2p_exact": 0.6455,
+  "g2p_exact": 0.6545,
   "cv_recorded_hours": 1.8,
   "cv_validated_hours": 1,
   "cv_sentences": 4826
@@ -275,7 +275,7 @@
   "wiki_types": 4203,
   "tok_cov": 0.798,
   "typ_cov": 0.6291,
-  "est_eff_cov": 0.9721,
+  "est_eff_cov": 0.972,
   "miss_types": 1559,
   "miss_native": 1542,
   "dom_script": "LATIN",
@@ -291,7 +291,7 @@
    "saretschje"
   ],
   "dict_entries": 306939,
-  "g2p_exact": 0.862,
+  "g2p_exact": 0.8615,
   "cv_recorded_hours": 1504,
   "cv_validated_hours": 1396,
   "cv_sentences": 2033489
@@ -329,7 +329,7 @@
   "wiki_types": 5089,
   "tok_cov": 0.5955,
   "typ_cov": 0.4305,
-  "est_eff_cov": 0.9881,
+  "est_eff_cov": 0.9883,
   "miss_types": 2898,
   "miss_native": 2851,
   "dom_script": "LATIN",
@@ -345,7 +345,7 @@
    "tw"
   ],
   "dict_entries": 66254,
-  "g2p_exact": 0.9705,
+  "g2p_exact": 0.971,
   "cv_recorded_hours": 185,
   "cv_validated_hours": 140,
   "cv_sentences": 326558
